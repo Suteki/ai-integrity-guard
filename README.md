@@ -1,225 +1,90 @@
 # AI Integrity Guard
 
-**English** · [Українська](README.uk.md)　|　[Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.0.7.2/AI-Integrity-Guard-0.0.7.2-arm64-DeveloperID.dmg) · [Release notes and SHA-256](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.0.7.2)
+**English** · [Українська](README.uk.md) · [Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Release notes · 0.22.0](NOTES.md)
 
-See what a coding agent touched on your Mac. Follow a run, inspect the files it changed and undo just the edits you want to discard. Guard can keep versions of files Git has never tracked.
+An agent fixed the delivery route, cut the landing reserve and left a debug file. Which changes should you keep?
 
-**0.0.7.2** · Apple silicon · macOS 14 or later · Signed with Developer ID and notarized by Apple
+Guard takes a local snapshot of a project, follows the processes and tools involved, then lets you undo individual files across one or more runs. Use it on its own or pair it with [Veil](https://github.com/Suteki/veil-releases) to share a masked copy.
 
-[Install](#install-and-update) · [First rollback](#try-a-rollback) · [Connect agents](#connect-agents) · [Live views](#follow-a-run) · [History](#history-and-rollback) · [Storage](#restore-points-and-storage) · [Firewall](#agent-firewall) · [Skills](#skills) · [Usage](#statistics) · [Isolation](#isolated-macos) · [Warnings](#warnings-and-limits)
+![From Kiro and five workers to two selected files and a rollback record](media/en/moonpost.gif)
 
-![Guard follows the Moonpost workers, compares five files and rolls back two.](docs/showcase/moonpost-native.gif)
+*Moonpost, flight MP-07. Actual Guard screens with fictional agents and traffic. The demo changes five files on disk and rolls back two. The CPU, quota and token figures are examples.*
 
-### The Moonpost delivery
+## Install and check coverage
 
-Kiro routes 48 parcels to three lunar bases. RTK shortens tool output, an anonymizer masks the names, and five workers handle the route, map, landing tests, labels and fuel simulation. The simulation changes the reserve from 20% to 5%. In Guard, the operator restores `flight.json` and removes `debug.trace`. The route, map and tests stay intact.
+1. Open the signed, notarized DMG for Apple silicon on macOS 14 or later. Drag **AI Integrity Guard** into Applications and launch it there. Keep one active copy. Finish recordings before replacing the app.
+2. In **Settings → Protection**, connect your client. Codex Desktop and CLI, Antigravity, Gemini CLI and Claude Code can send hooks. Confirm trust in the client if prompted, then start a fresh session. For another tool, use **Protected Run** and choose its command.
+3. Open **Health Check** and run **Recovery Test** on disposable files. Check the project folder, storage reserve and capture status before relying on rollback. A connected hook alone does not prove a snapshot exists.
 
-These are the Mac app’s own views. All projects, agents, usage and network activity shown here are fictional examples. The replay took a real snapshot, changed five files in a temporary folder, ran the rollback and checked the result byte for byte. The Kiro, RTK, anonymizer, Codex/GPT, Antigravity/Gemini, Claude Code and local Qwen3/Qwen4 connections illustrate one possible setup. Guard observes connections and does not supply these tools or models.
+[Agent connections](media/en/protection.png) · [Session history](media/en/history.png) · [Live activity](media/en/activity.png)
 
-[Process tree](docs/showcase/tree.png) · [Resource use](docs/showcase/resources.png) · [File comparison](docs/showcase/files.png) · [Rollback plan](docs/showcase/rollback.png)
+## Keep the route, undo the fuel change
 
-> [!IMPORTANT]
-> Check **Overview** for **Snapshot ready** before relying on recovery. A process on the map or a connected hook alone cannot restore a file. Guard covers supported files in selected folders. Keep a separate backup for the rest of the Mac.
+[Download Moonpost](examples/moonpost-guard.zip) and extract it in a new folder. You can run this exercise without a model account. The included README explains the copy command.
 
-## Install and update
+1. Press **⌘N**, select only `Moonpost/Before`, choose **Custom command** and enter the following line.
 
-1. Download the **AI-Integrity-Guard-0.0.7.2-arm64-DeveloperID.dmg** from the release. The GitHub ZIP and TAR archives contain documentation and media. Use the DMG to install.
-2. To verify the download, save the adjacent `.dmg.sha256` file in the same directory. In Terminal, open that directory and run `shasum -a 256 -c AI-Integrity-Guard-0.0.7.2-arm64-DeveloperID.dmg.sha256`. Expect `OK`. Stop on a mismatch.
-3. Open the DMG, drag **AI Integrity Guard** into **Applications**, eject the image and launch Guard from Applications. Keep this location stable. On first launch Guard creates a local journal and stores its key in macOS Keychain. Allow access only to folders you intend to protect.
-4. Press **⌘,**. Use the globe menu for English or Ukrainian. Under **Appearance**, choose System, Light, Dark or MIL. MIL has its own accent and dimming controls. [Appearance settings](docs/showcase/appearance.png)
-5. Open **Overview** with **⌘1**. Check the free space, reserve, connected clients and any coverage gaps. Use the shield in the menu bar for quick access to the running app.
-
-![Overview with snapshot status, recent activity and a running session.](docs/showcase/home.png)
-
-**Upgrading from 0.0.1.2?** Install this DMG manually once. Finish active recordings, quit Guard with **⌘Q** and replace the old copy in the same location. If moving it, disconnect agent hooks and the optional Claude Code status line first. Reconnect them afterward and update any commands you copied by hand.
-
-Starting with 0.0.2.0, Guard can check GitHub for stable releases at startup and roughly once a day while running. Change this in **Settings → Updates** or choose **AI Integrity Guard → Check for Updates**. Choose **Update and Restart**, or **Update when idle** during recording. Keep Guard open and avoid starting work during the restart. If the app folder is read-only, install the DMG manually.
-
-## Try a rollback
-
-Use a **new, empty folder** for this exercise. The example creates one file without calling a model.
-
-1. Press **⌘N** for **Protected Run**. Choose your folder and select **Custom command**. Enter `printf 'hello' > example.txt`.
-2. Click **Prepare Run**. Review the folder, command, snapshot and any skipped items before clicking **Run**.
-3. Open **Session History** with **⌘2** and choose the completed run. Under **Files**, click `example.txt`, inspect **After** and check its box.
-4. Press **⇧⌘R** or click **Preview Rollback**. The **Safe** plan should contain one deletion. Check the path and click **Roll Back**. The test file should disappear.
-5. Open the new rollback entry and choose **Undo Rollback** to review the reverse operation. Confirm it to bring the file back.
-
-<details>
-<summary>Protected Run and an example rollback plan</summary>
-
-![Protected Run with a sample project and command.](docs/showcase/launch.png)
-
-![The Moonpost plan removes the trace and replaces only the flight configuration.](docs/showcase/rollback.png)
-
-</details>
-
-## Connect agents
-
-Choose the level of coverage you need.
-
-| Workflow | How to start | What you can review |
-| --- | --- | --- |
-| Automatic protection | Connect a supported client below, then work in its usual window | A project snapshot per supported request, tool events and a final comparison when the client reports completion |
-| Protected Run | Press **⌘N**, pick a folder and a noninteractive command | Before and after versions, optional extra folders, file restrictions and managed HTTPS connections |
-| Background monitoring | Enable process recognition or **Monitor** a folder in **Settings → Monitoring** | Observed processes, resource samples and folder activity. A standalone observation has no earlier file version |
-| Restore point | Press **⇧⌘S** or set a schedule | A reusable baseline for one folder, independent of who made later changes |
-| Isolated macOS | Open **Isolation** in the toolbar | A separate guest with an explicit export and import review |
-
-### Automatic snapshots
-
-1. In **Settings → Protection**, enable **Take a snapshot before each request**. Click **Connect** beside each client you use. Guard adds local event commands to that client's configuration.
-2. Review the commands in the client. In Codex, confirm the Guard commands in **Hooks**. Keep Guard running, close the old conversation and start a fresh one in a local project.
-3. Click **Check channel** to test local communication. Send a small request to the client and check its last event and the project's snapshot status. The channel test creates no snapshot.
-4. Click the agent count in **Overview** to compare configured clients and completed recordings with full, partial or missing snapshots over the last 24 hours. To remove an integration, finish the request and click **Disconnect**.
-
-| Client | Default user configuration | Recording boundary |
-| --- | --- | --- |
-| Codex Desktop and CLI | `~/.codex/hooks.json` | User prompt to reported completion |
-| Antigravity | `~/.gemini/config/hooks.json` | First invocation to the end of the main request, including intermediate model calls |
-| Gemini CLI | `~/.gemini/settings.json` | Before and after the agent turn, or session end |
-| Claude Code | `~/.claude/settings.json` | User prompt to stop, failure or session end |
-
-![Protection settings with the four clients and channel check.](docs/showcase/protection.png)
-
-For an agent without compatible hooks, choose **Settings → Integrations** to add its executable or profile. Use **Protected Run** for snapshots. Add up to five extra folders with **Protect Another Folder**. Keep roots separate. For interactive clients, use supported hooks instead of a command waiting for Terminal input.
-
-**Other event sources.** For Cursor or GitHub Copilot, open **Settings → Integrations**, select the client and click **Copy Event Settings**. Check the snippet against the installed client version and merge the relevant entries into its configuration. Copying alone makes no changes. These adapters can report events without providing automatic snapshots. When adding your own executable, avoid a shared interpreter such as Node or Python that could match unrelated work.
-
-## Follow a run
-
-Open **Agent Pulse** with **⇧⌘L**. Pick a group, choose live or recent data, and search by agent, process or PID. Hover over a block for a summary or click it to inspect the initiator, project, observed task, duration, evidence and connected processes. The legend explains symbols, arrows and timers. The timer measures elapsed time. Completion time depends on the task.
-
-| View | Useful question |
-| --- | --- |
-| Mind Map | What is connected to the selected agent? Focus a branch, expand groups or fit the map. |
-| Table | Which routes share a caller or an intermediate tool? |
-| [Tree](docs/showcase/tree.png) | Which process launched each child, and where does a layer such as RTK appear? |
-| [Board](docs/showcase/board.png) | Which tasks are active across several agents? |
-| [Timeline](docs/showcase/timeline.png) | When did model calls, tools and resource activity overlap? |
-| [Resources](docs/showcase/resources.png) | Who is using CPU, memory, disk or bandwidth? |
-| [Destinations](docs/showcase/destinations.png) | Which agents contact the same address? |
-
-Keep only your preferred views in **Settings → Views**. In **Processes**, inspect the available task and parent information. **Interactions** shows observed handoffs. **Files** shows live differences for protected sessions. A monitor icon marks this Mac. The external IP check through ipify is optional. A router or VPN can share that address across devices.
-
-![Activity Feed with resource channels, a time histogram and review flags.](docs/showcase/activity.png)
-
-**Activity Feed** (**⇧⌘A**) combines agents, files, network and coverage events. Pick 15 minutes, 1 hour or 24 hours. Pause the feed, choose a time bar and filter by channel, agent or review flag. Open an entry for the underlying session. The pause holds the display while collection continues.
-
-**Network details.** Open **Network** for an active protected run to see measured bytes, observed connections and requests reported by integrations. **Diagnostics for this run** is off by default. It adds available outcome labels for that run. Short connections can escape sampling and a retry can count as a separate attempt.
-
-**Live rollback.** Click an active block and choose **Review**, or open the change summary for the whole session. Compare the [file batch](docs/showcase/batch.png) and select paths. A block can show attributed writes, while the session includes other differences in the same folder. Review hidden selections too. Only eligible changes can use Safe rollback during recording. Pause the writer first to avoid an immediate rewrite.
-
-## History and rollback
-
-1. Open **Session History**. Group by time, project or agent. Filter to changes, active sessions, missing snapshots or background processes. **⌘F** finds a project, file, agent or PID. The clear button keeps focus. **Esc** clears the search and leaves the field.
-2. Use the [Change Map](docs/showcase/changes.png) to find a file by day. A cell counts sessions touching that file. Click it to inspect the matching runs.
-3. Open a session. [All](docs/showcase/session.png) puts files, network and events together in panes or on a timeline. Use **Disk** to distinguish added and removed bytes from observed reads and writes. Under **Files**, compare **Before**, **After** and **Diff**. Check the file's earlier versions when available.
-4. For a group, click **Select Sessions**, mark the recordings and click **View changes**. Select individual paths or all visible rows. Clear filters and review the entire selection before continuing.
-5. Open **Preview Rollback**. Check replacements, deletions, restores and skips by path. Pick a policy below and confirm the plan. For multiple roots, review each resulting rollback entry when undoing the operation.
-
-![History grouped by time with project filters and snapshot coverage.](docs/showcase/history.png)
-
-| Policy | What happens to later edits |
-| --- | --- |
-| **Safe** | Skips conflicts, uncertain attribution or missing history. Start here. |
-| **Merge Edits** | Tries to keep independent text edits. Inspect unresolved paths separately. |
-| **Full Restore** | Returns selected paths to the earliest selected baseline for each root. Can overwrite newer work and requires confirmation. |
-
-> [!WARNING]
-> Suppose A, B and C edited the same file. Selecting A and C does not guarantee B will survive. Inspect the diff and try Safe or Merge Edits. To return to the state before A, select the relevant sessions and paths, then review Full Restore. Save a separate copy of any later work you need.
-
-## Restore points and storage
-
-- **Create a baseline.** Press **⇧⌘S**, choose a folder, name the point and save it. Open **Restore Points**, pin the version you want to keep, and later choose **Compare with Mac**. Review selected paths before restoring. The menu also compares two points for one folder.
-- **Schedule snapshots.** In **Settings → Storage**, choose a folder and interval. Keep Guard running. Quitting Guard stops scheduled snapshots and monitoring. A folder snapshot reads files in sequence. Avoid other writers during capture.
-- **Set limits.** Local defaults are 10 GB for version blocks, a 30 GB free-space reserve and seven days of automatic history. Manual, pinned and unfinished records are protected from automatic cleanup. The journal, metadata and virtual machines take additional space.
-- **Use an external archive.** Choose a supported external volume at least as large as the internal disk. Keep it connected when reading those versions. Keep the local journal and its Keychain key too.
-- **Back up the Mac.** Use **Start Time Machine Backup** with a configured destination on a separate volume. Check its completion separately. A Guard point remains a folder-level comparison.
-
-[Storage settings and free-space indicator](docs/showcase/storage.png)
-
-## Agent Firewall
-
-The downloadable build checks explicit destinations in supported client tool calls and connections made through Guard’s managed HTTPS tunnel. It includes **no system network filter**. An agent may use other routes. The compatibility check leaves existing VPN, MDM and security policies in place.
-
-1. Open **Security → Agent Firewall**. Choose **Monitoring** to log risk-list matches, **Smart Protection** to ask or block on matches, **Ask First** to prompt for unknown destinations, or **Lockdown** to allow only matching firewall permissions. Explicit blocks take priority.
-2. Choose **Add rule** or open a destination and choose the firewall rule action. Set the host, wildcard subdomain or network, optional port, scope and lifetime. Narrow the rule to an agent, project or process when those details are available. A rule requiring missing evidence may not match.
-3. For a protected command, enable **Manage HTTPS**. Active restrictions can require it automatically. The client must support an authenticated HTTP CONNECT proxy. Select a managed flow and use **Close connection** to end it. The client can reconnect unless a rule prevents it.
-4. **Stop access** rejects new covered requests, pending decisions and managed connections until you resume or restart Guard. It leaves unrelated applications and unmanaged sockets alone.
-
-![Agent Firewall modes, channel status and the rule editor entry point.](docs/showcase/firewall.png)
-
-### Lists, prompts and exceptions
-
-- Under **Security → Risk list**, choose **Ask** or **Block**. Enter a domain or IP, or use **File** to import or export a UTF-8 list. Supported inputs include hosts entries and HTTP(S) URLs. Only the host is retained. A domain entry covers its subdomains and all ports. A specific IP may serve several sites.
-- To use **HaGeZi TIF Mini**, download the list, review the counts and click **Apply**. Optionally enable refresh every eight hours. A failed update keeps the previous list, with a retry after 30 minutes. Under **All**, disable individual provider entries. Check parent rules if a match persists.
-- At a prompt, check the caller, address, port and reason. **Block** denies the current attempt. **Allow once** covers one checked call or connection. **This session** covers the current run or agent request. **Rule** can remember a decision for an hour, a day or indefinitely. A timed-out prompt blocks the attempt. Review saved rules in Agent Firewall and revoke applicable grants in **Exceptions**.
-- For a direct restriction, open **Settings → Blocklist** or the hand icon on a file or destination. Choose a file, a directory including children, or a host and port. File rules apply to the next Protected Run and its child commands. A host block here matches the exact host. Add subdomains separately.
-
-<details>
-<summary>See the list, permission prompt and blocklist</summary>
-
-![Provider refresh schedule and personal risk entries.](docs/showcase/risk.png)
-
-![Guard pauses a fictional connection and offers a time-limited choice.](docs/showcase/prompt.png)
-
-![Agent blocklist for project paths and network destinations.](docs/showcase/access.png)
-
-</details>
-
-**Managed Macs.** Click **Check again** under the system filter. MDM, other network extensions such as GlobalProtect or SentinelOne, VPN or proxy settings, and incomplete checks can block activation. Leave corporate controls enabled. Ask your administrator before changing network policy.
-
-## Skills
-
-Open **Skills** with **⇧⌘K**. The live strip links active work to a session. Compare usage by skill or agent, inspect events and open the popularity ranking for a period. Reading `SKILL.md` is counted separately from an observed activation or script run.
-
-**Library** shows local copies, source links when available, duplicates and skills with no recorded calls. Separate your own creations and downloads from those attributed to agents. Label unknown origins manually when you have evidence. A registry entry alone cannot identify the installer.
-
-To remove a copy, check the full path and confirm **Move to Trash**. This moves the entire folder, including scripts and resources shared with other clients. Guard blocks removal during observed use. Undo the last move while the library is open, or use Finder’s Trash.
-
-**Security → Skills** offers **Scan on launch** and **Check now**. Expand a flagged copy to see the file, line and reason. Guard inspects supported local instructions and scripts without executing them. Check skipped files, false positives in examples and unscanned locations such as plugin caches. **Security → Activity** links recent signals to their sessions.
-
-[Skill usage and origins](docs/showcase/skills.png) · [Local scan results](docs/showcase/scan.png)
-
-## Statistics
-
-Choose **Statistics** (**⇧⌘U**), a period, agents and models. Select a day in the 53-week calendar or switch between daily, weekly and cumulative totals. Hue identifies the leading agent or model among those selected. Intensity shows the combined activity. Compare tokens, tokens excluding known cache reads, sessions or processes.
-
-![Usage calendar, agent breakdown and remaining quota for fictional accounts.](docs/showcase/statistics.png)
-
-- Expand a row for session totals. Input already includes reported cached input. A dash means the source or measurement is missing. RTK and delegation savings are estimates. Delegated tokens still count toward usage.
-- Codex quota comes from local client events. Guard can query Antigravity’s Gemini usage at most once an hour. Connect the optional Claude Code **statusLine** under statistics settings to receive available quota after a response. Guard preserves an existing custom command. Quota is independent of the selected period. Checking it sends no model prompt.
-- Open **Agents and models** or **Settings → Integrations** to add a model or executable. OpenCode, Kiro and Ollama can provide local data. A chat record alone does not give token counts. A custom JSONL source can supply one call per line. Use a stable call ID and an ISO 8601 time. The file limit is 32 MiB, with up to 1 MiB per line. [Profile editor](docs/showcase/profiles.png)
-
-```json
-{"timestamp":"2026-01-01T10:00:00Z","id":"call-1","session_id":"demo","model":"qwen3:8b","usage":{"input_tokens":240,"output_tokens":60,"cached_tokens":50}}
+```zsh
+[[ $PWD == */Moonpost/Before ]] && /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
 ```
 
-## Isolated macOS
+2. Choose **Prepare Run**. Check the path and initial snapshot, then choose **Run**. Open the [session](media/en/session.png) and inspect the [file diff](media/en/files.png). There are 48 parcels and three stops, but only 5% fuel in reserve.
+3. Select just `flight.json` and `debug.trace`. Choose **Preview Rollback… → Safe**. Expect one replacement and one deletion. Cancel if you see other paths.
+4. Choose **Roll Back · 2**. Check [the rollback record](media/en/result.png). The reserve is back at 20%. The trace is gone. The route, map and test stay in place.
 
-1. Choose **Isolation**. Create a base from a compatible local IPSW and an empty folder or open a prepared guest. Allow room for a 64 GiB virtual disk and its working copy. The guest uses 6 GiB of memory.
-2. Install your tools in the base guest and shut it down. Choose a project and start a separate copy. In the guest, copy the shared **Input** contents into your workspace. Hidden project files can travel with it.
-3. Put wanted results under **Export/Project** using relative paths. Use **Export/Other** for additional output. Shut down the guest.
-4. Open **Review Selection**. Guard defaults to project files. Choose all changes and a separate destination to include other exports. Inspect the import plan and confirm. Guard records the import for rollback.
+![Safe preview with one replacement and one deletion](media/en/rollback.png)
 
-> [!WARNING]
-> The guest has NAT network access. Its working folder can contain unencrypted project copies, guest disks and exports. Store it on a protected volume. Only explicitly exported files return to the host. Deletions and system changes inside the guest stay there.
+You can also inspect [a live batch in Agent Pulse](media/en/batch.png). For several runs, select them in **Session History** and review the combined preview. Safe mode skips conflicts, gaps and uncertain ownership. Check overlapping edits before choosing a different policy. Create a restore point before starting work that spans multiple agents.
 
-[Guest setup and project selection](docs/showcase/isolation.png)
+## Follow the work
 
-## Warnings and limits
+![Kiro, RTK, an anonymizer and five worker branches in Agent Pulse](media/en/tree.png)
 
-> [!CAUTION]
-> **Before running a command**, review its contents and working folder. Protected Run uses your account permissions through `zsh -f -c`. The selected folder defines snapshot coverage. The command can write elsewhere. Stopping the main process can leave background children running.
+In **Agent Pulse**, open a node for its parent, observed activity, time and available file or network details. In the replay Kiro delegates through RTK and an anonymizer to Codex, Antigravity, Claude Code and two local workers named Qwen3 and Qwen4. The downloadable exercise uses a single local command.
 
-- **Missing snapshot.** If you see **Log only**, check the free-space reserve, folder access, archive volume, hook trust and last event. Start a new request after fixing the issue. A late hook may give only partial coverage. A missing initial version cannot be created retroactively.
-- **File recovery.** Concurrent edits can come from another app. Very short changes may disappear between samples. Links, special files, unsupported permissions, unreadable files and expired versions can prevent recovery. Original timestamps and inode identity are not guaranteed.
-- **Private data.** Guard does not retain prompt or reply text from hooks. Snapshots can contain hidden files and secrets. Keep the encrypted journal and saved versions in `~/Library/Application Support/AI Integrity Guard` together with their Keychain key. Losing either can prevent recovery. An account with write access can delete the archive. Pending integration metadata, including a possible project path, can sit in a local JSON inbox until processed.
-- **Network visibility.** Sampled traffic shows connections and byte counts. One connection may carry many requests. Guard does not decrypt TLS. DNS resolution can precede a decision. A permission in Guard cannot override a client or organization restriction.
-- **External services.** Update checks contact GitHub. Optional list downloads use jsDelivr. The optional external IP lookup contacts ipify. Local risk matching does not send your observed destinations to the list provider.
-- **Irreversible effects.** Rolling back files cannot recall sent data, reverse cloud or Keychain operations, cancel purchases or uninstall system software. Keep independent backups and inspect every destructive plan.
+- Compare [resource use](media/en/resources.png) by process. Use Timeline to see when work overlapped, or Destinations to group connections. Hide unused views in Settings.
+- In [Statistics](media/en/statistics.png), filter the calendar by agent and model. Color identifies the leader, intensity shows combined activity. Compare input, cached tokens, output and reported quotas. RTK savings are estimates where measurements exist. A missing value means Guard lacks a reading.
+- Review [flagged activity](media/en/suspicious.png) and [skills](media/en/skills.png). A download passed directly to an interpreter merits investigation. Inspect the source, files and caller before removing a skill. A warning alone cannot establish intent.
 
-**Before uninstalling**, wait for recordings to finish. Disconnect each client in Protection, remove any manually added commands and disable the Guard status line if used. Quit Guard before moving it to Trash. Keep the archive and key if you may need saved versions again.
+## Decide which requests can proceed
 
-[Back to top](#ai-integrity-guard) · [Українська](README.uk.md)
+![A request for a fictional subdomain matches the parent domain](media/en/prompt.png)
+
+Under **Security → Agent Firewall**, choose **Smart Protection**. In **Security → Risk list**, choose **Ask**. Open the [destination list](media/en/threats.png), add `orbit.example` and choose the prompt policy for supported tool calls. In this example `data.orbit.example` matches the rule. Block the call or allow it once, for this session, or through a saved rule. Remove a standing exception when it is no longer needed.
+
+- Use **Monitoring** to observe matches, **Ask First** to review unknown destinations or **Lockdown** to restrict covered requests to explicit permissions. Scope a rule to the intended host, port, agent and duration. Use **File** to import or export a list. A URL contributes only its host. Review the optional HaGeZi list before applying it or turning on automatic refresh.
+- For a compatible protected command, enable **Manage HTTPS**. The client needs an authenticated CONNECT proxy. [Close connection](media/en/connection.png) ends a managed flow. Add a block rule to prevent a new covered connection. The picture uses a simulated flow.
+- Check [file and folder rules](media/en/access.png) separately. Look at the [active protection mode](media/en/firewall.png) before running an agent.
+
+**This build has no system network filter.** Rules cover supported client hooks and the managed tunnel. Other traffic may pass. Leave corporate security tools, VPNs and device management in place.
+
+## Pair with Veil
+
+Prepare a masked copy in Veil, enable Guard protection and verify the session in Agent Pulse. [Inspect the handoff](media/en/handoff.png) for reported commands, attempts to reach the original and denials. The separate Codex example records three commands, one attempt to reach the source and one reported denial. The access count depends on paths the client reports. Review restored names in Veil and save the proposal separately. Decide what to commit in your own repository.
+
+## Terminal and MCP
+
+Use the executable that owns the running channel. These commands check registration, storage and recovery.
+
+```sh
+guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --status
+"$guard" --health-json
+"$guard" --recovery-test
+"$guard" --mcp-config
+```
+
+In **Settings → Health Check → Set up MCP**, choose an MCP client and review the configuration before connecting it. Restart the client and ask for `guard_preflight`. Enable workflow access only when needed. A protected start requires local approval and a complete baseline. Guard gives you 90 seconds to decide. Export a PDF or TXT report from the report preview.
+
+## Keep a recovery path
+
+In **Restore Points**, save the working state of a folder before a long task. In **Settings → Storage**, check retention and free space or select external storage. A scheduled snapshot requires Guard to be running. A Time Machine backup is a separate recovery option.
+
+Use **Manage data…** to export encrypted history. Store the key separately and verify the archive before clearing anything. Import only archives you trust. For a report, choose the sections you want to share instead of exporting the history.
+
+## Before you rely on rollback
+
+- Confirm **Snapshot ready** for the exact project. Low space, missing permissions or an unavailable folder can leave only an activity record. Keep an independent backup.
+- A folder snapshot can include hidden files and credentials. Protect exported archives. Read reports before sharing. Clearing history can remove the versions needed for recovery.
+- Changes made by another process in the same folder can appear in the same diff. Rollback cannot recall uploaded data, undo remote API calls or restore the whole Mac.
+- A connection can carry many requests. Encrypted traffic, child processes and tools outside supported hooks may be only partly visible. Use an isolated guest for work that must not reach the original.
