@@ -1,6 +1,6 @@
-# AI Integrity Guard 0.22.0
+# AI Integrity Guard 0.22.1
 
-[Українська](NOTES.uk.md) · [Guide and demo](README.md)
+**English** · [Українська](NOTES.uk.md) · [Español](NOTES.es.md) · [Deutsch](NOTES.de.md) · [Guide and demo](README.md)
 
 AI Integrity Guard records what coding agents change on your Mac. Take a snapshot before work starts, review the file diff and undo only the edits you select.
 
@@ -21,12 +21,16 @@ AI Integrity Guard records what coding agents change on your Mac. Take a snapsho
 
 Use [Moonpost](examples/moonpost-guard.zip) to follow five file changes and undo just two. The guide also covers destination rules, flagged skills and the Veil handoff.
 
+## Languages
+
+The interface, warnings, reports and Moonpost demos are available in English, Ukrainian, Spanish and German.
+
 ## Install
 
-Use the Developer ID DMG on Apple silicon with macOS 14 or later. Finish recordings first. The app displays 0.22.0. Its download uses the four-part version 0.22.0.0 for automatic updates. Verify the image in its download folder with the adjacent checksum file.
+Use the Developer ID DMG on Apple silicon with macOS 14 or later. Finish recordings first. The app displays 0.22.1. Its download uses the four-part version 0.22.1.0 for automatic updates. Verify the image in its download folder with the adjacent checksum file.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.22.0.0-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.22.1.0-arm64-DeveloperID.dmg.sha256
 ```
 
-Check free space and snapshot coverage after updating. An activity log alone cannot restore a file.
+Check free space and snapshot coverage after installation. An activity log alone cannot restore a file.

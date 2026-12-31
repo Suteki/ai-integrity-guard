@@ -1,0 +1,96 @@
+# AI Integrity Guard
+
+[English](README.md) · [Українська](README.uk.md) · [Español](README.es.md) · **Deutsch** · [Für Mac laden](https://github.com/Suteki/ai-integrity-guard/releases) · [Versionshinweise zu 0.22.1](NOTES.de.md)
+
+**AI Integrity Guard** ist eine macOS-App, die dir zeigt, was KI-Agenten beim Programmieren tun. Unerwünschte Änderungen an Dateien kannst du gezielt rückgängig machen.
+
+Vor dem Start eines Agenten kann Guard einen lokalen Schnappschuss deines Projekts erstellen. Während der Sitzung siehst du, welche Dateien der Agent ändert, welche Werkzeuge er aufruft und wohin er Verbindungen aufbaut. Vergleiche die Änderungen aus einer oder mehreren Sitzungen und stelle nur die ausgewählten Dateien wieder her.
+
+Guard funktioniert eigenständig. Zusammen mit [Veil](https://github.com/Suteki/veil-releases) kannst du auch die Arbeit an einer maskierten Kopie deines Codes überwachen.
+
+![Von Kiro und fünf Agenten bis zur Auswahl von zwei Dateien und dem Wiederherstellungsprotokoll](media/de/moonpost.gif)
+
+*Moonpost, Flug MP-07. Die Aufnahmen zeigen die echte Oberfläche von Guard mit fiktiven Agenten und simuliertem Netzwerkverkehr. Die Demo ändert fünf Dateien auf der Festplatte und setzt zwei davon zurück. CPU-Auslastung, Kontingente und Tokenzahlen sind Beispielwerte.*
+
+## Installiere Guard und prüfe den Schutz
+
+Öffne zum Ändern der Sprache die **Einstellungen** und wähle oben rechts das Menü mit dem Globus.
+
+1. Öffne das signierte und notarisierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Ziehe **AI Integrity Guard** in den Ordner „Programme“ und starte die App von dort. Verwende nur eine aktive Kopie. Beende laufende Aufzeichnungen, bevor du die App ersetzt.
+2. Verbinde deinen Client unter **Einstellungen → Schutz**. Codex Desktop und CLI, Antigravity, Gemini CLI und Claude Code unterstützen Hooks. Prüfe und bestätige bei Bedarf die Hooks im Client und starte anschließend eine neue Sitzung. Für andere Werkzeuge wähle **Geschützter Start** und gib den Befehl an.
+3. Öffne **Systemprüfung** und starte mit entbehrlichen Dateien den **Wiederherstellungstest**. Prüfe Projektordner, Speicherreserve und Aufzeichnungsstatus. Ein eingerichteter Hook allein belegt noch keinen Schnappschuss.
+
+[Verbundene Agenten](media/de/protection.png) · [Sitzungsverlauf](media/de/history.png) · [Live-Aktivität](media/de/activity.png)
+
+## Behalte die Route und stelle die Treibstoffreserve wieder her
+
+In der Moonpost-Demo verbessert ein Agent die Lieferroute. Gleichzeitig senkt er die Treibstoffreserve und lässt eine Debug-Datei zurück. Behalte die neue Route und mache die beiden unerwünschten Änderungen rückgängig.
+
+[Lade Moonpost](examples/moonpost-guard.zip) und entpacke das Archiv in einen neuen Ordner. Du brauchst kein Konto bei einem KI-Anbieter. Die beiliegende README erklärt den Kopierbefehl.
+
+1. Drücke **⌘N**, wähle nur `Moonpost/Before`, dann **Eigener Befehl** und gib die folgende Zeile ein.
+
+```zsh
+[[ $PWD == */Moonpost/Before ]] && /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
+```
+
+2. Klicke auf **Start vorbereiten**. Prüfe den Pfad und den ersten Schnappschuss. Klicke auf **Ausführen**. Öffne die [Sitzung](media/de/session.png) und prüfe den [Dateivergleich](media/de/files.png). Es gibt 48 Pakete und drei Stopps, aber nur noch 5 % Reserve.
+3. Markiere nur `flight.json` und `debug.trace`. Wähle **Vorschau vor dem Zurücksetzen… → Sicher**. Eine Datei sollte ersetzt und eine gelöscht werden. Brich ab, falls andere Pfade erscheinen.
+4. Klicke auf **Zurücksetzen · 2**. Prüfe das [Protokoll](media/de/result.png). Die Reserve liegt wieder bei 20 %, die Debug-Datei ist entfernt. Route, Karte und Test bleiben erhalten.
+
+![Vorschau im sicheren Modus mit einem Austausch und einer Löschung](media/de/rollback.png)
+
+Auch in [Agent Pulse](media/de/batch.png) kannst du zusammengehörige Änderungen während der Arbeit prüfen. Wähle im **Sitzungsverlauf** mehrere Sitzungen für eine gemeinsame Vorschau aus. Der sichere Modus überspringt Konflikte, Lücken und Änderungen mit unklarer Zuordnung. Prüfe Überschneidungen, bevor du eine andere Richtlinie wählst. Lege vor der Arbeit mit mehreren Agenten einen Wiederherstellungspunkt an.
+
+## Verfolge die Arbeit der Agenten
+
+![Kiro, RTK, ein Anonymisierungsdienst und fünf Zweige in Agent Pulse](media/de/tree.png)
+
+Öffne in **Agent Pulse** einen Knoten. Dort siehst du den übergeordneten Prozess, die beobachteten Aktivitäten, die Dauer und verfügbare Datei- oder Netzwerkdetails. In der Demo delegiert Kiro über RTK und einen Anonymisierungsdienst an Codex, Antigravity, Claude Code und zwei lokale Agenten namens Qwen3 und Qwen4. Die Übung zum Herunterladen führt einen einzelnen lokalen Befehl aus.
+
+- Vergleiche den [Ressourcenverbrauch](media/de/resources.png) der Prozesse. Die Zeitachse zeigt parallele Aufgaben. Unter „Ziele“ kannst du Verbindungen gruppieren. Blende ungenutzte Ansichten in den Einstellungen aus.
+- Filtere den Kalender in der [Statistik](media/de/statistics.png) nach Agent und Modell. Die Farbe zeigt den aktivsten Agenten, die Intensität die gemeinsame Aktivität. Vergleiche Eingabe-, Cache- und Ausgabetokens sowie die gemeldeten Kontingente. Guard schätzt die RTK-Einsparung anhand verfügbarer Messungen. Fehlt ein Wert, liegt keine Messung vor.
+- Prüfe [auffällige Aktivitäten](media/de/suspicious.png) und [Skills](media/de/skills.png). Sieh genauer hin, wenn ein Download direkt an einen Interpreter geht. Prüfe vor dem Entfernen eines Skills die Quelle, die Dateien und den Aufrufer. Eine Warnung allein belegt keine böse Absicht.
+
+## Entscheide, welche Anfragen du zulässt
+
+![Die fiktive Subdomain fällt unter die Regel für die übergeordnete Domain](media/de/prompt.png)
+
+Wähle unter **Sicherheit → Agent Firewall** die Option **Intelligenter Schutz** und unter **Sicherheit → Risikoliste** die Option **Nachfragen**. Öffne die [Zielliste](media/de/threats.png), füge `orbit.example` hinzu und aktiviere die Rückfrage für unterstützte Werkzeugaufrufe. Auch `data.orbit.example` fällt unter diese Regel. Blockiere den Aufruf oder erlaube ihn einmalig, für diese Sitzung oder mit einer gespeicherten Regel. Entferne dauerhafte Ausnahmen, sobald du sie nicht mehr brauchst.
+
+- Mit **Überwachung** siehst du Treffer. **Zuerst fragen** fordert dich bei unbekannten Zielen zur Prüfung auf. **Strikter Modus** lässt bei erfassten Anfragen nur ausdrückliche Freigaben zu. Grenze jede Regel auf Host, Port, Agent und Dauer ein. Importiere oder exportiere Listen über **Datei**. Aus einer URL übernimmt Guard nur den Host. Prüfe die optionale HaGeZi-Liste, bevor du sie anwendest oder die automatische Aktualisierung aktivierst.
+- Aktiviere für einen kompatiblen geschützten Befehl **HTTPS verwalten**. Der Client muss einen CONNECT-Proxy mit Authentifizierung unterstützen. [Verbindung schließen](media/de/connection.png) beendet einen verwalteten Datenstrom. Eine Sperrregel verhindert neue Verbindungen im Geltungsbereich. Die Abbildung zeigt einen simulierten Datenstrom.
+- Prüfe die [Datei- und Ordnerregeln](media/de/access.png) separat. Kontrolliere vor dem Start eines Agenten den [aktiven Schutzmodus](media/de/firewall.png).
+
+**Diese Version enthält keinen systemweiten Netzwerkfilter.** Die Regeln greifen bei unterstützten Client-Hooks und im verwalteten Tunnel. Anderer Verkehr kann passieren. Lass betriebliche Sicherheitssoftware, VPN und Geräteverwaltung aktiviert.
+
+## Verbinde Guard mit Veil
+
+Bereite in Veil eine maskierte Kopie vor, aktiviere den Schutz durch Guard und überprüfe die Sitzung in Agent Pulse. [Prüfe die Übergabe](media/de/handoff.png) auf gemeldete Befehle, Zugriffsversuche auf das Original und Ablehnungen. Das separate Codex-Beispiel enthält drei Befehle, einen Zugriffsversuch und eine gemeldete Ablehnung. Die Zählung hängt von den Pfaden ab, die der Client meldet. Prüfe in Veil die wiederhergestellten Namen und sichere den Vorschlag separat. Du entscheidest, was du im eigenen Repository eincheckst.
+
+## Terminal und MCP
+
+Verwende das Programm, zu dem der aktive Kanal gehört. Diese Befehle prüfen Registrierung, Speicher und Wiederherstellung.
+
+```sh
+guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --status
+"$guard" --health-json
+"$guard" --recovery-test
+"$guard" --mcp-config
+```
+
+Wähle unter **Einstellungen → Systemprüfung → MCP einrichten** einen MCP-Client und prüfe vor dem Verbinden die Konfiguration. Starte den Client neu und rufe `guard_preflight` auf. Aktiviere den Workflow-Zugriff nur bei Bedarf. Ein geschützter Start erfordert einen vollständigen Ausgangsstand und deine lokale Freigabe innerhalb von 90 Sekunden. Aus der Berichtsvorschau kannst du PDF- und TXT-Dateien exportieren.
+
+## Bereite die Wiederherstellung vor
+
+Sichere vor einer langen Aufgabe unter **Wiederherstellungspunkte** den Zustand eines Ordners. Prüfe unter **Einstellungen → Speicher** die Aufbewahrungsdauer und den freien Platz oder wähle ein externes Laufwerk. Für geplante Schnappschüsse muss Guard laufen. Ein Time Machine-Backup bietet eine unabhängige Wiederherstellungsmöglichkeit.
+
+Exportiere den verschlüsselten Verlauf über **Daten verwalten…**. Bewahre den Schlüssel getrennt auf und prüfe das Archiv, bevor du Daten löschst. Importiere nur vertrauenswürdige Archive. Wähle für einen Bericht die benötigten Abschnitte aus, statt den ganzen Verlauf weiterzugeben.
+
+## Grenzen der Wiederherstellung
+
+- Prüfe für das richtige Projekt die Meldung **Schnappschuss bereit**. Bei Platzmangel, fehlenden Rechten oder einem nicht erreichbaren Ordner kann nur ein Aktivitätsprotokoll vorliegen. Bewahre ein unabhängiges Backup auf.
+- Ein Schnappschuss kann versteckte Dateien und Zugangsdaten enthalten. Schütze exportierte Archive. Lies Berichte vor der Weitergabe. Beim Löschen des Verlaufs können benötigte Dateiversionen verloren gehen.
+- Änderungen anderer Prozesse im selben Ordner können im Vergleich erscheinen. Das Zurücksetzen kann keine hochgeladenen Daten zurückholen, entfernte API-Aufrufe rückgängig machen oder den gesamten Mac wiederherstellen.
+- Eine Verbindung kann viele Anfragen übertragen. Verschlüsselter Verkehr, Unterprozesse und Werkzeuge außerhalb unterstützter Hooks sind unter Umständen nur teilweise sichtbar. Nutze ein isoliertes Gastsystem, wenn der Zugriff auf das Original ausgeschlossen sein muss.

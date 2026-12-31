@@ -1,6 +1,6 @@
 # AI Integrity Guard
 
-**English** · [Українська](README.uk.md) · [Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Release notes · 0.22.0](NOTES.md)
+**English** · [Українська](README.uk.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Release notes · 0.22.1](NOTES.md)
 
 **AI Integrity Guard** is a macOS app that tracks what AI coding agents do and lets you undo unwanted file changes.
 
@@ -13,6 +13,8 @@ Guard works on its own. Pair it with [Veil](https://github.com/Suteki/veil-relea
 *Moonpost, flight MP-07. Actual Guard screens with fictional agents and traffic. The demo changes five files on disk and rolls back two. The CPU, quota and token figures are examples.*
 
 ## Install and check coverage
+
+To change the language, open **Settings** and use the globe menu in the upper right.
 
 1. Open the signed, notarized DMG for Apple silicon on macOS 14 or later. Drag **AI Integrity Guard** into Applications and launch it there. Keep one active copy. Finish recordings before replacing the app.
 2. In **Settings → Protection**, connect your client. Codex Desktop and CLI, Antigravity, Gemini CLI and Claude Code can send hooks. Confirm trust in the client if prompted, then start a fresh session. For another tool, use **Protected Run** and choose its command.
