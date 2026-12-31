@@ -2,9 +2,11 @@
 
 **English** · [Українська](README.uk.md) · [Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Release notes · 0.22.0](NOTES.md)
 
-An agent fixed the delivery route, cut the landing reserve and left a debug file. Which changes should you keep?
+**AI Integrity Guard** is a macOS app that tracks what AI coding agents do and lets you undo unwanted file changes.
 
-Guard takes a local snapshot of a project, follows the processes and tools involved, then lets you undo individual files across one or more runs. Use it on its own or pair it with [Veil](https://github.com/Suteki/veil-releases) to share a masked copy.
+Guard can take a local snapshot of your project before an agent starts. As the agent works, you can see which files it changes, which tools it runs and where it connects. Review the differences from one or more sessions and restore only the files you select.
+
+Guard works on its own. Pair it with [Veil](https://github.com/Suteki/veil-releases) to monitor work on a masked copy of your code.
 
 ![From Kiro and five workers to two selected files and a rollback record](media/en/moonpost.gif)
 
@@ -19,6 +21,8 @@ Guard takes a local snapshot of a project, follows the processes and tools invol
 [Agent connections](media/en/protection.png) · [Session history](media/en/history.png) · [Live activity](media/en/activity.png)
 
 ## Keep the route, undo the fuel change
+
+In the Moonpost demo, an agent improves a delivery route but also cuts the fuel reserve and leaves a debug file behind. Keep the new route and undo the two unwanted changes.
 
 [Download Moonpost](examples/moonpost-guard.zip) and extract it in a new folder. You can run this exercise without a model account. The included README explains the copy command.
 
