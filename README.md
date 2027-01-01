@@ -1,6 +1,6 @@
 # AI Integrity Guard
 
-**English** · [Українська](README.uk.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Release notes · 0.22.1](NOTES.md)
+**English** · [Українська](README.uk.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Release notes · 0.23.0.1](NOTES.md)
 
 **AI Integrity Guard** is a macOS app that tracks what AI coding agents do and lets you undo unwanted file changes.
 
@@ -21,6 +21,20 @@ To change the language, open **Settings** and use the globe menu in the upper ri
 3. Open **Health Check** and run **Recovery Test** on disposable files. Check the project folder, storage reserve and capture status before relying on rollback. A connected hook alone does not prove a snapshot exists.
 
 [Agent connections](media/en/protection.png) · [Session history](media/en/history.png) · [Live activity](media/en/activity.png)
+
+## Offline mode
+
+Open **Settings → Privacy** to see what stays on your Mac, when the app connects and how to check the installed copy. Turn on **Offline mode** to pause update checks, downloads, remote integrity checks and feedback. You can still verify the local signature. Guard also pauses threat list refreshes, IP lookups and new connections through its managed tunnel.
+
+Enable it separately in each app. It does not isolate other agents, browsers or system services. Turn it off to receive updates again.
+
+### Verify the installer
+
+Download the DMG and `guard-privacy-0.23.0.1.zip` from the same release. Extract the ZIP beside the DMG. The folder contains signed PDF and JSON reports, a software inventory and a standalone verifier. Confirm the public key fingerprint through a separate trusted channel. In Terminal, open the folder containing `verify.py` and run this command with Python 3.10 or later.
+
+```sh
+python3 -B verify.py ../AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+```
 
 ## Keep the route, undo the fuel change
 

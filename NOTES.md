@@ -1,8 +1,20 @@
-# AI Integrity Guard 0.22.1
+# AI Integrity Guard 0.23.0.1
 
 **English** · [Українська](NOTES.uk.md) · [Español](NOTES.es.md) · [Deutsch](NOTES.de.md) · [Guide and demo](README.md)
 
 AI Integrity Guard records what coding agents change on your Mac. Take a snapshot before work starts, review the file diff and undo only the edits you select.
+
+## New in 0.23.0.1
+
+Open **Settings → Privacy** to review local storage and network activity. Offline mode pauses the app’s network checks and downloads. It does not block other agents. Turn it off to check for updates.
+
+## Security and privacy checks
+
+All eight developer checks passed for this installer. In a disposable macOS 26.6.2 VM, the tested local CLI and MCP tasks and offline startup sent no observed outbound packets. At default startup, the app checked for updates and the only observed destination matched `api.github.com`. The tests did not decrypt TLS or cover every workflow. This is a developer self-test, not an independent certification.
+
+Read `Audit-Summary-0.23.0.1.pdf` for the paired results. The signed reports and verifier are in `guard-privacy-0.23.0.1.zip`. The guide includes the verification command.
+
+**Recovery note.** An interrupted two-agent dictionary recovery test and a feedback lock test each failed once in Guard. Both passed on repeat. The causes remain unknown. Keep independent backups.
 
 ## Follow a session
 
@@ -27,10 +39,10 @@ The interface, warnings, reports and Moonpost demos are available in English, Uk
 
 ## Install
 
-Use the Developer ID DMG on Apple silicon with macOS 14 or later. Finish recordings first. The app displays 0.22.1. Its download uses the four-part version 0.22.1.0 for automatic updates. Verify the image in its download folder with the adjacent checksum file.
+Use the Developer ID DMG on Apple silicon with macOS 14 or later. Finish recordings first. The app displays 0.23.0.1. Its download uses the four-part version 0.23.0.1 for automatic updates. Verify the image in its download folder with the adjacent checksum file.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.22.1.0-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg.sha256
 ```
 
 Check free space and snapshot coverage after installation. An activity log alone cannot restore a file.

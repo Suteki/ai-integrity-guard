@@ -1,6 +1,6 @@
 # AI Integrity Guard
 
-[English](README.md) · [Українська](README.uk.md) · [Español](README.es.md) · **Deutsch** · [Für Mac laden](https://github.com/Suteki/ai-integrity-guard/releases) · [Versionshinweise zu 0.22.1](NOTES.de.md)
+[English](README.md) · [Українська](README.uk.md) · [Español](README.es.md) · **Deutsch** · [Für Mac laden](https://github.com/Suteki/ai-integrity-guard/releases) · [Versionshinweise zu 0.23.0.1](NOTES.de.md)
 
 **AI Integrity Guard** ist eine macOS-App, die dir zeigt, was KI-Agenten beim Programmieren tun. Unerwünschte Änderungen an Dateien kannst du gezielt rückgängig machen.
 
@@ -21,6 +21,20 @@ Guard funktioniert eigenständig. Zusammen mit [Veil](https://github.com/Suteki/
 3. Öffne **Systemprüfung** und starte mit entbehrlichen Dateien den **Wiederherstellungstest**. Prüfe Projektordner, Speicherreserve und Aufzeichnungsstatus. Ein eingerichteter Hook allein belegt noch keinen Schnappschuss.
 
 [Verbundene Agenten](media/de/protection.png) · [Sitzungsverlauf](media/de/history.png) · [Live-Aktivität](media/de/activity.png)
+
+## Offlinemodus
+
+Öffne **Einstellungen → Datenschutz**, um lokale Daten, Verbindungen und die installierte App zu prüfen. Der **Offlinemodus** pausiert die Suche nach Updates, Downloads, den Onlineabgleich der Integrität und den Feedbackversand. Die lokale Signaturprüfung bleibt verfügbar. Guard pausiert auch die Aktualisierung der Bedrohungsliste, IP-Abfragen und neue Verbindungen über den verwalteten Tunnel.
+
+Aktiviere den Modus in jeder App einzeln. Er isoliert andere Agenten, Browser und Systemdienste nicht. Schalte ihn für Updates wieder aus.
+
+### Installationsdatei prüfen
+
+Lade das DMG und `guard-privacy-0.23.0.1.zip` aus demselben Release herunter. Entpacke das ZIP neben dem DMG. Es enthält signierte PDF- und JSON-Berichte, eine Komponentenliste und ein separates Prüfprogramm. Vergleiche den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Öffne im Terminal den Ordner mit `verify.py` und führe den Befehl mit Python 3.10 oder neuer aus.
+
+```sh
+python3 -B verify.py ../AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+```
 
 ## Behalte die Route und stelle die Treibstoffreserve wieder her
 

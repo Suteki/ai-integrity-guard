@@ -1,6 +1,6 @@
 # AI Integrity Guard
 
-[English](README.md) · [Українська](README.uk.md) · **Español** · [Deutsch](README.de.md) · [Descargar para Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Notas de la versión 0.22.1](NOTES.es.md)
+[English](README.md) · [Українська](README.uk.md) · **Español** · [Deutsch](README.de.md) · [Descargar para Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Notas de la versión 0.23.0.1](NOTES.es.md)
 
 **AI Integrity Guard** es una app para macOS que te muestra qué hacen los agentes de programación con IA y te permite deshacer los cambios que no quieres conservar.
 
@@ -21,6 +21,20 @@ Para cambiar el idioma, abre **Ajustes** y usa el menú del globo terráqueo de 
 3. Abre **Comprobación del estado** y ejecuta **Prueba de recuperación** con archivos desechables. Comprueba la carpeta, la reserva de espacio y el estado de la captura. Que un hook esté conectado no garantiza que exista una instantánea.
 
 [Conexión de agentes](media/es/protection.png) · [Historial de sesiones](media/es/history.png) · [Actividad en directo](media/es/activity.png)
+
+## Modo sin conexión
+
+Abre **Ajustes → Privacidad** para consultar los datos locales, las conexiones y la integridad de la app. Activa **Modo sin conexión** para suspender la búsqueda y descarga de actualizaciones, la verificación remota y el envío de comentarios. Puedes seguir verificando la firma local. Guard también suspende las actualizaciones de la lista de amenazas, las consultas de IP y las nuevas conexiones por su túnel gestionado.
+
+Actívalo en cada app por separado. No aísla a otros agentes, navegadores ni servicios del sistema. Desactívalo para volver a recibir actualizaciones.
+
+### Verificar el instalador
+
+Descarga el DMG y `guard-privacy-0.23.0.1.zip` de la misma versión. Descomprime el ZIP junto al DMG. Incluye informes firmados en PDF y JSON, un inventario de componentes y un verificador independiente de la app. Confirma la huella de la clave pública por otro canal de confianza. En Terminal, abre la carpeta que contiene `verify.py` y ejecuta este comando con Python 3.10 o posterior.
+
+```sh
+python3 -B verify.py ../AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+```
 
 ## Conserva la ruta y recupera la reserva de combustible
 

@@ -1,8 +1,20 @@
-# AI Integrity Guard 0.22.1
+# AI Integrity Guard 0.23.0.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · **Español** · [Deutsch](NOTES.de.md) · [Guía y demostración](README.es.md)
 
 AI Integrity Guard registra los cambios que hacen los agentes de programación en tu Mac. Compara el resultado con una instantánea local y recupera solo los archivos que elijas.
+
+## Novedades de 0.23.0.1
+
+Abre **Ajustes → Privacidad** para consultar los datos locales y la actividad de red. El modo sin conexión suspende las comprobaciones de red y las descargas de la app. No bloquea a otros agentes. Desactívalo para buscar actualizaciones.
+
+## Seguridad y privacidad
+
+El instalador superó las ocho comprobaciones del desarrollador. En una máquina virtual con macOS 26.6.2 no se observaron paquetes salientes durante las tareas locales de CLI y MCP ni al iniciar sin conexión. Con los ajustes predeterminados la app buscó actualizaciones y el único destino observado coincidió con `api.github.com`. Las pruebas no descifraron TLS ni cubrieron todos los flujos. No constituyen una certificación independiente.
+
+Consulta los resultados conjuntos en `Audit-Summary-0.23.0.1.pdf`. Los informes firmados y el verificador están en `guard-privacy-0.23.0.1.zip`. La guía incluye el comando de verificación.
+
+**Recuperación.** En Guard fallaron una vez la prueba de recuperación de diccionarios de dos agentes tras una interrupción y la del bloqueo de comentarios. Ambas pasaron al repetirlas. Se desconocen las causas. Conserva copias de seguridad independientes.
 
 ## Sigue una sesión
 
@@ -27,10 +39,10 @@ La interfaz, los avisos, los informes y las demostraciones de Moonpost están di
 
 ## Instalación
 
-Finaliza las grabaciones y abre el DMG firmado con Developer ID en un Mac con chip de Apple y macOS 14 o posterior. La app muestra 0.22.1. Para las actualizaciones automáticas se usa el número de cuatro partes 0.22.1.0. Descarga el archivo de suma de verificación junto al DMG y ejecuta este comando en esa carpeta.
+Finaliza las grabaciones y abre el DMG firmado con Developer ID en un Mac con chip de Apple y macOS 14 o posterior. La app muestra 0.23.0.1. Para las actualizaciones automáticas se usa el número de cuatro partes 0.23.0.1. Descarga el archivo de suma de verificación junto al DMG y ejecuta este comando en esa carpeta.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.22.1.0-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg.sha256
 ```
 
 Después de instalar la aplicación, comprueba el espacio libre y la cobertura de las instantáneas. Un registro de actividad por sí solo no permite restaurar archivos.
