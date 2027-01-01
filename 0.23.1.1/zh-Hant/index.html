@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr" data-product="guard" data-version="0.23.1.1">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AI Integrity Guard 是一款 macOS 應用程式，可追蹤 AI 程式設計代理的操作，並還原不需要的檔案變更。"><title>AI Integrity Guard 0.23.1.1 · 使用手冊</title>
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/zh-Hant/"><link rel="alternate" hreflang="en" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/en/"><link rel="alternate" hreflang="uk" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/uk/"><link rel="alternate" hreflang="de" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/de/"><link rel="alternate" hreflang="es" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/es/"><link rel="alternate" hreflang="fr" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/fr/"><link rel="alternate" hreflang="ja" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/ja/"><link rel="alternate" hreflang="pt-BR" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/pt-BR/"><link rel="alternate" hreflang="zh-Hans" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/zh-Hans/"><link rel="alternate" hreflang="zh-Hant" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/zh-Hant/"><link rel="alternate" hreflang="ko" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/ko/"><link rel="alternate" hreflang="it" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/it/"><link rel="alternate" hreflang="pl" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/pl/"><link rel="alternate" hreflang="tr" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/tr/"><link rel="alternate" hreflang="ar" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/ar/"><link rel="alternate" hreflang="nl" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/nl/">
+<link rel="icon" href="../../guard.png"><link rel="stylesheet" href="../../book.css">
+<script src="../../theme.js"></script><script src="../../book.js" defer></script></head>
+<body data-copy="複製" data-done="已複製" data-empty="找不到相符項目，請試試其他關鍵字。">
+<a href="#content" class="skip">跳至內文</a>
+<header><div class="bar">
+<button id="menu" aria-label="所有章節" aria-controls="chapters" aria-expanded="false"><svg class="i menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+<a class="brand" aria-label="AI Integrity Guard" href="#overview"><img width="40" height="40" src="../../guard.png" alt=""><bdi>AI Integrity Guard</bdi></a>
+<span class="kind">使用手冊</span><label class="choose version"><bdi>0.23.1.1</bdi><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="version" aria-label="版本"><option value="0.23.1.1" selected>0.23.1.1</option><option value="0.23.0.1" >0.23.0.1</option><option value="0.22.1" >0.22.1</option></select></label>
+<button id="find" aria-haspopup="dialog" aria-label="搜尋手冊"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg><span>搜尋手冊</span><kbd>⌘ K</kbd></button>
+<label class="choose lang"><svg class="i globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20Z"/></svg><span>繁體中文</span><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="lang" aria-label="語言"><option dir="auto" lang="en" value="en" >English</option><option dir="auto" lang="uk" value="uk" >Українська</option><option dir="auto" lang="de" value="de" >Deutsch</option><option dir="auto" lang="es" value="es" >Español</option><option dir="auto" lang="fr" value="fr" >Français</option><option dir="auto" lang="ja" value="ja" >日本語</option><option dir="auto" lang="pt-BR" value="pt-BR" >Português do Brasil</option><option dir="auto" lang="zh-Hans" value="zh-Hans" >简体中文</option><option dir="auto" lang="zh-Hant" value="zh-Hant" selected>繁體中文</option><option dir="auto" lang="ko" value="ko" >한국어</option><option dir="auto" lang="it" value="it" >Italiano</option><option dir="auto" lang="pl" value="pl" >Polski</option><option dir="auto" lang="tr" value="tr" >Türkçe</option><option dir="auto" lang="ar" value="ar" >العربية</option><option dir="auto" lang="nl" value="nl" >Nederlands</option></select></label>
+<button id="theme" aria-label="切換主題" title="切換主題"><svg class="i moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg class="i sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></button>
+<a class="repo" href="https://github.com/Suteki/ai-integrity-guard">GitHub<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a>
+</div></header>
+<div class="wrap">
+<div id="scrim"></div>
+<nav id="chapters" aria-label="所有章節"><h2>快速入門</h2><a href="#overview">概覽</a><a href="#install">安裝並檢查覆蓋範圍</a><a href="#cases">使用程式設計代理程式</a><a href="#limits">在您依賴回滾之前</a><h2>範例專案</h2><a href="#moonpost">保留路線，復原燃料儲備的變更</a><h2>操作指南</h2><a href="#g-connect">代理程式自動保護</a><a href="#g-run">受保護的執行</a><a href="#g-activity">活動動態</a><a href="#pulse">繼續工作</a><a href="#g-history">工作階段記錄</a><a href="#g-points">還原點</a><a href="#g-storage">Guard 歷史紀錄</a><a href="#g-rules">代理程式防火牆</a><a href="#firewall">決定哪些請求可以繼續進行</a><a href="#g-skills">技能</a><a href="#g-reports">統計資料</a><a href="#g-isolation">隔離</a><a href="#g-recovery">健康檢查</a><a href="#connected">與 Veil 連接</a><a href="#recovery">保留復原路徑</a><h2>參考資料</h2><a href="#shortcuts">快速鍵與偏好設定</a><a href="#terminal">Terminal 與 MCP</a><a href="#cli-reference">CLI 參考</a><a href="#mcp-tools">MCP 工具</a><a href="#offline">離線模式</a><a href="#cancel">控制正在執行的任務</a><a href="#release">版本說明</a><div class="navtools"><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> 下載 Mac 版</a><button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg> 列印手冊</button><a class="pair" href="https://suteki.github.io/veil-releases/0.23.1.1/zh-Hant/#connected"><img src="../../veil.png" alt="" width="26" height="26">Veil<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1">GitHub <svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></div></nav>
+<main id="content" tabindex="-1"><article id="overview" data-nav="概覽" data-category="start">
+        <div class="crumb"><span>快速入門</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">AI Integrity Guard</h1>
+        <div class="text"><div class="lead"><p><strong>AI Integrity Guard</strong> 是一款 macOS 應用程式，可追蹤 AI 程式設計代理的操作，並還原不需要的檔案變更。</p>
+</div>
+            <p>Guard 可在代理程序啟動前，對您的專案取一個本地快照。當代理程序運作時，您可看到它所修改的檔案、所執行的工具以及連接的位址。可比對一個或多個會話的差異，並僅恢復您選擇的檔案。</p>
+
+            <div class="ctas"><a class="primary" href="#install">安裝<svg class="i arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="demo" href="../media/zh-Hant/moonpost.gif"><svg class="i play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg>觀看示範</a></div>
+            <figure><a class="shot" href="../media/zh-Hant/tree.png" title="開啟圖片"><img src="../media/zh-Hant/tree.png" alt="AI Integrity Guard · Moonpost" fetchpriority="high"></a>
+            <figcaption><p><em>Moonpost，航班 MP-07。實際的 Guard 屏蔽畫面搭配虛構的特工與通訊流量。該示範版本會在磁碟上更動五個檔案，並回滾兩個檔案。CPU、配額與令牌數值僅為範例。</em></p>
+</figcaption></figure>
+            <p>Guard 會獨立運作。搭配 <a href="https://suteki.github.io/veil-releases/0.23.1.1/zh-Hant/">Veil</a> 來監控您程式碼的掩碼複本。</p>
+</div>
+        <footer><span></span><a href="#install"><small>下一頁</small><span>安裝並檢查覆蓋範圍</span></a></footer></article><article id="install" data-nav="安裝並檢查覆蓋範圍" data-category="start">
+        <div class="crumb"><span>快速入門</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">安裝並檢查覆蓋範圍</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1">下載 Mac 版 · 0.23.1.1</a></p>
+<p>要更換語言，請開啟 <strong>設定</strong>，並在右上角使用地球圖標選項。</p>
+<ol>
+<li>開啟已簽署且經公證的 DMG 檔案（適用於 Apple Silicon），並在 macOS 14 或更新版本上執行。將 <strong>AI Integrity Guard</strong> 拖放到「應用程式」資料夾中並啟動。請保留一個正在運行的實例。在更換應用程式之前，請完成所有錄製作業。</li>
+<li>在 <strong>設定 → 保護</strong> 中，連接您的客戶端。Codex Desktop 與 CLI、Antigravity、Gemini CLI 與 Claude Code 可傳送 Hook。若出現提示，請確認客戶端的信任，然後啟動新的會話。對於其他工具，請使用 <strong>受保護執行</strong>，並選擇其命令。</li>
+<li>開啟 <strong>Health Check</strong> 並在暫存檔上執行 <strong>Recovery Test</strong>。在仰賴回滾前，請檢查專案資料夾、儲存空間備援以及擷取狀態。僅有連接的 hook 並不足以證明快照存在。</li>
+</ol>
+<p><a class="picture" href="../media/zh-Hant/protection.png">代理程式連線</a> · <a class="picture" href="../media/zh-Hant/history.png">工作階段記錄</a> · <a class="picture" href="../media/zh-Hant/activity.png">即時活動</a></p>
+</div>
+        <footer><a href="#overview"><small>上一頁</small><span>概覽</span></a><a href="#cases"><small>下一頁</small><span>使用程式設計代理程式</span></a></footer></article><article id="cases" data-nav="使用程式設計代理程式" data-category="start">
+        <div class="crumb"><span>快速入門</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">使用程式設計代理程式</h1>
+        <div class="text"><p><strong>地圖上看得到 Codex。下一次修改可以復原嗎？</strong> 檢查<a class="picture" href="../media/zh-Hant/protection.png">代理程式連線</a>，在專案資料夾中開啟新對話。等該資料夾的快照建立完成後再開始。若空間不足，請先暫停工作。事後騰出空間無法還原修改前的檔案。</p>
+<p><strong>我和兩個代理程式修改了同一個專案。</strong> 在<a class="picture" href="../media/zh-Hant/history.png">工作階段記錄</a>中選取兩次執行。若要保留自己對 <code>config.json</code> 的修改，請勿勾選該檔案。在復原預覽中確認只列出產生的檔案。</p>
+<p><strong>新技能要求連線至陌生網域。</strong> 若 Guard 詢問是否允許，請拒絕目前的要求。查看<a class="picture" href="../media/zh-Hant/skills.png">技能來源及呼叫端</a>，核對網域是否符合預期的服務。單憑共用 IP 位址無法辨識呼叫端。</p>
+<p><strong>夜間的權杖用量突然增加。</strong> 在<a class="picture" href="../media/zh-Hant/statistics.png">統計資料</a>中選擇日期，比較不同代理程式和模型。若增加的用量主要來自快取輸入，請查看服務供應商的實際帳單。</p>
+</div>
+        <footer><a href="#install"><small>上一頁</small><span>安裝並檢查覆蓋範圍</span></a><a href="#limits"><small>下一頁</small><span>在您依賴回滾之前</span></a></footer></article><article id="limits" data-nav="在您依賴回滾之前" data-category="start">
+        <div class="crumb"><span>快速入門</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">在您依賴回滾之前</h1>
+        <div class="text"><ul>
+<li>確認 <strong>快照已準備就緒</strong>，以精確對應專案。空間不足、缺少權限或資料夾不可用，僅能留下活動紀錄。請另存獨立備份。</li>
+<li>一個資料夾快照可能包含隱藏檔案和憑證。請保護導出的歸檔檔。分享前請先閱讀報告。清除歷史記錄可能會移除復原所需的版本。</li>
+<li>同一資料夾中其他程序所做的變更可能會出現在相同的差異中。回滾無法召回已上傳的資料、撤銷遠端 API 呼叫，或恢復整個 Mac。</li>
+<li>一個連接可以傳輸多個請求。加密流量、子過程以及外部工具可能僅部分可見。對於必須與原始環境隔離的工作，請使用獨立的客製化系統。</li>
+</ul>
+</div>
+        <footer><a href="#cases"><small>上一頁</small><span>使用程式設計代理程式</span></a><a href="#moonpost"><small>下一頁</small><span>保留路線，復原燃料儲備的變更</span></a></footer></article><article id="moonpost" data-nav="保留路線，復原燃料儲備的變更" data-category="example">
+        <div class="crumb"><span>範例專案</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">保留路線，復原燃料儲備的變更</h1>
+        <div class="text"><p>在 Moonpost 演示中，一個代理改善了遞送路線，但也減少燃料儲備，並留下一個偵錯檔案。保留新的路線，並撤銷這兩項不想要的變更。</p>
+<p><a href="../examples/moonpost-guard.zip">下載 Moonpost</a> 並解壓縮至新的資料夾中。您可以在沒有模型帳戶的情況下執行此練習。內含的 README 會說明複製指令。</p>
+<ol>
+<li>按下 <strong>⌘N</strong>，選擇僅 <code>Moonpost/Before</code>，選擇 <strong>自訂命令</strong>，並輸入下列指令。</li>
+</ol>
+<div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
+</code></pre></div>
+<ol start="2">
+<li>選擇 <strong>準備執行</strong>。確認路徑與初始快照，然後選擇 <strong>執行</strong>。開啟 <a class="picture" href="../media/zh-Hant/session.png">會話</a> 並檢視 <a class="picture" href="../media/zh-Hant/files.png">檔案差異</a>。共有 48 個地塊與 3 個中轉點，但僅剩 5% 的燃油備用。</li>
+<li>選取僅 <code>flight.json</code> 與 <code>debug.trace</code>。選擇 <strong>預覽回滾… → 安全</strong>。預期會有一項取代與一項刪除。若看到其他路徑，請取消操作。</li>
+<li>選擇 <strong>Roll Back · 2</strong>。檢視 <a class="picture" href="../media/zh-Hant/result.png">回滾紀錄</a>。備援已恢復至 20%。追蹤資料已消失。路徑、地圖與測試仍維持不變。</li>
+</ol>
+<p><a class="shot" href="../media/zh-Hant/rollback.png" title="開啟圖片"><img alt="安全預覽，含一個取代與一個刪除" decoding="async" loading="lazy" src="../media/zh-Hant/rollback.png"/></a></p>
+<p>你也可以<a class="picture" href="../media/zh-Hant/batch.png">在 Agent Pulse 檢查進行中的整批變更</a>。在 <strong>工作階段記錄</strong> 中選取多次執行，檢視合併預覽。安全模式會略過有衝突、記錄缺漏或來源不明的變更。改用其他原則前，請先檢查重疊的編輯。開始多個代理程式共同參與的工作前，請先建立還原點。</p>
+</div>
+        <footer><a href="#limits"><small>上一頁</small><span>在您依賴回滾之前</span></a><a href="#g-connect"><small>下一頁</small><span>代理程式自動保護</span></a></footer></article><article id="g-connect" data-nav="代理程式自動保護" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">代理程式自動保護</h1>
+        <div class="text"><p>先在暫時的專案中測試整合。請代理程式只建立一個 <code>check.txt</code> 檔案，再到 Guard 開啟對應的記錄。</p>
+<ol>
+<li><strong>設定 → 保護 → 在每次要求前建立快照 → 連線</strong> (⌘,). 連接所需的用戶端，再開始新的工作階段。</li>
+<li><strong>檢查頻道</strong>。此測試只會驗證連線，不會建立快照。</li>
+<li>交付實際專案前，請確認以下狀態。<strong>快照已就緒</strong>.</li>
+</ol>
+<h3 id="g-connect--1">客戶端</h3>
+<ul>
+<li><strong>Codex Desktop / CLI</strong> · 在 Hooks 中核准 Guard 指令。記錄從送出要求開始，直到用戶端回報完成為止。</li>
+<li><strong>Antigravity</strong> · 多次模型呼叫可能屬於同一筆記錄。請等候主要要求完成。</li>
+<li><strong>Gemini CLI</strong> · 檢查代理程式回合的開始與結束事件，或工作階段結束事件。</li>
+<li><strong>Claude Code</strong> · 檢查要求，以及停止、失敗或工作階段結束事件。</li>
+</ul>
+<p><strong>僅記錄記錄 · 無快照</strong>。檢查保留空間或改用較小的檔案夾。單靠日誌無法還原檔案。</p>
+<p><strong>中斷連線</strong>。等目前的任務結束後再中斷用戶端連線。</p>
+<p><a class="shot" href="../media/zh-Hant/protection.png" title="開啟圖片"><img alt="代理程式自動保護" decoding="async" loading="lazy" src="../media/zh-Hant/protection.png"/></a></p>
+</div>
+        <footer><a href="#moonpost"><small>上一頁</small><span>保留路線，復原燃料儲備的變更</span></a><a href="#g-run"><small>下一頁</small><span>受保護的執行</span></a></footer></article><article id="g-run" data-nav="受保護的執行" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">受保護的執行</h1>
+        <div class="text"><p>選取儲存庫以外的空白檔案夾，執行一次 <code>touch check.txt</code>。應該只會出現一個新檔案。</p>
+<ol>
+<li><strong>⌘N → 選擇資料夾 → 自訂命令</strong>。使用不含密碼和密鑰的非互動式指令。</li>
+<li><strong>保護另一個資料夾</strong>。檢查隱藏檔案和其他檔案夾。</li>
+<li><strong>準備執行 → 執行</strong> → 檔案 → 差異</li>
+</ol>
+<p><strong>設定 → 整合 → 新增自訂代理</strong>。選取代理程式的執行檔。選取 Node.js 等共用直譯器時，也可能納入無關的程序。</p>
+<p><strong>Cursor / GitHub Copilot</strong> · <strong>整合 → 複製事件設定</strong>。檢查設定片段，將所需項目整合至用戶端設定。僅複製不會變更設定。單靠事件也不會產生快照。</p>
+<p><strong>設定 → 監控 → 檢測背景中的代理程式</strong>。資料夾事件無法判斷誰修改了檔案。變更前請先建立還原點。</p>
+</div>
+        <footer><a href="#g-connect"><small>上一頁</small><span>代理程式自動保護</span></a><a href="#g-activity"><small>下一頁</small><span>活動動態</span></a></footer></article><article id="g-activity" data-nav="活動動態" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">活動動態</h1>
+        <div class="text"><p>如果一個程序讀取檔案的同時，另一個程序正在傳送資料，請先確認各程序由誰啟動，再判斷兩者是否有關。</p>
+<ol>
+<li><strong>⇧⌘L → Agent Pulse → 樹</strong>。依 PID 搜尋並開啟子節點。檢查父程序和已執行的時間。</li>
+<li><strong>資源</strong>。代理總數包含子流程。條形圖為各欄位最大值的相對值。</li>
+<li><strong>傳送目的地</strong>。按鍵顯示通訊流向。共享地址不會建立代理之間的通訊。</li>
+<li><strong>⇧⌘A → 活動動態 → 15 分鐘 → 暫停</strong>。只暫停顯示，記錄仍會繼續。</li>
+<li><strong>僅顯示標記項目</strong> · 路徑、代理或位址</li>
+</ol>
+<p><strong>網路 → 本次執行的診斷</strong> · 已接收 / 已傳送 / 連接狀態 / 整合請求</p>
+<p><a class="shot" href="../media/zh-Hant/activity.png" title="開啟圖片"><img alt="活動動態" decoding="async" loading="lazy" src="../media/zh-Hant/activity.png"/></a></p>
+</div>
+        <footer><a href="#g-run"><small>上一頁</small><span>受保護的執行</span></a><a href="#pulse"><small>下一頁</small><span>繼續工作</span></a></footer></article><article id="pulse" data-nav="繼續工作" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">繼續工作</h1>
+        <div class="text"><p><a class="shot" href="../media/zh-Hant/tree.png" title="開啟圖片"><img alt="Kiro, RTK, 一個匿名化工具以及 Agent Pulse 中的五個工作分支" decoding="async" loading="lazy" src="../media/zh-Hant/tree.png"/></a></p>
+<p>在 <strong>Agent Pulse</strong> 中，開啟節點以查看其父節點、觀察活動、時間以及可用的檔案或網路細節。在回放模式中，Kiro 透過 RTK 和匿名化工具轉交至 Codex、Antigravity、Claude Code，以及兩名本地工作人員 Qwen3 與 Qwen4。下載的練習僅需一個本地指令即可完成。</p>
+<ul>
+<li>比較 <a class="picture" href="../media/zh-Hant/resources.png">資源使用情形</a> 由各流程來看。使用時間軸來觀察工作重疊的時間，或使用目的地來分組連接。在設定中隱藏未使用的視圖。</li>
+<li>在 <a class="picture" href="../media/zh-Hant/statistics.png">Statistics</a> 中，依照代理與模型過濾日曆。顏色代表領袖，活動強度顯示總體活動量。比較輸入、緩存標記、輸出及報告之配額。RTK 儲存為估算值，僅在有測量資料時提供，若無值則表示 Guard 未取得讀取資料。</li>
+<li>檢視 <a class="picture" href="../media/zh-Hant/suspicious.png">標記活動</a> 與 <a class="picture" href="../media/zh-Hant/skills.png">技能</a>。 任何直接傳遞至解釋器的下載行為均值得調查。 在移除任何技能之前，請檢查來源、檔案及呼叫者。 僅發出警告並不足以證明意圖。</li>
+</ul>
+</div>
+        <footer><a href="#g-activity"><small>上一頁</small><span>活動動態</span></a><a href="#g-history"><small>下一頁</small><span>工作階段記錄</span></a></footer></article><article id="g-history" data-nav="工作階段記錄" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">工作階段記錄</h1>
+        <div class="text"><p>如果兩個代理程式都修改了 <code>route.json</code>，請暫停兩者，將自己的修改另存至其他位置。</p>
+<ol>
+<li><strong>⌘2 → ⌘F</strong> · 專案、檔案、代理或 PID. 未有快照的會話記錄在記錄中。無法確認檔案內容未變。</li>
+<li><strong>切換地圖</strong> → <code>route.json</code></li>
+<li><strong>檔案 → 之前 / 之後 / 差異</strong>。檢查後續編輯中是否有想保留的修改。</li>
+<li><strong>選擇會話 → 查看變更 → 預覽還原內容</strong> (⇧⌘R). 選取兩次執行。清除篩選條件，核對所有選取的路徑，包括將刪除的檔案，再進行確認。</li>
+</ol>
+<h3 id="g-history--1">預覽還原內容</h3>
+<ul>
+<li><strong>安全</strong>。略過衝突、記錄缺漏或來源不明的更改。</li>
+<li><strong>合併編輯</strong>。保留相容的文字編輯。略過未解決衝突的檔案。</li>
+<li><strong>完整還原</strong>。將每個專案選取的路徑還原至所選最早工作階段的初始狀態。這可能會覆寫較新的修改。</li>
+</ul>
+<p><strong>取消還原</strong>。若要復原回復操作，請開啟新產生的記錄，檢閱反向操作計畫並確認。涉及多個專案時，請逐筆檢閱記錄。</p>
+<p><a class="shot" href="../media/zh-Hant/files.png" title="開啟圖片"><img alt="工作階段記錄" decoding="async" loading="lazy" src="../media/zh-Hant/files.png"/></a></p>
+</div>
+        <footer><a href="#pulse"><small>上一頁</small><span>繼續工作</span></a><a href="#g-points"><small>下一頁</small><span>還原點</span></a></footer></article><article id="g-points" data-nav="還原點" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">還原點</h1>
+        <div class="text"><p>移轉前儲存初始狀態，在名稱中加入日期。</p>
+<ol>
+<li><strong>⇧⌘S → 還原點名稱 → 儲存還原點</strong>。等所有寫入作業結束。檢查檔案夾和略過的項目。</li>
+<li><strong>還原點 → 與 Mac 比對</strong>。移轉後比較差異，只選取想還原的路徑。</li>
+<li><strong>設定 → 儲存空間 → 在 Guard 執行中安排 → 選擇目錄以安排</strong>。設定間隔並讓 Guard 持續執行。</li>
+<li><strong>選擇外部儲存</strong>。使用容量至少與內建磁碟相同且受支援的磁碟機。讀取版本時請保持連接。</li>
+</ol>
+<p><strong>開始 Time Machine 備份</strong>。先在系統設定中設定 Time Machine 資料片。Guard 的還原點獨立運作。</p>
+</div>
+        <footer><a href="#g-history"><small>上一頁</small><span>工作階段記錄</span></a><a href="#g-storage"><small>下一頁</small><span>Guard 歷史紀錄</span></a></footer></article><article id="g-storage" data-nav="Guard 歷史紀錄" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Guard 歷史紀錄</h1>
+        <div class="text"><p>更換 Mac 前，請結束進行中的記錄，並連接所有存有版本的磁碟機。</p>
+<ol>
+<li><strong>設定 → 儲存空間 → 管理資料</strong> · Guard 歷史紀錄</li>
+<li><strong>輸出 → 我已儲存金鑰 → 選擇資料夾並匯出</strong>。將封存檔儲存在專案之外。</li>
+<li><strong>輸入 → 選擇歸檔 → 歸檔密鑰 → 驗證歸檔</strong>。將密鑰與封存檔分開保管。清除記錄前先驗證封存檔。</li>
+<li><strong>迴歸</strong>。只輸入自己的封存檔。專案維持不變。</li>
+</ol>
+<p><strong>清除全部</strong>。清除時也會刪除固定的還原點和已連接磁碟上的相關版本。</p>
+</div>
+        <footer><a href="#g-points"><small>上一頁</small><span>還原點</span></a><a href="#g-rules"><small>下一頁</small><span>代理程式防火牆</span></a></footer></article><article id="g-rules" data-nav="代理程式防火牆" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">代理程式防火牆</h1>
+        <div class="text"><p>設定實際服務的授權期限前，先用虛構的網域測試。</p>
+<ol>
+<li><strong>安全性 → 代理程式防火牆 → 智慧保護</strong>。僅保護支援的工具呼叫和受管理的通道。</li>
+<li><strong>風險清單 → 詢問</strong>。加入 <code>orbit.example</code>。這項規則也適用於 <code>data.orbit.example</code>。</li>
+<li><strong>允許一次 / 目前的工作階段</strong>。允許一次呼叫或連線，或允許至本回合或受保護的執行結束。</li>
+<li><strong>異常 → 撤銷</strong>。明確的封鎖規則優先。</li>
+</ol>
+<p><strong>新增規則 → 目標位置 → 通訊端口 → 持續時間</strong> · 1 小時 / 24 小時</p>
+<p><strong>風險清單 → 檔案</strong> · 輸入 / 導出個人清單 / 導出完整清單</p>
+<p><strong>HaGeZi TIF Mini</strong> · 下載 → 套用 → 每 8 小時更新一次</p>
+<p><strong>管理 HTTPS → 關閉連線</strong>。執行受保護的指令時，選用支援經過驗證的 CONNECT 代理伺服器的用戶端。此操作可能中斷傳輸，代理可重新連線</p>
+<p><strong>代理程式封鎖清單 → 封鎖檔案夾存取</strong>。從下一次受保護的執行開始，將封鎖檔案夾及其所有內容。此規則適用於所有受保護啟動中的代理。其他應用的權限維持不變。</p>
+<p><a class="shot" href="../media/zh-Hant/access.png" title="開啟圖片"><img alt="代理程式防火牆" decoding="async" loading="lazy" src="../media/zh-Hant/access.png"/></a></p>
+</div>
+        <footer><a href="#g-storage"><small>上一頁</small><span>Guard 歷史紀錄</span></a><a href="#firewall"><small>下一頁</small><span>決定哪些請求可以繼續進行</span></a></footer></article><article id="firewall" data-nav="決定哪些請求可以繼續進行" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">決定哪些請求可以繼續進行</h1>
+        <div class="text"><p><a class="shot" href="../media/zh-Hant/prompt.png" title="開啟圖片"><img alt="一個虛構的子域請求與父域相符" decoding="async" loading="lazy" src="../media/zh-Hant/prompt.png"/></a></p>
+<p>在 <strong>安全 → 代理防火牆</strong> 中選擇 <strong>智慧保護</strong>。在 <strong>安全 → 風險清單</strong> 中選擇 <strong>詢問</strong>。開啟 <a class="picture" href="../media/zh-Hant/threats.png">目的地清單</a>，新增 <code>orbit.example</code>，並為支援的工具呼叫設定提示策略。在本範例中，<code>data.orbit.example</code> 符合該規則。可針對本次會話暫時阻止或允許該呼叫，或透過已儲存的規則處理。當不再需要例外情況時，請移除該例外。</p>
+<ul>
+<li>使用 <strong>監控</strong> 來觀察連接，使用 <strong>問第一</strong> 來審查未知目的地，或使用 <strong>封鎖</strong> 來限制僅有明確許可的請求。針對欲規則的主機、端口、代理與時間範圍進行範圍設定。使用 <strong>檔案</strong> 來匯入或匯出清單。一個 URL 只貢獻其主機名稱。在套用或啟用自動更新前，請先檢視可選的 HaGeZi 清單。</li>
+<li>對於相容的保護命令，請啟用 <strong>管理 HTTPS</strong>。客戶端需要已驗證的 CONNECT 代理。<a class="picture" href="../media/zh-Hant/connection.png">結束連接</a> 會終止 managed 流程。新增封鎖規則以防止新的受保護連接。圖片為模擬流程。</li>
+<li>請另外檢查<a class="picture" href="../media/zh-Hant/access.png">檔案與檔案夾規則</a>。執行代理程式前，請先確認<a class="picture" href="../media/zh-Hant/firewall.png">目前的保護模式</a>。</li>
+</ul>
+<p><strong>此版本未包含系統層級的網路過濾器。</strong> 規則僅適用於用戶端支援的掛鉤及受管理的通道。其他流量仍可能通過。請保留企業安全工具、VPN 和裝置管理設定。</p>
+</div>
+        <footer><a href="#g-rules"><small>上一頁</small><span>代理程式防火牆</span></a><a href="#g-skills"><small>下一頁</small><span>技能</span></a></footer></article><article id="g-skills" data-nav="技能" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">技能</h1>
+        <div class="text"><p>若有陌生的指令稿執行，請比對事件中的技能路徑與已安裝的副本。</p>
+<ol>
+<li><strong>⇧⌘K → 技能 → 應用庫</strong> · 搜尋技能</li>
+<li><strong>安全性 → 技能 → 立即檢查</strong>。Guard 會在本地檢查指令與腳本，但不會執行。請於情境中檢視警示標記。無匹配的掃描無法保證安全。</li>
+<li><strong>啟動時掃描</strong>。展開警告，閱讀該行前後的內容，並檢查略過的檔案。</li>
+<li><strong>應用庫 → 移至廢紙桶</strong>。等技能停止使用後再移除。移除副本會影響整個檔案夾與所有共用該副本的代理程式。必要時可從垃圾桶復原。</li>
+</ol>
+<p><strong>安全性 → 活動</strong> · 下載並傳輸至解釋器 / 啟動或追加函數變更 / 位址已列入風險清單</p>
+<p><a class="shot" href="../media/zh-Hant/skills.png" title="開啟圖片"><img alt="技能" decoding="async" loading="lazy" src="../media/zh-Hant/skills.png"/></a></p>
+</div>
+        <footer><a href="#firewall"><small>上一頁</small><span>決定哪些請求可以繼續進行</span></a><a href="#g-reports"><small>下一頁</small><span>統計資料</span></a></footer></article><article id="g-reports" data-nav="統計資料" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">統計資料</h1>
+        <div class="text"><p>用量突然增加時，請比較同一天計入與排除快取輸入後的結果。</p>
+<ol>
+<li><strong>⇧⌘U → 代理與模型 → 排除快取</strong>。針對無權杖計數的來源，請在日曆中選擇會話。</li>
+<li><strong>活動日曆 → 每日 / 每週 / 累計</strong> · 顯示排名</li>
+<li><strong>資料來源與配額</strong>。配額與所選期間無關。</li>
+<li><strong>報告 → 報告內容 → 顯示圖表 → PDF / TXT</strong></li>
+</ol>
+<p><strong>概覽 → 報告 → 完整報告</strong>。選取所需章節或完整報告，分享前先查看預覽。</p>
+<p><a class="shot" href="../media/zh-Hant/statistics.png" title="開啟圖片"><img alt="統計資料" decoding="async" loading="lazy" src="../media/zh-Hant/statistics.png"/></a></p>
+</div>
+        <footer><a href="#g-skills"><small>上一頁</small><span>技能</span></a><a href="#g-isolation"><small>下一頁</small><span>隔離</span></a></footer></article><article id="g-isolation" data-nav="隔離" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">隔離</h1>
+        <div class="text"><p>為 64 GiB 的虛擬磁碟及工作副本保留空間。使用不含敏感資料的測試專案。</p>
+<ol>
+<li><strong>隔離 → 從 IPSW 創建 → 空資料夾 → 設定基礎系統</strong>。安裝工具並關閉虛擬機器。</li>
+<li><strong>選擇專案 → 執行獨立複本</strong>。檢查 <code>Input</code> 中的隱藏檔案。在虛擬機器中執行代理程式。將結果儲存至 <code>Export/Project</code> 或 <code>Export/Other</code>，再關閉虛擬機器。</li>
+<li><strong>檢查所選項目 → 僅限專案檔案</strong>。確認前檢查相對路徑和輸入計畫。</li>
+<li><strong>所有變更 → 選擇其他結果的儲存位置</strong>。為其他結果另外選取一個檔案夾。</li>
+</ol>
+</div>
+        <footer><a href="#g-reports"><small>上一頁</small><span>統計資料</span></a><a href="#g-recovery"><small>下一頁</small><span>健康檢查</span></a></footer></article><article id="g-recovery" data-nav="健康檢查" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">健康檢查</h1>
+        <div class="text"><p>如果看得到代理程式卻沒有可用的快照，請在下次要求前檢查保護狀態。</p>
+<ol>
+<li><strong>設定 → 健康檢查 → 保護分數 · 24 小時</strong>。已完成的自動記錄中有完整快照的比例。</li>
+<li><strong>復原測試</strong>。測試使用暫時專案。測試通過不代表先前的快照均已通過驗證。</li>
+<li><strong>歷史記錄與鍵串</strong>。檢查金鑰與記錄的存取權限。</li>
+<li><strong>正在匯出診斷資料</strong>。僅檢視結果與數量。不包含路徑、檔案內容或金鑰。</li>
+</ol>
+<p><strong>設定 → 健康檢查 → 導出外觀 / 實際外觀導入</strong></p>
+</div>
+        <footer><a href="#g-isolation"><small>上一頁</small><span>隔離</span></a><a href="#connected"><small>下一頁</small><span>與 Veil 連接</span></a></footer></article><article id="connected" data-nav="與 Veil 連接" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">與 Veil 連接</h1>
+        <div class="text"><p>在 Veil 中建立掩蔽複製，啟用 Guard 保護，並於 Agent Pulse 中驗證會話。<a class="picture" href="../media/zh-Hant/handoff.png">檢視交遞流程</a> 以查看報告之指令、嘗試觸及原始來源以及被拒絕的紀錄。獨立的 Codex 範例記錄了三項指令，其中一項為嘗試觸及來源，另有一項為被拒絕。存取次數取決於客戶端所報告的路徑。檢視 Veil 中恢復的名稱，並另存提案。最終決定在您自己的倉庫中提交何項內容。</p>
+</div>
+        <footer><a href="#g-recovery"><small>上一頁</small><span>健康檢查</span></a><a href="#recovery"><small>下一頁</small><span>保留復原路徑</span></a></footer></article><article id="recovery" data-nav="保留復原路徑" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">保留復原路徑</h1>
+        <div class="text"><p>在 <strong>還原點</strong> 中，長時間任務前保存資料夾的當前工作狀態。在 <strong>設定 → 儲存</strong> 中，檢查保留期限與可用空間，或選擇外部儲存。定期快照必須有 Guard 正在運行。Time Machine 備份是另一種獨立的恢復選項。</p>
+<p>使用 <strong>管理資料…</strong> 來導出加密的瀏覽歷史。請將金鑰另行儲存，並在清除任何資料前確認歸檔內容正確。僅導入你信任的歸檔檔。若需報告，請選擇要分享的項目區段，而不是導出完整瀏覽歷史。</p>
+</div>
+        <footer><a href="#connected"><small>上一頁</small><span>與 Veil 連接</span></a><a href="#shortcuts"><small>下一頁</small><span>快速鍵與偏好設定</span></a></footer></article><article id="shortcuts" data-nav="快速鍵與偏好設定" data-category="reference">
+        <div class="crumb"><span>參考資料</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">快速鍵與偏好設定</h1>
+        <div class="text"><p>在 App 中使用這些快速鍵前，請先關閉對話框。搜尋範圍為目前的列表。</p>
+<ul>
+<li><code>⌘,</code> · 設定</li>
+<li><code>⌘1</code> · 概覽</li>
+<li><code>⌘2</code> · 工作階段記錄</li>
+<li><code>⌘N</code> · 受保護的執行</li>
+<li><code>⇧⌘S</code> · 建立還原點</li>
+<li><code>⌥⌘G</code> · 保護中心</li>
+<li><code>⌥⌘L</code> · 在新視窗中開啟代理總覽</li>
+<li><code>⇧⌘L</code> · 代理地圖</li>
+<li><code>⇧⌘A</code> · 活動動態</li>
+<li><code>⇧⌘U</code> · 統計資料</li>
+<li><code>⇧⌘K</code> · 技能</li>
+</ul>
+<h3 id="shortcuts--1">設定 → 外觀</h3>
+<p>系統 · 淺色 · 深色 · MIL</p>
+<h3 id="shortcuts--2">AI Integrity Guard → 檢查更新…</h3>
+<p>更新前請完成執行中的工作並儲存進度。從「應用程式」重新開啟 App 並檢查版本。</p>
+<h3 id="shortcuts--3">AI Integrity Guard → 提供意見回饋…</h3>
+<p>請提供版本、操作步驟與預期結果。傳送前移除私人路徑、金鑰與專案內容。</p>
+</div>
+        <footer><a href="#recovery"><small>上一頁</small><span>保留復原路徑</span></a><a href="#terminal"><small>下一頁</small><span>Terminal 與 MCP</span></a></footer></article><article id="terminal" data-nav="Terminal 與 MCP" data-category="reference">
+        <div class="crumb"><span>參考資料</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Terminal 與 MCP</h1>
+        <div class="text"><p>使用擁有正在運行通道的可執行檔。這些命令會檢查註冊、儲存與恢復。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --status
+"$guard" --health-json
+"$guard" --recovery-test
+"$guard" --mcp-config
+</code></pre></div>
+<p>開啟 <strong>設定 → 健康檢查 → 設定 MCP</strong>，選擇用戶端並檢查設定。重新啟動用戶端並呼叫 <code>guard_status</code>。若要使用 <code>guard_preflight</code>，請啟用 <strong>有批准的保護任務</strong> 並重新啟動用戶端。受保護的啟動需要完整快照，並須在 90 秒內確認。可從報告預覽匯出 PDF 或 TXT。</p>
+</div>
+        <footer><a href="#shortcuts"><small>上一頁</small><span>快速鍵與偏好設定</span></a><a href="#cli-reference"><small>下一頁</small><span>CLI 參考</span></a></footer></article><article id="cli-reference" data-nav="CLI 參考" data-category="reference">
+        <div class="crumb"><span>參考資料</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">CLI 參考</h1>
+        <div class="text"><p>在「終端機」執行範例。請將大寫預留位置換成實際值，含空格的路徑請用引號括住。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --version
+"$guard" --help
+"$guard" --activity "Claude Code"
+"$guard" --usage
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>指令</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--version</code> · <code>--help</code></td>
+<td>檢查安裝的版本和支援的引數。</td>
+</tr>
+<tr>
+<td><code>--status</code></td>
+<td>查看通道、掛鉤和磁碟空間。如果出現 <code>mismatch</code>，請使用執行中的應用程式副本。</td>
+</tr>
+<tr>
+<td><code>--health-json</code></td>
+<td>查看進行中的記錄和快照涵蓋範圍。讀取日誌可能需要存取鑰匙圈。</td>
+</tr>
+<tr>
+<td><code>--activity [AGENT]</code></td>
+<td>統計過去 24 小時內開始且已完成的自動記錄。缺少位元組數表示未測量。</td>
+</tr>
+<tr>
+<td><code>--usage</code></td>
+<td>查看今日的權杖用量、進行中的工作階段和快取的配額。</td>
+</tr>
+<tr>
+<td><code>--recovery-test</code></td>
+<td>使用暫存檔測試復原功能。</td>
+</tr>
+<tr>
+<td><code>--report pdf NEW_FILE</code> · <code>--report txt NEW_FILE</code></td>
+<td>將摘要儲存至新檔案。</td>
+</tr>
+<tr>
+<td><code>--mcp-config [--with-journal] [--workflow]</code></td>
+<td>輸出用戶端設定。變更後重新啟動用戶端。</td>
+</tr>
+<tr>
+<td><code>--mcp [--with-journal] [--workflow]</code></td>
+<td>透過標準輸入和輸出運作的本機伺服器。按 Control-D 結束手動測試。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>AGENT</strong> · Codex, Antigravity, Gemini CLI, Claude Code, Kiro, Ollama, OpenCode, Cursor, GitHub Copilot, LM Studio, Windsurf, Aider, Cline, Continue.</p>
+<p>同一檔案在兩次執行中都有修改時會計為兩次。缺少初始快照時可能會漏掉部分變更。看到零值時，請先檢查快照涵蓋範圍。</p>
+<h3 id="cli-reference--1">--mcp-monitor</h3>
+<p><code>--mcp-monitor NAME -- /absolute/server [ARGS...]</code></p>
+<p>若要轉送受信任的本機伺服器流量，請先儲存原設定。只更換指令和引數，重新啟動用戶端，再查看 Agent Pulse。若要中斷連線，請還原原設定項目。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-json">{
+  "command": "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp",
+  "args": ["--mcp-monitor", "catalog", "--", "/absolute/path/to/catalog", "--stdio"]
+}
+</code></pre></div>
+<p>用戶端可能轉送結果。請勿在引數中填入機密資訊。</p>
+</div>
+        <footer><a href="#terminal"><small>上一頁</small><span>Terminal 與 MCP</span></a><a href="#mcp-tools"><small>下一頁</small><span>MCP 工具</span></a></footer></article><article id="mcp-tools" data-nav="MCP 工具" data-category="reference">
+        <div class="crumb"><span>參考資料</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">MCP 工具</h1>
+        <div class="text"><p>輸出用戶端設定。變更後重新啟動用戶端。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --mcp-config
+</code></pre></div>
+<h3 id="mcp-tools--1">Codex · TOML</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
+command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+args = ["--mcp"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>存取權</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_status</code></td>
+<td>查看通道、掛鉤和磁碟空間。如果出現 <code>mismatch</code>，請使用執行中的應用程式副本。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--2">--with-journal</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--with-journal"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_coverage</code></td>
+<td>查看進行中的記錄和快照涵蓋範圍。讀取日誌可能需要存取鑰匙圈。</td>
+</tr>
+<tr>
+<td><code>guard_activity {"agent":"Codex"}</code></td>
+<td>統計過去 24 小時內開始且已完成的自動記錄。缺少位元組數表示未測量。</td>
+</tr>
+<tr>
+<td><code>guard_usage</code></td>
+<td>查看今日的權杖用量、進行中的工作階段和快取的配額。</td>
+</tr>
+<tr>
+<td><code>guard_report {"format":"txt"}</code> · <code>guard_report {"format":"pdf"}</code></td>
+<td>文字或以 Base64 編碼的 PDF。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--3">--workflow</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_preflight</code></td>
+<td>編輯前檢查是否準備就緒。</td>
+</tr>
+<tr>
+<td><code>guard_start</code></td>
+<td>選取並確認檔案夾。等待傳回 <code>"snapshot": "complete"</code>。</td>
+</tr>
+<tr>
+<td><code>guard_finish</code></td>
+<td>在同一部伺服器上結束工作階段，並在 Guard 中查看更動。不會自動還原。</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果出現 <code>"ready": false</code>，請先檢查已簽署的 Guard 應用程式、儲存空間和進行中的記錄，再重試。中斷連線後，請在 Guard 中檢查初始快照。使用 Veil 時只需 <code>veil_start</code>。</p>
+<p>用戶端可能轉送結果。請勿在引數中填入機密資訊。</p>
+<p>這些設定只適用於此伺服器。請另外檢查用戶端的其他檔案和 Shell 權限。</p>
+<h3 id="mcp-tools--4">找不到工具時</h3>
+<p>在現有設定項目中更換引數，無需新增第二部伺服器。重新啟動用戶端並查看工具列表。更新後檢查執行檔路徑。若要中斷連線，請移除設定項目並重新啟動用戶端。</p>
+</div>
+        <footer><a href="#cli-reference"><small>上一頁</small><span>CLI 參考</span></a><a href="#offline"><small>下一頁</small><span>離線模式</span></a></footer></article><article id="offline" data-nav="離線模式" data-category="reference">
+        <div class="crumb"><span>參考資料</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">離線模式</h1>
+        <div class="text"><p>開啟 <strong>設定 → 隱私</strong> 以查看 Mac 上有哪些資料會被儲存、應用程式連線時的時間點，以及如何檢視已安裝的版本。啟用 <strong>離線模式</strong> 可暫停更新檢查、下載、遠端完整性驗證及意見回饋。您仍可驗證當地簽署。Guard 也會暫停威脅清單的更新、IP 查詢以及透過其管理隧道的新增連線。</p>
+<p>分別在每個應用程式中啟用。它不會隔離其他代理、瀏覽器或系統服務。若要接收更新，請關閉此功能。</p>
+</div>
+        <footer><a href="#mcp-tools"><small>上一頁</small><span>MCP 工具</span></a><a href="#cancel"><small>下一頁</small><span>控制正在執行的任務</span></a></footer></article><article id="cancel" data-nav="控制正在執行的任務" data-category="reference">
+        <div class="crumb"><span>參考資料</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">控制正在執行的任務</h1>
+        <div class="text"><ul>
+<li>快照與回滾準備會顯示目前進行的步驟及經過時間。在回復開始前，請按取消或按 ESC。Guard 在啟動後會完成日誌提交或檔案恢復。</li>
+<li>一個受保護的 CLI 或 MCP 啟動需要完整基線以及當地決策，時間需在 90 秒內完成。若通話者斷線，將會失去待處理請求。</li>
+<li>中止 Time Machine 的等待會將控制權交還給 Guard。備份可在 macOS 中繼續進行。其他代理會保留其錄製內容。</li>
+</ul>
+</div>
+        <footer><a href="#offline"><small>上一頁</small><span>離線模式</span></a><a href="#release"><small>下一頁</small><span>版本說明</span></a></footer></article><article id="release" data-nav="版本說明" data-category="reference">
+        <div class="crumb"><span>參考資料</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">版本說明</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1">版本說明 · v0.23.1.1</a></p>
+<p>於全球選單中選擇 15 種語言。本次更新新增法語、日語、巴西葡萄牙語、簡體中文、韓語、義大利語、波蘭語、傳統中文、土耳其語、阿拉伯語及荷蘭語。阿拉伯語使用由右至左的排版，命令與程式碼則維持原始方向。</p>
+<h3 id="release--1">安裝</h3>
+<p>使用開發者 ID DMG 檔案於 Apple Silicon 與 macOS 14 或更新版本。先完成錄製。該應用程式顯示 0.23.1.1。其下載使用四段式版本 0.23.1.1 以實現自動更新。請使用下載資料夾中的影像與相鄰的校驗和檔進行驗證。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
+</code></pre></div>
+<p>安裝後請檢查可用空間及快照覆蓋範圍。僅靠活動日誌無法還原檔案。</p>
+</div>
+        <footer><a href="#cancel"><small>上一頁</small><span>控制正在執行的任務</span></a><span></span></footer></article></main>
+<aside><section><h2 id="toc-title" data-here="本頁內容" data-tasks="常用操作">常用操作</h2><div id="toc"><a href="#install">安裝並檢查覆蓋範圍</a><a href="#moonpost">保留路線，復原燃料儲備的變更</a><a href="#connected">與 Veil 連接</a><a href="#terminal">Terminal 與 MCP</a><a href="#limits">在您依賴回滾之前</a></div></section>
+<section class="quick">
+<a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下載 Mac 版</a>
+<a href="#release"><svg class="i file" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3H5v18h14V9l-6-6v6h6M9 13h6m-6 4h4"/></svg>版本說明</a>
+<button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg>列印手冊</button>
+</section>
+<section><h2>相關指南</h2><a class="pair" href="https://suteki.github.io/veil-releases/0.23.1.1/zh-Hant/#connected"><img src="../../veil.png" alt="" width="26" height="26">Veil<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></section></aside>
+</div>
+<dialog id="searchbox" aria-label="搜尋手冊"><div class="query"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg>
+<input type="search" id="query" placeholder="搜尋手冊" aria-label="搜尋手冊" autocomplete="off" spellcheck="false" maxlength="120" aria-controls="hits">
+<button data-close aria-label="關閉"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button></div>
+<div id="hits"></div><span id="count" role="status" class="sr"></span></dialog>
+<dialog id="viewer" aria-label="開啟圖片"><button data-close aria-label="關閉"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button><img alt=""></dialog>
+<template id="copy"><svg class="i copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16V3h12"/></svg><svg class="i check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></template>
+</body></html>

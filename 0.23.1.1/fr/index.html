@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="fr" dir="ltr" data-product="guard" data-version="0.23.1.1">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AI Integrity Guard pour macOS suit les actions des agents de programmation IA et permet d’annuler les modifications indésirables apportées aux fichiers."><title>AI Integrity Guard 0.23.1.1 · Guide d’utilisation</title>
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/fr/"><link rel="alternate" hreflang="en" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/en/"><link rel="alternate" hreflang="uk" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/uk/"><link rel="alternate" hreflang="de" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/de/"><link rel="alternate" hreflang="es" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/es/"><link rel="alternate" hreflang="fr" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/fr/"><link rel="alternate" hreflang="ja" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/ja/"><link rel="alternate" hreflang="pt-BR" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/pt-BR/"><link rel="alternate" hreflang="zh-Hans" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/zh-Hans/"><link rel="alternate" hreflang="zh-Hant" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/zh-Hant/"><link rel="alternate" hreflang="ko" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/ko/"><link rel="alternate" hreflang="it" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/it/"><link rel="alternate" hreflang="pl" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/pl/"><link rel="alternate" hreflang="tr" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/tr/"><link rel="alternate" hreflang="ar" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/ar/"><link rel="alternate" hreflang="nl" href="https://suteki.github.io/ai-integrity-guard/0.23.1.1/nl/">
+<link rel="icon" href="../../guard.png"><link rel="stylesheet" href="../../book.css">
+<script src="../../theme.js"></script><script src="../../book.js" defer></script></head>
+<body data-copy="Copier" data-done="Copié" data-empty="Aucun résultat. Essayez un autre mot.">
+<a href="#content" class="skip">Aller au contenu</a>
+<header><div class="bar">
+<button id="menu" aria-label="Tous les chapitres" aria-controls="chapters" aria-expanded="false"><svg class="i menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+<a class="brand" aria-label="AI Integrity Guard" href="#overview"><img width="40" height="40" src="../../guard.png" alt=""><bdi>AI Integrity Guard</bdi></a>
+<span class="kind">Guide d’utilisation</span><label class="choose version"><bdi>0.23.1.1</bdi><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="version" aria-label="Version"><option value="0.23.1.1" selected>0.23.1.1</option><option value="0.23.0.1" >0.23.0.1</option><option value="0.22.1" >0.22.1</option></select></label>
+<button id="find" aria-haspopup="dialog" aria-label="Rechercher dans le guide"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg><span>Rechercher dans le guide</span><kbd>⌘ K</kbd></button>
+<label class="choose lang"><svg class="i globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20Z"/></svg><span>Français</span><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="lang" aria-label="Langue"><option dir="auto" lang="en" value="en" >English</option><option dir="auto" lang="uk" value="uk" >Українська</option><option dir="auto" lang="de" value="de" >Deutsch</option><option dir="auto" lang="es" value="es" >Español</option><option dir="auto" lang="fr" value="fr" selected>Français</option><option dir="auto" lang="ja" value="ja" >日本語</option><option dir="auto" lang="pt-BR" value="pt-BR" >Português do Brasil</option><option dir="auto" lang="zh-Hans" value="zh-Hans" >简体中文</option><option dir="auto" lang="zh-Hant" value="zh-Hant" >繁體中文</option><option dir="auto" lang="ko" value="ko" >한국어</option><option dir="auto" lang="it" value="it" >Italiano</option><option dir="auto" lang="pl" value="pl" >Polski</option><option dir="auto" lang="tr" value="tr" >Türkçe</option><option dir="auto" lang="ar" value="ar" >العربية</option><option dir="auto" lang="nl" value="nl" >Nederlands</option></select></label>
+<button id="theme" aria-label="Changer de thème" title="Changer de thème"><svg class="i moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg class="i sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></button>
+<a class="repo" href="https://github.com/Suteki/ai-integrity-guard">GitHub<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a>
+</div></header>
+<div class="wrap">
+<div id="scrim"></div>
+<nav id="chapters" aria-label="Tous les chapitres"><h2>Premiers pas</h2><a href="#overview">Présentation</a><a href="#install">Installer Guard et vérifier la protection</a><a href="#cases">Travailler avec des agents</a><a href="#limits">Avant de compter sur un retour en arrière</a><h2>Projet d’exemple</h2><a href="#moonpost">Gardez la route, annulez le changement de carburant</a><h2>Fiches pratiques</h2><a href="#g-connect">Protection automatique des agents</a><a href="#g-run">Lancement protégé</a><a href="#g-activity">Fil d’activité</a><a href="#pulse">Suivez le travail</a><a href="#g-history">Historique des sessions</a><a href="#g-points">Points de restauration</a><a href="#g-storage">Historique de Guard</a><a href="#g-rules">Pare-feu des agents</a><a href="#firewall">Décide les requêtes qui peuvent avancer</a><a href="#g-skills">Compétences</a><a href="#g-reports">Statistiques</a><a href="#g-isolation">Isolation</a><a href="#g-recovery">Diagnostic</a><a href="#connected">Utiliser Guard avec Veil</a><a href="#recovery">Conservez un chemin de récupération</a><h2>Référence</h2><a href="#shortcuts">Raccourcis et préférences</a><a href="#terminal">Terminal et MCP</a><a href="#cli-reference">Référence de la CLI</a><a href="#mcp-tools">Outils MCP</a><a href="#offline">Mode hors ligne</a><a href="#cancel">Contrôler une tâche en cours</a><a href="#release">Notes de version</a><div class="navtools"><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> Télécharger pour Mac</a><button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg> Imprimer le guide</button><a class="pair" href="https://suteki.github.io/veil-releases/0.23.1.1/fr/#connected"><img src="../../veil.png" alt="" width="26" height="26">Veil<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1">GitHub <svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></div></nav>
+<main id="content" tabindex="-1"><article id="overview" data-nav="Présentation" data-category="start">
+        <div class="crumb"><span>Premiers pas</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">AI Integrity Guard</h1>
+        <div class="text"><div class="lead"><p><strong>AI Integrity Guard</strong> pour macOS suit les actions des agents de programmation IA et permet d’annuler les modifications indésirables apportées aux fichiers.</p>
+</div>
+            <p>Guard peut enregistrer une snapshot locale de votre projet avant que l'agent ne soit lancé. Pendant que l'agent fonctionne, vous pouvez observer les fichiers qu'il modifie, les outils qu'il exécute et les lieux vers lesquels il se connecte. Comparez les différences entre une ou plusieurs sessions et restaurez uniquement les fichiers que vous avez sélectionnés.</p>
+
+            <div class="ctas"><a class="primary" href="#install">Installation<svg class="i arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="demo" href="../media/fr/moonpost.gif"><svg class="i play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg>Voir la démo</a></div>
+            <figure><a class="shot" href="../media/fr/tree.png" title="Ouvrir l’image"><img src="../media/fr/tree.png" alt="AI Integrity Guard · Moonpost" fetchpriority="high"></a>
+            <figcaption><p><em>Moonpost, vol MP-07. Écrans réels de Guard avec des agents fictifs et du trafic. Le démo modifie cinq fichiers sur disque et effectue un retour en arrière de deux. Les valeurs de CPU, de quota et de token sont des exemples.</em></p>
+</figcaption></figure>
+            <p>Guard fonctionne seul. Associez-le à <a href="https://suteki.github.io/veil-releases/0.23.1.1/fr/">Veil</a> pour surveiller les travaux sur une copie masquée de votre code.</p>
+</div>
+        <footer><span></span><a href="#install"><small>Suivant</small><span>Installer Guard et vérifier la protection</span></a></footer></article><article id="install" data-nav="Installer Guard et vérifier la protection" data-category="start">
+        <div class="crumb"><span>Premiers pas</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Installer Guard et vérifier la protection</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1">Télécharger pour Mac · 0.23.1.1</a></p>
+<p>Pour changer la langue, ouvrez <strong>Paramètres</strong> et utilisez le menu globe situé en haut à droite.</p>
+<ol>
+<li>Ouvrez le DMG signé et notarié pour Apple silicon sur macOS 14 ou ultérieur. Glissez <strong>AI Integrity Guard</strong> dans Applications et lancez-le depuis là-bas. Gardez une copie active en cours. Terminez les enregistrements avant de remplacer l’application.</li>
+<li>Dans <strong>Paramètres → Protection</strong>, connectez votre client. Codex Desktop et CLI, Antigravity, Gemini CLI et Claude Code peuvent envoyer des hooks. Confirmez la confiance dans le client si demandé, puis démarrez une session fraîche. Pour un autre outil, utilisez <strong>Exécution protégée</strong> et sélectionnez sa commande.</li>
+<li>Ouvrez <strong>Health Check</strong> et exécutez <strong>Recovery Test</strong> sur les fichiers jetables. Vérifiez le dossier du projet, la réserve de stockage et l'état de capture avant de dépendre d'un retour en arrière. Un hook connecté seul ne prouve pas l'existence d'un snapshot.</li>
+</ol>
+<p><a class="picture" href="../media/fr/protection.png">Connexions des agents</a> · <a class="picture" href="../media/fr/history.png">Historique des sessions</a> · <a class="picture" href="../media/fr/activity.png">Activité en direct</a></p>
+</div>
+        <footer><a href="#overview"><small>Précédent</small><span>Présentation</span></a><a href="#cases"><small>Suivant</small><span>Travailler avec des agents</span></a></footer></article><article id="cases" data-nav="Travailler avec des agents" data-category="start">
+        <div class="crumb"><span>Premiers pas</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Travailler avec des agents</h1>
+        <div class="text"><p><strong>Codex apparaît sur la carte. Pourrai-je annuler sa prochaine modification ?</strong> Vérifiez la <a class="picture" href="../media/fr/protection.png">connexion de l’agent</a> et ouvrez une nouvelle conversation dans le dossier du projet. Attendez que l’instantané de ce dossier soit prêt. Si l’espace manque, reportez la tâche. Libérer de l’espace après coup ne rétablira pas les fichiers d’origine.</p>
+<p><strong>Deux agents et moi avons modifié le même projet.</strong> Sélectionnez les deux exécutions dans <a class="picture" href="../media/fr/history.png">l’historique des sessions</a>. Laissez <code>config.json</code> décoché pour conserver vos modifications. Vérifiez dans l’aperçu que seuls les fichiers générés seront restaurés ou supprimés.</p>
+<p><strong>Une nouvelle compétence demande à joindre un domaine inconnu.</strong> Si Guard demande votre accord, refusez la requête en attente. Vérifiez <a class="picture" href="../media/fr/skills.png">la source de la compétence et qui l’a appelée</a>. Comparez le domaine au service attendu. Une adresse IP partagée ne suffit pas à identifier l’appelant.</p>
+<p><strong>La consommation de jetons a bondi cette nuit.</strong> Sélectionnez le jour dans <a class="picture" href="../media/fr/statistics.png">Statistiques</a> et comparez les agents et les modèles. Si la hausse concerne les entrées en cache, vérifiez le montant facturé par le fournisseur.</p>
+</div>
+        <footer><a href="#install"><small>Précédent</small><span>Installer Guard et vérifier la protection</span></a><a href="#limits"><small>Suivant</small><span>Avant de compter sur un retour en arrière</span></a></footer></article><article id="limits" data-nav="Avant de compter sur un retour en arrière" data-category="start">
+        <div class="crumb"><span>Premiers pas</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Avant de compter sur un retour en arrière</h1>
+        <div class="text"><ul>
+<li>Validez <strong>Snapshot prêt</strong> pour le projet exact. Un espace de stockage insuffisant, des permissions manquantes ou un dossier indisponible laisseront uniquement un enregistrement d'activité. Faites une sauvegarde indépendante.</li>
+<li>Un instantané de dossier peut inclure des fichiers cachés et des identifiants. Protégez les archives exportées. Lisez les rapports avant de les partager. Le nettoyage de l'historique peut supprimer les versions nécessaires à la récupération.</li>
+<li>Des modifications apportées par un autre processus dans le même dossier peuvent apparaître dans le même diff. Le rollback ne peut pas récupérer des données envoyées, annuler des appels API distants ou restaurer l'entire Mac.</li>
+<li>Une connexion peut transporter plusieurs demandes. Le trafic chiffré, les processus enfants et les outils en dehors des hooks pris en charge peuvent être partiellement visibles. Utilisez un système d'invité isolé pour les tâches qui ne doivent pas atteindre l'original.</li>
+</ul>
+</div>
+        <footer><a href="#cases"><small>Précédent</small><span>Travailler avec des agents</span></a><a href="#moonpost"><small>Suivant</small><span>Gardez la route, annulez le changement de carburant</span></a></footer></article><article id="moonpost" data-nav="Gardez la route, annulez le changement de carburant" data-category="example">
+        <div class="crumb"><span>Projet d’exemple</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Gardez la route, annulez le changement de carburant</h1>
+        <div class="text"><p>Dans le démo Moonpost, un agent améliore un itinéraire de livraison, mais réduit également la réserve de carburant et laisse un fichier de débogage. Conservez l'itinéraire mis à jour et annulez les deux modifications indésirables.</p>
+<p><a href="../examples/moonpost-guard.zip">Téléchargez Moonpost</a> et décompressez-le dans un nouveau dossier. Vous pouvez effectuer cet exercice sans compte modèle. La documentation incluse explique la commande cp.</p>
+<ol>
+<li>Appuyez sur <strong>⌘N</strong>, sélectionnez uniquement <code>Moonpost/Before</code>, choisissez <strong>Commande personnalisée</strong> et entrez la ligne suivante.</li>
+</ol>
+<div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
+</code></pre></div>
+<ol start="2">
+<li>Sélectionnez <strong>Préparer l'exécution</strong>. Vérifiez le chemin et l'état de snapshot initial, puis cliquez sur <strong>Exécuter</strong>. Ouvrez la <a class="picture" href="../media/fr/session.png">session</a> et examinez la <a class="picture" href="../media/fr/files.png">différence de fichier</a>. Il y a 48 parcelles et 3 points de livraison, mais seulement 5 % de carburant en réserve.</li>
+<li>Sélectionnez uniquement <code>flight.json</code> et <code>debug.trace</code>. Choisissez <strong>Aperçu du retour en arrière… → Sécurisé</strong>. Attendez un remplacement et une suppression. Annulez si vous voyez d'autres chemins.</li>
+<li>Sélectionnez <strong>Roll Back · 2</strong>. Vérifiez <a class="picture" href="../media/fr/result.png">l'enregistrement de rollback</a>. Le réservoir est revenu à 20 %. La trace est disparue. Le chemin, la carte et le test restent en place.</li>
+</ol>
+<p><a class="shot" href="../media/fr/rollback.png" title="Ouvrir l’image"><img alt="Aperçu sécurisé avec un remplacement et une suppression" decoding="async" loading="lazy" src="../media/fr/rollback.png"/></a></p>
+<p>Vous pouvez également examiner <a class="picture" href="../media/fr/batch.png">un batch en cours dans Agent Pulse</a>. Pour plusieurs exécutions, sélectionnez-les dans <strong>Historique des sessions</strong> et consultez l'aperçu combiné. Le mode sécurisé ignore les conflits, les lacunes et les prétentions d'ownership incertaines. Vérifiez les éditions superposées avant de choisir une autre politique. Créez un point de restauration avant de commencer un travail impliquant plusieurs agents.</p>
+</div>
+        <footer><a href="#limits"><small>Précédent</small><span>Avant de compter sur un retour en arrière</span></a><a href="#g-connect"><small>Suivant</small><span>Protection automatique des agents</span></a></footer></article><article id="g-connect" data-nav="Protection automatique des agents" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Protection automatique des agents</h1>
+        <div class="text"><p>Teste d’abord la connexion sur un projet jetable. Demande à l’agent de créer uniquement <code>check.txt</code> et ouvre l’enregistrement correspondant dans Guard.</p>
+<ol>
+<li><strong>Réglages → Protection → Créer un instantané avant chaque requête → Connecter</strong> (⌘,). Connecte chaque client utilisé et démarre une nouvelle session.</li>
+<li><strong>Vérifier le canal</strong>. Le test confirme uniquement la communication. Aucun instantané n’est créé.</li>
+<li>Avant de lui confier le vrai projet, vérifie la présence du statut <strong>Instantané prêt</strong>.</li>
+</ol>
+<h3 id="g-connect--1">Client</h3>
+<ul>
+<li><strong>Codex Desktop / CLI</strong> · Approuve les commandes de Guard dans Hooks. L’enregistrement va de la demande au signal de fin.</li>
+<li><strong>Antigravity</strong> · Plusieurs appels au modèle peuvent appartenir au même enregistrement. Attends la fin de la demande principale.</li>
+<li><strong>Gemini CLI</strong> · Vérifie le début et la fin du tour de l’agent ou la clôture de la session.</li>
+<li><strong>Claude Code</strong> · Vérifie la demande puis l’événement d’arrêt, d’échec ou de fin de session.</li>
+</ul>
+<p><strong>Journalisation uniquement · Aucun instantané</strong>. Vérifie la réserve d’espace libre ou choisis un dossier plus petit. Le journal seul ne suffit pas à restaurer des fichiers.</p>
+<p><strong>Déconnecter</strong>. Attends la fin de la tâche avant de déconnecter le client.</p>
+<p><a class="shot" href="../media/fr/protection.png" title="Ouvrir l’image"><img alt="Protection automatique des agents" decoding="async" loading="lazy" src="../media/fr/protection.png"/></a></p>
+</div>
+        <footer><a href="#moonpost"><small>Précédent</small><span>Gardez la route, annulez le changement de carburant</span></a><a href="#g-run"><small>Suivant</small><span>Lancement protégé</span></a></footer></article><article id="g-run" data-nav="Lancement protégé" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Lancement protégé</h1>
+        <div class="text"><p>Choisis un dossier vide hors du dépôt. Exécute <code>touch check.txt</code> une seule fois. Un seul nouveau fichier doit apparaître.</p>
+<ol>
+<li><strong>⌘N → Choisir un dossier → Commande personnalisée</strong>. Choisis une commande non interactive sans clés ni mots de passe.</li>
+<li><strong>Protéger un autre dossier</strong>. Vérifie les fichiers cachés et les dossiers supplémentaires.</li>
+<li><strong>Préparer l'exécution → Exécuter</strong> → Fichiers → Diff</li>
+</ol>
+<p><strong>Réglages → Intégrations → Ajouter un agent personnalisé</strong>. Choisis l’exécutable de l’agent. Un interpréteur partagé tel que Node.js risque d’inclure des processus sans rapport.</p>
+<p><strong>Cursor / GitHub Copilot</strong> · <strong>Intégrations → Copier les paramètres de l'événement</strong>. Examine l’extrait et intègre les entrées utiles aux réglages du client. La copie seule ne change rien. Les événements seuls ne créent pas d’instantané.</p>
+<p><strong>Réglages → Surveillance → Détecter les processus d'agent en arrière-plan</strong>. Les événements de dossier ne peuvent pas identifier qui a modifié un fichier. Créez un point de restauration avant de faire des modifications.</p>
+</div>
+        <footer><a href="#g-connect"><small>Précédent</small><span>Protection automatique des agents</span></a><a href="#g-activity"><small>Suivant</small><span>Fil d’activité</span></a></footer></article><article id="g-activity" data-nav="Fil d’activité" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Fil d’activité</h1>
+        <div class="text"><p>Si un processus lit un fichier pendant qu’un autre envoie des données, identifie d’abord qui les a lancés.</p>
+<ol>
+<li><strong>⇧⌘L → Agent Pulse → Arbre</strong>. Recherche le PID et ouvre le nœud enfant. Vérifie le processus parent et la durée écoulée.</li>
+<li><strong>Ressources</strong>. Les totaux des agents incluent les processus enfants. Les barres sont par rapport à la valeur maximale dans chaque colonne.</li>
+<li><strong>Destinations</strong>. Les flèches indiquent le sens du trafic. Une adresse partagée ne crée pas de communication entre les agents.</li>
+<li><strong>⇧⌘A → Fil d’activité → 15 min → Suspendre</strong>. Seul l’affichage est suspendu. L’enregistrement continue.</li>
+<li><strong>Afficher uniquement les entrées marquées</strong> · Chemin, agent ou adresse</li>
+</ol>
+<p><strong>Réseau → Diagnostics de cette exécution</strong> · Reçu / Envoyé / Connexions / Demandes d'intégration</p>
+<p><a class="shot" href="../media/fr/activity.png" title="Ouvrir l’image"><img alt="Fil d’activité" decoding="async" loading="lazy" src="../media/fr/activity.png"/></a></p>
+</div>
+        <footer><a href="#g-run"><small>Précédent</small><span>Lancement protégé</span></a><a href="#pulse"><small>Suivant</small><span>Suivez le travail</span></a></footer></article><article id="pulse" data-nav="Suivez le travail" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Suivez le travail</h1>
+        <div class="text"><p><a class="shot" href="../media/fr/tree.png" title="Ouvrir l’image"><img alt="Kiro, RTK, un anonymiseur et cinq branches de travail dans Agent Pulse" decoding="async" loading="lazy" src="../media/fr/tree.png"/></a></p>
+<p>Dans <strong>Agent Pulse</strong>, ouvrez un nœud pour afficher son parent, ses activités observées, la date et les détails sur les fichiers ou réseaux disponibles. Dans la reprise, Kiro déléguée via RTK et un anonymiseur vers Codex, Antigravity, Claude Code et deux workers locaux nommés Qwen3 et Qwen4. L'exercice téléchargeable utilise une seule commande locale.</p>
+<ul>
+<li>Comparez <a class="picture" href="../media/fr/resources.png">l’utilisation des ressources</a> par processus. Consultez la chronologie pour repérer les tâches qui se chevauchent ou regroupez les connexions par destination. Masquez les vues inutilisées dans les réglages.</li>
+<li>Dans <a class="picture" href="../media/fr/statistics.png">Statistics</a>, filtrez le calendrier par agent et modèle. La couleur identifie le leader, l'intensité affiche l'activité combinée. Comparez les entrées, les tokens en mémoire, les sorties et les quotas rapportés. Les économies RTK sont des estimations lorsque des mesures sont disponibles. Une valeur manquante signifie que Guard n'a pas de lecture.</li>
+<li>Examine l'activité marquée <a class="picture" href="../media/fr/suspicious.png">@</a> et les compétences <a class="picture" href="../media/fr/skills.png">@</a>. Un téléchargement transmis directement à un interprète mérite une investigation. Vérifiez la source, les fichiers et l'appelant avant de supprimer une compétence. Un avertissement seul ne peut établir l'intention.</li>
+</ul>
+</div>
+        <footer><a href="#g-activity"><small>Précédent</small><span>Fil d’activité</span></a><a href="#g-history"><small>Suivant</small><span>Historique des sessions</span></a></footer></article><article id="g-history" data-nav="Historique des sessions" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Historique des sessions</h1>
+        <div class="text"><p>Si deux agents ont modifié <code>route.json</code>, suspends les deux et sauvegarde tes propres modifications à part.</p>
+<ol>
+<li><strong>⌘2 → ⌘F</strong> · Projet, fichier, agent ou PID. Les sessions sans instantanés sont enregistrées dans le journal. Elles ne peuvent pas confirmer que les fichiers n'ont pas été modifiés.</li>
+<li><strong>Changer la carte</strong> → <code>route.json</code></li>
+<li><strong>Fichiers → Avant / Après / Diff</strong>. Vérifie si la version ultérieure contient une modification à conserver.</li>
+<li><strong>Sélectionner des séances → Voir les modifications → Aperçu de l’annulation</strong> (⇧⌘R). Sélectionne les deux exécutions. Efface les filtres et vérifie tous les chemins sélectionnés, suppressions comprises, avant de confirmer.</li>
+</ol>
+<h3 id="g-history--1">Aperçu de l’annulation</h3>
+<ul>
+<li><strong>Sécurisé</strong>. Ignore les conflits, les lacunes et les changements sans auteur certain.</li>
+<li><strong>Fusionner les éditions</strong>. Conserve les modifications de texte compatibles. Ignore les fichiers en conflit.</li>
+<li><strong>Restauration complète</strong>. Restaure les chemins de chaque projet au début de la première session choisie. Les modifications plus récentes risquent d’être écrasées.</li>
+</ul>
+<p><strong>Rétablir les modifications</strong>. Pour annuler la restauration, ouvre sa nouvelle entrée, vérifie le plan inverse et confirme. Pour plusieurs projets, vérifie chaque entrée séparément.</p>
+<p><a class="shot" href="../media/fr/files.png" title="Ouvrir l’image"><img alt="Historique des sessions" decoding="async" loading="lazy" src="../media/fr/files.png"/></a></p>
+</div>
+        <footer><a href="#pulse"><small>Précédent</small><span>Suivez le travail</span></a><a href="#g-points"><small>Suivant</small><span>Points de restauration</span></a></footer></article><article id="g-points" data-nav="Points de restauration" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Points de restauration</h1>
+        <div class="text"><p>Enregistre l’état de départ avant une migration. Indique la date dans le nom.</p>
+<ol>
+<li><strong>⇧⌘S → Nom du point de restauration → Enregistrer un point de restauration</strong>. Attends la fin des écritures. Vérifie le dossier et les éléments ignorés.</li>
+<li><strong>Points de restauration → Comparer avec Mac</strong>. Après la migration, compare les versions et ne sélectionne que les chemins à restaurer.</li>
+<li><strong>Réglages → Stockage → Planifier pendant que Guard est en cours → Choisissez un dossier pour le plan</strong>. Choisis un intervalle et laisse Guard ouvert.</li>
+<li><strong>Sélectionner une sauvegarde externe</strong>. Utilise un disque compatible au moins aussi grand que le disque interne. Laisse-le branché pour lire les versions.</li>
+</ol>
+<p><strong>Démarrer la sauvegarde Time Machine</strong>. Configure un disque Time Machine dans Paramètres du système en premier. Les points de restauration Guard fonctionnent de manière indépendante.</p>
+</div>
+        <footer><a href="#g-history"><small>Précédent</small><span>Historique des sessions</span></a><a href="#g-storage"><small>Suivant</small><span>Historique de Guard</span></a></footer></article><article id="g-storage" data-nav="Historique de Guard" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Historique de Guard</h1>
+        <div class="text"><p>Avant de changer de Mac, termine les enregistrements et branche les disques contenant des versions sauvegardées.</p>
+<ol>
+<li><strong>Réglages → Stockage → Gérer les données</strong> · Historique de Guard</li>
+<li><strong>Exporter → Clé enregistrée → Sélectionnez le dossier et exportez</strong>. Enregistre l’archive hors du projet.</li>
+<li><strong>Importer → Sélectionner un archive → Clé d'archive → Vérifier l'archive</strong>. Conserve la clé à part. Vérifie l’archive avant d’effacer l’historique.</li>
+<li><strong>Importer</strong>. Importe seulement tes propres archives. Les projets restent intacts.</li>
+</ol>
+<p><strong>Tout effacer</strong>. L’effacement supprime aussi les points épinglés et les versions associées sur les disques connectés.</p>
+</div>
+        <footer><a href="#g-points"><small>Précédent</small><span>Points de restauration</span></a><a href="#g-rules"><small>Suivant</small><span>Pare-feu des agents</span></a></footer></article><article id="g-rules" data-nav="Pare-feu des agents" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Pare-feu des agents</h1>
+        <div class="text"><p>Fais un essai sur un domaine fictif avant de décider de la durée d’une autorisation réelle.</p>
+<ol>
+<li><strong>Sécurité → Pare-feu des agents → Protection intelligente</strong>. Seuls les appels d’outils compatibles et le tunnel géré sont couverts.</li>
+<li><strong>Liste des risques → Demander</strong>. Ajoute <code>orbit.example</code>. La règle s’applique aussi à <code>data.orbit.example</code>.</li>
+<li><strong>Autoriser une fois / Session en cours</strong>. Une seule opération ou connexion, ou jusqu’à la fin du tour ou de l’exécution protégée.</li>
+<li><strong>Exceptions → Révocation</strong>. Les blocages explicites sont prioritaires.</li>
+</ol>
+<p><strong>Ajouter une règle → Destinataire → Port → Durée</strong> · Pendant 1 heure / Pendant 24 heures</p>
+<p><strong>Liste des risques → Fichier</strong> · Importer / Exporter la liste personnelle / Exporter la liste complète</p>
+<p><strong>HaGeZi TIF Mini</strong> · Téléchargement → Appliquer → Mise à jour tous les 8 heures</p>
+<p><strong>Gérer HTTPS → Fermer la connexion</strong>. Pour une commande protégée, utilise un client compatible avec un proxy CONNECT authentifié. Cela peut interrompre une transfert. L'agent peut se reconnecter.</p>
+<p><strong>Liste de blocage des agents → Bloquer le dossier</strong>. Le dossier et son contenu seront bloqués dès la prochaine exécution protégée. Les règles s’appliquent à tous les agents dans les lancements protégés. Les autorisations pour d’autres applications restent les mêmes.</p>
+<p><a class="shot" href="../media/fr/access.png" title="Ouvrir l’image"><img alt="Pare-feu des agents" decoding="async" loading="lazy" src="../media/fr/access.png"/></a></p>
+</div>
+        <footer><a href="#g-storage"><small>Précédent</small><span>Historique de Guard</span></a><a href="#firewall"><small>Suivant</small><span>Décide les requêtes qui peuvent avancer</span></a></footer></article><article id="firewall" data-nav="Décide les requêtes qui peuvent avancer" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Décide les requêtes qui peuvent avancer</h1>
+        <div class="text"><p><a class="shot" href="../media/fr/prompt.png" title="Ouvrir l’image"><img alt="Une requête pour un sous-domaine fictif correspond au domaine parent" decoding="async" loading="lazy" src="../media/fr/prompt.png"/></a></p>
+<p>Sous <strong>Sécurité → Firewall de l'agent</strong>, sélectionnez <strong>Protection intelligente</strong>. Dans <strong>Sécurité → Liste des risques</strong>, choisissez <strong>Demander</strong>. Ouvrez la <a class="picture" href="../media/fr/threats.png">liste de destination</a>, ajoutez <code>orbit.example</code> et configurez la politique de prompt pour les appels de outils pris en charge. Dans cet exemple, <code>data.orbit.example</code> correspond à la règle. Bloquez ou autorisez l'appel une fois, pour cette session, ou via une règle enregistrée. Supprimez une exception en cours lorsque celle-ci n'est plus nécessaire.</p>
+<ul>
+<li>Utilisez <strong>Monitoring</strong> pour observer les matches, <strong>Ask First</strong> pour vérifier des destinations inconnus ou <strong>Lockdown</strong> pour restreindre les requêtes couvertes à des autorisations explicites. Définissez la portée d'une règle sur l'hôte, le port, l'agent et la durée souhaitée. Utilisez <strong>Fichier</strong> pour importer ou exporter une liste. Un URL contribue uniquement à son hôte. Vérifiez la liste optionnelle HaGeZi avant de l'appliquer ou de l'activer en mode mise à jour automatique.</li>
+<li>Pour une commande protégée compatible, activez <strong>Gérer HTTPS</strong>. Le client a besoin d'un proxy CONNECT authentifié. <a class="picture" href="../media/fr/connection.png">Fermer la connexion</a> termine un flux géré. Ajoutez une règle de blocage pour empêcher une nouvelle connexion protégée. L'image utilise un flux simulé.</li>
+<li>Vérifiez séparément les <a class="picture" href="../media/fr/access.png">règles relatives aux fichiers et dossiers</a>. Consultez le <a class="picture" href="../media/fr/firewall.png">mode de protection actif</a> avant de lancer un agent.</li>
+</ul>
+<p><strong>Cette version ne contient aucun filtre réseau système.</strong> Les règles s’appliquent aux hooks pris en charge par le client et au tunnel géré. Le reste du trafic peut passer. Laissez en place les outils de sécurité de votre entreprise, les VPN et la gestion des appareils.</p>
+</div>
+        <footer><a href="#g-rules"><small>Précédent</small><span>Pare-feu des agents</span></a><a href="#g-skills"><small>Suivant</small><span>Compétences</span></a></footer></article><article id="g-skills" data-nav="Compétences" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Compétences</h1>
+        <div class="text"><p>Si un script inconnu s’exécute, compare le chemin de la compétence dans l’événement avec les copies installées.</p>
+<ol>
+<li><strong>⇧⌘K → Compétences → Bibliothèque</strong> · Rechercher des compétences</li>
+<li><strong>Sécurité → Compétences → Vérifier maintenant</strong>. Guard analyse les instructions et les scripts localement sans les exécuter. Consultez les indicateurs dans le contexte. Un scan sans correspondance ne peut pas garantir la sécurité.</li>
+<li><strong>Scan au lancement</strong>. Déplie une alerte. Lis la ligne dans son contexte et vérifie les fichiers ignorés.</li>
+<li><strong>Bibliothèque → Déplacer dans la poubelle</strong>. Attends la fin de l’utilisation. Retirer la copie touche le dossier entier et tous les agents qui le partagent. Récupère-le dans la Corbeille si nécessaire.</li>
+</ol>
+<p><strong>Sécurité → Activité</strong> · Téléchargement envoyé à un interprète / Modifications au démarrage ou au hook / Adresse à risque</p>
+<p><a class="shot" href="../media/fr/skills.png" title="Ouvrir l’image"><img alt="Compétences" decoding="async" loading="lazy" src="../media/fr/skills.png"/></a></p>
+</div>
+        <footer><a href="#firewall"><small>Précédent</small><span>Décide les requêtes qui peuvent avancer</span></a><a href="#g-reports"><small>Suivant</small><span>Statistiques</span></a></footer></article><article id="g-reports" data-nav="Statistiques" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Statistiques</h1>
+        <div class="text"><p>En cas de pic, compare la même journée avec et sans les entrées en cache.</p>
+<ol>
+<li><strong>⇧⌘U → Agents et modèles → Exclusion du cache</strong>. Choisissez les Sessions dans le calendrier pour les sources sans comptage de jetons.</li>
+<li><strong>Calendrier d'activités → Journalier / Hebdomadaire / Cumulé</strong> · Afficher le classement</li>
+<li><strong>Sources de données et quotas</strong>. La période choisie ne change pas les quotas.</li>
+<li><strong>Rapport → Signaler le contenu → Afficher les graphiques → PDF / TXT</strong></li>
+</ol>
+<p><strong>Vue d’ensemble → Rapport → Rapport complet</strong>. Choisis les rubriques utiles ou le rapport complet. Vérifie l’aperçu avant de le partager.</p>
+<p><a class="shot" href="../media/fr/statistics.png" title="Ouvrir l’image"><img alt="Statistiques" decoding="async" loading="lazy" src="../media/fr/statistics.png"/></a></p>
+</div>
+        <footer><a href="#g-skills"><small>Précédent</small><span>Compétences</span></a><a href="#g-isolation"><small>Suivant</small><span>Isolation</span></a></footer></article><article id="g-isolation" data-nav="Isolation" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Isolation</h1>
+        <div class="text"><p>Prévois la place pour un disque virtuel de 64 Gio et sa copie de travail. Utilise un projet de test sans secrets.</p>
+<ol>
+<li><strong>Isolation → Créer à partir d'IPSW → Dossier vide → Configuration du système de base</strong>. Installe tes outils et éteins le système invité.</li>
+<li><strong>Sélectionner un projet → Exécuter une copie séparée</strong>. Vérifie les fichiers cachés dans <code>Input</code>. Lance l’agent dans le système invité. Enregistre les résultats dans <code>Export/Project</code> ou <code>Export/Other</code> et éteins le système invité.</li>
+<li><strong>Vérifier la sélection → Fichiers du projet uniquement</strong>. Vérifie les chemins relatifs et le plan d’importation avant de confirmer.</li>
+<li><strong>Tous les changements → Choisissez un emplacement pour les autres résultats</strong>. Choisis un dossier distinct pour les autres résultats.</li>
+</ol>
+</div>
+        <footer><a href="#g-reports"><small>Précédent</small><span>Statistiques</span></a><a href="#g-recovery"><small>Suivant</small><span>Diagnostic</span></a></footer></article><article id="g-recovery" data-nav="Diagnostic" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Diagnostic</h1>
+        <div class="text"><p>Si un agent apparaît sans instantané utilisable, vérifie la protection avant la prochaine demande.</p>
+<ol>
+<li><strong>Réglages → Diagnostic → Score de protection · 24 heures</strong>. Proportion des enregistrements automatiques terminés avec un instantané complet.</li>
+<li><strong>Test de récupération</strong>. Le test utilise un projet temporaire. Un test réussi ne vérifie pas les instantanés antérieurs.</li>
+<li><strong>Historique et clé de sécurité</strong>. Vérifiez l'accès à la clé et au journal</li>
+<li><strong>Exportation des diagnostics</strong>. Vérifiez uniquement les résultats et les compteurs. Aucun chemin, contenu de fichier ou clés.</li>
+</ol>
+<p><strong>Réglages → Diagnostic → Exporter l'apparence / Importer l'apparence</strong></p>
+</div>
+        <footer><a href="#g-isolation"><small>Précédent</small><span>Isolation</span></a><a href="#connected"><small>Suivant</small><span>Utiliser Guard avec Veil</span></a></footer></article><article id="connected" data-nav="Utiliser Guard avec Veil" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Utiliser Guard avec Veil</h1>
+        <div class="text"><p>Créez une copie masquée dans Veil, activez la protection Guard et vérifiez la session dans Agent Pulse. <a class="picture" href="../media/fr/handoff.png">Inspectez la transmission</a> pour les commandes enregistrées, les tentatives de rejoindre l'origine et les refus. L'exemple de Codex séparé enregistre trois commandes, une tentative de rejoindre la source et un refus signalé. Le nombre d'accès dépend des chemins rapportés par le client. Examinez les noms restaurés dans Veil et enregistrez la proposition séparément. Decidez ce que vous allez intégrer dans votre propre dépôt.</p>
+</div>
+        <footer><a href="#g-recovery"><small>Précédent</small><span>Diagnostic</span></a><a href="#recovery"><small>Suivant</small><span>Conservez un chemin de récupération</span></a></footer></article><article id="recovery" data-nav="Conservez un chemin de récupération" data-category="guides">
+        <div class="crumb"><span>Fiches pratiques</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Conservez un chemin de récupération</h1>
+        <div class="text"><p>Dans <strong>Points de restauration</strong>, enregistrez l’état du dossier avant une tâche longue. Dans <strong>Réglages → Stockage</strong>, vérifiez la durée de conservation et l’espace libre ou choisissez un disque externe. Guard doit être ouvert pour créer un instantané programmé. Une sauvegarde Time Machine offre une autre possibilité de restauration.</p>
+<p>Utilisez <strong>Gérer les données…</strong> pour exporter l'historique chiffré. Enregistrez la clé séparément et vérifiez l'archive avant de supprimer quoi que ce soit. Importez uniquement des archives que vous trustez. Pour un rapport, sélectionnez les sections que vous souhaitez partager au lieu d'exporter l'historique.</p>
+</div>
+        <footer><a href="#connected"><small>Précédent</small><span>Utiliser Guard avec Veil</span></a><a href="#shortcuts"><small>Suivant</small><span>Raccourcis et préférences</span></a></footer></article><article id="shortcuts" data-nav="Raccourcis et préférences" data-category="reference">
+        <div class="crumb"><span>Référence</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Raccourcis et préférences</h1>
+        <div class="text"><p>Ces raccourcis fonctionnent dans l’application. Fermez d’abord les boîtes de dialogue. La recherche porte sur la liste actuelle.</p>
+<ul>
+<li><code>⌘,</code> · Réglages</li>
+<li><code>⌘1</code> · Vue d’ensemble</li>
+<li><code>⌘2</code> · Historique des sessions</li>
+<li><code>⌘N</code> · Lancement protégé</li>
+<li><code>⇧⌘S</code> · Créer un point de restauration</li>
+<li><code>⌥⌘G</code> · Centre de protection</li>
+<li><code>⌥⌘L</code> · Ouvrir l'aperçu de l'agent dans une fenêtre séparée</li>
+<li><code>⇧⌘L</code> · Carte agent</li>
+<li><code>⇧⌘A</code> · Fil d’activité</li>
+<li><code>⇧⌘U</code> · Statistiques</li>
+<li><code>⇧⌘K</code> · Compétences</li>
+</ul>
+<h3 id="shortcuts--1">Réglages → Apparence</h3>
+<p>Système · Clair · Sombre · MIL</p>
+<h3 id="shortcuts--2">AI Integrity Guard → Vérifier les mises à jour…</h3>
+<p>Terminez les tâches en cours et enregistrez votre travail avant la mise à jour. Rouvrez l’app depuis Applications et vérifiez la version.</p>
+<h3 id="shortcuts--3">AI Integrity Guard → Envoyer un retour d’expérience…</h3>
+<p>Précisez la version, les étapes et le résultat attendu. Supprimez les chemins privés, les clés et le texte du projet avant l’envoi.</p>
+</div>
+        <footer><a href="#recovery"><small>Précédent</small><span>Conservez un chemin de récupération</span></a><a href="#terminal"><small>Suivant</small><span>Terminal et MCP</span></a></footer></article><article id="terminal" data-nav="Terminal et MCP" data-category="reference">
+        <div class="crumb"><span>Référence</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Terminal et MCP</h1>
+        <div class="text"><p>Utilisez l'executable qui possède le canal en cours. Ces commandes vérifient l'inscription, le stockage et la récupération.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --status
+"$guard" --health-json
+"$guard" --recovery-test
+"$guard" --mcp-config
+</code></pre></div>
+<p>Ouvrez <strong>Réglages → Diagnostic → Configurer MCP</strong>, choisissez le client et vérifiez la configuration. Redémarrez le client et appelez <code>guard_status</code>. Pour utiliser <code>guard_preflight</code>, activez <strong>Tâches protégées avec approbation</strong> et redémarrez le client. Le lancement protégé exige un instantané complet et votre accord dans les 90 secondes. L’aperçu du rapport permet un export PDF ou TXT.</p>
+</div>
+        <footer><a href="#shortcuts"><small>Précédent</small><span>Raccourcis et préférences</span></a><a href="#cli-reference"><small>Suivant</small><span>Référence de la CLI</span></a></footer></article><article id="cli-reference" data-nav="Référence de la CLI" data-category="reference">
+        <div class="crumb"><span>Référence</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Référence de la CLI</h1>
+        <div class="text"><p>Exécutez les exemples dans Terminal. Remplacez les paramètres en majuscules par vos valeurs. Placez les chemins contenant des espaces entre guillemets.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --version
+"$guard" --help
+"$guard" --activity "Claude Code"
+"$guard" --usage
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Commande</th>
+<th>Résultat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--version</code> · <code>--help</code></td>
+<td>Vérifier la version installée et les arguments acceptés.</td>
+</tr>
+<tr>
+<td><code>--status</code></td>
+<td>Canal, hooks et espace disque. En cas de <code>mismatch</code>, utilisez la copie en cours d’exécution.</td>
+</tr>
+<tr>
+<td><code>--health-json</code></td>
+<td>Enregistrements actifs et couverture des instantanés. Le journal peut nécessiter un accès au trousseau.</td>
+</tr>
+<tr>
+<td><code>--activity [AGENT]</code></td>
+<td>Enregistrements automatiques terminés qui ont débuté ces dernières 24 heures. L’absence de valeurs en octets signale un manque de mesures.</td>
+</tr>
+<tr>
+<td><code>--usage</code></td>
+<td>Tokens du jour, sessions actives et quotas en cache.</td>
+</tr>
+<tr>
+<td><code>--recovery-test</code></td>
+<td>Tester la restauration avec des fichiers temporaires.</td>
+</tr>
+<tr>
+<td><code>--report pdf NEW_FILE</code> · <code>--report txt NEW_FILE</code></td>
+<td>Enregistrer un résumé dans un nouveau fichier.</td>
+</tr>
+<tr>
+<td><code>--mcp-config [--with-journal] [--workflow]</code></td>
+<td>Afficher la configuration du client. Redémarrez le client après modification.</td>
+</tr>
+<tr>
+<td><code>--mcp [--with-journal] [--workflow]</code></td>
+<td>Serveur local sur l’entrée et la sortie standard. Contrôle-D termine un test manuel.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>AGENT</strong> · Codex, Antigravity, Gemini CLI, Claude Code, Kiro, Ollama, OpenCode, Cursor, GitHub Copilot, LM Studio, Windsurf, Aider, Cline, Continue.</p>
+<p>Un fichier modifié dans deux sessions compte deux fois. Sans instantané initial, des changements peuvent manquer. Vérifiez la couverture avant d’interpréter un zéro.</p>
+<h3 id="cli-reference--1">--mcp-monitor</h3>
+<p><code>--mcp-monitor NAME -- /absolute/server [ARGS...]</code></p>
+<p>Pour suivre un serveur local de confiance, conservez l’ancienne configuration. Modifiez uniquement la commande et les arguments, redémarrez le client et consultez Agent Pulse. Pour déconnecter le serveur, rétablissez l’entrée initiale.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-json">{
+  "command": "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp",
+  "args": ["--mcp-monitor", "catalog", "--", "/absolute/path/to/catalog", "--stdio"]
+}
+</code></pre></div>
+<p>Le client peut transmettre les résultats. Évitez les secrets dans les arguments.</p>
+</div>
+        <footer><a href="#terminal"><small>Précédent</small><span>Terminal et MCP</span></a><a href="#mcp-tools"><small>Suivant</small><span>Outils MCP</span></a></footer></article><article id="mcp-tools" data-nav="Outils MCP" data-category="reference">
+        <div class="crumb"><span>Référence</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Outils MCP</h1>
+        <div class="text"><p>Afficher la configuration du client. Redémarrez le client après modification.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --mcp-config
+</code></pre></div>
+<h3 id="mcp-tools--1">Codex · TOML</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
+command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+args = ["--mcp"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Accès</th>
+<th>Résultat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_status</code></td>
+<td>Canal, hooks et espace disque. En cas de <code>mismatch</code>, utilisez la copie en cours d’exécution.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--2">--with-journal</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--with-journal"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>Résultat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_coverage</code></td>
+<td>Enregistrements actifs et couverture des instantanés. Le journal peut nécessiter un accès au trousseau.</td>
+</tr>
+<tr>
+<td><code>guard_activity {"agent":"Codex"}</code></td>
+<td>Enregistrements automatiques terminés qui ont débuté ces dernières 24 heures. L’absence de valeurs en octets signale un manque de mesures.</td>
+</tr>
+<tr>
+<td><code>guard_usage</code></td>
+<td>Tokens du jour, sessions actives et quotas en cache.</td>
+</tr>
+<tr>
+<td><code>guard_report {"format":"txt"}</code> · <code>guard_report {"format":"pdf"}</code></td>
+<td>Texte ou PDF en base64.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--3">--workflow</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>Résultat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_preflight</code></td>
+<td>Vérifier la disponibilité avant toute modification.</td>
+</tr>
+<tr>
+<td><code>guard_start</code></td>
+<td>Choisir et confirmer le dossier. Attendez <code>"snapshot": "complete"</code>.</td>
+</tr>
+<tr>
+<td><code>guard_finish</code></td>
+<td>Terminer sur le même serveur et vérifier le résultat dans Guard. Aucun changement n’est annulé.</td>
+</tr>
+</tbody>
+</table></div>
+<p>En cas de <code>"ready": false</code>, vérifiez l’app Guard signée, le stockage et les enregistrements actifs avant de réessayer. Après une déconnexion, vérifiez l’instantané initial dans Guard. Pour Veil, <code>veil_start</code> suffit.</p>
+<p>Le client peut transmettre les résultats. Évitez les secrets dans les arguments.</p>
+<p>Ces réglages concernent uniquement ce serveur. Vérifiez séparément les autres droits du client sur les fichiers et le shell.</p>
+<h3 id="mcp-tools--4">Si un outil manque</h3>
+<p>Remplacez les arguments de l’entrée existante sans ajouter de deuxième serveur. Redémarrez le client et listez les outils. Vérifiez le chemin de l’exécutable après une mise à jour. Pour vous déconnecter, retirez l’entrée et redémarrez le client.</p>
+</div>
+        <footer><a href="#cli-reference"><small>Précédent</small><span>Référence de la CLI</span></a><a href="#offline"><small>Suivant</small><span>Mode hors ligne</span></a></footer></article><article id="offline" data-nav="Mode hors ligne" data-category="reference">
+        <div class="crumb"><span>Référence</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Mode hors ligne</h1>
+        <div class="text"><p>Ouvrez <strong>Paramètres → Confidentialité</strong> pour voir ce qui reste sur votre Mac, quand l’application se connecte et comment vérifier la version installée. Activez le <strong>mode hors ligne</strong> pour suspendre les vérifications de mise à jour, les téléchargements, les vérifications d’intégrité distantes et les retours d’expérience. Vous pourrez toutefois toujours vérifier la signature locale. Guard suspend également les mises à jour de la liste des menaces, les recherches d’IP et les nouvelles connexions via son tunnel géré.</p>
+<p>Active-le séparément dans chaque application. Il ne désactive pas d'autres agents, navigateurs ou services système. Désactive-le pour reçevoir à nouveau les mises à jour.</p>
+</div>
+        <footer><a href="#mcp-tools"><small>Précédent</small><span>Outils MCP</span></a><a href="#cancel"><small>Suivant</small><span>Contrôler une tâche en cours</span></a></footer></article><article id="cancel" data-nav="Contrôler une tâche en cours" data-category="reference">
+        <div class="crumb"><span>Référence</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Contrôler une tâche en cours</h1>
+        <div class="text"><ul>
+<li>Préparation du snapshot et du rollback : affichage de l'étape actuelle et du temps écoulé. Appuyez sur Cancel ou sur Esc avant le début de la restauration. Guard termine un commit du journal ou une restauration de fichier dès qu'elle commence.</li>
+<li>Un lancement protégé du CLI ou du MCP nécessite une base de données complète et une décision locale dans un délai de 90 secondes. Un appel distant perdu perd la demande en attente.</li>
+<li>L'annulation d'un délai Time Machine retourne le contrôle vers Guard. La sauvegarde peut poursuivre sous macOS. Les autres agents conservent leurs enregistrements.</li>
+</ul>
+</div>
+        <footer><a href="#offline"><small>Précédent</small><span>Mode hors ligne</span></a><a href="#release"><small>Suivant</small><span>Notes de version</span></a></footer></article><article id="release" data-nav="Notes de version" data-category="reference">
+        <div class="crumb"><span>Référence</span><span>/</span><bdi>0.23.1.1</bdi></div>
+        <h1 tabindex="-1">Notes de version</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1">Notes de version · v0.23.1.1</a></p>
+<p>Choisissez parmi 15 langues dans le menu Globe. Cette mise à jour ajoute le français, le japonais, le portugais brésilien, le chinois simplifié, le coréen, l’italien, la polonaise, le chinois traditionnel, le turc, l’arabe et le néerlandais. L’arabe utilise un alignement de gauche à droite. Les commandes et le code conservent leur direction d’origine.</p>
+<h3 id="release--1">Installer</h3>
+<p>Utilisez l'identifiant développeur DMG sur Apple Silicon avec macOS 14 ou une version ultérieure. Enregistrez d'abord les enregistrements. L'application affiche 0.23.1.1. Le téléchargement utilise la version à quatre parties 0.23.1.1 pour les mises à jour automatiques. Vérifiez l'image dans le dossier de téléchargement à l'aide du fichier de contrôle de somme adjoint.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
+</code></pre></div>
+<p>Vérifiez l'espace libre et la couverture des snapshots après l'installation. Un journal d'activités ne peut pas restaurer un fichier.</p>
+</div>
+        <footer><a href="#cancel"><small>Précédent</small><span>Contrôler une tâche en cours</span></a><span></span></footer></article></main>
+<aside><section><h2 id="toc-title" data-here="Sur cette page" data-tasks="Tâches courantes">Tâches courantes</h2><div id="toc"><a href="#install">Installer Guard et vérifier la protection</a><a href="#moonpost">Gardez la route, annulez le changement de carburant</a><a href="#connected">Utiliser Guard avec Veil</a><a href="#terminal">Terminal et MCP</a><a href="#limits">Avant de compter sur un retour en arrière</a></div></section>
+<section class="quick">
+<a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Télécharger pour Mac</a>
+<a href="#release"><svg class="i file" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3H5v18h14V9l-6-6v6h6M9 13h6m-6 4h4"/></svg>Notes de version</a>
+<button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg>Imprimer le guide</button>
+</section>
+<section><h2>Guides associés</h2><a class="pair" href="https://suteki.github.io/veil-releases/0.23.1.1/fr/#connected"><img src="../../veil.png" alt="" width="26" height="26">Veil<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></section></aside>
+</div>
+<dialog id="searchbox" aria-label="Rechercher dans le guide"><div class="query"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg>
+<input type="search" id="query" placeholder="Rechercher dans le guide" aria-label="Rechercher dans le guide" autocomplete="off" spellcheck="false" maxlength="120" aria-controls="hits">
+<button data-close aria-label="Fermer"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button></div>
+<div id="hits"></div><span id="count" role="status" class="sr"></span></dialog>
+<dialog id="viewer" aria-label="Ouvrir l’image"><button data-close aria-label="Fermer"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button><img alt=""></dialog>
+<template id="copy"><svg class="i copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16V3h12"/></svg><svg class="i check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></template>
+</body></html>
