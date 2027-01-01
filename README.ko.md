@@ -1,24 +1,26 @@
 # AI Integrity Guard
 
-[![버전 0.23.1.1](badges/ko/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Swift 테스트 315 개 통과](badges/ko/swift.svg)](#보안-및-투명성) [![건너뜀 5](badges/ko/skips.svg)](#보안-및-투명성) [![보안 및 개인정보 보호 8/8](badges/ko/checks.svg)](#보안-및-투명성) [![macOS 공증 완료](badges/ko/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![보고서 서명 완료](badges/ko/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip)
+[![버전 0.24.2.1](badges/ko/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![테스트 393 개 통과](badges/ko/tests.svg)](#보안-및-투명성) [![건너뜀 5](badges/ko/skips.svg)](#보안-및-투명성) [![보안 및 개인정보 보호 8/8](badges/ko/checks.svg)](#보안-및-투명성) [![macOS 공증 완료](badges/ko/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![보고서 서명 완료](badges/ko/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip)
 
 [개발자 검사 및 출시 이력](#보안-및-투명성)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · **한국어** · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[사용 설명서](https://suteki.github.io/ai-integrity-guard/0.23.1.1/ko/)** · [Mac용 다운로드](https://github.com/Suteki/ai-integrity-guard/releases) · [릴리스 노트 · 0.23.1.1](NOTES.ko.md)
+**[사용 설명서](https://suteki.github.io/ai-integrity-guard/0.24.2.1/ko/)** · [Mac용 다운로드](https://github.com/Suteki/ai-integrity-guard/releases) · [릴리스 노트 · 0.24.2.1](NOTES.ko.md)
 
 **AI Integrity Guard** 는 AI 코딩 에이전트의 작업을 추적하고 원하지 않는 파일 변경을 되돌릴 수 있는 macOS 앱입니다.
 
 Guard는 에이전트이 시작되기 전에 프로젝트의 로컬 스토리지를 캡처할 수 있습니다. 에이전트이 작업을 수행하면서 변경된 파일, 실행된 도구, 그리고 연결된 위치를 실시간으로 확인할 수 있습니다. 여러 세션의 차이를 비교하고 원하는 파일만 복원할 수 있습니다.
 
-Guard는 자체적으로 작동합니다. [Veil](https://github.com/Suteki/veil-releases)과 함께 사용하면 코드의 가리킨 복사본에서 작업을 모니터링할 수 있습니다.
+Guard는 자체적으로 작동합니다. [Veil](https://github.com/Suteki/veil)과 함께 사용하면 코드의 가리킨 복사본에서 작업을 모니터링할 수 있습니다.
+
+[첫 실행](#설치-및-보호-범위-확인) · [사용 사례](#코딩-에이전트-사용-사례) · [Moonpost 체험](#경로를-유지하고-연료-변경-되돌리기) · [Veil + Guard](#veil과-연결하기) · [CLI / MCP](#터미널-및-mcp)
 
 ![Kiro와 5명의 작업자에서 2개의 선택된 파일과 롤백 기록으로](media/ko/moonpost.gif)
 
 *Moonpost, 비행 MP-07. 실제 Guard 화면에 가상의 액션과 교통 상황을 반영. 디모는 디스크에 5개의 파일을 변경하고 2개를 롤백합니다. CPU, 할당량 및 토큰 값은 예시입니다.*
 
-## 설치하고 커버리지 확인
+## 설치 및 보호 범위 확인
 
 언어를 변경하려면 **설정**을 열고 상단 우측의 지구 아이콘 메뉴를 사용하세요.
 
@@ -28,6 +30,20 @@ Guard는 자체적으로 작동합니다. [Veil](https://github.com/Suteki/veil-
 
 [에이전트 연결](media/ko/protection.png) · [세션 기록](media/ko/history.png) · [실시간 활동](media/ko/activity.png)
 
+**설정 → 보호 → 에이전트 자동 보호**
+
+처음 설치하면 이 상자가 선택되어 있습니다. 각 클라이언트를 개별적으로 연결하세요. 선택을 해제하면 자동 스냅샷과 클라이언트가 보고한 주소 확인이 일시 정지됩니다. 진행 중인 기록을 종료하기 전에 Guard가 확인을 요청합니다. 창을 닫은 뒤에도 보호를 유지하려면 **백그라운드에서 계속 실행** 옵션을 선택하세요. Guard를 종료한 경우 직접 다시 열어야 자동 실행이 재개됩니다.
+
+## 코딩 에이전트 사용 사례
+
+**지도에 Codex가 보입니다. 다음 편집을 되돌릴 수 있나요?** [에이전트 연결](media/ko/protection.png)을 확인하고 프로젝트 폴더에서 새 채팅을 시작하세요. 해당 폴더의 스냅샷이 준비될 때까지 기다리세요. 공간이 부족하면 작업을 미루세요. 편집 후에 공간을 확보해도 원래 파일은 복구되지 않습니다.
+
+**두 에이전트와 제가 같은 프로젝트를 편집했습니다.** [세션 기록](media/ko/history.png)에서 두 실행을 선택하세요. 직접 수정한 `config.json`은 선택하지 마세요. 롤백 미리보기에서 생성된 파일만 대상인지 확인하세요.
+
+**새 스킬이 낯선 도메인에 연결하려고 합니다.** Guard가 권한을 요청하면 대기 중인 요청을 거부하세요. [스킬의 출처와 호출 주체](media/ko/skills.png)를 확인하고 도메인이 예상한 서비스와 일치하는지 살펴보세요. 공유 IP만으로는 호출 주체를 알 수 없습니다.
+
+**밤사이 토큰 사용량이 급증했습니다.** [통계](media/ko/statistics.png)에서 날짜를 선택하고 에이전트와 모델을 비교하세요. 캐시된 입력이 증가분의 대부분이라면 공급자의 실제 청구액을 확인하세요.
+
 ## 오프라인 모드
 
 **설정 → 개인정보**를 열어 Mac에서 어떤 정보가 저장되고, 앱이 연결될 때 어떤 동작이 발생하는지, 그리고 설치된 버전을 확인하는 방법을 확인할 수 있습니다. **오프라인 모드**를 켜면 업데이트 확인, 다운로드, 원격 무결성 검사 및 피드백 작업이 일시 중단됩니다. 로컬 서명 검증은 여전히 가능합니다. Guard는 또한 위협 목록 갱신, IP 조회 및 관리된 터널을 통한 새 연결을 일시 중단합니다.
@@ -36,29 +52,28 @@ Guard는 자체적으로 작동합니다. [Veil](https://github.com/Suteki/veil-
 
 ## 보안 및 투명성
 
-개발자가 Swift 테스트를 실행하고 건너뛴 테스트 수를 별도로 표시합니다. 8개 검사 항목은 Swift 코드 분석, 소스 파일과 Git 기록에 남은 비밀 정보, 의존성의 알려진 취약점, 민감한 API 호출의 변경 사항, 개인정보 보호 매니페스트, 격리 환경에서의 CLI 및 MCP 동작, Apple 서명 및 공증을 포함합니다.
+개발자가 이 설치 파일의 테스트 통계, 부하 테스트, 보안 및 개인정보 보호 검사 결과 요약에 서명합니다. 건너뛴 테스트는 별도로 집계합니다.
 
 개발자 검사는 명시된 빌드와 시나리오에 한정됩니다. 암호화된 통신 내용은 검사하지 않았으며 다른 작업에서 데이터가 전송될 가능성을 배제할 수 없습니다. 독립 기관의 인증을 의미하지 않습니다.
 
-| 버전 | 빌드 | Swift 테스트 · 개 통과 | 건너뜀 | 보안 및 개인정보 보호 | 보고서 |
+| 버전 | 빌드 | 테스트 · 개 통과 | 건너뜀 | 보안 및 개인정보 보호 | 보고서 |
 |---|---:|---:|---:|---:|---|
-| [0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) | 83 | 315 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
-| [0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) | 79 | 309 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/guard-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
-| [0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0) | 77 | · | · | · | 공개된 보고서 없음 |
-
-PDF는 두 앱의 결과를 요약합니다. ZIP에는 이 앱의 서명된 보고서가 들어 있습니다.
-
-0.23.0.1의 Swift 테스트 수는 최종 테스트 로그를 기준으로 합니다. PDF에는 두 앱의 결과가 요약되어 있으며 ZIP에는 8개 검사의 서명된 보고서가 들어 있습니다.
+| [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
+| 0.23.1.1 | 83 | 315 | 5 | 8/8 | · |
+| 0.23.0.1 | 79 | 309 | 5 | 8/8 | · |
+| 0.22.1 | 77 | · | · | · | 공개된 보고서 없음 |
 
 ### 설치 프로그램을 확인하세요
 
-DMG 및 `guard-privacy-0.23.1.1.zip`를 같은 릴리스에서 다운로드하세요. ZIP 파일을 DMG 옆에 추출하세요. 폴더에는 서명된 PDF 및 JSON 보고서, 소프트웨어 목록, 그리고 자체 검증 도구가 포함되어 있습니다. 공개 키 식별자에 대해 별도의 신뢰할 수 있는 채널을 통해 확인하세요. 터미널에서 `verify.py`를 포함하는 폴더를 열고, Python 3.10 이상으로 다음 명령을 실행하세요.
+동일한 버전의 DMG와 `guard-privacy-0.24.2.1.zip`을 다운로드하세요. 빈 폴더에 ZIP을 풀고 DMG를 같은 폴더에 넣으세요. 신뢰할 수 있는 다른 경로로 공개 키 지문을 확인하세요. 터미널에서 해당 폴더로 이동하여 명령을 실행하세요. 검사에 실패하면 중단하세요.
 
 ```sh
-python3 -B verify.py ../AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
+openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
+shasum -a 256 -c SHA256SUMS
 ```
 
-## 로트를 유지하고 연료 변경을 되돌립니다.
+## 경로를 유지하고 연료 변경 되돌리기
 
 Moonpost 디모에서 에이전트이 배달 경로를 개선하면서 연료 보유량을 줄리고 디버그 파일을 남깁니다. 새 경로를 유지하고 두 가지 원하지 않은 변경 사항을 되돌립니다.
 
@@ -88,6 +103,20 @@ Moonpost 디모에서 에이전트이 배달 경로를 개선하면서 연료 �
 - [통계](media/ko/statistics.png)에서 달력은 에이전트와 모델별로 필터링할 수 있습니다. 색상은 리더를 나타내며, 강도는 총 활동을 나타냅니다. 입력, 캐시된 토큰, 출력 및 보고된 퀀타임을 비교할 수 있습니다. RTK 절감 값은 측정이 존재할 경우 추정된 값이며, 값이 누락되면 Guard가 해당 값을 기록하지 못했음을 의미합니다.
 - [flagged activity](media/ko/suspicious.png) 및 [skills](media/ko/skills.png)을 검토하세요. 다운로드가 바로 해석기에 전달된 경우 조사가 필요합니다. 기술을 제거하기 전에 소스, 파일 및 호출자들을 점검하세요. 경고만으로는 의도를 입증할 수 없습니다.
 
+실시간 트리에서 **모든 그룹** 또는 **앱별 그룹화** 옵션을 선택하세요. ⌥⌘L을 누르고 개요를 원하는 화면으로 옮긴 뒤 **전체 화면으로 모니터링** 옵션을 선택하세요. Esc를 누르면 돌아갑니다.
+
+텍스트 비교에서 **변경 사항만** 및 **공백 표시** 옵션을 켜서 보이지 않는 변경을 찾으세요. **화면 모드 → 손쉬운 사용** 메뉴에서 색각 프로필을 선택하거나 모양과 패턴을 켜세요.
+
+### 두 이벤트 사이의 변경 사항 확인하기
+
+**Agent Pulse → 맵 → 리플레이**
+
+에이전트 또는 프로젝트를 선택하세요. 커서를 파일 변경 시점으로 드래그한 뒤 보기를 전환해 같은 시점의 네트워크 활동을 확인하세요. 이벤트에 책갈피를 추가하세요. **위험에서 일시 정지** 옵션은 재생만 일시 정지하며 기록은 계속됩니다.
+
+**비교 → 스냅샷**
+
+Shift를 누른 채 드래그해 A와 B를 지정하세요. 이벤트를 비교하거나 **보고서** 메뉴에서 합계를 PDF 또는 TXT로 내보내세요. 기본 창에서 기록이 완전한 세션을 선택하고 롤백 미리 보기를 검토하세요. 스냅샷은 세션 전체를 포함합니다. 이벤트 필터는 파일 선택 범위를 좁히지 않습니다.
+
 ## 진행할 수 있는 요청을 선택합니다.
 
 ![부정확한 하위 도메인 요청은 부모 도메인과 일치](media/ko/prompt.png)
@@ -100,7 +129,7 @@ Moonpost 디모에서 에이전트이 배달 경로를 개선하면서 연료 �
 
 **이 빌드에는 시스템 수준의 네트워크 필터가 없습니다.** 규칙은 지원되는 클라이언트 훅과 관리형 터널에 적용됩니다. 다른 트래픽은 통과할 수 있습니다. 회사의 보안 도구, VPN 및 기기 관리 설정을 유지하세요.
 
-## Veil와 연결하기
+## Veil과 연결하기
 
 Veil에서 마스크된 복사본을 준비하고, Guard 보호를 활성화한 후 Agent Pulse에서 세션을 확인합니다. [Handoff 검토](media/ko/handoff.png)를 통해 보고된 명령, 원본에 접근하려는 시도, 그리고 거부 사항을 확인합니다. 별도의 Codex 예제에서는 세 명령, 원본에 접근하려는 한 시도, 그리고 한 번의 거부가 기록되어 있습니다. 접근 횟수는 클라이언트가 보고한 경로에 따라 달라질 수 있습니다. Veil에서 복원된 이름을 검토하고 제안을 별도로 저장합니다. 자신의 저장소에 어떤 내용을 커밋할지 결정합니다.
 
@@ -116,7 +145,7 @@ guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 "$guard" --mcp-config
 ```
 
-**설정 → 건강 점검 → MCP 설정**에서 MCP 클라이언트를 선택하고 연결 전에 구성 설정을 확인하세요. 클라이언트를 재시작한 후 `guard_preflight`를 요청하세요. 작업 흐름 접근은 필요할 때만 활성화하세요. 보안 시작은 로컬 승인과 완전한 기준이 필요하며, Guard는 90초 동안 결정할 수 있도록 합니다. 보고서 미리 보기에서 PDF 또는 TXT 형식의 보고서를 내보내세요.
+**설정 → 상태 점검 → MCP 설정**에서 클라이언트를 선택하고 설정을 검토하세요. 클라이언트를 다시 시작하고 `guard_status`를 호출하세요. `guard_preflight`를 사용하려면 **승인 기반 보호 작업** 옵션을 켜고 클라이언트를 다시 시작하세요. 보호된 실행에는 완전한 스냅샷과 90초 이내의 승인이 필요합니다. 보고서 미리보기에서 PDF 또는 TXT로 내보낼 수 있습니다.
 
 ## 복구 경로를 유지하세요
 

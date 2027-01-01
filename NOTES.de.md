@@ -1,22 +1,22 @@
-# AI Integrity Guard 0.23.1.1
+# AI Integrity Guard 0.24.2.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · **Deutsch** · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[Benutzerhandbuch](https://suteki.github.io/ai-integrity-guard/0.23.1.1/de/)** · [README](README.de.md)
+**[Benutzerhandbuch](https://suteki.github.io/ai-integrity-guard/0.24.2.1/de/)** · [README](README.de.md)
 
 AI Integrity Guard erfasst, was KI-Agenten auf deinem Mac ändern. Vergleiche das Ergebnis mit einem lokalen Schnappschuss und stelle nur die ausgewählten Dateien wieder her.
 
-## Neu in 0.23.1.1
+## Neu in 0.24.2.1
 
-Im Globusmenü stehen jetzt 15 Sprachen zur Auswahl. Neu sind Französisch, Japanisch, brasilianisches Portugiesisch, vereinfachtes Chinesisch, Koreanisch, Italienisch, Polnisch, traditionelles Chinesisch, Türkisch, Arabisch und Niederländisch. Die arabische Oberfläche läuft von rechts nach links. Befehle und Code behalten ihre Leserichtung.
+- Spiele einen aufgezeichneten Zeitraum ab, setze ein Lesezeichen bei einer Warnung und vergleiche verfügbare Dateiversionen. Ein neuer Bericht fasst den Zeitraum zusammen.
+- Beobachte mehrere Agenten gleichzeitig, gruppiere Prozesse nach App und verschiebe die Übersicht auf einen zweiten Bildschirm. Neue Farbpaletten, Muster und Kontrastoptionen erleichtern das Lesen der Karte.
+- Beim erneuten Öffnen zeigt Guard das bestehende Fenster. Du kannst die Aktualisierung des Verlaufs abbrechen und vor dem Beenden laufende Aufzeichnungen prüfen. Beim erneuten Verbinden von Codex bleibt die Einstellung für den automatischen Schutz erhalten.
 
 ## Sicherheit und Datenschutz
 
-**Swift-Tests** · 315 bestanden · 5 übersprungen
+**Tests** · 393 bestanden · 5 übersprungen
 
-**Sicherheit & Datenschutz** · 8/8 · `guard-privacy-0.23.1.1.zip`
-
-Die signierten Berichte enthalten die Swift-Ergebnisse. Umfang und Prüfung stehen in der Anleitung.
+**Sicherheit & Datenschutz** · 8/8 · `guard-privacy-0.24.2.1.zip`
 
 ## Verfolge eine Sitzung
 
@@ -41,10 +41,10 @@ Oberfläche, Warnungen, Berichte, Anleitungen und Moonpost-Demos sind in allen 1
 
 ## Installation
 
-Beende laufende Aufzeichnungen und öffne das mit Developer ID signierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Die App zeigt 0.23.1.1 an. Automatische Updates verwenden die vierteilige Versionsnummer 0.23.1.1. Lade die Prüfsummendatei in denselben Ordner wie das DMG und führe dort diesen Befehl aus.
+Beende laufende Aufzeichnungen und öffne das mit Developer ID signierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Die App zeigt 0.24.2.1 an. Automatische Updates verwenden die vierteilige Versionsnummer 0.24.2.1. Lade die Prüfsummendatei in denselben Ordner wie das DMG und führe dort diesen Befehl aus.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 ```
 
 Prüfe nach der Installation den freien Speicherplatz und die Verfügbarkeit von Schnappschüssen. Ein Aktivitätsprotokoll allein kann keine Dateien wiederherstellen.

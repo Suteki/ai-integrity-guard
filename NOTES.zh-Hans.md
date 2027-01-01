@@ -1,22 +1,22 @@
-# AI Integrity Guard 0.23.1.1
+# AI Integrity Guard 0.24.2.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · **简体中文** · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[使用手册](https://suteki.github.io/ai-integrity-guard/0.23.1.1/zh-Hans/)** · [README](README.zh-Hans.md)
+**[使用手册](https://suteki.github.io/ai-integrity-guard/0.24.2.1/zh-Hans/)** · [README](README.zh-Hans.md)
 
-AI Integrity Guard 记录编码代理在您的 Mac 上所做的更改。工作开始前先进行快照，查看文件差异，仅撤销您选定的修改。
+AI Integrity Guard 是一款 macOS 应用，可跟踪 AI 编程智能体的操作，并撤销不需要的文件更改。
 
-## 0.23.1.1 新增功能
+## 0.24.2.1 新增功能
 
-在全局菜单中选择 15 种语言。本次更新新增了法语、日语、巴西葡萄牙语、简体中文、韩语、意大利语、波兰语、繁体中文、土耳其语、阿拉伯语和荷兰语。阿拉伯语采用从右到左的布局，命令和代码保持原始方向。
+- 回放已记录的时间段，为带有警告的事件添加书签，并比较可用的文件版本。新增的报告可汇总该时间段的数据。
+- 在同一屏幕上查看多个智能体，按应用归类进程，或将概览移到第二台显示器。新增配色、图案和对比度选项，方便辨认图上的信息。
+- 再次打开 Guard 时会回到原来的窗口。现在可以取消刷新历史记录，也可以在退出前查看正在进行的记录。重新连接 Codex 会保留自动保护设置。
 
 ## 安全与隐私检查
 
-**Swift 测试** · 315 项通过 · 5 已跳过
+**测试** · 393 项通过 · 5 已跳过
 
-**安全与隐私** · 8/8 · `guard-privacy-0.23.1.1.zip`
-
-已签名报告包含 Swift 测试统计数据。检查范围和验证方法见指南。
+**安全与隐私** · 8/8 · `guard-privacy-0.24.2.1.zip`
 
 ## 跟随会话
 
@@ -41,10 +41,10 @@ AI Integrity Guard 记录编码代理在您的 Mac 上所做的更改。工作�
 
 ## 安装
 
-使用开发者 ID DMG 在 Apple 芯片上配合 macOS 14 或更高版本。请先完成录制。该应用显示版本 0.23.1.1，其下载使用四段式版本 0.23.1.1 实现自动更新。请使用下载文件夹中的相邻校验和文件验证镜像。
+使用开发者 ID DMG 在 Apple 芯片上配合 macOS 14 或更高版本。请先完成录制。该应用显示版本 0.24.2.1，其下载使用四段式版本 0.24.2.1 实现自动更新。请使用下载文件夹中的相邻校验和文件验证镜像。
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 ```
 
 安装后检查可用空间和快照覆盖情况。仅凭活动日志无法恢复文件。

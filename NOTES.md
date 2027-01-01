@@ -1,22 +1,22 @@
-# AI Integrity Guard 0.23.1.1
+# AI Integrity Guard 0.24.2.1
 
 **English** · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[User guide](https://suteki.github.io/ai-integrity-guard/0.23.1.1/en/)** · [README](README.md)
+**[User guide](https://suteki.github.io/ai-integrity-guard/0.24.2.1/en/)** · [README](README.md)
 
 AI Integrity Guard records what coding agents change on your Mac. Take a snapshot before work starts, review the file diff and undo only the edits you select.
 
-## New in 0.23.1.1
+## New in 0.24.2.1
 
-Choose from 15 languages in the globe menu. This update adds French, Japanese, Brazilian Portuguese, Simplified Chinese, Korean, Italian, Polish, Traditional Chinese, Turkish, Arabic and Dutch. Arabic uses a right-to-left layout. Commands and code keep their original direction.
+- Replay a recorded interval, bookmark a flagged event and compare the available file versions. A new report summarizes that interval.
+- Watch multiple agents on one screen, group processes by app and move the overview to a second display. New color palettes, patterns and contrast settings make the map easier to read.
+- Opening Guard again returns to the existing window. You can cancel a history refresh and inspect active recordings before quitting. Reconnecting Codex preserves your auto-protection choice.
 
 ## Security and privacy checks
 
-**Swift tests** · 315 passed · 5 skipped
+**Tests** · 393 passed · 5 skipped
 
-**Security & privacy** · 8/8 · `guard-privacy-0.23.1.1.zip`
-
-The signed reports include the Swift totals. See the guide for scope and verification.
+**Security & privacy** · 8/8 · `guard-privacy-0.24.2.1.zip`
 
 ## Follow a session
 
@@ -41,10 +41,10 @@ The interface, warnings, reports, guides and Moonpost demos are available in all
 
 ## Install
 
-Use the Developer ID DMG on Apple silicon with macOS 14 or later. Finish recordings first. The app displays 0.23.1.1. Its download uses the four-part version 0.23.1.1 for automatic updates. Verify the image in its download folder with the adjacent checksum file.
+Use the Developer ID DMG on Apple silicon with macOS 14 or later. Finish recordings first. The app displays 0.24.2.1. Its download uses the four-part version 0.24.2.1 for automatic updates. Verify the image in its download folder with the adjacent checksum file.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 ```
 
 Check free space and snapshot coverage after installation. An activity log alone cannot restore a file.

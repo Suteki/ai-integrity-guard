@@ -1,22 +1,22 @@
-# AI Integrity Guard 0.23.1.1
+# AI Integrity Guard 0.24.2.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · **Türkçe** · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[Kullanım kılavuzu](https://suteki.github.io/ai-integrity-guard/0.23.1.1/tr/)** · [README](README.tr.md)
+**[Kullanım kılavuzu](https://suteki.github.io/ai-integrity-guard/0.24.2.1/tr/)** · [README](README.tr.md)
 
-AI İntegrity Guard, Mac'te çalışan kod agent'lerinin neyi değiştirdiğini kaydeder. Çalışmalar başlamadan önce bir ekran al, dosya farklarını incele ve sadece seçtiğin düzenlemeleri geri al.
+AI Integrity Guard, yapay zekâ destekli kodlama ajanlarının yaptıklarını izlemenizi ve dosyalardaki istenmeyen değişiklikleri geri almanızı sağlayan bir macOS uygulamasıdır.
 
-## 0.23.1.1'de Yeni!
+## 0.24.2.1 sürümündeki yenilikler
 
-Dünya menüsünden 15 farklı dili seçin. Bu güncelleme Fransızca, Japonca, Brezilyalı Portekizce, Basitleştirilmiş Çince, Korece, İtalyanca, Polonya, Tradisyonal Çince, Türkçeyi, Arapça ve Hollanda dillerini ekliyor. Arapça sağdan sola yazım yapar. Komutlar ve kodlar orijinal yönlerini koruyor.
+- Kaydedilmiş bir zaman aralığını oynatın, uyarı içeren olaya yer imi ekleyin ve mevcut dosya sürümlerini karşılaştırın. Yeni rapor bu aralığı özetler.
+- Birden fazla ajanı aynı ekranda izleyin, işlemleri uygulamaya göre gruplayın ve genel görünümü ikinci ekrana taşıyın. Yeni renk paletleri, desenler ve kontrast seçenekleri haritayı okumayı kolaylaştırır.
+- Guard’ı yeniden açtığınızda mevcut pencereye dönersiniz. Geçmiş yenilemeyi iptal edebilir ve çıkmadan önce etkin kayıtları inceleyebilirsiniz. Codex yeniden bağlandığında otomatik koruma tercihiniz korunur.
 
 ## Güvenlik ve gizlilik denetimleri
 
-**Swift testleri** · 315 başarılı · 5 atlanan
+**Testler** · 393 başarılı · 5 atlanan
 
-**Güvenlik ve gizlilik** · 8/8 · `guard-privacy-0.23.1.1.zip`
-
-İmzalı raporlar Swift test sonuçlarını da içerir. Kapsam ve doğrulama için kılavuza bakın.
+**Güvenlik ve gizlilik** · 8/8 · `guard-privacy-0.24.2.1.zip`
 
 ## Bir oturumu takip et
 
@@ -41,10 +41,10 @@ Arayüz, uyarılar, raporlar, rehberler ve Moonpost demonstrasyonları 15 dilde 
 
 ## Yükle
 
-Apple silikonu destekleyen Geliştirici Kimliği DMG'si ile macOS 14 veya sonraki sürümlerde çalıştırın. Kayıtları önce tamamlayın. Uygulama 0.23.1.1 sürümüne sahiptir. İndirme, otomatik güncellemeler için dört bileşenli sürüm 0.23.1.1'i kullanır. İndirme klasöründe görüntüyü, yanındaki kontrol dosyasıyla doğrulayın.
+Apple silikonu destekleyen Geliştirici Kimliği DMG'si ile macOS 14 veya sonraki sürümlerde çalıştırın. Kayıtları önce tamamlayın. Uygulama 0.24.2.1 sürümüne sahiptir. İndirme, otomatik güncellemeler için dört bileşenli sürüm 0.24.2.1'i kullanır. İndirme klasöründe görüntüyü, yanındaki kontrol dosyasıyla doğrulayın.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 ```
 
 Yükleme sonrası boş alan ve snapshot kapsamını kontrol edin. Bir aktivite log'u yalnızca bir dosyayı geri yükleyemez.

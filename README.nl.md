@@ -1,18 +1,20 @@
 # AI Integrity Guard
 
-[![Versie 0.23.1.1](badges/nl/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Swift-tests 315 geslaagd](badges/nl/swift.svg)](#beveiliging-en-transparantie) [![Overgeslagen 5](badges/nl/skips.svg)](#beveiliging-en-transparantie) [![Beveiliging en privacy 8/8](badges/nl/checks.svg)](#beveiliging-en-transparantie) [![macOS Genotariseerd](badges/nl/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Rapporten Ondertekend](badges/nl/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip)
+[![Versie 0.24.2.1](badges/nl/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![Tests 393 geslaagd](badges/nl/tests.svg)](#beveiliging-en-transparantie) [![Overgeslagen 5](badges/nl/skips.svg)](#beveiliging-en-transparantie) [![Beveiliging en privacy 8/8](badges/nl/checks.svg)](#beveiliging-en-transparantie) [![macOS Genotariseerd](badges/nl/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![Rapporten Ondertekend](badges/nl/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip)
 
 [Controles door de ontwikkelaar en versiegeschiedenis](#beveiliging-en-transparantie)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · **Nederlands**
 
-**[Gebruikershandleiding](https://suteki.github.io/ai-integrity-guard/0.23.1.1/nl/)** · [Download voor Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Versienotities · 0.23.1.1](NOTES.nl.md)
+**[Gebruikershandleiding](https://suteki.github.io/ai-integrity-guard/0.24.2.1/nl/)** · [Download voor Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Versienotities · 0.24.2.1](NOTES.nl.md)
 
 **AI Integrity Guard** voor macOS houdt bij wat AI-programmeeragenten doen en laat je ongewenste bestandswijzigingen ongedaan maken.
 
 Guard kan een lokale snapshot maken van je project voordat een agent begint. Terwijl de agent werkt, kun je zien welke bestanden gewijzigd worden, welke tools er worden uitgevoerd en waar de agent verbinding mee maakt. Bekijk de verschillen uit één of meerdere sessies en herstel alleen de bestanden die je selecteert.
 
-Guard werkt op zijn eigen. Paar het met [Veil](https://github.com/Suteki/veil-releases) om werk te monitoren op een gecodeerde kop van je code.
+Guard werkt op zijn eigen. Paar het met [Veil](https://github.com/Suteki/veil) om werk te monitoren op een gecodeerde kop van je code.
+
+[Eerste gebruik](#installeer-en-controleer-de-dekking) · [Praktijkvoorbeelden](#werken-met-codeagenten) · [Moonpost proberen](#houd-de-route-herstel-de-brandstofwijziging) · [Veil + Guard](#paar-met-veil) · [CLI / MCP](#terminal-en-mcp)
 
 ![Van Kiro en vijf werkers tot twee geselecteerde bestanden en een rollback-record](media/nl/moonpost.gif)
 
@@ -28,6 +30,20 @@ Om de taal te veranderen, open **Instellingen** en gebruik het wereldkaartmenu i
 
 [Verbindingen van agents](media/nl/protection.png) · [Sessiegeschiedenis](media/nl/history.png) · [Liveactiviteit](media/nl/activity.png)
 
+**Instellingen → Bescherming → Automatische bescherming voor agents**
+
+Bij een nieuwe installatie is dit vakje aangevinkt. Koppel elke client apart. Vink het uit om automatische momentopnamen en adrescontroles voor deze clients te pauzeren. Guard vraagt om bevestiging voordat lopende opnamen stoppen. Kies bij het sluiten van het venster **Op de achtergrond houden** om de beveiliging actief te houden. Als je Guard helemaal stopt, open je de app een keer handmatig om automatisch starten te hervatten.
+
+## Werken met codeagenten
+
+**Ik zie Codex op de kaart. Kan ik de volgende wijziging terugdraaien?** Controleer de [verbinding met de agent](media/nl/protection.png) en start een nieuwe chat in de projectmap. Wacht tot de momentopname van die map klaar is. Stel de taak uit als er te weinig ruimte is. Achteraf ruimte vrijmaken brengt de oorspronkelijke bestanden niet terug.
+
+**Twee agenten en ik hebben hetzelfde project bewerkt.** Selecteer beide uitvoeringen in de [sessiegeschiedenis](media/nl/history.png). Laat `config.json` uitgevinkt om je wijzigingen te behouden. Controleer in het herstelvoorbeeld of alleen de gegenereerde bestanden zijn geselecteerd.
+
+**Een nieuwe skill wil een onbekend domein bereiken.** Weiger het verzoek als Guard om toestemming vraagt. Controleer [de bron van de skill en wie deze heeft aangeroepen](media/nl/skills.png). Vergelijk het domein met de verwachte dienst. Een gedeeld IP-adres zegt niet wie het verzoek deed.
+
+**Het tokengebruik is vannacht flink gestegen.** Kies de dag in [Statistieken](media/nl/statistics.png) en vergelijk agenten en modellen. Komt de stijging vooral door invoer uit de cache, controleer dan de werkelijke kosten bij de aanbieder.
+
 ## Offline modus
 
 Open **Instellingen → Privacy** om te zien wat op je Mac blijft, wanneer de app verbinding maakt en hoe je de geïnstalleerde versie kunt controleren. Schakel **Offline modus** in om controles op updates, downloads, afstandsbasede integriteitscontroles en feedback te pauzeren. Je kunt de lokale signature nog steeds controleren. Guard pauzeert ook het bijwerken van de bedreigingslijst, IP-lookups en nieuwe verbindingen via zijn beheerde tunnel.
@@ -36,26 +52,25 @@ Schakel het per app apart in. Het isolateert andere agents, browsers of systeemd
 
 ## Beveiliging en transparantie
 
-De ontwikkelaar voert de Swift-tests uit en vermeldt overgeslagen tests apart. De acht controles omvatten analyse van Swift-code, geheimen in bestanden en de Git-geschiedenis, bekende kwetsbaarheden in afhankelijkheden, wijzigingen in gevoelige aanroepen, het privacymanifest, het gedrag van CLI en MCP in isolatie en de ondertekening en notarisatie door Apple.
+De ontwikkelaar ondertekent een samenvatting van de tests, belastingstests en beveiligings- en privacycontroles voor dit installatiebestand. Overgeslagen tests worden apart geteld.
 
 Deze controles van de ontwikkelaar gelden alleen voor de genoemde builds en scenario’s. De inhoud van versleuteld verkeer is niet onderzocht. Gegevensoverdracht in andere situaties blijft mogelijk. De resultaten vormen geen onafhankelijke certificering.
 
-| Versie | Build | Swift-tests · geslaagd | Overgeslagen | Beveiliging en privacy | Rapporten |
+| Versie | Build | Tests · geslaagd | Overgeslagen | Beveiliging en privacy | Rapporten |
 |---|---:|---:|---:|---:|---|
-| [0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) | 83 | 315 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
-| [0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) | 79 | 309 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/guard-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
-| [0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0) | 77 | · | · | · | Geen rapport gepubliceerd |
-
-De PDF vat beide apps samen. Het ZIP-bestand bevat de ondertekende rapporten voor deze app.
-
-Voor 0.23.0.1 komen de Swift-aantallen uit de laatste testlogboeken. De PDF vat beide apps samen. Het ZIP-bestand bevat de ondertekende rapporten van de acht controles.
+| [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
+| 0.23.1.1 | 83 | 315 | 5 | 8/8 | · |
+| 0.23.0.1 | 79 | 309 | 5 | 8/8 | · |
+| 0.22.1 | 77 | · | · | · | Geen rapport gepubliceerd |
 
 ### Installeer de installer
 
-Download de DMG en `guard-privacy-0.23.1.1.zip` uit dezelfde release. Extraheer de ZIP naast de DMG. De map bevat ondertekende PDF- en JSON rapporten, een softwareinventaris en een standalone-verificator. Controleer de openbare sleutelfingerprint via een apart betrouwbare kanal. In Terminal, open de map die `verify.py` bevat en voer deze opdracht uit met Python 3.10 of nieuwer.
+Download de DMG en de `guard-privacy-0.24.2.1.zip` van dezelfde versie. Pak de ZIP uit in een lege map en zet de DMG in die map. Controleer de vingerafdruk van de openbare sleutel via een ander vertrouwd kanaal. Voer de opdrachten in die map uit in Terminal. Stop als een controle mislukt.
 
 ```sh
-python3 -B verify.py ../AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
+openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
+shasum -a 256 -c SHA256SUMS
 ```
 
 ## Houd de route, herstel de brandstofwijziging
@@ -88,6 +103,20 @@ In **Agent Pulse**, open een node voor zijn ouder, geobserveerde activiteit, tij
 - In [Statistics](media/nl/statistics.png), filteren we de kalender per agent en model. De kleur identificeert de leider, de intensiteit toont de gecombineerde activiteit. Vergelijk invoer, gecacheerde tokens, uitvoer en gemelde quotum. RTK-voordelen zijn schattingen waarbij metingen beschikbaar zijn. Een ontbrekend waarde betekent dat Guard geen lezing heeft.
 - Beheer [geflaggde activiteit](media/nl/suspicious.png) en [vaardigheden](media/nl/skills.png). Een download die direct naar een interpreter wordt gestuurd vereist onderzoek. Controleer de bron, bestanden en de oproep voordat een vaardigheid wordt verwijderd. Een waarschuwing alleen kan geen intentie bevestigen.
 
+Kies in de live boomstructuur **Alle groepen** of **Per app**. Druk op ⌥⌘L, verplaats het overzicht naar het gewenste scherm en kies **Volg in schermvullende weergave**. Druk op Esc om terug te keren.
+
+Gebruik bij de tekstvergelijking **Alleen wijzigingen** en **Witruimte tonen** om onzichtbare wijzigingen te vinden. Kies onder **Weergave → Toegankelijkheid** een profiel voor kleurwaarneming of schakel vormen en patronen in.
+
+### Een wijziging tussen twee gebeurtenissen onderzoeken
+
+**Agent Pulse → Kaart → Terugkijken**
+
+Kies een agent of project. Sleep de cursor naar een bestandswijziging en wissel van weergave om de netwerkactiviteit op hetzelfde moment te bekijken. Plaats een bladwijzer bij de gebeurtenis. **Pauzeren bij risico's** pauzeert het afspelen terwijl de opname doorgaat.
+
+**Vergelijken → Momentopnamen**
+
+Houd Shift ingedrukt en sleep om A en B te markeren. Vergelijk de gebeurtenissen of exporteer de totalen als PDF of TXT met **Rapport**. Selecteer in het hoofdvenster volledige sessies en controleer de voorvertoning van het terugdraaien. Momentopnamen omvatten hele sessies. Gebeurtenisfilters beperken de bestandsselectie niet.
+
 ## Bepaal welke aanvragen verder kunnen gaan
 
 ![Een aanvraag voor een fictieve subdomein komt overeen met de parent domein](media/nl/prompt.png)
@@ -116,7 +145,7 @@ guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 "$guard" --mcp-config
 ```
 
-In **Instellingen → Gezondheidscontrole → MCP instellen**, kies een MCP-client en controleer de configuratie voordat je deze verbindt. Herstart de client en vraag naar `guard_preflight`. Stel workflow-toegang alleen in wanneer nodig. Een beveiligde start vereist lokale goedkeuring en een volledige basislijn. Guard biedt je 90 seconden om te beslissen. Exporteer een PDF of TXT rapport uit de rapportvoorbeeldweergave.
+Open **Instellingen → Statuscontrole → MCP instellen**, kies de client en controleer de configuratie. Start de client opnieuw en roep `guard_status` aan. Schakel voor `guard_preflight` de optie **Beveiligde taken met goedkeuring** in en herstart de client. Voor een beveiligde start zijn een volledige momentopname en je goedkeuring binnen 90 seconden vereist. Exporteer het rapport via de voorvertoning als PDF of TXT.
 
 ## Houd een hersteltraject vast
 

@@ -1,22 +1,22 @@
-# AI Integrity Guard 0.23.1.1
+# AI Integrity Guard 0.24.2.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · **Français** · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[Guide d’utilisation](https://suteki.github.io/ai-integrity-guard/0.23.1.1/fr/)** · [README](README.fr.md)
+**[Guide d’utilisation](https://suteki.github.io/ai-integrity-guard/0.24.2.1/fr/)** · [README](README.fr.md)
 
-Guard d'intégrité AI enregistre les modifications apportées par les agents de codage sur votre Mac. Prenez une snapshot avant le début du travail, examinez la différence de fichier et annulez uniquement les modifications que vous avez sélectionnées.
+AI Integrity Guard pour macOS suit les actions des agents de programmation IA et permet d’annuler les modifications indésirables apportées aux fichiers.
 
-## Nouveau dans 0.23.1.1
+## Nouveautés de la version 0.24.2.1
 
-Choisissez parmi 15 langues dans le menu Globe. Cette mise à jour ajoute le français, le japonais, le portugais brésilien, le chinois simplifié, le coréen, l’italien, la polonaise, le chinois traditionnel, le turc, l’arabe et le néerlandais. L’arabe utilise un alignement de gauche à droite. Les commandes et le code conservent leur direction d’origine.
+- Rejoue une période enregistrée, ajoute un signet sur une alerte et compare les versions disponibles des fichiers. Un nouveau rapport résume la période.
+- Suis plusieurs agents sur un écran, regroupe les processus par app et déplace la vue d’ensemble sur un second écran. De nouvelles palettes, des motifs et un contraste réglable facilitent la lecture de la carte.
+- Relancer Guard ramène à la fenêtre existante. Tu peux annuler l’actualisation de l’historique et examiner les enregistrements actifs avant de quitter. La reconnexion de Codex conserve le réglage de protection automatique.
 
 ## Vérifications de sécurité et de confidentialité
 
-**Tests Swift** · 315 réussis · 5 ignorés
+**Tests** · 393 réussis · 5 ignorés
 
-**Sécurité et confidentialité** · 8/8 · `guard-privacy-0.23.1.1.zip`
-
-Les rapports signés incluent les résultats Swift. Le guide précise leur portée et la procédure de vérification.
+**Sécurité et confidentialité** · 8/8 · `guard-privacy-0.24.2.1.zip`
 
 ## Suivre une session
 
@@ -41,10 +41,10 @@ L'interface, les avertissements, les rapports, les guides et les démos de Moonp
 
 ## Installer
 
-Utilisez l'identifiant développeur DMG sur Apple Silicon avec macOS 14 ou une version ultérieure. Enregistrez d'abord les enregistrements. L'application affiche 0.23.1.1. Le téléchargement utilise la version à quatre parties 0.23.1.1 pour les mises à jour automatiques. Vérifiez l'image dans le dossier de téléchargement à l'aide du fichier de contrôle de somme adjoint.
+Utilisez l'identifiant développeur DMG sur Apple Silicon avec macOS 14 ou une version ultérieure. Enregistrez d'abord les enregistrements. L'application affiche 0.24.2.1. Le téléchargement utilise la version à quatre parties 0.24.2.1 pour les mises à jour automatiques. Vérifiez l'image dans le dossier de téléchargement à l'aide du fichier de contrôle de somme adjoint.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 ```
 
 Vérifiez l'espace libre et la couverture des snapshots après l'installation. Un journal d'activités ne peut pas restaurer un fichier.

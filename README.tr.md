@@ -1,18 +1,20 @@
 # AI Integrity Guard
 
-[![Sürüm 0.23.1.1](badges/tr/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Swift testleri 315 başarılı](badges/tr/swift.svg)](#güvenlik-ve-şeffaflık) [![Atlanan 5](badges/tr/skips.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip)
+[![Sürüm 0.24.2.1](badges/tr/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![Testler 393 başarılı](badges/tr/tests.svg)](#güvenlik-ve-şeffaflık) [![Atlanan 5](badges/tr/skips.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip)
 
 [Geliştirici denetimleri ve sürüm geçmişi](#güvenlik-ve-şeffaflık)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · **Türkçe** · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Kullanım kılavuzu](https://suteki.github.io/ai-integrity-guard/0.23.1.1/tr/)** · [Mac için indir](https://github.com/Suteki/ai-integrity-guard/releases) · [Sürüm notları · 0.23.1.1](NOTES.tr.md)
+**[Kullanım kılavuzu](https://suteki.github.io/ai-integrity-guard/0.24.2.1/tr/)** · [Mac için indir](https://github.com/Suteki/ai-integrity-guard/releases) · [Sürüm notları · 0.24.2.1](NOTES.tr.md)
 
 **AI Integrity Guard**, yapay zekâ destekli kodlama ajanlarının yaptıklarını izlemenizi ve dosyalardaki istenmeyen değişiklikleri geri almanızı sağlayan bir macOS uygulamasıdır.
 
 Guard, bir agent çalışmadan önce proje üzerine yerel bir snapshot alabilir. Agent çalışırken, hangi dosyaları değiştirip, hangi araçları çalıştırdığını ve nerede bağlanıldığını görebilirsiniz. Bir veya daha fazla oturumdan farkları inceleyin ve sadece seçtiğiniz dosyaları geri yükleyin.
 
-Guard kendi başına çalışır. Kodunuzun bir maskeli örneğini izlemek için [Veil](https://github.com/Suteki/veil-releases) ile birlikte kullanın.
+Guard kendi başına çalışır. Kodunuzun bir maskeli örneğini izlemek için [Veil](https://github.com/Suteki/veil) ile birlikte kullanın.
+
+[İlk açılış](#yükle-ve-kapsamı-kontrol-et) · [Kullanım örnekleri](#kod-ajanlarıyla-çalışma) · [Moonpost denemesi](#yolunu-koru-yakıt-değişikliğini-geri-al) · [Veil + Guard](#veil-ile-eşleştirin) · [CLI / MCP](#terminal-ve-mcp)
 
 ![Kiro ve beş işçiden iki seçilen dosya ve bir geri alma kaydına kadar](media/tr/moonpost.gif)
 
@@ -28,6 +30,20 @@ Dil değiştirme için **Ayarlar**'ı açın ve sağ üstteki Dünya simgesi men
 
 [Aracı bağlantıları](media/tr/protection.png) · [Oturum geçmişi](media/tr/history.png) · [Canlı etkinlik](media/tr/activity.png)
 
+**Ayarlar → Koruma → Otomatik aracı koruması**
+
+Yeni kurulumda bu kutu işaretlidir. Her istemciyi ayrı bağlayın. Bu istemcilerin otomatik anlık görüntülerini ve adres denetimlerini duraklatmak için işareti kaldırın. Guard etkin kayıtları bitirmeden önce onay ister. Pencereyi kapatırken korumayı sürdürmek için **Arka planda tut** seçeneğini seçin. Guard’dan çıktıysanız otomatik başlatmayı yeniden etkinleştirmek için uygulamayı elle açın.
+
+## Kod ajanlarıyla çalışma
+
+**Haritada Codex görünüyor. Sonraki değişikliği geri alabilir miyim?** [Ajan bağlantısını](media/tr/protection.png) kontrol et ve proje klasöründe yeni bir sohbet aç. O klasörün anlık görüntüsünün hazır olmasını bekle. Yer yoksa görevi ertele. Sonradan yer açmak eski dosyaları geri getirmez.
+
+**Aynı projeyi iki ajan ve ben düzenledik.** [Oturum geçmişinde](media/tr/history.png) iki çalıştırmayı da seç. Kendi değişikliğini korumak için `config.json` dosyasını seçme. Geri alma önizlemesinde yalnızca oluşturulan dosyaların bulunduğunu doğrula.
+
+**Yeni bir beceri tanımadığım bir alan adına erişmek istiyor.** Guard izin isterse bekleyen isteği reddet. [Becerinin kaynağına ve onu kimin çağırdığına](media/tr/skills.png) bak. Alan adını beklediğin hizmetle karşılaştır. Paylaşılan IP adresi tek başına isteği kimin gönderdiğini göstermez.
+
+**Gece token kullanımı arttı.** [İstatistiklerde](media/tr/statistics.png) günü seçip ajanları ve modelleri karşılaştır. Artış önbellekteki girdilerden kaynaklanıyorsa sağlayıcının faturasındaki gerçek tutarı kontrol et.
+
 ## Çevrimdışı modu
 
 **Ayarlar → Gizlilik** bölümüne tıklayarak, uygulamanın bağlanma sırasında ne tür verilerin kalıcı olarak saklandığını, nasıl ve nerede bağlantı kurulduğunu ve kurulu sürümü nasıl kontrol edileceğini görebilirsiniz. **Çevrimdışı modu** etkinleştirerek, güncelleme kontrolü, indirme, uzak bütünlük kontrolü ve geri bildirim işlemleri durdurulur. Yine de yerel imza doğrulaması yapılabilir. Guard, tehdit listelerinin yeniden yüklenmesi, IP adreslerinin kontrol edilmesi ve yönetilen tunnel aracılığıyla yeni bağlantılar durdurulur.
@@ -36,26 +52,25 @@ Her uygulamada ayrı ayrı etkinleştirin. Diğer agent'ler, tarayıcılar veya 
 
 ## Güvenlik ve şeffaflık
 
-Geliştirici Swift testlerini çalıştırır ve atlananları ayrı gösterir. Sekiz denetim Swift kodunu, kaynak dosyalarındaki ve Git geçmişindeki gizli bilgileri, bağımlılıkların bilinen açıklarını, hassas çağrılardaki değişiklikleri, gizlilik bildirimini, yalıtılmış ortamda CLI ve MCP davranışını, Apple imzasını ve onayını kapsar.
+Geliştirici bu yükleyicinin test sayılarını, yük testlerini, güvenlik ve gizlilik kontrollerini özetleyen raporu imzalar. Atlanan testler ayrı sayılır.
 
 Geliştirici denetimleri yalnızca belirtilen derlemeleri ve senaryoları kapsar. Şifreli trafiğin içeriği incelenmemiştir. Diğer iş akışlarında veri aktarımı olasılığı göz ardı edilemez. Sonuçlar bağımsız bir sertifika niteliği taşımaz.
 
-| Sürüm | Derleme | Swift testleri · başarılı | Atlanan | Güvenlik ve gizlilik | Raporlar |
+| Sürüm | Derleme | Testler · başarılı | Atlanan | Güvenlik ve gizlilik | Raporlar |
 |---|---:|---:|---:|---:|---|
-| [0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) | 83 | 315 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
-| [0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) | 79 | 309 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/guard-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
-| [0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0) | 77 | · | · | · | Rapor yayımlanmadı |
-
-PDF, iki uygulamanın sonuçlarını özetler. ZIP bu uygulamanın imzalı raporlarını içerir.
-
-0.23.0.1 için Swift test sayıları son test günlüklerinden alınmıştır. PDF her iki uygulamayı özetler. ZIP sekiz denetimin imzalı raporlarını içerir.
+| [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
+| 0.23.1.1 | 83 | 315 | 5 | 8/8 | · |
+| 0.23.0.1 | 79 | 309 | 5 | 8/8 | · |
+| 0.22.1 | 77 | · | · | · | Rapor yayımlanmadı |
 
 ### Yükleme dosyasını doğrulayın
 
-DMG ve aynı yayınlamadan `guard-privacy-0.23.1.1.zip`'i indirin. ZIP dosyasını DMG'ye yan yana çıkarın. Klasör, imzalı PDF ve JSON raporları, yazılım listesi ve ayrı bir doğrulayıcı içermektedir. Public anahtar parmak izini, bir başka güvenilir kanal aracılığıyla doğrulayın. Terminal'de `verify.py` içeren klasörü açın ve Python 3.10 veya sonraki bir sürümle aşağıdaki komutu çalıştırın.
+Aynı sürüme ait DMG ve `guard-privacy-0.24.2.1.zip` dosyalarını indirin. ZIP dosyasını boş bir klasöre çıkarın ve DMG dosyasını bu klasöre koyun. Açık anahtarın parmak izini başka bir güvenilir kanaldan doğrulayın. Terminal’de bu klasöre geçip komutları çalıştırın. Herhangi bir kontrol başarısız olursa durun.
 
 ```sh
-python3 -B verify.py ../AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
+openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
+shasum -a 256 -c SHA256SUMS
 ```
 
 ## Yolunu koru, yakıt değişikliğini geri al
@@ -88,6 +103,20 @@ Bir live batch'ı da [Agent Pulse'da](media/tr/batch.png) inceleyebilirsiniz. Bi
 - [İstatistikler](media/tr/statistics.png) bölümünde takvimi aracıya ve modele göre filtreleyin. Renk en çok kullanılan aracıyı, yoğunluk ise toplam etkinliği gösterir. Girdileri, önbellekteki belirteçleri, çıktıları ve bildirilen kotaları karşılaştırın. RTK tasarrufu yalnızca ölçüm varsa tahmin edilir. Boş değer Guard’ın ölçüm alamadığını gösterir.
 - [flagged activity](media/tr/suspicious.png) ve [skills](media/tr/skills.png)’ı inceleyin. Bir indirme, doğrudan bir yorumlayıcıya gönderildiğinde incelemeye değerdir. Bir beceriyi kaldırmadan önce kaynak, dosyalar ve çağrıcıyı inceleyin. Sadece bir uyarı, niyeti doğrulayamaz.
 
+Canlı ağaçta **Tüm gruplar** veya **Uygulamaya göre** seçeneğini seçin. ⌥⌘L tuşlarına basın, genel görünümü istediğiniz ekrana taşıyıp **Tam ekranda izle** seçeneğini seçin. Esc ile geri dönün.
+
+Görünmeyen düzenlemeleri bulmak için metin karşılaştırmasında **Yalnızca değişiklikler** ve **Boşlukları göster** seçeneklerini açın. **Görünüm → Erişilebilirlik** altında renk görme profili seçin veya şekil ve desenleri etkinleştirin.
+
+### İki olay arasındaki değişikliği inceleme
+
+**Agent Pulse → Harita → Yeniden oynat**
+
+Bir ajan veya proje seçin. İmleci dosya değişikliğine sürükleyip aynı andaki ağ etkinliğini görmek için görünümü değiştirin. Olaya yer imi ekleyin. **Risklerde duraklat** oynatmayı duraklatır, kayıt devam eder.
+
+**Karşılaştır → Anlık görüntüler**
+
+A ve B noktalarını işaretlemek için Shift tuşuyla sürükleyin. Olayları karşılaştırın veya **Rapor** ile toplamları PDF ya da TXT olarak dışa aktarın. Ana pencerede eksiksiz oturumları seçip geri alma önizlemesini inceleyin. Anlık görüntüler oturumların tümünü kapsar. Olay filtreleri dosya seçimini daraltmaz.
+
 ## Hangi isteklerin devam edebileceğini belirle
 
 ![Bir sanal alt alan isteği ana alanla eşleşir](media/tr/prompt.png)
@@ -116,7 +145,7 @@ guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 "$guard" --mcp-config
 ```
 
-**Ayarlar → Sağlık Kontrolü → MCP Ayarla** sekmesinde bir MCP istemcisi seçin ve bağlantı yapmadan önce yapılandırmayı inceleyin. İstemceni yeniden başlatın ve `guard_preflight` iste. Gerekli olduğunda yalnızca iş akışına erişim aktif edin. Güvenli başlangıç, yerel onay ve tam bir temel alınarak gerektirir. Guard, karar vermeniz için 90 saniye süre verir. Rapor önizleme penceresinden PDF ya da TXT raporu dışa aktarın.
+**Ayarlar → Durum denetimi → MCP'yi kur** bölümünü aç, istemciyi seç ve ayarları kontrol et. İstemciyi yeniden başlatıp `guard_status` çağrısını yap. `guard_preflight` için **Onayla birlikte korunmuş görevler** seçeneğini etkinleştirip istemciyi yeniden başlat. Korumalı başlatma için tam anlık görüntü ve 90 saniye içinde onayın gerekir. Rapor önizlemesinden PDF veya TXT olarak dışa aktarabilirsin.
 
 ## Bir geri alma yolu tutun
 

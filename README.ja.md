@@ -1,24 +1,26 @@
 # AI Integrity Guard
 
-[![バージョン 0.23.1.1](badges/ja/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Swift テスト 315 件合格](badges/ja/swift.svg)](#セキュリティと透明性) [![スキップ 5](badges/ja/skips.svg)](#セキュリティと透明性) [![セキュリティとプライバシー 8/8](badges/ja/checks.svg)](#セキュリティと透明性) [![macOS 公証済み](badges/ja/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![レポート 署名済み](badges/ja/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip)
+[![バージョン 0.24.2.1](badges/ja/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![テスト 393 件合格](badges/ja/tests.svg)](#セキュリティと透明性) [![スキップ 5](badges/ja/skips.svg)](#セキュリティと透明性) [![セキュリティとプライバシー 8/8](badges/ja/checks.svg)](#セキュリティと透明性) [![macOS 公証済み](badges/ja/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![レポート 署名済み](badges/ja/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip)
 
 [開発者による検証とリリース履歴](#セキュリティと透明性)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · **日本語** · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[ユーザガイド](https://suteki.github.io/ai-integrity-guard/0.23.1.1/ja/)** · [Mac 版をダウンロード](https://github.com/Suteki/ai-integrity-guard/releases) · [リリースノート · 0.23.1.1](NOTES.ja.md)
+**[ユーザガイド](https://suteki.github.io/ai-integrity-guard/0.24.2.1/ja/)** · [Mac 版をダウンロード](https://github.com/Suteki/ai-integrity-guard/releases) · [リリースノート · 0.24.2.1](NOTES.ja.md)
 
 **AI Integrity Guard** は、AI コーディングエージェントの動作を記録し、ファイルへの不要な変更を取り消せる macOS アプリです。
 
 Guardは、エージェントが開始される前にプロジェクトのローカルスナップショットを取ることができます。エージェントが動作中、そのエージェントが変更したファイル、実行したツール、および接続した場所をリアルタイムで確認できます。1回または複数回のセッションの差分を確認し、必要に応じて選択したファイルのみを復元できます。
 
-Guardは独自に動作します。[Veil](https://github.com/Suteki/veil-releases)と組み合わせることで、コードのマスクされたコピー上で作業を監視できます。
+Guardは独自に動作します。[Veil](https://github.com/Suteki/veil)と組み合わせることで、コードのマスクされたコピー上で作業を監視できます。
+
+[初回設定](#インストールと保護範囲の確認) · [利用例](#コーディングエージェントの利用例) · [Moonpost を試す](#ルートを維持し燃料の変更を元に戻す) · [Veil + Guard](#veilとペアで使用) · [CLI / MCP](#terminal-と-mcp)
 
 ![Kiro と5つのワーカーの動作、選択した2ファイル、ロールバックの記録](media/ja/moonpost.gif)
 
 *Moonpost、飛行MP-07。実際のGuardスクリーンでフィクションの代理人とトラフィックが表示されます。デモではディスク上に5つのファイルを変更し、2つを元に戻します。CPU、クォータ、トークンの値は例です。*
 
-## インストールし、カバレッジを確認する
+## インストールと保護範囲の確認
 
 言語を変更するには、**設定**を開き、右上にある地球のアイコンをクリックします。
 
@@ -28,6 +30,20 @@ Guardは独自に動作します。[Veil](https://github.com/Suteki/veil-release
 
 [エージェントの接続](media/ja/protection.png) · [セッション履歴](media/ja/history.png) · [リアルタイムのアクティビティ](media/ja/activity.png)
 
+**設定 → 保護 → エージェントの自動保護**
+
+初回インストール時はチェックが入っています。クライアントは個別に接続します。チェックを外すと、自動スナップショットとクライアントが報告したアドレスの確認を一時停止します。進行中の記録を終了する前に Guard が確認を求めます。 ウインドウを閉じた後も保護を続けるには **バックグラウンドで続行** を選びます。Guard を終了した場合は、手動で開くと自動起動が再開します。
+
+## コーディングエージェントの利用例
+
+**マップに Codex が表示されています。次の編集を元に戻せますか？** [エージェントの接続](media/ja/protection.png)を確認し、プロジェクトフォルダで新しいチャットを開始します。そのフォルダのスナップショットが完成するまで待ってください。容量不足なら作業を延期します。編集後に空き容量を増やしても元のファイルは復元できません。
+
+**自分と 2 つのエージェントが同じプロジェクトを編集しました。** [セッション履歴](media/ja/history.png)で両方の実行を選びます。自分の変更を残すには `config.json` を選択せず、ロールバックのプレビューで生成されたファイルだけが対象になっていることを確認します。
+
+**新しいスキルが見覚えのないドメインへの接続を求めています。** Guard が許可を求めたら保留中の要求を拒否します。[スキルの入手元と呼び出し元](media/ja/skills.png)を確認し、接続先が想定したサービスと一致するか調べます。共有 IP アドレスだけでは呼び出し元を特定できません。
+
+**夜間にトークン使用量が急増しました。** [統計](media/ja/statistics.png)で日付を選び、エージェントとモデルを比較します。キャッシュ済み入力が増加の大半を占める場合は、プロバイダーの請求額を確認してください。
+
 ## オフラインモード
 
 **設定 → プライバシー**を開いて、アプリが接続した際にどの情報がMacに保存されるか、更新チェックやダウンロード、リモートインテグリティチェック、フィードバックのタイミングを確認できます。**オフラインモード**を有効にすると、更新チェック、ダウンロード、リモートインテグリティチェック、フィードバックの確認が停止します。ローカル署名の検証は依然として可能です。Guardは、脅威リストの更新、IP検索、およびマネージドトンネルを通じた新しい接続も一時的に停止します。
@@ -36,26 +52,25 @@ Guardは独自に動作します。[Veil](https://github.com/Suteki/veil-release
 
 ## セキュリティと透明性
 
-開発者が Swift テストを実行し、スキップした件数を別に表示します。8 項目の検証では、Swift コードの解析、ソースファイルと Git 履歴の機密情報、依存関係の既知の脆弱性、機密性の高い API 呼び出しの変更、プライバシーマニフェスト、隔離環境での CLI と MCP の動作、Apple の署名と公証を確認します。
+開発者は、このインストーラのテスト件数、負荷試験、セキュリティとプライバシーの確認結果をまとめて署名します。スキップしたテストは別に集計します。
 
 開発者による検証は、記載されたビルドとシナリオに限られます。暗号化された通信の内容は調べていません。他の操作でデータが転送される可能性はあります。第三者による認証ではありません。
 
-| バージョン | ビルド | Swift テスト · 件合格 | スキップ | セキュリティとプライバシー | レポート |
+| バージョン | ビルド | テスト · 件合格 | スキップ | セキュリティとプライバシー | レポート |
 |---|---:|---:|---:|---:|---|
-| [0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) | 83 | 315 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
-| [0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) | 79 | 309 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/guard-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
-| [0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0) | 77 | · | · | · | 公開レポートなし |
-
-PDF は両アプリの概要です。ZIP にはこのアプリの署名済みレポートが含まれます。
-
-0.23.0.1 の Swift テスト件数は最終実行ログに基づきます。PDF は両アプリの概要です。ZIP には 8 項目の署名済み検証レポートが含まれます。
+| [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
+| 0.23.1.1 | 83 | 315 | 5 | 8/8 | · |
+| 0.23.0.1 | 79 | 309 | 5 | 8/8 | · |
+| 0.22.1 | 77 | · | · | · | 公開レポートなし |
 
 ### インストーラーを確認する
 
-DMGおよび`guard-privacy-0.23.1.1.zip`を同じリリースからダウンロードしてください。ZIPファイルをDMGの隣に展開します。フォルダには署名されたPDFおよびJSONレポート、ソフトウェアインベントリ、およびスタンドアローンの検証ツールが含まれます。公開鍵のフィンガープリントは、別途信頼できるチャネルを通じて確認してください。Terminalで`verify.py`を含むフォルダを開き、Python 3.10以上を使用して次のコマンドを実行します。
+同じリリースの DMG と `guard-privacy-0.24.2.1.zip` をダウンロードします。空のフォルダに ZIP を展開し、そこに DMG を置きます。公開鍵のフィンガープリントを別の信頼できる経路で確認し、ターミナルでそのフォルダを開いて次のコマンドを実行します。検証に失敗した場合は中止してください。
 
 ```sh
-python3 -B verify.py ../AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
+openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
+shasum -a 256 -c SHA256SUMS
 ```
 
 ## ルートを維持し、燃料の変更を元に戻す
@@ -88,6 +103,20 @@ Moonpostデモでは、エージェントが配送ルートを改善する一方
 - [Statistics](media/ja/statistics.png)でカレンダーをエージェントおよびモデルでフィルタリングします。色はリーダーを識別し、強度は総活動を示します。入力、キャッシュされたトークン、出力、および報告されたクォータを比較します。RTK節約値は測定値が存在する場合にのみ推定値です。値が欠落している場合は、Guardが読み取りを実行していないことを意味します。
 - [要確認のアクティビティ](media/ja/suspicious.png)と[スキル](media/ja/skills.png)を確認します。ダウンロードした内容を直接インタープリタに渡す処理は調査が必要です。スキルを削除する前に入手元、ファイル、呼び出し元を調べてください。警告だけでは意図は判断できません。
 
+ライブツリーで **すべてのグループ** または **アプリ別** を選びます。⌥⌘L を押して概要を目的の画面に移し、**フルスクリーンで監視** を選びます。Esc で戻ります。
+
+テキストの比較で **変更のみ** と **空白を表示** を使うと、見えにくい変更を探せます。**外観 → アクセシビリティ** では色覚プロファイルの選択や形と模様の有効化ができます。
+
+### 2 つのイベント間の変更を調べる
+
+**Agent Pulse → マップ → リプレイ**
+
+エージェントまたはプロジェクトを選びます。カーソルをファイルの変更位置にドラッグして表示を切り替え、同じ時刻の通信を確認します。イベントにブックマークを付けます。**リスクで一時停止** で再生を一時停止しても記録は続きます。
+
+**比較 → スナップショット**
+
+Shift キーを押しながらドラッグして A と B を指定します。イベントを比較するか、**報告** で集計結果を PDF または TXT に書き出します。メインウインドウで記録が完全なセッションを選び、ロールバックのプレビューを確認します。スナップショットはセッション全体を対象とし、イベントの絞り込みはファイル選択に影響しません。
+
 ## 進行可能なリクエストを決定する
 
 ![フィクションのサブドメインの要求は親ドメインと一致する](media/ja/prompt.png)
@@ -116,7 +145,7 @@ guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 "$guard" --mcp-config
 ```
 
-**設定 → ヘルスチェック → MCPを設定**で、MCPクライアントを選択し、接続前に構成を確認してください。クライアントを再起動し、`guard_preflight`を要求します。ワークフローアクセスは必要に応じてのみ有効にします。保護された起動は、ローカルの承認と完全なベースラインの取得を必要とします。Guardは90秒間で判断できるようにします。レポートプレビューからPDFまたはTXT形式のレポートをエクスポートします。
+**設定 → 動作チェック → MCPを設定** を開き、クライアントを選んで設定を確認します。クライアントを再起動して `guard_status` を呼び出します。`guard_preflight` には **承認が必要な保護タスク** を有効にして再起動してください。保護付きの実行には完全なスナップショットと 90 秒以内の承認が必要です。レポートはプレビューから PDF または TXT で書き出せます。
 
 ## 回復のパスを確保してください
 

@@ -1,18 +1,20 @@
 # AI Integrity Guard
 
-[![版本 0.23.1.1](badges/zh-Hans/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Swift 测试 315 项通过](badges/zh-Hans/swift.svg)](#安全与透明度) [![已跳过 5](badges/zh-Hans/skips.svg)](#安全与透明度) [![安全与隐私 8/8](badges/zh-Hans/checks.svg)](#安全与透明度) [![macOS 已公证](badges/zh-Hans/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![报告 已签名](badges/zh-Hans/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip)
+[![版本 0.24.2.1](badges/zh-Hans/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![测试 393 项通过](badges/zh-Hans/tests.svg)](#安全与透明度) [![已跳过 5](badges/zh-Hans/skips.svg)](#安全与透明度) [![安全与隐私 8/8](badges/zh-Hans/checks.svg)](#安全与透明度) [![macOS 已公证](badges/zh-Hans/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![报告 已签名](badges/zh-Hans/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip)
 
 [开发者检查与版本历史](#安全与透明度)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · **简体中文** · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[使用手册](https://suteki.github.io/ai-integrity-guard/0.23.1.1/zh-Hans/)** · [下载 Mac 版](https://github.com/Suteki/ai-integrity-guard/releases) · [发行说明 · 0.23.1.1](NOTES.zh-Hans.md)
+**[使用手册](https://suteki.github.io/ai-integrity-guard/0.24.2.1/zh-Hans/)** · [下载 Mac 版](https://github.com/Suteki/ai-integrity-guard/releases) · [发行说明 · 0.24.2.1](NOTES.zh-Hans.md)
 
 **AI Integrity Guard** 是一款 macOS 应用，可跟踪 AI 编程智能体的操作，并撤销不需要的文件更改。
 
 Guard 可以在代理启动前对您的项目进行本地快照。在代理运行过程中，您可以查看它修改了哪些文件、运行了哪些工具以及连接了哪些位置。您可以对比一个或多个会话的差异，并仅恢复您选择的文件。
 
-Guard 独立运行。搭配 [Veil](https://github.com/Suteki/veil-releases) 使用，可对你的代码的掩码副本进行监控。
+Guard 独立运行。搭配 [Veil](https://github.com/Suteki/veil) 使用，可对你的代码的掩码副本进行监控。
+
+[首次使用](#安装并检查覆盖率) · [使用场景](#使用编程代理) · [试用 Moonpost](#保留路线撤销燃料储备的更改) · [Veil + Guard](#与-veil-配对) · [CLI / MCP](#终端和mcp)
 
 ![从Kiro和五名工人到两个选定文件和一个回滚记录](media/zh-Hans/moonpost.gif)
 
@@ -28,6 +30,20 @@ Guard 独立运行。搭配 [Veil](https://github.com/Suteki/veil-releases) 使�
 
 [智能体连接](media/zh-Hans/protection.png) · [会话历史记录](media/zh-Hans/history.png) · [实时活动](media/zh-Hans/activity.png)
 
+**设置 → 保护 → 智能体自动保护**
+
+首次安装时默认勾选此项。请分别连接各客户端。取消勾选会暂停自动快照和对这些客户端所报告地址的检查。Guard 会在结束正在进行的记录前请求确认。 关闭窗口时选择 **保持后台运行** 即可继续保护。退出 Guard 后，请手动打开一次以恢复自动启动。
+
+## 使用编程代理
+
+**地图上能看到 Codex。下一次修改可以撤销吗？** 检查[代理连接](media/zh-Hans/protection.png)，在项目文件夹中开启新对话。等该文件夹的快照创建完成后再开始。如果空间不足，先暂停任务。事后腾出空间无法恢复修改前的文件。
+
+**我和两个代理改了同一个项目。** 在[会话历史](media/zh-Hans/history.png)中选中两次运行。要保留自己对 `config.json` 的修改，请勿勾选该文件。在回滚预览中确认只列出了生成的文件。
+
+**新技能请求连接陌生域名。** 如果 Guard 询问是否允许，请拒绝当前请求。查看[技能来源和调用方](media/zh-Hans/skills.png)，核对域名是否与预期服务相符。仅凭共享 IP 地址无法确定调用方。
+
+**夜间的令牌用量突然上升。** 在[统计](media/zh-Hans/statistics.png)中选择日期，比较不同代理和模型。如果增长主要来自缓存输入，请查看服务商的实际账单。
+
 ## 离线模式
 
 打开 **设置 → 隐私** 可查看 Mac 上保留了哪些数据、应用连接时的行为以及如何检查已安装版本。开启 **离线模式** 可暂停更新检查、下载、远程完整性校验和反馈功能。您仍可验证本地签名。Guard 也会暂停威胁列表的刷新、IP 查询以及通过其管理隧道的新连接。
@@ -36,29 +52,28 @@ Guard 独立运行。搭配 [Veil](https://github.com/Suteki/veil-releases) 使�
 
 ## 安全与透明度
 
-开发者运行 Swift 测试并单独列出跳过的测试数量。八项检查涵盖 Swift 代码分析、源文件和 Git 历史中的敏感凭据、依赖项的已知漏洞、敏感调用的变化、隐私清单、隔离环境中的 CLI 和 MCP 行为，以及 Apple 签名和公证。
+开发者会对该安装包的测试统计、压力测试、安全和隐私检查摘要进行签名。跳过的测试单独统计。
 
 开发者检查仅涵盖列出的构建版本和场景。检查未分析加密流量的内容，也无法排除其他流程中发生数据传输的可能性。这些结果不代表独立认证。
 
-| 版本 | 构建号 | Swift 测试 · 项通过 | 已跳过 | 安全与隐私 | 报告 |
+| 版本 | 构建号 | 测试 · 项通过 | 已跳过 | 安全与隐私 | 报告 |
 |---|---:|---:|---:|---:|---|
-| [0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) | 83 | 315 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
-| [0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) | 79 | 309 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/guard-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
-| [0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0) | 77 | · | · | · | 未发布报告 |
-
-PDF 汇总了两款应用的结果。ZIP 包含此应用的已签名报告。
-
-0.23.0.1 的 Swift 测试数量来自最终测试日志。PDF 汇总了两款应用的结果。ZIP 包含八项检查的已签名报告。
+| [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
+| 0.23.1.1 | 83 | 315 | 5 | 8/8 | · |
+| 0.23.0.1 | 79 | 309 | 5 | 8/8 | · |
+| 0.22.1 | 77 | · | · | · | 未发布报告 |
 
 ### 验证安装程序
 
-下载 DMG 文件并从同一版本中获取 `guard-privacy-0.23.1.1.zip`。将 ZIP 文件解压到 DMG 文件旁边。该文件夹包含已签名的 PDF 和 JSON 报告、软件清单以及一个独立的验证工具。通过其他可信渠道确认公钥指纹。在终端中打开包含 `verify.py` 的文件夹，并使用 Python 3.10 或更高版本运行以下命令。
+下载同一版本的 DMG 和 `guard-privacy-0.24.2.1.zip`。将 ZIP 解压至空文件夹，并将 DMG 放入其中。通过另一个可信渠道核对公钥指纹。在“终端”中进入该文件夹运行以下命令。如有任何检查失败，请停止操作。
 
 ```sh
-python3 -B verify.py ../AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
+openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
+shasum -a 256 -c SHA256SUMS
 ```
 
-## 保持路线，撤销燃料更换
+## 保留路线，撤销燃料储备的更改
 
 在 Moonpost 演示中，一个代理优化了配送路线，但同时也减少了燃料储备，并留下了一个调试文件。保留新的路线，撤销这两个不希望的更改。
 
@@ -88,6 +103,20 @@ python3 -B verify.py ../AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg . --tr
 - 在 [统计](media/zh-Hans/statistics.png) 中，按代理和模型过滤日历。颜色标识领导者，活动强度显示综合活动水平。对比输入、缓存令牌、输出及报告配额。RTK节省值为存在测量数据时的估算值，缺失值表示 Guard 无相关读数。
 - 审查 [被标记的活动](media/zh-Hans/suspicious.png) 和 [技能](media/zh-Hans/skills.png)。 直接传递到解释器的下载行为值得深入调查。 在移除任何技能之前，必须检查其源代码、文件及调用者。 仅发出警告并不能推断出意图。
 
+在实时树状图中选择 **所有组** 或 **按应用分组**。按 ⌥⌘L，将概览移到目标屏幕，再选择 **全屏观察**。按 Esc 返回。
+
+在文本比较中启用 **仅显示更改** 和 **显示空白字符**，以找出不易察觉的更改。在 **外观 → 辅助功能** 中选择色觉配置，或启用形状和图案。
+
+### 排查两个事件之间的更改
+
+**Agent Pulse → 地图 → 回放**
+
+选择智能体或项目。将光标拖到文件发生变化的时刻，切换视图以查看同一时刻的网络活动。为事件添加书签。**遇风险时暂停** 只暂停回放，记录仍会继续。
+
+**对比 → 快照**
+
+按住 Shift 拖动以标记 A 和 B。比较事件，或通过 **报告** 将汇总数据导出为 PDF 或 TXT。在主窗口中选择记录完整的会话并预览回滚计划。快照覆盖整个会话，事件筛选条件不会缩小文件选择范围。
+
 ## 决定哪些请求可以继续处理
 
 ![一个虚构的子域名请求匹配父域名](media/zh-Hans/prompt.png)
@@ -116,7 +145,7 @@ guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 "$guard" --mcp-config
 ```
 
-在 **设置 → 健康检查 → 配置 MCP** 中，选择一个 MCP 客户端并查看其配置信息后再进行连接。重启客户端并请求 `guard_preflight`。仅在需要时启用工作流访问。受保护的启动需要本地审批和完整基线。Guard 会为你提供 90 秒的决策时间。从报告预览中导出 PDF 或 TXT 格式的报告。
+打开 **设置 → 健康检查 → 配置 MCP**，选择客户端并检查配置。重启客户端并调用 `guard_status`。要使用 `guard_preflight`，请启用 **已保护任务需审批** 并重启客户端。受保护的启动需要完整快照，且须在 90 秒内确认。报告可从预览中导出为 PDF 或 TXT。
 
 ## 保持一条恢复路径
 

@@ -1,18 +1,20 @@
 # AI Integrity Guard
 
-[![Versión 0.23.1.1](badges/es/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Pruebas Swift 315 superadas](badges/es/swift.svg)](#seguridad-y-transparencia) [![Omitidas 5](badges/es/skips.svg)](#seguridad-y-transparencia) [![Seguridad y privacidad 8/8](badges/es/checks.svg)](#seguridad-y-transparencia) [![macOS Notarizada](badges/es/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Informes Firmados](badges/es/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip)
+[![Versión 0.24.2.1](badges/es/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![Pruebas 393 superadas](badges/es/tests.svg)](#seguridad-y-transparencia) [![Omitidas 5](badges/es/skips.svg)](#seguridad-y-transparencia) [![Seguridad y privacidad 8/8](badges/es/checks.svg)](#seguridad-y-transparencia) [![macOS Notarizada](badges/es/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![Informes Firmados](badges/es/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip)
 
 [Pruebas del desarrollador e historial de versiones](#seguridad-y-transparencia)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · **Español** · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Guía de uso](https://suteki.github.io/ai-integrity-guard/0.23.1.1/es/)** · [Descargar para Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Notas de la versión 0.23.1.1](NOTES.es.md)
+**[Guía de uso](https://suteki.github.io/ai-integrity-guard/0.24.2.1/es/)** · [Descargar para Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Notas de la versión 0.24.2.1](NOTES.es.md)
 
 **AI Integrity Guard** es una app para macOS que te muestra qué hacen los agentes de programación con IA y te permite deshacer los cambios que no quieres conservar.
 
 Antes de iniciar el agente, Guard puede guardar una instantánea local del proyecto. Durante la sesión puedes ver qué archivos modifica, qué herramientas ejecuta y a qué destinos se conecta. Revisa las diferencias de una o varias sesiones y restaura solo los archivos que elijas.
 
-Guard funciona por sí solo. Combínalo con [Veil](https://github.com/Suteki/veil-releases) para supervisar el trabajo con una copia enmascarada del código.
+Guard funciona por sí solo. Combínalo con [Veil](https://github.com/Suteki/veil) para supervisar el trabajo con una copia enmascarada del código.
+
+[Primer inicio](#instala-guard-y-comprueba-la-cobertura) · [Casos prácticos](#trabajo-con-agentes) · [Probar Moonpost](#conserva-la-ruta-y-recupera-la-reserva-de-combustible) · [Veil + Guard](#combina-guard-con-veil) · [CLI / MCP](#terminal-y-mcp)
 
 ![De Kiro y cinco agentes a la selección de dos archivos y el registro de la reversión](media/es/moonpost.gif)
 
@@ -28,6 +30,20 @@ Para cambiar el idioma, abre **Ajustes** y usa el menú del globo terráqueo de 
 
 [Conexión de agentes](media/es/protection.png) · [Historial de sesiones](media/es/history.png) · [Actividad en directo](media/es/activity.png)
 
+**Ajustes → Protección → Protección automática de agentes**
+
+En una instalación nueva la casilla viene marcada. Conecta cada cliente por separado. Desmárcala para pausar las instantáneas automáticas y las comprobaciones de direcciones de estos clientes. Guard pide confirmación antes de finalizar las grabaciones activas. Al cerrar la ventana, elige **Mantener en segundo plano** para mantener la protección. Si sales de Guard, ábrelo manualmente para reactivar el inicio automático.
+
+## Trabajo con agentes
+
+**Veo Codex. ¿Podré deshacer el próximo cambio?** Comprueba la [conexión del agente](media/es/protection.png) y abre un chat nuevo en la carpeta del proyecto. Espera a que esté lista la instantánea de esa carpeta. Si falta espacio, aplaza la tarea. Liberarlo después no recupera los originales.
+
+**Dos agentes y yo modificamos el mismo proyecto.** Selecciona las dos ejecuciones en el [historial de sesiones](media/es/history.png). Deja `config.json` sin marcar para conservar tus cambios. Comprueba en la vista previa que solo se revertirán los archivos generados.
+
+**Una habilidad nueva intenta contactar con un dominio desconocido.** Si Guard pide permiso, rechaza la solicitud. Revisa [el origen de la habilidad y quién la invocó](media/es/skills.png). Compara el dominio con el servicio previsto. Una IP compartida no identifica al responsable.
+
+**El consumo de tokens se disparó durante la noche.** Elige el día en [Estadísticas](media/es/statistics.png) y compara agentes y modelos. Si el aumento proviene de la entrada en caché, consulta el importe real en la factura del proveedor.
+
 ## Modo sin conexión
 
 Abre **Ajustes → Privacidad** para consultar los datos locales, las conexiones y la integridad de la app. Activa **Modo sin conexión** para suspender la búsqueda y descarga de actualizaciones, la verificación remota y el envío de comentarios. Puedes seguir verificando la firma local. Guard también suspende las actualizaciones de la lista de amenazas, las consultas de IP y las nuevas conexiones por su túnel gestionado.
@@ -36,26 +52,25 @@ Actívalo en cada app por separado. No aísla a otros agentes, navegadores ni se
 
 ## Seguridad y transparencia
 
-El desarrollador ejecuta las pruebas de Swift y cuenta las omitidas por separado. Las ocho comprobaciones cubren el análisis de Swift, los secretos en los archivos y en el historial de Git, las vulnerabilidades conocidas de las dependencias, los cambios en llamadas sensibles, el manifiesto de privacidad, el comportamiento aislado de CLI y MCP, la firma y la notarización de Apple.
+El desarrollador firma un resumen de las pruebas, las pruebas de carga y las comprobaciones de seguridad y privacidad de este instalador. Las pruebas omitidas se cuentan por separado.
 
 Estas pruebas del desarrollador solo cubren las compilaciones y los casos indicados. No examinan el contenido cifrado ni descartan transferencias en otros usos. No constituyen una certificación independiente.
 
-| Versión | Compilación | Pruebas Swift · superadas | Omitidas | Seguridad y privacidad | Informes |
+| Versión | Compilación | Pruebas · superadas | Omitidas | Seguridad y privacidad | Informes |
 |---|---:|---:|---:|---:|---|
-| [0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) | 83 | 315 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
-| [0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) | 79 | 309 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/guard-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
-| [0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0) | 77 | · | · | · | Sin informe publicado |
-
-El PDF resume las dos apps. El ZIP contiene informes firmados de esta app.
-
-En 0.23.0.1 las cifras de Swift proceden de los registros finales. El PDF reúne ambas apps. El ZIP incluye los informes firmados de las ocho comprobaciones.
+| [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
+| 0.23.1.1 | 83 | 315 | 5 | 8/8 | · |
+| 0.23.0.1 | 79 | 309 | 5 | 8/8 | · |
+| 0.22.1 | 77 | · | · | · | Sin informe publicado |
 
 ### Verificar el instalador
 
-Descarga el DMG y `guard-privacy-0.23.1.1.zip` de la misma versión. Descomprime el ZIP junto al DMG. Incluye informes firmados en PDF y JSON, un inventario de componentes y un verificador independiente de la app. Confirma la huella de la clave pública por otro canal de confianza. En Terminal, abre la carpeta que contiene `verify.py` y ejecuta este comando con Python 3.10 o posterior.
+Descarga el DMG y el `guard-privacy-0.24.2.1.zip` de la misma versión. Descomprime el ZIP en una carpeta vacía y coloca allí el DMG. Confirma la huella de la clave pública por otro canal de confianza. Ejecuta los comandos en esa carpeta desde Terminal. Detente si alguna comprobación falla.
 
 ```sh
-python3 -B verify.py ../AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
+openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
+shasum -a 256 -c SHA256SUMS
 ```
 
 ## Conserva la ruta y recupera la reserva de combustible
@@ -88,6 +103,20 @@ En **Agent Pulse**, abre un nodo para identificar su origen, la actividad observ
 - En [Estadísticas](media/es/statistics.png), filtra el calendario por agente y modelo. El color identifica al más activo y la intensidad refleja la actividad conjunta. Compara los tokens de entrada, en caché y de salida, además de las cuotas comunicadas. El ahorro de RTK es una estimación basada en las mediciones disponibles. Un dato ausente indica que Guard no dispone de esa lectura.
 - Revisa la [actividad marcada](media/es/suspicious.png) y las [habilidades](media/es/skills.png). Una descarga que pasa directamente a un intérprete merece una revisión. Comprueba el origen, los archivos y quién invocó la habilidad antes de eliminarla. Una alerta por sí sola no demuestra una intención maliciosa.
 
+En el árbol en directo, elige **Todos los grupos** o **Por aplicación**. Pulsa ⌥⌘L, mueve la vista general a la pantalla deseada y elige **Observar a pantalla completa**. Pulsa Esc para volver.
+
+En una comparación de texto, usa **Solo cambios** y **Mostrar espacios en blanco** para detectar cambios invisibles. En **Apariencia → Accesibilidad** elige un perfil de visión del color o activa las formas y los patrones.
+
+### Investigar un cambio entre dos eventos
+
+**Agent Pulse → Mapa → Repetición**
+
+Elige un agente o proyecto. Arrastra el cursor hasta un cambio de archivo y cambia de vista para consultar la actividad de red de ese momento. Guarda el evento como marcador. **Pausar en riesgos** detiene la reproducción mientras la grabación continúa.
+
+**Comparar → Instantáneas**
+
+Mantén pulsada Mayús y arrastra para marcar A y B. Compara los eventos o usa **Informe** para exportar los totales en PDF o TXT. En la ventana principal, selecciona sesiones completas y revisa la vista previa de la reversión. Las instantáneas cubren sesiones enteras. Los filtros de eventos no reducen la selección de archivos.
+
 ## Decide qué solicitudes permitir
 
 ![Una solicitud a un subdominio ficticio coincide con la regla del dominio superior](media/es/prompt.png)
@@ -116,7 +145,7 @@ guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 "$guard" --mcp-config
 ```
 
-En **Ajustes → Comprobación del estado → Configurar MCP**, elige un cliente MCP y revisa la configuración antes de conectarlo. Reinicia el cliente y solicita `guard_preflight`. Habilita el acceso al flujo de trabajo solo cuando sea necesario. Un inicio protegido requiere una instantánea inicial completa y tu aprobación local en 90 segundos. Desde la vista previa del informe puedes exportarlo en PDF o TXT.
+Abre **Ajustes → Comprobación del estado → Configurar MCP**, elige el cliente y revisa la configuración. Reinicia el cliente y ejecuta `guard_status`. Para usar `guard_preflight`, activa **Tareas protegidas con aprobación** y reinicia el cliente. El inicio protegido requiere una instantánea completa y tu aprobación en 90 segundos. Desde la vista previa del informe puedes exportar a PDF o TXT.
 
 ## Prepara la recuperación
 

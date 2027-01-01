@@ -1,22 +1,22 @@
-# AI Integrity Guard 0.23.1.1
+# AI Integrity Guard 0.24.2.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · **한국어** · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[사용 설명서](https://suteki.github.io/ai-integrity-guard/0.23.1.1/ko/)** · [README](README.ko.md)
+**[사용 설명서](https://suteki.github.io/ai-integrity-guard/0.24.2.1/ko/)** · [README](README.ko.md)
 
-AI Integrity Guard는 코딩 에이전트가 맥북에서 변경하는 내용을 기록합니다. 작업이 시작되기 전에 스크린샷을 찍고, 파일 차이를 확인한 후 원하는 변경 사항만 되돌릴 수 있습니다.
+AI Integrity Guard는 AI 코딩 에이전트의 작업을 추적하고 원하지 않는 파일 변경을 되돌릴 수 있는 macOS 앱입니다.
 
-## 0.23.1.1 신규 기능
+## 0.24.2.1 신규 기능
 
-글로벌 메뉴에서 15개의 언어를 선택할 수 있습니다. 이번 업데이트에서는 프랑스어, 일본어, 브라질 포르투갈어, 간체중국어, 한국어, 이탈리아어, 폴란드어, 전통 중국어, 터키어, 아랍어, 네덜란드어를 추가했습니다. 아랍어는 오른쪽에서 왼쪽으로 레이아웃을 사용합니다. 명령어와 코드는 원래 방향을 유지합니다.
+- 기록된 구간을 재생하고 경고가 있는 이벤트에 책갈피를 추가한 뒤 저장된 파일 버전을 비교할 수 있습니다. 새 보고서에서 구간별 합계를 확인하세요.
+- 여러 에이전트를 한 화면에서 살펴보고 앱별로 프로세스를 묶거나 개요를 두 번째 화면으로 옮길 수 있습니다. 새 색상 팔레트와 패턴, 대비 설정으로 지도를 더 쉽게 읽을 수 있습니다.
+- Guard를 다시 열면 기존 창으로 돌아갑니다. 기록 새로 고침을 취소하거나 종료 전에 진행 중인 기록을 확인할 수 있습니다. Codex를 다시 연결해도 자동 보호 설정이 유지됩니다.
 
 ## 보안 및 개인정보 보호 검사
 
-**Swift 테스트** · 315 개 통과 · 5 건너뜀
+**테스트** · 393 개 통과 · 5 건너뜀
 
-**보안 및 개인정보 보호** · 8/8 · `guard-privacy-0.23.1.1.zip`
-
-서명된 보고서에 Swift 테스트 집계가 포함됩니다. 검사 범위와 검증 방법은 가이드를 참고하세요.
+**보안 및 개인정보 보호** · 8/8 · `guard-privacy-0.24.2.1.zip`
 
 ## 세션을 추적하세요
 
@@ -41,10 +41,10 @@ AI Integrity Guard는 코딩 에이전트가 맥북에서 변경하는 내용을
 
 ## 설치
 
-Apple 시리얼 기반에서 macOS 14 이상에서 개발자 ID DMG를 사용합니다. 녹화를 먼저 완료하세요. 앱은 0.23.1.1를 표시합니다. 다운로드는 자동 업데이트를 위해 네 부분으로 구성된 버전 0.23.1.1를 사용합니다. 다운로드 폴더에 있는 이미지를 인접한 채크섬 파일과 함께 확인하세요.
+Apple 시리얼 기반에서 macOS 14 이상에서 개발자 ID DMG를 사용합니다. 녹화를 먼저 완료하세요. 앱은 0.24.2.1를 표시합니다. 다운로드는 자동 업데이트를 위해 네 부분으로 구성된 버전 0.24.2.1를 사용합니다. 다운로드 폴더에 있는 이미지를 인접한 채크섬 파일과 함께 확인하세요.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 ```
 
 설치 후 무료 스페이스와 스토리지 캡처 범위를 확인하세요. 활동 로그만으로 파일을 복원할 수 없습니다.

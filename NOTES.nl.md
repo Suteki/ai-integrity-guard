@@ -1,22 +1,22 @@
-# AI Integrity Guard 0.23.1.1
+# AI Integrity Guard 0.24.2.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · **Nederlands**
 
-**[Gebruikershandleiding](https://suteki.github.io/ai-integrity-guard/0.23.1.1/nl/)** · [README](README.nl.md)
+**[Gebruikershandleiding](https://suteki.github.io/ai-integrity-guard/0.24.2.1/nl/)** · [README](README.nl.md)
 
-AI Integrity Guard registreert wat code-agenten wijzigen op jouw Mac. Neem een snapshot op het moment dat je werkt, bekijk de bestandsversies en herstel alleen de wijzigingen die je selecteert.
+AI Integrity Guard voor macOS houdt bij wat AI-programmeeragenten doen en laat je ongewenste bestandswijzigingen ongedaan maken.
 
-## Nieuw in 0.23.1.1
+## Nieuw in 0.24.2.1
 
-Kies uit 15 talen in het wereldmenu. Deze update voegt Frans, Japanse, Braziliaanse Portugees, vereenvoudigd Chinees, Koreaans, Italiaans, Pools, traditioneel Chinees, Turkse, Arabische en Nederlands toe. Arabisch gebruikt een rechts-naar-links layout. Opdrachten en code behouden hun oorspronkelijke richting.
+- Speel een opgenomen periode af, plaats een bladwijzer bij een waarschuwing en vergelijk beschikbare bestandsversies. Een nieuw rapport vat de periode samen.
+- Volg meerdere agents op één scherm, groepeer processen per app en verplaats het overzicht naar een tweede scherm. Nieuwe kleurenpaletten, patronen en contrastopties maken de kaart beter leesbaar.
+- Als je Guard opnieuw opent, keer je terug naar het bestaande venster. Je kunt het vernieuwen van de geschiedenis annuleren en lopende opnamen bekijken voordat je stopt. Bij het opnieuw koppelen van Codex blijft de instelling voor automatische beveiliging behouden.
 
 ## Beveiligings- en privacycontroles
 
-**Swift-tests** · 315 geslaagd · 5 overgeslagen
+**Tests** · 393 geslaagd · 5 overgeslagen
 
-**Beveiliging en privacy** · 8/8 · `guard-privacy-0.23.1.1.zip`
-
-De ondertekende rapporten bevatten de Swift-testresultaten. De handleiding beschrijft de reikwijdte en de verificatie.
+**Beveiliging en privacy** · 8/8 · `guard-privacy-0.24.2.1.zip`
 
 ## Een sessie volgen
 
@@ -41,10 +41,10 @@ De interface, waarschuwingen, rapportages, gidsen en Moonpost-demos zijn beschik
 
 ## Installeer
 
-Gebruik de Developer ID DMG op Apple silicon met macOS 14 of nieuwer. Beëindig eerst de opnames. De app toont 0.23.1.1. De download gebruikt de vierdeelversie 0.23.1.1 voor automatische updates. Controleer het beeld in de downloadmap met de bijbehorende somherstelbestand.
+Gebruik de Developer ID DMG op Apple silicon met macOS 14 of nieuwer. Beëindig eerst de opnames. De app toont 0.24.2.1. De download gebruikt de vierdeelversie 0.24.2.1 voor automatische updates. Controleer het beeld in de downloadmap met de bijbehorende somherstelbestand.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 ```
 
 Controleer de vrije ruimte en de snapshot-afdekking na installatie. Een activiteitslog bestaat niet in staat om een bestand te herstellen.
