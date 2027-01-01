@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.23.0.1
 
-[Podręcznik użytkownika](https://suteki.github.io/ai-integrity-guard/0.23.0.1/pl/) · [Pobierz na Maca](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+[Podręcznik użytkownika](https://suteki.github.io/ai-integrity-guard/0.23.0.1/pl/) · Wersja archiwalna. Instalator i raport weryfikacji zostały wycofane.
 
 
 ### Pierwsze kroki
@@ -50,7 +50,7 @@
 
 Guard może zarejestrować lokalną kopię Twojego projektu przed rozpoczęciem agenta. Podczas działania agenta możesz zobaczyć, które pliki zostały zmienione, jakie narzędzia zostały uruchomione oraz gdzie został nawiązany połączenie. Przeglądaj różnice z jednego lub kilku sesji i przywróć tylko te pliki, które chcesz.
 
-Guard działa samodzielnie. Zadbaj o niego wraz z [Veil](https://suteki.github.io/veil-releases/0.23.0.1/pl/), aby monitorować pracę na ukrytym kopiowaniu Twojego kodu.
+Guard działa samodzielnie. Zadbaj o niego wraz z [Veil](https://suteki.github.io/veil/0.23.0.1/pl/), aby monitorować pracę na ukrytym kopiowaniu Twojego kodu.
 
 ![Z Kiro i pięciu pracowników do dwóch wybranych plików i rekordu odwrócenia](../media/en/moonpost.gif)
 
@@ -60,8 +60,7 @@ Guard działa samodzielnie. Zadbaj o niego wraz z [Veil](https://suteki.github.i
 
 ## Zainstaluj i sprawdź pokrycie
 
-[Pobierz na Maca · 0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
-
+Wersja archiwalna. Instalator i raport weryfikacji zostały wycofane.
 
 Aby zmienić język, otwórz **Ustawienia** i skorzystaj z menu globus w prawym górnym rogu.
 
@@ -502,15 +501,6 @@ Włącz to osobno w każdej aplikacji. Nie izoluje innych agentów, przeglądark
 
 ## Informacje o wersji
 
-[Informacje o wersji · v0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+Wersja archiwalna. Instalator i raport weryfikacji zostały wycofane.
 
 Ta wersja aplikacji i zrzuty ekranu są dostępne po angielsku, ukraińsku, niemiecku i hiszpańsku.
-
-
-Użyj pliku Developer ID DMG dla procesorów z podstawą Apple (Apple silicon) w wersji macOS 14 lub nowszej. Zakończ nagrywanie najpierw. Aplikacja wyświetla wersję 0.23.0.1. Pobieranie pliku wykorzystuje cztero-cyfrową wersję 0.23.0.1 do automatycznego aktualizowania. Sprawdź obraz w folderze pobierania za pomocą pliku sumy kontrolnej obok.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg.sha256
-```
-
-Sprawdź wolne miejsce dysku i pokrycie snapshotów po zainstalowaniu. Log aktywności sam w sobie nie może odzyskać pliku.

@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.22.1
 
-[Guía de uso](https://suteki.github.io/ai-integrity-guard/0.22.1/es/) · [Descargar para Mac](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+[Guía de uso](https://suteki.github.io/ai-integrity-guard/0.22.1/es/) · Edición archivada. Se retiraron el instalador y el informe de verificación.
 
 
 ### Primeros pasos
@@ -49,7 +49,7 @@
 
 Antes de iniciar el agente, Guard puede guardar una instantánea local del proyecto. Durante la sesión puedes ver qué archivos modifica, qué herramientas ejecuta y a qué destinos se conecta. Revisa las diferencias de una o varias sesiones y restaura solo los archivos que elijas.
 
-Guard funciona por sí solo. Combínalo con [Veil](https://suteki.github.io/veil-releases/0.22.1/es/) para supervisar el trabajo con una copia enmascarada del código.
+Guard funciona por sí solo. Combínalo con [Veil](https://suteki.github.io/veil/0.22.1/es/) para supervisar el trabajo con una copia enmascarada del código.
 
 ![De Kiro y cinco agentes a la selección de dos archivos y el registro de la reversión](../media/es/moonpost.gif)
 
@@ -59,8 +59,7 @@ Guard funciona por sí solo. Combínalo con [Veil](https://suteki.github.io/veil
 
 ## Instala Guard y comprueba la cobertura
 
-[Descargar para Mac · 0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
-
+Edición archivada. Se retiraron el instalador y el informe de verificación.
 
 Para cambiar el idioma, abre **Ajustes** y usa el menú del globo terráqueo de la esquina superior derecha.
 
@@ -493,10 +492,6 @@ Cambia los argumentos de la entrada existente sin añadir otro servidor. Reinici
 
 ## Notas de la versión
 
-[Notas de la versión · v0.22.1.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+Edición archivada. Se retiraron el instalador y el informe de verificación.
 
 Esta versión de la aplicación y sus capturas están disponibles en inglés, ucraniano, alemán y español.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.22.1.0-arm64-DeveloperID.dmg.sha256
-```

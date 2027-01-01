@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.23.1.1
 
-[Guia do usuário](https://suteki.github.io/ai-integrity-guard/0.23.1.1/pt-BR/) · [Baixar para Mac](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1)
+[Guia do usuário](https://suteki.github.io/ai-integrity-guard/0.23.1.1/pt-BR/) · Edição arquivada. O instalador e o relatório de verificação foram retirados.
 
 
 ### Primeiros passos
@@ -50,7 +50,7 @@ O **AI Integrity Guard** para macOS acompanha o que os agentes de programação 
 
 O Guard pode realizar um snapshot local do seu projeto antes que o agente inicie. Durante o funcionamento do agente, é possível ver quais arquivos ele modifica, quais ferramentas ele executa e onde ele se conecta. Revise as diferenças de uma ou mais sessões e restaure apenas os arquivos que desejar.
 
-O Guard funciona sozinho. Combine-o com [Veil](https://suteki.github.io/veil-releases/0.23.1.1/pt-BR/) para monitorar o trabalho em uma cópia mascarada do seu código.
+O Guard funciona sozinho. Combine-o com [Veil](https://suteki.github.io/veil/0.23.1.1/pt-BR/) para monitorar o trabalho em uma cópia mascarada do seu código.
 
 ![De Kiro e cinco trabalhadores a dois arquivos selecionados e um registro de rollback](../media/pt-BR/moonpost.gif)
 
@@ -60,8 +60,7 @@ O Guard funciona sozinho. Combine-o com [Veil](https://suteki.github.io/veil-rel
 
 ## Instale e verifique a cobertura
 
-[Baixar para Mac · 0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1)
-
+Edição arquivada. O instalador e o relatório de verificação foram retirados.
 
 Para mudar o idioma, abra **Configurações** e use o menu de globo no canto superior direito.
 
@@ -502,20 +501,6 @@ Habilite-o separadamente em cada aplicativo. Ele não isolará outros agentes, n
 
 ## Notas da versão
 
-[Notas da versão · v0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1)
-
+Edição arquivada. O instalador e o relatório de verificação foram retirados.
 
 Escolha entre 15 idiomas no menu Global. Esta atualização adiciona francês, japonês, português brasileiro, chinês simplificado, coreano, italiano, polonês, chinês tradicional, turco, árabe e holandês. O árabe utiliza um layout de direita para esquerda. Comandos e código mantêm sua direção original.
-
-
-
-### Instale
-
-
-Use o ID do Desenvolvedor DMG no Apple Silicon com macOS 14 ou posterior. Finalize os gravações primeiro. O aplicativo exibe 0.23.1.1. O download utiliza a versão de quatro partes 0.23.1.1 para atualizações automáticas. Verifique a imagem no seu pasta de download com o arquivo de somador adjacente.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
-```
-
-Verifique o espaço livre e a cobertura das snapshots após a instalação. Um log de atividades sozinho não pode restaurar um arquivo.

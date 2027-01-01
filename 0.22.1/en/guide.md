@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.22.1
 
-[User guide](https://suteki.github.io/ai-integrity-guard/0.22.1/en/) · [Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+[User guide](https://suteki.github.io/ai-integrity-guard/0.22.1/en/) · Archived edition. The installer and verification report have been withdrawn.
 
 
 ### Getting started
@@ -49,7 +49,7 @@
 
 Guard can take a local snapshot of your project before an agent starts. As the agent works, you can see which files it changes, which tools it runs and where it connects. Review the differences from one or more sessions and restore only the files you select.
 
-Guard works on its own. Pair it with [Veil](https://suteki.github.io/veil-releases/0.22.1/en/) to monitor work on a masked copy of your code.
+Guard works on its own. Pair it with [Veil](https://suteki.github.io/veil/0.22.1/en/) to monitor work on a masked copy of your code.
 
 ![From Kiro and five workers to two selected files and a rollback record](../media/en/moonpost.gif)
 
@@ -59,8 +59,7 @@ Guard works on its own. Pair it with [Veil](https://suteki.github.io/veil-releas
 
 ## Install and check coverage
 
-[Download for Mac · 0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
-
+Archived edition. The installer and verification report have been withdrawn.
 
 To change the language, open **Settings** and use the globe menu in the upper right.
 
@@ -493,10 +492,6 @@ In the existing entry, replace the arguments instead of adding a second server. 
 
 ## Release notes
 
-[Release notes · v0.22.1.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+Archived edition. The installer and verification report have been withdrawn.
 
 This version of the app and its screenshots are available in English, Ukrainian, German and Spanish.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.22.1.0-arm64-DeveloperID.dmg.sha256
-```

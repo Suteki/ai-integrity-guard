@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.22.1
 
-[使用手冊](https://suteki.github.io/ai-integrity-guard/0.22.1/zh-Hant/) · [下載 Mac 版](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+[使用手冊](https://suteki.github.io/ai-integrity-guard/0.22.1/zh-Hant/) · 封存版本。安裝程式和驗證報告已下架。
 
 
 ### 快速入門
@@ -49,7 +49,7 @@
 
 Guard 可在代理程序啟動前，對您的專案取一個本地快照。當代理程序運作時，您可看到它所修改的檔案、所執行的工具以及連接的位址。可比對一個或多個會話的差異，並僅恢復您選擇的檔案。
 
-Guard 會獨立運作。搭配 [Veil](https://suteki.github.io/veil-releases/0.22.1/zh-Hant/) 來監控您程式碼的掩碼複本。
+Guard 會獨立運作。搭配 [Veil](https://suteki.github.io/veil/0.22.1/zh-Hant/) 來監控您程式碼的掩碼複本。
 
 ![從 Kiro 與五名工人到兩份選定檔案與一次回滾記錄](../media/en/moonpost.gif)
 
@@ -59,8 +59,7 @@ Guard 會獨立運作。搭配 [Veil](https://suteki.github.io/veil-releases/0.2
 
 ## 安裝並檢查覆蓋範圍
 
-[下載 Mac 版 · 0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
-
+封存版本。安裝程式和驗證報告已下架。
 
 要更換語言，請開啟 **設定**，並在右上角使用地球圖標選項。
 
@@ -493,10 +492,6 @@ args = ["--mcp", "--workflow"]
 
 ## 版本說明
 
-[版本說明 · v0.22.1.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+封存版本。安裝程式和驗證報告已下架。
 
 此版本的應用程式與螢幕截圖提供英文、烏克蘭文、德文與西班牙文版本。
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.22.1.0-arm64-DeveloperID.dmg.sha256
-```

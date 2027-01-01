@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="uk" dir="ltr" data-product="guard" data-version="0.24.2.1">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AI Integrity Guard для macOS показує, що роблять ШІ-агенти під час роботи з кодом, і дає змогу скасувати небажані зміни у файлах."><title>AI Integrity Guard 0.24.2.1 · Посібник користувача</title>
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/uk/"><link rel="alternate" hreflang="en" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/en/"><link rel="alternate" hreflang="uk" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/uk/"><link rel="alternate" hreflang="de" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/de/"><link rel="alternate" hreflang="es" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/es/"><link rel="alternate" hreflang="fr" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/fr/"><link rel="alternate" hreflang="ja" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/ja/"><link rel="alternate" hreflang="pt-BR" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/pt-BR/"><link rel="alternate" hreflang="zh-Hans" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/zh-Hans/"><link rel="alternate" hreflang="zh-Hant" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/zh-Hant/"><link rel="alternate" hreflang="ko" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/ko/"><link rel="alternate" hreflang="it" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/it/"><link rel="alternate" hreflang="pl" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/pl/"><link rel="alternate" hreflang="tr" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/tr/"><link rel="alternate" hreflang="ar" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/ar/"><link rel="alternate" hreflang="nl" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/nl/">
+<link rel="icon" href="../../guard.png"><link rel="stylesheet" href="../../book.css">
+<script src="../../theme.js"></script><script src="../../book.js" defer></script></head>
+<body data-copy="Скопіювати" data-done="Скопійовано" data-empty="Збігів немає. Спробуй інше слово.">
+<a href="#content" class="skip">До вмісту</a>
+<header><div class="bar">
+<button id="menu" aria-label="Усі розділи" aria-controls="chapters" aria-expanded="false"><svg class="i menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+<a class="brand" aria-label="AI Integrity Guard" href="#overview"><img width="40" height="40" src="../../guard.png" alt=""><bdi>AI Integrity Guard</bdi></a>
+<span class="kind">Посібник користувача</span><label class="choose version"><bdi>0.24.2.1</bdi><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="version" aria-label="Версія"><option value="0.24.2.1" selected>0.24.2.1</option><option value="0.23.1.1" >0.23.1.1</option><option value="0.23.0.1" >0.23.0.1</option><option value="0.22.1" >0.22.1</option></select></label>
+<button id="find" aria-haspopup="dialog" aria-label="Пошук у посібнику"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg><span>Пошук у посібнику</span><kbd>⌘ K</kbd></button>
+<label class="choose lang"><svg class="i globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20Z"/></svg><span>Українська</span><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="lang" aria-label="Мова"><option dir="auto" lang="en" value="en" >English</option><option dir="auto" lang="uk" value="uk" selected>Українська</option><option dir="auto" lang="de" value="de" >Deutsch</option><option dir="auto" lang="es" value="es" >Español</option><option dir="auto" lang="fr" value="fr" >Français</option><option dir="auto" lang="ja" value="ja" >日本語</option><option dir="auto" lang="pt-BR" value="pt-BR" >Português do Brasil</option><option dir="auto" lang="zh-Hans" value="zh-Hans" >简体中文</option><option dir="auto" lang="zh-Hant" value="zh-Hant" >繁體中文</option><option dir="auto" lang="ko" value="ko" >한국어</option><option dir="auto" lang="it" value="it" >Italiano</option><option dir="auto" lang="pl" value="pl" >Polski</option><option dir="auto" lang="tr" value="tr" >Türkçe</option><option dir="auto" lang="ar" value="ar" >العربية</option><option dir="auto" lang="nl" value="nl" >Nederlands</option></select></label>
+<button id="theme" aria-label="Змінити тему" title="Змінити тему"><svg class="i moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg class="i sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></button>
+<a class="repo" href="https://github.com/Suteki/ai-integrity-guard">GitHub<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a>
+</div></header>
+<div class="wrap">
+<div id="scrim"></div>
+<nav id="chapters" aria-label="Усі розділи"><h2>Перші кроки</h2><a href="#overview">Огляд</a><a href="#install">Встановлення й перевірка захисту</a><a href="#cases">Робота з агентами</a><a href="#limits">Межі відновлення</a><h2>Приклад проєкту</h2><a href="#moonpost">Збережи маршрут і поверни запас пального</a><h2>Інструкції</h2><a href="#g-connect">Автозахист агентів</a><a href="#g-run">Захищений запуск</a><a href="#g-activity">Стрічка дій</a><a href="#pulse">Як простежити роботу агентів</a><a href="#replay">Відтворення</a><a href="#g-history">Історія сесій</a><a href="#g-points">Точки відновлення</a><a href="#g-storage">Історія Guard</a><a href="#g-rules">Фаєрвол агентів</a><a href="#firewall">Як вирішити, чи дозволяти запит</a><a href="#g-skills">Скіли</a><a href="#g-reports">Статистика</a><a href="#g-isolation">Ізоляція</a><a href="#g-recovery">Стан системи</a><a href="#connected">Робота з Veil</a><a href="#recovery">Як зберегти можливість відновлення</a><h2>Довідник</h2><a href="#shortcuts">Клавіатурні скорочення та параметри</a><a href="#accessibility">Доступність</a><a href="#terminal">Термінал і MCP</a><a href="#cli-reference">Довідник CLI</a><a href="#mcp-tools">Інструменти MCP</a><a href="#offline">Автономний режим</a><a href="#cancel">Керування завданням</a><a href="#release">Зміни у версії</a><div class="navtools"><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Завантажити для Mac</a><button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg> Роздрукувати посібник</button><a class="pair" href="https://suteki.github.io/veil/0.24.2.1/uk/#connected"><img src="../../veil.png" alt="" width="26" height="26">Veil<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">GitHub <svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></div></nav>
+<main id="content" tabindex="-1"><article id="overview" data-nav="Огляд" data-category="start">
+        <div class="crumb"><span>Перші кроки</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">AI Integrity Guard</h1>
+        <div class="text"><div class="lead"><p><strong>AI Integrity Guard</strong> для macOS показує, що роблять ШІ-агенти під час роботи з кодом, і дає змогу скасувати небажані зміни у файлах.</p>
+</div>
+            <p>До запуску агента Guard може зберегти локальний знімок проєкту. Під час сесії видно, які файли агент змінює, які інструменти запускає й куди підключається. Переглянь зміни за одну чи кілька сесій і віднови зі знімка лише вибрані файли.</p>
+
+            <div class="ctas"><a class="primary" href="#install">Встановлення<svg class="i arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="demo" href="../media/uk/moonpost.gif"><svg class="i play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg>Переглянути демо</a></div>
+            <figure><a class="shot" href="../media/uk/tree.png" title="Відкрити зображення"><img src="../media/uk/tree.png" alt="AI Integrity Guard · Moonpost" fetchpriority="high"></a>
+            <figcaption><p><em>Moonpost, рейс MP-07. Справжній інтерфейс Guard із вигаданими агентами й трафіком. Демонстрація змінює п’ять файлів на диску й відкочує два. Показники процесора, квот і токенів наведено для прикладу.</em></p>
+</figcaption></figure>
+            <p>Guard працює самостійно. Разом із <a href="https://suteki.github.io/veil/0.24.2.1/uk/">Veil</a> він також показує, що агент робить із маскованою копією коду.</p>
+</div>
+        <footer><span></span><a href="#install"><small>Далі</small><span>Встановлення й перевірка захисту</span></a></footer></article><article id="install" data-nav="Встановлення й перевірка захисту" data-category="start">
+        <div class="crumb"><span>Перші кроки</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Встановлення й перевірка захисту</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">Завантажити для Mac · 0.24.2.1</a></p>
+<p>Повторний запуск повертає до активного вікна того самого облікового запису macOS. CLI та MCP можуть працювати паралельно.</p>
+<p>Щоб змінити мову, відкрий <strong>Налаштування</strong> й скористайся меню зі значком глобуса вгорі праворуч.</p>
+<ol>
+<li>На Mac з Apple silicon і macOS 14 або новішою відкрий підписаний і нотаризований DMG. Перетягни <strong>AI Integrity Guard</strong> у «Програми» й запусти звідти. Залиш одну активну копію. Перед заміною застосунку заверши записи.</li>
+<li>У <strong>Налаштуваннях → Захист</strong> підключи клієнт. Codex Desktop і CLI, Antigravity, Gemini CLI та Claude Code підтримують обробники подій. Якщо клієнт попросить, підтвердь довіру й почни нову сесію. Для іншого інструмента вибери <strong>Захищений запуск</strong> і вкажи команду.</li>
+<li>У розділі <strong>Стан системи</strong> запусти <strong>Перевірку відновлення</strong> на тимчасових файлах. Переконайся, що вибрано потрібну папку, на диску вистачає місця й початковий знімок готовий. Самого підключення обробника недостатньо.</li>
+</ol>
+<p><a class="picture" href="../media/uk/protection.png">Підключення агентів</a> · <a class="picture" href="../media/uk/history.png">Історія сесій</a> · <a class="picture" href="../media/uk/activity.png">Стрічка подій</a></p>
+</div>
+        <footer><a href="#overview"><small>Назад</small><span>Огляд</span></a><a href="#cases"><small>Далі</small><span>Робота з агентами</span></a></footer></article><article id="cases" data-nav="Робота з агентами" data-category="start">
+        <div class="crumb"><span>Перші кроки</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Робота з агентами</h1>
+        <div class="text"><p><strong>Бачу Codex на карті. Чи зможу відкотити наступну правку?</strong> Перевір <a class="picture" href="../media/uk/protection.png">підключення агента</a> та відкрий новий чат у папці проєкту. Знайди статус <strong>Знімок готовий</strong> саме для цієї папки. Якщо бракує місця, відклади завдання. Звільнення місця після правок не поверне початкових версій.</p>
+<p><strong>Двоє агентів змінили проєкт, а я виправив конфігурацію.</strong> В <a class="picture" href="../media/uk/history.png">історії сесій</a> вибери обидва запуски. Залиш <code>config.json</code> без позначки, щоб зберегти свої правки. У попередньому перегляді відкату звір, що вибрано лише згенеровані файли.</p>
+<p><strong>Нова навичка просить доступ до незнайомого домену.</strong> Якщо Guard запитує дозвіл, відхили поточний запит. Перевір, <a class="picture" href="../media/uk/skills.png">звідки взялася навичка та хто її викликав</a>. З’ясуй, чи належить домен потрібному сервісу. За спільною IP-адресою неможливо визначити ініціатора.</p>
+<p><strong>За ніч різко зросло використання токенів.</strong> У <a class="picture" href="../media/uk/statistics.png">статистиці</a> вибери день і порівняй агентів та моделі. Якщо приріст припадає на кешовані вхідні токени, звір фактичну суму в рахунку провайдера.</p>
+</div>
+        <footer><a href="#install"><small>Назад</small><span>Встановлення й перевірка захисту</span></a><a href="#limits"><small>Далі</small><span>Межі відновлення</span></a></footer></article><article id="limits" data-nav="Межі відновлення" data-category="start">
+        <div class="crumb"><span>Перші кроки</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Межі відновлення</h1>
+        <div class="text"><ul>
+<li>Перевір статус <strong>Знімок готовий</strong> для потрібного проєкту. Через брак місця, прав або недоступну папку може залишитися лише запис активності. Зберігай незалежну резервну копію.</li>
+<li>Знімок папки може містити приховані файли й облікові дані. Захищай експортовані архіви, переглядай звіти перед передачею. Очищення історії може видалити версії, потрібні для відновлення.</li>
+<li>Правки іншого процесу в цій папці можуть потрапити до того ж списку змін. Відкат не поверне вже надіслані дані, не скасує дії віддалених API й не відновить весь Mac.</li>
+<li>Одне з’єднання може обслуговувати багато запитів. Видимість зашифрованого трафіку, дочірніх процесів та інструментів без обробників обмежена. Для ізоляції оригіналу працюй у гостьовій системі.</li>
+</ul>
+</div>
+        <footer><a href="#cases"><small>Назад</small><span>Робота з агентами</span></a><a href="#moonpost"><small>Далі</small><span>Збережи маршрут і поверни запас пального</span></a></footer></article><article id="moonpost" data-nav="Збережи маршрут і поверни запас пального" data-category="example">
+        <div class="crumb"><span>Приклад проєкту</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Збережи маршрут і поверни запас пального</h1>
+        <div class="text"><p>У демопроєкті Moonpost агент покращив маршрут доставки, але водночас зменшив запас пального й залишив файл налагодження. Збережи новий маршрут і скасуй дві зайві зміни.</p>
+<p><a href="../examples/moonpost-guard.zip">Завантаж Moonpost</a> і розпакуй у нову папку. Для вправи не потрібен обліковий запис моделі. У README в архіві пояснено команду копіювання.</p>
+<ol>
+<li>Натисни <strong>⌘N</strong>, вибери лише <code>Moonpost/Before</code>, потім <strong>Власна команда</strong>. Встав цей рядок.</li>
+</ol>
+<div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
+</code></pre></div>
+<ol start="2">
+<li>Натисни <strong>Підготувати запуск</strong>. Перевір шлях і початковий знімок, потім натисни <strong>Запустити</strong>. Відкрий <a class="picture" href="../media/uk/session.png">сесію</a> і <a class="picture" href="../media/uk/files.png">порівняй версії файла</a>. У маршруті 48 посилок і три зупинки, а запас пального впав до 5%.</li>
+<li>Познач лише <code>flight.json</code> і <code>debug.trace</code>. Натисни <strong>Переглянути відкат… → Безпечний</strong>. Переконайся, що бачиш одну заміну й одне видалення. Якщо є інші шляхи, скасуй дію.</li>
+<li>Натисни <strong>Відкотити · 2</strong>. Перевір <a class="picture" href="../media/uk/result.png">запис про відкат</a>. Запас знову становить 20%, файл налагодження зник. Маршрут, мапа й тест залишилися.</li>
+</ol>
+<p><a class="shot" href="../media/uk/rollback.png" title="Відкрити зображення"><img alt="Безпечний відкат з однією заміною та одним видаленням" decoding="async" loading="lazy" src="../media/uk/rollback.png"/></a></p>
+<p>У Пульсі агентів також можна переглянути <a class="picture" href="../media/uk/batch.png">групу поточних змін</a>. Щоб скасувати кілька запусків, вибери їх в <strong>Історії сесій</strong> і переглянь спільний список змін. Безпечний режим пропускає конфлікти, прогалини в історії та правки з невідомим авторством. Перед зміною режиму перевір перетини. Якщо над проєктом працюватиме кілька агентів, заздалегідь створи точку відновлення.</p>
+</div>
+        <footer><a href="#limits"><small>Назад</small><span>Межі відновлення</span></a><a href="#g-connect"><small>Далі</small><span>Автозахист агентів</span></a></footer></article><article id="g-connect" data-nav="Автозахист агентів" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Автозахист агентів</h1>
+        <div class="text"><p><strong>Налаштування → Захист → Автозахист агентів</strong> · Увімкнено за замовчуванням для підключених агентів. Зніми галочку, щоб призупинити автоматичний запис і перевірку адрес. Повторне підключення збереже вибір.</p>
+<p>Спершу випробуй підключення на тимчасовому проєкті. Попроси агента створити лише один файл <code>check.txt</code> і відкрий відповідний запис у Guard.</p>
+<ol>
+<li><strong>Налаштування → Захист → Автозахист агентів → Підключити</strong> (⌘,). Підключи потрібні клієнти й почни нову сесію.</li>
+<li><strong>Перевірити канал</strong>. Успішна перевірка підтверджує лише зв’язок. Знімок не створюється.</li>
+<li>Перш ніж дати агенту справжній проєкт, перевір, чи є статус <strong>Знімок готовий</strong>.</li>
+</ol>
+<h3 id="g-connect--1">Клієнт</h3>
+<ul>
+<li><strong>Codex Desktop / CLI</strong> · Підтвердь команди Guard у Hooks. Запис починається з твого запиту й триває до повідомлення про завершення.</li>
+<li><strong>Antigravity</strong> · Кілька проміжних звернень до моделі можуть належати до одного запису. Дочекайся завершення основного запиту.</li>
+<li><strong>Gemini CLI</strong> · Перевір події початку й завершення кроку агента або закінчення сесії.</li>
+<li><strong>Claude Code</strong> · Знайди запит і подію зупинки, помилки або завершення сесії.</li>
+</ul>
+<p><strong>Лише журнал · без знімка</strong>. Перевір резерв вільного місця або вибери меншу папку. Одного журналу недостатньо для відновлення файлів.</p>
+<p><strong>Від’єднати</strong>. Від’єднуй клієнт після завершення поточного завдання.</p>
+<p><a class="shot" href="../media/uk/protection.png" title="Відкрити зображення"><img alt="Автозахист агентів" decoding="async" loading="lazy" src="../media/uk/protection.png"/></a></p>
+</div>
+        <footer><a href="#moonpost"><small>Назад</small><span>Збережи маршрут і поверни запас пального</span></a><a href="#g-run"><small>Далі</small><span>Захищений запуск</span></a></footer></article><article id="g-run" data-nav="Захищений запуск" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Захищений запуск</h1>
+        <div class="text"><p>Для перевірки вибери порожню папку поза репозиторієм. Один раз виконай <code>touch check.txt</code>. Має з’явитися один новий файл.</p>
+<ol>
+<li><strong>⌘N → Вибрати папку → Власна команда</strong>. Вибери неінтерактивну команду без паролів і ключів.</li>
+<li><strong>Захистити додаткову папку</strong>. Перевір приховані файли й додаткові папки.</li>
+<li><strong>Підготувати запуск → Запустити</strong> → Файли → Різниця</li>
+</ol>
+<p><strong>Налаштування → Інтеграції → Додати власного агента</strong>. Вибери виконуваний файл агента. За спільним інтерпретатором, наприклад Node.js, можна помилково врахувати сторонні процеси.</p>
+<p><strong>Cursor / GitHub Copilot</strong> · <strong>Інтеграції → Скопіювати налаштування подій</strong>. Перевір фрагмент і додай потрібні записи до налаштувань клієнта. Саме копіювання нічого не змінює. Події самі по собі не дають знімка.</p>
+<p><strong>Налаштування → Спостереження → Розпізнавати процеси агентів у фоні</strong>. Події папки не визначають автора. Для відкату створи точку до внесення змін.</p>
+</div>
+        <footer><a href="#g-connect"><small>Назад</small><span>Автозахист агентів</span></a><a href="#g-activity"><small>Далі</small><span>Стрічка дій</span></a></footer></article><article id="g-activity" data-nav="Стрічка дій" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Стрічка дій</h1>
+        <div class="text"><p>Один процес читає файл, а інший передає дані. Перш ніж пов’язувати ці події, з’ясуй, хто запустив кожен процес.</p>
+<ol>
+<li><strong>⇧⌘L → Пульс агентів → Дерево</strong>. Знайди дочірній процес за PID, відкрий його й перевір батьківський процес і тривалість роботи.</li>
+<li><strong>Ресурси</strong>. Рядок агента включає дочірні процеси. Довжина смуги показує частку від максимуму в стовпці.</li>
+<li><strong>Напрямки</strong>. Стрілки показують напрямок трафіку. Спільна адреса не підтверджує зв’язок між агентами.</li>
+<li><strong>⇧⌘A → Стрічка дій → 15 хв → Пауза</strong>. Пауза зупиняє лише оновлення екрана. Запис триває.</li>
+<li><strong>Показати тільки позначені записи</strong> · Шлях, агент або адреса</li>
+</ol>
+<p><strong>Мережа → Діагностика для цього запуску</strong> · Отримано / Надіслано / З’єднання / Запити інтеграцій</p>
+<p><a class="shot" href="../media/uk/activity.png" title="Відкрити зображення"><img alt="Стрічка дій" decoding="async" loading="lazy" src="../media/uk/activity.png"/></a></p>
+</div>
+        <footer><a href="#g-run"><small>Назад</small><span>Захищений запуск</span></a><a href="#pulse"><small>Далі</small><span>Як простежити роботу агентів</span></a></footer></article><article id="pulse" data-nav="Як простежити роботу агентів" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Як простежити роботу агентів</h1>
+        <div class="text"><p><a class="shot" href="../media/uk/tree.png" title="Відкрити зображення"><img alt="Kiro, RTK, анонімайзер і п’ять гілок виконання в Пульсі агентів" decoding="async" loading="lazy" src="../media/uk/tree.png"/></a></p>
+<p>У <strong>Пульсі агентів</strong> відкрий вузол, щоб побачити, хто запустив процес, що він робив, скільки часу працює та які файли й з’єднання вдалося визначити. У демонстрації Kiro через RTK й анонімайзер делегує роботу Codex, Antigravity, Claude Code і двом локальним виконавцям Qwen3 та Qwen4. У вправі з архіву працює одна локальна команда.</p>
+<ul>
+<li>Порівняй <a class="picture" href="../media/uk/resources.png">ресурси процесів</a>. <strong>Шкала часу</strong> покаже одночасну роботу, а <strong>Напрямки</strong> згрупують з’єднання. Зайві представлення можна приховати в налаштуваннях.</li>
+<li>У <a class="picture" href="../media/uk/statistics.png">Статистиці</a> відфільтруй календар за агентами й моделями. Колір позначає лідера, насиченість показує загальну активність. Порівняй вхідні, кешовані й вихідні токени та квоти, які повідомляє провайдер. Guard оцінює економію RTK за доступними вимірами. Прочерк означає, що даних немає.</li>
+<li>Перевір <a class="picture" href="../media/uk/suspicious.png">підозрілі події</a> й <a class="picture" href="../media/uk/skills.png">навички</a>. Якщо завантажений файл одразу передали інтерпретатору, з’ясуй джерело, вміст і хто його запустив. Саме попередження ще не доводить злого наміру.</li>
+</ul>
+</div>
+        <footer><a href="#g-activity"><small>Назад</small><span>Стрічка дій</span></a><a href="#replay"><small>Далі</small><span>Відтворення</span></a></footer></article><article id="replay" data-nav="Відтворення" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Відтворення</h1>
+        <div class="text"><p><strong>Усі групи → За застосунком</strong> · Порівняй усі групи чи об’єднай процеси за застосунком. Два PID можуть стосуватися одного чату.</p>
+<p><strong>⌥⌘L</strong> · <strong>Спостерігати на весь екран</strong> · Спершу перенеси вікно на потрібний монітор. Щоб повернутися, натисни Esc.</p>
+<h3 id="replay--1">Пульс агентів → Мапа → Відтворення</h3>
+<p>Вибери агента, проєкт і канали. Клацни на шкалі часу або переведи на неї фокус і натискай ← та →. Пробіл запускає чи зупиняє відтворення. Перемикання виглядів зберігає позицію.</p>
+<p><strong>Пауза на ризиках</strong> · Зупиняє відтворення на позначеній події. Запис триває.</p>
+<p><strong>Додати закладку → Закладки</strong> · Збережи поточну подію й повернися до неї через сусіднє меню. Очищення історії видаляє закладки.</p>
+<h3 id="replay--2">Вибраний інтервал</h3>
+<p><strong>Порівняти → Події</strong> · Задай A і B або протягни курсор із затиснутим Shift. Фільтри подій звужують список. Порівняй перший і останній доступні знімки в інтервалі. Різниця між ними не встановлює часу й автора зміни.</p>
+<p><strong>Порівняти → Знімки → Перегляд відкату</strong> · У головному вікні вибери повні сесії з обома знімками. Фільтри подій не обмежують перелік файлів. Звір шляхи й зніми зайві позначки перед підтвердженням. Guard пропустить конфлікти.</p>
+<p><strong>Звіт</strong> · Експортуй вибраний або видимий інтервал у PDF чи TXT.</p>
+</div>
+        <footer><a href="#pulse"><small>Назад</small><span>Як простежити роботу агентів</span></a><a href="#g-history"><small>Далі</small><span>Історія сесій</span></a></footer></article><article id="g-history" data-nav="Історія сесій" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Історія сесій</h1>
+        <div class="text"><p>Якщо два агенти редагували <code>route.json</code>, призупини запис у файл з обох боків і збережи власні правки окремо.</p>
+<ol>
+<li><strong>⌘2 → ⌘F</strong> · Проєкт, файл, агент або PID. Сесії без знімків доступні в журналі. Вони не підтверджують відсутність змін.</li>
+<li><strong>Карта змін</strong> → <code>route.json</code></li>
+<li><strong>Файли → До / Після / Різниця</strong>. Перевір, чи є в пізнішій версії зміна, яку потрібно зберегти.</li>
+<li><strong>Вибрати сесії → Переглянути зміни → Перегляд відкату</strong> (⇧⌘R). Вибери обидва запуски. Скинь фільтри та перевір усі вибрані шляхи, включно з видаленнями, перед підтвердженням.</li>
+</ol>
+<h3 id="g-history--1">Перегляд відкату</h3>
+<ul>
+<li><strong>Безпечний</strong>. Пропускає конфлікти, прогалини й правки з невідомим автором.</li>
+<li><strong>Об’єднати правки</strong>. Зберігає сумісні текстові зміни. Пропускає файли з нерозв’язаними конфліктами.</li>
+<li><strong>Повністю відновити</strong>. Повертає вибрані шляхи кожного проєкту до початку найранішої обраної сесії. Пізніші зміни можна втратити.</li>
+</ul>
+<p><strong>Скасувати відкат</strong>. Щоб скасувати відкат, відкрий його новий запис, перевір зворотний план і підтвердь. Для кількох проєктів переглянь кожен запис окремо.</p>
+<p><a class="shot" href="../media/uk/files.png" title="Відкрити зображення"><img alt="Історія сесій" decoding="async" loading="lazy" src="../media/uk/files.png"/></a></p>
+</div>
+        <footer><a href="#replay"><small>Назад</small><span>Відтворення</span></a><a href="#g-points"><small>Далі</small><span>Точки відновлення</span></a></footer></article><article id="g-points" data-nav="Точки відновлення" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Точки відновлення</h1>
+        <div class="text"><p>Зафіксуй стан папки перед міграцією. Додай дату до назви.</p>
+<ol>
+<li><strong>⇧⌘S → Назва точки → Зберегти точку</strong>. Дочекайся завершення запису у файли. Перевір папку та пропущені елементи.</li>
+<li><strong>Точки відновлення → Порівняти з Mac</strong>. Після міграції переглянь відмінності й вибери лише потрібні для відновлення шляхи.</li>
+<li><strong>Налаштування → Сховище → Розклад, поки Guard працює → Папка для розкладу</strong>. Вибери інтервал і залиш Guard запущеним.</li>
+<li><strong>Вибрати зовнішнє сховище</strong>. Вибери сумісний диск місткістю щонайменше як у внутрішнього. Для читання версій диск має бути підключений.</li>
+</ol>
+<p><strong>Запустити резервування Time Machine</strong>. Спершу налаштуй диск Time Machine у Системних параметрах. Власні точки Guard доступні незалежно від цього.</p>
+</div>
+        <footer><a href="#g-history"><small>Назад</small><span>Історія сесій</span></a><a href="#g-storage"><small>Далі</small><span>Історія Guard</span></a></footer></article><article id="g-storage" data-nav="Історія Guard" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Історія Guard</h1>
+        <div class="text"><p>Перед переходом на інший Mac заверши активні записи й підключи диски зі збереженими версіями.</p>
+<ol>
+<li><strong>Налаштування → Сховище → Керування даними</strong> · Історія Guard</li>
+<li><strong>Експортувати → Я зберіг ключ → Вибрати папку й експортувати</strong>. Збережи архів поза проєктом.</li>
+<li><strong>Імпортувати → Вибрати архів → Ключ архіву → Перевірити архів</strong>. Зберігай ключ окремо від архіву. Перевір архів перед очищенням історії.</li>
+<li><strong>Імпортувати</strong>. Імпортуй лише власний архів. Проєкти залишаються без змін.</li>
+</ol>
+<p><strong>Очистити все</strong>. Очищення видаляє також закріплені точки та пов’язані версії на підключених дисках.</p>
+</div>
+        <footer><a href="#g-points"><small>Назад</small><span>Точки відновлення</span></a><a href="#g-rules"><small>Далі</small><span>Фаєрвол агентів</span></a></footer></article><article id="g-rules" data-nav="Фаєрвол агентів" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Фаєрвол агентів</h1>
+        <div class="text"><p>Перш ніж вибирати тривалість дозволу для реального сервісу, перевір правило на вигаданому домені.</p>
+<ol>
+<li><strong>Безпека → Фаєрвол агентів → Розумний захист</strong>. Захист охоплює лише підтримувані виклики інструментів і керований тунель.</li>
+<li><strong>Список ризику → Запитувати</strong>. Додай <code>orbit.example</code>. Правило також охоплює <code>data.orbit.example</code>.</li>
+<li><strong>Дозволити раз / Поточна сесія</strong>. Дозвіл на один виклик чи з’єднання або до кінця кроку агента чи захищеного запуску.</li>
+<li><strong>Винятки → Відкликати</strong>. Явні заборони мають пріоритет.</li>
+</ol>
+<p><strong>Додати правило → Адреса → Порт → Строк дії</strong> · На 1 годину / На 24 години</p>
+<p><strong>Список ризику → Файл</strong> · Імпортувати / Експортувати власний список / Експортувати весь список</p>
+<p><strong>HaGeZi TIF Mini</strong> · Завантажити → Застосувати → Оновлювати кожні 8 годин</p>
+<p><strong>Керувати HTTPS → Закрити з’єднання</strong>. Для захищеної команди потрібен клієнт, що підтримує проксі CONNECT з автентифікацією. Поточна передача може перерватися. Агент зможе встановити нове з’єднання.</p>
+<p><strong>Заборони для агентів → Заблокувати папку</strong>. Папка й увесь її вміст блокуються від наступного захищеного запуску. Правила поширюються на всіх агентів у захищених запусках. Права інших програм не змінюються.</p>
+<p><a class="shot" href="../media/uk/access.png" title="Відкрити зображення"><img alt="Фаєрвол агентів" decoding="async" loading="lazy" src="../media/uk/access.png"/></a></p>
+</div>
+        <footer><a href="#g-storage"><small>Назад</small><span>Історія Guard</span></a><a href="#firewall"><small>Далі</small><span>Як вирішити, чи дозволяти запит</span></a></footer></article><article id="firewall" data-nav="Як вирішити, чи дозволяти запит" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Як вирішити, чи дозволяти запит</h1>
+        <div class="text"><p><a class="shot" href="../media/uk/prompt.png" title="Відкрити зображення"><img alt="Запит до вигаданого піддомену збігся з правилом для основного домену" decoding="async" loading="lazy" src="../media/uk/prompt.png"/></a></p>
+<p>У розділі <strong>Безпека → Фаєрвол агентів</strong> вибери <strong>Розумний захист</strong>. У розділі <strong>Безпека → Список ризику</strong> вибери <strong>Запитувати</strong>. Відкрий <a class="picture" href="../media/uk/threats.png">список адрес</a>, додай <code>orbit.example</code> й увімкни запит дозволу для підтримуваних інструментів. У прикладі правило охоплює <code>data.orbit.example</code>. Заблокуй виклик або дозволь його разово, на сесію чи за постійним правилом. Видали виняток, коли він стане непотрібним.</p>
+<ul>
+<li><strong>Спостереження</strong> показує збіги. Режим <strong>Спочатку питати</strong> запитує про незнайомі адреси, а <strong>Лише дозволені</strong> пропускає охоплені запити за явним дозволом. Обмеж правило адресою, портом, агентом і терміном дії. Меню <strong>Файл</strong> дозволяє імпортувати й експортувати список. З URL залишається лише назва хоста. За потреби завантаж список HaGeZi й переглянь його перед застосуванням чи ввімкненням автооновлень.</li>
+<li>Для сумісної команди в захищеному запуску ввімкни <strong>Керувати HTTPS</strong>. Клієнт має підтримувати проксі CONNECT з автентифікацією. Дія <a class="picture" href="../media/uk/connection.png">Закрити з’єднання</a> завершує кероване з’єднання. Щоб завадити повторному підключенню через цей канал, додай правило блокування. На знімку показано змодельоване з’єднання.</li>
+<li>Окремо перевір <a class="picture" href="../media/uk/access.png">правила доступу до файлів і папок</a>. Перед запуском агента звір <a class="picture" href="../media/uk/firewall.png">активний режим захисту</a>.</li>
+</ul>
+<p><strong>Ця збірка не містить системного мережевого фільтра.</strong> Правила охоплюють підтримувані обробники клієнта й керований тунель. Інший трафік може проходити. Залиш корпоративний захист, VPN і керування пристроєм увімкненими.</p>
+</div>
+        <footer><a href="#g-rules"><small>Назад</small><span>Фаєрвол агентів</span></a><a href="#g-skills"><small>Далі</small><span>Скіли</span></a></footer></article><article id="g-skills" data-nav="Скіли" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Скіли</h1>
+        <div class="text"><p>Якщо запустився незнайомий скрипт, зістав шлях навички в події зі встановленими копіями.</p>
+<ol>
+<li><strong>⇧⌘K → Скіли → Бібліотека</strong> · Пошук скілів</li>
+<li><strong>Безпека → Скіли → Перевірити зараз</strong>. Локальний аналіз інструкцій і скриптів без виконання. Позначки потребують перевірки в контексті. Відсутність збігів не гарантує безпеки.</li>
+<li><strong>Перевіряти під час запуску</strong>. Розгорни попередження. Прочитай відповідний рядок у контексті файлу й перевір пропущені файли.</li>
+<li><strong>Бібліотека → У Кошик</strong>. Дочекайся завершення роботи навички. Видалення копії зачіпає всю папку й усіх агентів, що спільно її використовують. За потреби віднови її з Кошика.</li>
+</ol>
+<p><strong>Безпека → Активність</strong> · Завантаження одразу в інтерпретатор / Зміна автозапуску або обробників / Адреса зі списку ризику</p>
+<p><a class="shot" href="../media/uk/skills.png" title="Відкрити зображення"><img alt="Скіли" decoding="async" loading="lazy" src="../media/uk/skills.png"/></a></p>
+</div>
+        <footer><a href="#firewall"><small>Назад</small><span>Як вирішити, чи дозволяти запит</span></a><a href="#g-reports"><small>Далі</small><span>Статистика</span></a></footer></article><article id="g-reports" data-nav="Статистика" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Статистика</h1>
+        <div class="text"><p>Якщо споживання різко зросло, порівняй один день з урахуванням кешованих вхідних токенів і без них.</p>
+<ol>
+<li><strong>⇧⌘U → Агенти й моделі → Без кешу</strong>. Для джерел без токенів вибери «Сесії» у календарі.</li>
+<li><strong>Календар активності → Дні / Тижні / Накопичено</strong> · Показати рейтинг</li>
+<li><strong>Джерела даних і квоти</strong>. Квоти не залежать від вибраного періоду.</li>
+<li><strong>Звіт → Вміст звіту → Показати графіки → PDF / TXT</strong></li>
+</ol>
+<p><strong>Огляд → Звіт → Повний звіт</strong>. Вибери потрібні розділи або повний звіт. Переглянь його перед передаванням.</p>
+<p><a class="shot" href="../media/uk/statistics.png" title="Відкрити зображення"><img alt="Статистика" decoding="async" loading="lazy" src="../media/uk/statistics.png"/></a></p>
+</div>
+        <footer><a href="#g-skills"><small>Назад</small><span>Скіли</span></a><a href="#g-isolation"><small>Далі</small><span>Ізоляція</span></a></footer></article><article id="g-isolation" data-nav="Ізоляція" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Ізоляція</h1>
+        <div class="text"><p>Залиши місце для диска гостьової системи на 64 ГіБ і його робочої копії. Вибери тестовий проєкт без секретів.</p>
+<ol>
+<li><strong>Ізоляція → Створити з IPSW → Порожня папка → Налаштувати базу</strong>. Встанови інструменти й вимкни гостьову систему.</li>
+<li><strong>Вибрати проєкт → Запустити окрему копію</strong>. Перевір приховані файли в <code>Input</code>. Запусти агента в гостьовій системі. Збережи результати в <code>Export/Project</code> або <code>Export/Other</code> і вимкни гостьову систему.</li>
+<li><strong>Переглянути вибір → Лише файли проєкту</strong>. Перевір відносні шляхи й план імпорту перед підтвердженням.</li>
+<li><strong>Усі зміни → Куди зберегти інші результати</strong>. Для додаткових результатів вибери окрему папку.</li>
+</ol>
+</div>
+        <footer><a href="#g-reports"><small>Назад</small><span>Статистика</span></a><a href="#g-recovery"><small>Далі</small><span>Стан системи</span></a></footer></article><article id="g-recovery" data-nav="Стан системи" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Стан системи</h1>
+        <div class="text"><p>Якщо агент з’явився без придатного знімка, перевір захист до наступного запиту.</p>
+<ol>
+<li><strong>Налаштування → Стан системи → Покриття захистом · 24 год</strong>. Частка завершених автоматичних записів із повними знімками.</li>
+<li><strong>Перевірка відновлення</strong>. Тест використовує тимчасовий проєкт. Успішний тест не перевіряє попередні знімки.</li>
+<li><strong>Журнал і В’язка ключів</strong>. Перевір доступ до ключа й журналу.</li>
+<li><strong>Експортувати діагностику</strong>. Лише результати перевірок і лічильники. Без шляхів, вмісту файлів і ключів.</li>
+</ol>
+<p><strong>Налаштування → Стан системи → Експорт вигляду / Імпорт вигляду</strong></p>
+</div>
+        <footer><a href="#g-isolation"><small>Назад</small><span>Ізоляція</span></a><a href="#connected"><small>Далі</small><span>Робота з Veil</span></a></footer></article><article id="connected" data-nav="Робота з Veil" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Робота з Veil</h1>
+        <div class="text"><p>Підготуй масковану копію у Veil, увімкни захист Guard і перевір сесію в Пульсі агентів. У <a class="picture" href="../media/uk/handoff.png">деталях передачі</a> видно зафіксовані команди, спроби звернення до оригіналу й відмови. В окремому прикладі Codex видно три команди, одну спробу доступу до оригіналу й одну повідомлену відмову. Лічильник залежить від шляхів, які передає клієнт. Переглянь відновлені назви у Veil та збережи пропозицію окремо. Самостійно виріши, що додати до коміту.</p>
+</div>
+        <footer><a href="#g-recovery"><small>Назад</small><span>Стан системи</span></a><a href="#recovery"><small>Далі</small><span>Як зберегти можливість відновлення</span></a></footer></article><article id="recovery" data-nav="Як зберегти можливість відновлення" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Як зберегти можливість відновлення</h1>
+        <div class="text"><p>Перед тривалим завданням збережи робочий стан папки в розділі <strong>Точки відновлення</strong>. У <strong>Налаштуваннях → Сховище</strong> перевір термін зберігання й вільне місце або вибери зовнішній носій. Для знімків за розкладом Guard має працювати. Окремо можна скористатися резервною копією Time Machine.</p>
+<p>Через <strong>Керування даними…</strong> експортуй зашифровану історію. Збережи ключ окремо й перевір архів перед очищенням. Імпортуй архіви лише з надійних джерел. Щоб поділитися звітом, вибери потрібні розділи без експорту повної історії.</p>
+</div>
+        <footer><a href="#connected"><small>Назад</small><span>Робота з Veil</span></a><a href="#shortcuts"><small>Далі</small><span>Клавіатурні скорочення та параметри</span></a></footer></article><article id="shortcuts" data-nav="Клавіатурні скорочення та параметри" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Клавіатурні скорочення та параметри</h1>
+        <div class="text"><p>Ці скорочення діють у застосунку. Спочатку закрий діалогові вікна. Пошук охоплює поточний список.</p>
+<ul>
+<li><code>⌘,</code> · Налаштування</li>
+<li><code>⌘1</code> · Огляд</li>
+<li><code>⌘2</code> · Історія сесій</li>
+<li><code>⌘N</code> · Захищений запуск</li>
+<li><code>⇧⌘S</code> · Створити точку</li>
+<li><code>⌥⌘G</code> · Центр захисту</li>
+<li><code>⌥⌘L</code> · Огляд агентів в окремому вікні</li>
+<li><code>⇧⌘L</code> · Мапа агентів</li>
+<li><code>⇧⌘A</code> · Стрічка дій</li>
+<li><code>⇧⌘U</code> · Статистика</li>
+<li><code>⇧⌘K</code> · Скіли</li>
+</ul>
+<h3 id="shortcuts--1">Налаштування → Оформлення</h3>
+<p>Системна · Світла · Темна · MIL</p>
+<h3 id="shortcuts--2">AI Integrity Guard → Перевірити оновлення…</h3>
+<p>Заверши активні завдання та збережи роботу перед оновленням. Відкрий застосунок з папки «Програми» та перевір версію.</p>
+<h3 id="shortcuts--3">AI Integrity Guard → Надіслати відгук…</h3>
+<p>Вкажи версію, послідовність дій та очікуваний результат. Прибери приватні шляхи, ключі й текст проєкту перед надсиланням.</p>
+</div>
+        <footer><a href="#recovery"><small>Назад</small><span>Як зберегти можливість відновлення</span></a><a href="#accessibility"><small>Далі</small><span>Доступність</span></a></footer></article><article id="accessibility" data-nav="Доступність" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Доступність</h1>
+        <div class="text"><p><strong>Налаштування → Оформлення → Доступність</strong> · Вибери профіль сприйняття кольорів чи монохромний режим. Увімкни візерунки й підвищ контрастність. Кожен застосунок має свої налаштування.</p>
+<p><strong>Колірна палітра</strong></p>
+<ul>
+<li>
+<p>Протанопія · червоний</p>
+</li>
+<li>
+<p>Дейтеранопія · зелений</p>
+</li>
+<li>
+<p>Тританопія · синій</p>
+</li>
+<li>
+<p>Монохромна</p>
+</li>
+<li>
+<p>Використовувати форми й візерунки</p>
+</li>
+<li>
+<p>Підвищити контрастність</p>
+</li>
+</ul>
+</div>
+        <footer><a href="#shortcuts"><small>Назад</small><span>Клавіатурні скорочення та параметри</span></a><a href="#terminal"><small>Далі</small><span>Термінал і MCP</span></a></footer></article><article id="terminal" data-nav="Термінал і MCP" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Термінал і MCP</h1>
+        <div class="text"><p>Вкажи шлях до копії, яка обслуговує активний канал. Команди перевіряють підключення, сховище й відновлення.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --status
+"$guard" --health-json
+"$guard" --recovery-test
+"$guard" --mcp-config
+</code></pre></div>
+<p>Відкрий <strong>Налаштування → Стан системи → Налаштувати MCP</strong>, вибери клієнт і перевір конфігурацію. Перезапусти клієнт і виклич <code>guard_status</code>. Для <code>guard_preflight</code> увімкни <strong>Захищені завдання з підтвердженням</strong> і перезапусти клієнт. Для захищеного запуску потрібні повний знімок і твоя згода протягом 90 секунд. У вікні звіту вибери розділи та експортуй PDF або TXT.</p>
+</div>
+        <footer><a href="#accessibility"><small>Назад</small><span>Доступність</span></a><a href="#cli-reference"><small>Далі</small><span>Довідник CLI</span></a></footer></article><article id="cli-reference" data-nav="Довідник CLI" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Довідник CLI</h1>
+        <div class="text"><p>Виконуй приклади в Терміналі. Заміни позначення великими літерами своїми значеннями. Бери в лапки шляхи з пробілами.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --version
+"$guard" --help
+"$guard" --activity "Claude Code"
+"$guard" --usage
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Команда</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--version</code> · <code>--help</code></td>
+<td>Перевір установлену версію й допустимі аргументи.</td>
+</tr>
+<tr>
+<td><code>--status</code></td>
+<td>Канал, обробники й місце на диску. Якщо бачиш <code>mismatch</code>, скористайся запущеною копією.</td>
+</tr>
+<tr>
+<td><code>--health-json</code></td>
+<td>Активні записи й покриття знімками. Для журналу може знадобитися доступ до В’язки ключів.</td>
+</tr>
+<tr>
+<td><code>--activity [AGENT]</code></td>
+<td>Завершені автоматичні записи, розпочаті за останні 24 години. Відсутність даних про байти означає, що вимірювання немає.</td>
+</tr>
+<tr>
+<td><code>--usage</code></td>
+<td>Токени за сьогодні, активні сесії та кешовані квоти.</td>
+</tr>
+<tr>
+<td><code>--recovery-test</code></td>
+<td>Перевір відновлення на тимчасових файлах.</td>
+</tr>
+<tr>
+<td><code>--report pdf NEW_FILE</code> · <code>--report txt NEW_FILE</code></td>
+<td>Збережи зведення в новому файлі.</td>
+</tr>
+<tr>
+<td><code>--mcp-config [--with-journal] [--workflow]</code></td>
+<td>Виведи конфігурацію клієнта. Після змін перезапусти його.</td>
+</tr>
+<tr>
+<td><code>--mcp [--with-journal] [--workflow]</code></td>
+<td>Локальний сервер використовує стандартне введення й виведення. Щоб завершити ручну перевірку, натисни Control-D.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>AGENT</strong> · Codex, Antigravity, Gemini CLI, Claude Code, Kiro, Ollama, OpenCode, Cursor, GitHub Copilot, LM Studio, Windsurf, Aider, Cline, Continue.</p>
+<p>Зміна одного файла у двох записах рахується двічі. Без початкового знімка частину змін можна пропустити. Перевір покриття, перш ніж робити висновки з нульового показника.</p>
+<h3 id="cli-reference--1">--mcp-monitor</h3>
+<p><code>--mcp-monitor NAME -- /absolute/server [ARGS...]</code></p>
+<p>Щоб спостерігати за довіреним локальним сервером, збережи стару конфігурацію. Заміни лише команду й аргументи, перезапусти клієнт і перевір Пульс агентів. Щоб від’єднати сервер, поверни попередній запис.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-json">{
+  "command": "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp",
+  "args": ["--mcp-monitor", "catalog", "--", "/absolute/path/to/catalog", "--stdio"]
+}
+</code></pre></div>
+<p>Клієнти можуть пересилати результати. Не вводь секрети в аргументах.</p>
+</div>
+        <footer><a href="#terminal"><small>Назад</small><span>Термінал і MCP</span></a><a href="#mcp-tools"><small>Далі</small><span>Інструменти MCP</span></a></footer></article><article id="mcp-tools" data-nav="Інструменти MCP" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Інструменти MCP</h1>
+        <div class="text"><p>Виведи конфігурацію клієнта. Після змін перезапусти його.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --mcp-config
+</code></pre></div>
+<h3 id="mcp-tools--1">Codex · TOML</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
+command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+args = ["--mcp"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Доступ</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_status</code></td>
+<td>Канал, обробники й місце на диску. Якщо бачиш <code>mismatch</code>, скористайся запущеною копією.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--2">--with-journal</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--with-journal"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_coverage</code></td>
+<td>Активні записи й покриття знімками. Для журналу може знадобитися доступ до В’язки ключів.</td>
+</tr>
+<tr>
+<td><code>guard_activity {"agent":"Codex"}</code></td>
+<td>Завершені автоматичні записи, розпочаті за останні 24 години. Відсутність даних про байти означає, що вимірювання немає.</td>
+</tr>
+<tr>
+<td><code>guard_usage</code></td>
+<td>Токени за сьогодні, активні сесії та кешовані квоти.</td>
+</tr>
+<tr>
+<td><code>guard_report {"format":"txt"}</code> · <code>guard_report {"format":"pdf"}</code></td>
+<td>Текст або PDF у форматі base64.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--3">--workflow</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_preflight</code></td>
+<td>Перевір готовність до змін.</td>
+</tr>
+<tr>
+<td><code>guard_start</code></td>
+<td>Вибери й підтвердь папку. Дочекайся <code>"snapshot": "complete"</code>.</td>
+</tr>
+<tr>
+<td><code>guard_finish</code></td>
+<td>Заверши роботу на тому самому сервері й переглянь зміни в Guard. Відкату не буде.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Якщо бачиш <code>"ready": false</code>, перевір підписану програму Guard, сховище й активні записи перед повторною спробою. Після розриву зв’язку перевір початковий знімок у Guard. Для завдання у Veil достатньо <code>veil_start</code>.</p>
+<p>Клієнти можуть пересилати результати. Не вводь секрети в аргументах.</p>
+<p>Ці параметри діють лише для цього сервера. Окремо перевір інші дозволи клієнта на файли й командну оболонку.</p>
+<h3 id="mcp-tools--4">Якщо інструмента немає</h3>
+<p>Заміни аргументи в наявному записі без додавання другого сервера. Перезапусти клієнт і переглянь список інструментів. Після оновлення перевір шлях до програми. Для від’єднання прибери запис і перезапусти клієнт.</p>
+</div>
+        <footer><a href="#cli-reference"><small>Назад</small><span>Довідник CLI</span></a><a href="#offline"><small>Далі</small><span>Автономний режим</span></a></footer></article><article id="offline" data-nav="Автономний режим" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Автономний режим</h1>
+        <div class="text"><p>Відкрий <strong>Налаштування → Приватність</strong>, щоб переглянути локальні дані, мережеві запити та стан установленої копії. Увімкни <strong>Автономний режим</strong>, щоб призупинити пошук і завантаження оновлень, віддалену перевірку цілісності та надсилання відгуків. Локальна перевірка підпису залишається доступною. Guard також призупиняє оновлення списку загроз, перевірки IP й нові з’єднання через керований тунель.</p>
+<p>Увімкни цей режим окремо в кожній програмі. Він не ізолює інших агентів, браузери чи системні служби. Вимкни його для отримання оновлень.</p>
+</div>
+        <footer><a href="#mcp-tools"><small>Назад</small><span>Інструменти MCP</span></a><a href="#cancel"><small>Далі</small><span>Керування завданням</span></a></footer></article><article id="cancel" data-nav="Керування завданням" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Керування завданням</h1>
+        <div class="text"><ul>
+<li>Під час створення знімка та підготовки відкату видно поточний етап і час від початку. Натисни <strong>Скасувати</strong> або Esc до початку відновлення. Запис у журнал і вже розпочате відновлення файлів Guard доводить до кінця.</li>
+<li>Для захищеного запуску через CLI чи MCP потрібен повний знімок та локальне рішення протягом 90 секунд. Якщо зв’язок із клієнтом обірветься, запит втратить чинність.</li>
+<li>Скасування очікування Time Machine повертає керування в Guard. macOS може продовжити резервне копіювання. Записи інших агентів тривають.</li>
+</ul>
+<p>Перед виходом переглянь активні завдання. Відкрий Guard вручну, щоб відновити захист. Перед запитом зведень із журналу надай доступ до В’язки ключів у головному вікні.</p>
+</div>
+        <footer><a href="#offline"><small>Назад</small><span>Автономний режим</span></a><a href="#release"><small>Далі</small><span>Зміни у версії</span></a></footer></article><article id="release" data-nav="Зміни у версії" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Зміни у версії</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">Зміни у версії · v0.24.2.1</a></p>
+<p><a href="#g-connect">Автозахист агентів</a> · Увімкнено за замовчуванням для підключених агентів. Зніми галочку, щоб призупинити автоматичний запис і перевірку адрес. Повторне підключення збереже вибір.</p>
+<p><a href="#replay">Відтворення</a> · Порівняй усі групи чи об’єднай процеси за застосунком. Два PID можуть стосуватися одного чату.</p>
+<p><a href="#accessibility">Доступність</a> · Вибери профіль сприйняття кольорів чи монохромний режим. Увімкни візерунки й підвищ контрастність. Кожен застосунок має свої налаштування.</p>
+<h3 id="release--1">Встановлення</h3>
+<p>Для Mac з Apple silicon та macOS 14 або новішою завантаж DMG з підписом Developer ID. Спочатку заверши записи. У програмі вказано версію 0.24.2.1. Для автоматичних оновлень у назві файла використано чотири числа, 0.24.2.1. Завантаж файл контрольної суми поруч із образом і перевір його в цій папці.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
+</code></pre></div>
+<p>Після встановлення перевір вільне місце й наявність знімків. Самого журналу активності недостатньо для відновлення файлів.</p>
+</div>
+        <footer><a href="#cancel"><small>Назад</small><span>Керування завданням</span></a><span></span></footer></article></main>
+<aside><section><h2 id="toc-title" data-here="На цій сторінці" data-tasks="Типові завдання">Типові завдання</h2><div id="toc"><a href="#install">Встановлення й перевірка захисту</a><a href="#moonpost">Збережи маршрут і поверни запас пального</a><a href="#connected">Робота з Veil</a><a href="#terminal">Термінал і MCP</a><a href="#limits">Межі відновлення</a></div></section>
+<section class="quick">
+<a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Завантажити для Mac</a>
+<a href="#release"><svg class="i file" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3H5v18h14V9l-6-6v6h6M9 13h6m-6 4h4"/></svg>Зміни у версії</a>
+<button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg>Роздрукувати посібник</button>
+</section>
+<section><h2>Пов’язані посібники</h2><a class="pair" href="https://suteki.github.io/veil/0.24.2.1/uk/#connected"><img src="../../veil.png" alt="" width="26" height="26">Veil<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></section></aside>
+</div>
+<dialog id="searchbox" aria-label="Пошук у посібнику"><div class="query"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg>
+<input type="search" id="query" placeholder="Пошук у посібнику" aria-label="Пошук у посібнику" autocomplete="off" spellcheck="false" maxlength="120" aria-controls="hits">
+<button data-close aria-label="Закрити"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button></div>
+<div id="hits"></div><span id="count" role="status" class="sr"></span></dialog>
+<dialog id="viewer" aria-label="Відкрити зображення"><button data-close aria-label="Закрити"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button><img alt=""></dialog>
+<template id="copy"><svg class="i copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16V3h12"/></svg><svg class="i check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></template>
+</body></html>

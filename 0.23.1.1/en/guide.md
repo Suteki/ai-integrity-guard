@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.23.1.1
 
-[User guide](https://suteki.github.io/ai-integrity-guard/0.23.1.1/en/) · [Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1)
+[User guide](https://suteki.github.io/ai-integrity-guard/0.23.1.1/en/) · Archived edition. The installer and verification report have been withdrawn.
 
 
 ### Getting started
@@ -50,7 +50,7 @@
 
 Guard can take a local snapshot of your project before an agent starts. As the agent works, you can see which files it changes, which tools it runs and where it connects. Review the differences from one or more sessions and restore only the files you select.
 
-Guard works on its own. Pair it with [Veil](https://suteki.github.io/veil-releases/0.23.1.1/en/) to monitor work on a masked copy of your code.
+Guard works on its own. Pair it with [Veil](https://suteki.github.io/veil/0.23.1.1/en/) to monitor work on a masked copy of your code.
 
 ![From Kiro and five workers to two selected files and a rollback record](../media/en/moonpost.gif)
 
@@ -60,8 +60,7 @@ Guard works on its own. Pair it with [Veil](https://suteki.github.io/veil-releas
 
 ## Install and check coverage
 
-[Download for Mac · 0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1)
-
+Archived edition. The installer and verification report have been withdrawn.
 
 To change the language, open **Settings** and use the globe menu in the upper right.
 
@@ -502,20 +501,6 @@ Enable it separately in each app. It does not isolate other agents, browsers or 
 
 ## Release notes
 
-[Release notes · v0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1)
-
+Archived edition. The installer and verification report have been withdrawn.
 
 Choose from 15 languages in the globe menu. This update adds French, Japanese, Brazilian Portuguese, Simplified Chinese, Korean, Italian, Polish, Traditional Chinese, Turkish, Arabic and Dutch. Arabic uses a right-to-left layout. Commands and code keep their original direction.
-
-
-
-### Install
-
-
-Use the Developer ID DMG on Apple silicon with macOS 14 or later. Finish recordings first. The app displays 0.23.1.1. Its download uses the four-part version 0.23.1.1 for automatic updates. Verify the image in its download folder with the adjacent checksum file.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
-```
-
-Check free space and snapshot coverage after installation. An activity log alone cannot restore a file.

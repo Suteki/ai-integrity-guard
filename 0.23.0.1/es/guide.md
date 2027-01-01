@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.23.0.1
 
-[Guía de uso](https://suteki.github.io/ai-integrity-guard/0.23.0.1/es/) · [Descargar para Mac](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+[Guía de uso](https://suteki.github.io/ai-integrity-guard/0.23.0.1/es/) · Edición archivada. Se retiraron el instalador y el informe de verificación.
 
 
 ### Primeros pasos
@@ -50,7 +50,7 @@
 
 Antes de iniciar el agente, Guard puede guardar una instantánea local del proyecto. Durante la sesión puedes ver qué archivos modifica, qué herramientas ejecuta y a qué destinos se conecta. Revisa las diferencias de una o varias sesiones y restaura solo los archivos que elijas.
 
-Guard funciona por sí solo. Combínalo con [Veil](https://suteki.github.io/veil-releases/0.23.0.1/es/) para supervisar el trabajo con una copia enmascarada del código.
+Guard funciona por sí solo. Combínalo con [Veil](https://suteki.github.io/veil/0.23.0.1/es/) para supervisar el trabajo con una copia enmascarada del código.
 
 ![De Kiro y cinco agentes a la selección de dos archivos y el registro de la reversión](../media/es/moonpost.gif)
 
@@ -60,8 +60,7 @@ Guard funciona por sí solo. Combínalo con [Veil](https://suteki.github.io/veil
 
 ## Instala Guard y comprueba la cobertura
 
-[Descargar para Mac · 0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
-
+Edición archivada. Se retiraron el instalador y el informe de verificación.
 
 Para cambiar el idioma, abre **Ajustes** y usa el menú del globo terráqueo de la esquina superior derecha.
 
@@ -502,15 +501,6 @@ Actívalo en cada app por separado. No aísla a otros agentes, navegadores ni se
 
 ## Notas de la versión
 
-[Notas de la versión · v0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+Edición archivada. Se retiraron el instalador y el informe de verificación.
 
 Esta versión de la aplicación y sus capturas están disponibles en inglés, ucraniano, alemán y español.
-
-
-Finaliza las grabaciones y abre el DMG firmado con Developer ID en un Mac con chip de Apple y macOS 14 o posterior. La app muestra 0.23.0.1. Para las actualizaciones automáticas se usa el número de cuatro partes 0.23.0.1. Descarga el archivo de suma de verificación junto al DMG y ejecuta este comando en esa carpeta.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg.sha256
-```
-
-Después de instalar la aplicación, comprueba el espacio libre y la cobertura de las instantáneas. Un registro de actividad por sí solo no permite restaurar archivos.

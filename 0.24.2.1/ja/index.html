@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="ja" dir="ltr" data-product="guard" data-version="0.24.2.1">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AI Integrity Guard は、AI コーディングエージェントの動作を記録し、ファイルへの不要な変更を取り消せる macOS アプリです。"><title>AI Integrity Guard 0.24.2.1 · ユーザガイド</title>
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/ja/"><link rel="alternate" hreflang="en" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/en/"><link rel="alternate" hreflang="uk" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/uk/"><link rel="alternate" hreflang="de" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/de/"><link rel="alternate" hreflang="es" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/es/"><link rel="alternate" hreflang="fr" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/fr/"><link rel="alternate" hreflang="ja" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/ja/"><link rel="alternate" hreflang="pt-BR" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/pt-BR/"><link rel="alternate" hreflang="zh-Hans" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/zh-Hans/"><link rel="alternate" hreflang="zh-Hant" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/zh-Hant/"><link rel="alternate" hreflang="ko" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/ko/"><link rel="alternate" hreflang="it" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/it/"><link rel="alternate" hreflang="pl" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/pl/"><link rel="alternate" hreflang="tr" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/tr/"><link rel="alternate" hreflang="ar" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/ar/"><link rel="alternate" hreflang="nl" href="https://suteki.github.io/ai-integrity-guard/0.24.2.1/nl/">
+<link rel="icon" href="../../guard.png"><link rel="stylesheet" href="../../book.css">
+<script src="../../theme.js"></script><script src="../../book.js" defer></script></head>
+<body data-copy="コピー" data-done="コピーしました" data-empty="見つかりません。別の語句で検索してください。">
+<a href="#content" class="skip">本文へ移動</a>
+<header><div class="bar">
+<button id="menu" aria-label="すべての章" aria-controls="chapters" aria-expanded="false"><svg class="i menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+<a class="brand" aria-label="AI Integrity Guard" href="#overview"><img width="40" height="40" src="../../guard.png" alt=""><bdi>AI Integrity Guard</bdi></a>
+<span class="kind">ユーザガイド</span><label class="choose version"><bdi>0.24.2.1</bdi><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="version" aria-label="バージョン"><option value="0.24.2.1" selected>0.24.2.1</option><option value="0.23.1.1" >0.23.1.1</option><option value="0.23.0.1" >0.23.0.1</option><option value="0.22.1" >0.22.1</option></select></label>
+<button id="find" aria-haspopup="dialog" aria-label="ガイドを検索"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg><span>ガイドを検索</span><kbd>⌘ K</kbd></button>
+<label class="choose lang"><svg class="i globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20Z"/></svg><span>日本語</span><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="lang" aria-label="言語"><option dir="auto" lang="en" value="en" >English</option><option dir="auto" lang="uk" value="uk" >Українська</option><option dir="auto" lang="de" value="de" >Deutsch</option><option dir="auto" lang="es" value="es" >Español</option><option dir="auto" lang="fr" value="fr" >Français</option><option dir="auto" lang="ja" value="ja" selected>日本語</option><option dir="auto" lang="pt-BR" value="pt-BR" >Português do Brasil</option><option dir="auto" lang="zh-Hans" value="zh-Hans" >简体中文</option><option dir="auto" lang="zh-Hant" value="zh-Hant" >繁體中文</option><option dir="auto" lang="ko" value="ko" >한국어</option><option dir="auto" lang="it" value="it" >Italiano</option><option dir="auto" lang="pl" value="pl" >Polski</option><option dir="auto" lang="tr" value="tr" >Türkçe</option><option dir="auto" lang="ar" value="ar" >العربية</option><option dir="auto" lang="nl" value="nl" >Nederlands</option></select></label>
+<button id="theme" aria-label="テーマを変更" title="テーマを変更"><svg class="i moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg class="i sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></button>
+<a class="repo" href="https://github.com/Suteki/ai-integrity-guard">GitHub<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a>
+</div></header>
+<div class="wrap">
+<div id="scrim"></div>
+<nav id="chapters" aria-label="すべての章"><h2>はじめに</h2><a href="#overview">概要</a><a href="#install">インストールと保護範囲の確認</a><a href="#cases">コーディングエージェントの利用例</a><a href="#limits">ロールバックに頼る前に</a><h2>サンプルプロジェクト</h2><a href="#moonpost">ルートを維持し、燃料の変更を元に戻す</a><h2>操作ガイド</h2><a href="#g-connect">エージェントの自動保護</a><a href="#g-run">保護された実行</a><a href="#g-activity">アクティビティフィード</a><a href="#pulse">作業を進める</a><a href="#replay">リプレイ</a><a href="#g-history">セッション履歴</a><a href="#g-points">復元ポイント</a><a href="#g-storage">Guard の履歴</a><a href="#g-rules">エージェント用ファイアウォール</a><a href="#firewall">進行可能なリクエストを決定する</a><a href="#g-skills">スキル</a><a href="#g-reports">統計</a><a href="#g-isolation">イソレーション</a><a href="#g-recovery">動作チェック</a><a href="#connected">Veilとペアで使用</a><a href="#recovery">回復のパスを確保してください</a><h2>リファレンス</h2><a href="#shortcuts">ショートカットと設定</a><a href="#accessibility">アクセシビリティ</a><a href="#terminal">Terminal と MCP</a><a href="#cli-reference">CLI リファレンス</a><a href="#mcp-tools">MCP ツール</a><a href="#offline">オフラインモード</a><a href="#cancel">実行中のタスクを制御する</a><a href="#release">リリースノート</a><div class="navtools"><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Mac 版をダウンロード</a><button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg> ガイドを印刷</button><a class="pair" href="https://suteki.github.io/veil/0.24.2.1/ja/#connected"><img src="../../veil.png" alt="" width="26" height="26">Veil<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">GitHub <svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></div></nav>
+<main id="content" tabindex="-1"><article id="overview" data-nav="概要" data-category="start">
+        <div class="crumb"><span>はじめに</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">AI Integrity Guard</h1>
+        <div class="text"><div class="lead"><p><strong>AI Integrity Guard</strong> は、AI コーディングエージェントの動作を記録し、ファイルへの不要な変更を取り消せる macOS アプリです。</p>
+</div>
+            <p>Guardは、エージェントが開始される前にプロジェクトのローカルスナップショットを取ることができます。エージェントが動作中、そのエージェントが変更したファイル、実行したツール、および接続した場所をリアルタイムで確認できます。1回または複数回のセッションの差分を確認し、必要に応じて選択したファイルのみを復元できます。</p>
+
+            <div class="ctas"><a class="primary" href="#install">インストール<svg class="i arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="demo" href="../media/ja/moonpost.gif"><svg class="i play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg>デモを見る</a></div>
+            <figure><a class="shot" href="../media/ja/tree.png" title="画像を開く"><img src="../media/ja/tree.png" alt="AI Integrity Guard · Moonpost" fetchpriority="high"></a>
+            <figcaption><p><em>Moonpost、飛行MP-07。実際のGuardスクリーンでフィクションの代理人とトラフィックが表示されます。デモではディスク上に5つのファイルを変更し、2つを元に戻します。CPU、クォータ、トークンの値は例です。</em></p>
+</figcaption></figure>
+            <p>Guardは独自に動作します。<a href="https://suteki.github.io/veil/0.24.2.1/ja/">Veil</a>と組み合わせることで、コードのマスクされたコピー上で作業を監視できます。</p>
+</div>
+        <footer><span></span><a href="#install"><small>次へ</small><span>インストールと保護範囲の確認</span></a></footer></article><article id="install" data-nav="インストールと保護範囲の確認" data-category="start">
+        <div class="crumb"><span>はじめに</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">インストールと保護範囲の確認</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">Mac 版をダウンロード · 0.24.2.1</a></p>
+<p>再起動すると同じ macOS アカウントで作業中のウインドウに戻ります。CLI と MCP は並行して使えます。</p>
+<p>言語を変更するには、<strong>設定</strong>を開き、右上にある地球のアイコンをクリックします。</p>
+<ol>
+<li>macOS 14以降で、Apple Silicon対応の署名済み・証明済みDMGファイルを開きます。<strong>AI Integrity Guard</strong>をApplicationsにドラッグしてインストールし、その場所から起動します。1つのインスタンスを常に実行維持してください。アプリを置き換える前に、記録を終了させてください。</li>
+<li><strong>設定 → 保護</strong>でクライアントを接続します。Codex Desktop および CLI、Antigravity、Gemini CLI および Claude Code はホークを送信できます。信頼の確認が求められた場合は、そのクライアントで信頼を確認した後、新しいセッションを開始します。他のツールについては、<strong>保護実行</strong>を使用し、そのコマンドを選択します。</li>
+<li><strong>Health Check</strong>を開き、ディスポジブルファイルに対して<strong>Recovery Test</strong>を実行します。ロールバックに頼る前に、プロジェクトフォルダ、ストレージリザーブ、キャプチャステータスを確認してください。単に接続されたホックがあることだけでは、スナップショットが存在するとは言えません。</li>
+</ol>
+<p><a class="picture" href="../media/ja/protection.png">エージェントの接続</a> · <a class="picture" href="../media/ja/history.png">セッション履歴</a> · <a class="picture" href="../media/ja/activity.png">リアルタイムのアクティビティ</a></p>
+</div>
+        <footer><a href="#overview"><small>前へ</small><span>概要</span></a><a href="#cases"><small>次へ</small><span>コーディングエージェントの利用例</span></a></footer></article><article id="cases" data-nav="コーディングエージェントの利用例" data-category="start">
+        <div class="crumb"><span>はじめに</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">コーディングエージェントの利用例</h1>
+        <div class="text"><p><strong>マップに Codex が表示されています。次の編集を元に戻せますか？</strong> <a class="picture" href="../media/ja/protection.png">エージェントの接続</a>を確認し、プロジェクトフォルダで新しいチャットを開始します。そのフォルダのスナップショットが完成するまで待ってください。容量不足なら作業を延期します。編集後に空き容量を増やしても元のファイルは復元できません。</p>
+<p><strong>自分と 2 つのエージェントが同じプロジェクトを編集しました。</strong> <a class="picture" href="../media/ja/history.png">セッション履歴</a>で両方の実行を選びます。自分の変更を残すには <code>config.json</code> を選択せず、ロールバックのプレビューで生成されたファイルだけが対象になっていることを確認します。</p>
+<p><strong>新しいスキルが見覚えのないドメインへの接続を求めています。</strong> Guard が許可を求めたら保留中の要求を拒否します。<a class="picture" href="../media/ja/skills.png">スキルの入手元と呼び出し元</a>を確認し、接続先が想定したサービスと一致するか調べます。共有 IP アドレスだけでは呼び出し元を特定できません。</p>
+<p><strong>夜間にトークン使用量が急増しました。</strong> <a class="picture" href="../media/ja/statistics.png">統計</a>で日付を選び、エージェントとモデルを比較します。キャッシュ済み入力が増加の大半を占める場合は、プロバイダーの請求額を確認してください。</p>
+</div>
+        <footer><a href="#install"><small>前へ</small><span>インストールと保護範囲の確認</span></a><a href="#limits"><small>次へ</small><span>ロールバックに頼る前に</span></a></footer></article><article id="limits" data-nav="ロールバックに頼る前に" data-category="start">
+        <div class="crumb"><span>はじめに</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">ロールバックに頼る前に</h1>
+        <div class="text"><ul>
+<li>正確なプロジェクトに対して <strong>Snapshot が準備済み</strong> であることを確認してください。スペースが不足している、権限が欠けている、または使用できないフォルダがある場合、だけ活動記録が残る可能性があります。独立したバックアップを取ってください。</li>
+<li>フォルダのスナップショットには、見えないファイルや認証情報も含まれる可能性があります。エクスポートされたアーカイブを保護してください。共有する前にレポートを確認してください。履歴をクリアすると、復元に必要なバージョンが削除される可能性があります。</li>
+<li>同じフォルダ内の別のプロセスによって行われた変更は、同じ差分に表示される可能性があります。ロールバックはアップロードされたデータを再取得したり、リモートAPI呼び出しを元に戻すことはできません。マック全体を復元することもできません。</li>
+<li>接続は複数のリクエストを運ぶことができます。暗号化されたトラフィックや子プロセス、外部ツールについては、サポートされているホックでは僅かにしか見えない場合があります。元の環境に達さない必要がある作業は、分離されたゲスト環境を使用してください。</li>
+</ul>
+</div>
+        <footer><a href="#cases"><small>前へ</small><span>コーディングエージェントの利用例</span></a><a href="#moonpost"><small>次へ</small><span>ルートを維持し、燃料の変更を元に戻す</span></a></footer></article><article id="moonpost" data-nav="ルートを維持し、燃料の変更を元に戻す" data-category="example">
+        <div class="crumb"><span>サンプルプロジェクト</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">ルートを維持し、燃料の変更を元に戻す</h1>
+        <div class="text"><p>Moonpostデモでは、エージェントが配送ルートを改善する一方で、燃料残量を減少させ、デバッグファイルを残します。新しいルートを保持し、その2つの不望な変更を元に戻してください。</p>
+<p><a href="../examples/moonpost-guard.zip">Moonpost</a> をダウンロードし、新しいフォルダに展開します。モデルアカウントは必要ありません。同梱の README に記載されたコピーコマンドを使用して実行できます。</p>
+<ol>
+<li><strong>⌘N</strong>を押して、<code>Moonpost/Before</code>のみを選択し、<strong>カスタムコマンド</strong>を選択して以下の行を入力します。</li>
+</ol>
+<div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
+</code></pre></div>
+<ol start="2">
+<li><strong>Prepare Run</strong>を選択します。パスと初期スナップショットを確認の上、<strong>Run</strong>をクリックします。<a class="picture" href="../media/ja/session.png">セッション</a>を開き、<a class="picture" href="../media/ja/files.png">ファイル差分</a>を確認します。48のパルツと3つのストップがありますが、残存燃料は5%に過ぎません。</li>
+<li><code>flight.json</code> および <code>debug.trace</code> を選択します。<strong>プレビュー ロールバック… → セーフ</strong> を選択します。1つの置き換えと1つの削除が予想されます。他のパスが表示された場合はキャンセルします。</li>
+<li><strong>Roll Back · 2</strong> を選択します。<a class="picture" href="../media/ja/result.png">ロールバック記録</a> を確認します。予備は 20% に戻りました。トレースは消えました。ルート、マップ、テストはそのまま残っています。</li>
+</ol>
+<p><a class="shot" href="../media/ja/rollback.png" title="画像を開く"><img alt="安全なプレビュー（1つの置換と1つの削除）" decoding="async" loading="lazy" src="../media/ja/rollback.png"/></a></p>
+<p><a class="picture" href="../media/ja/batch.png">Agent Pulse の進行中の変更セット</a>も確認できます。複数の実行をまとめるには、<strong>セッション履歴</strong> で選択してプレビューを確認します。安全モードは競合、記録の欠落、変更元が不明な項目をスキップします。別の方法を選ぶ前に編集の重複を確認してください。複数のエージェントで作業する前に復元ポイントを作成します。</p>
+</div>
+        <footer><a href="#limits"><small>前へ</small><span>ロールバックに頼る前に</span></a><a href="#g-connect"><small>次へ</small><span>エージェントの自動保護</span></a></footer></article><article id="g-connect" data-nav="エージェントの自動保護" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">エージェントの自動保護</h1>
+        <div class="text"><p><strong>設定 → 保護 → エージェントの自動保護</strong> · 接続済みエージェントではデフォルトで有効です。チェックを外すと自動記録とアドレス確認が一時停止します。再接続後も設定は維持されます。</p>
+<p>まず一時プロジェクトで連携を試します。エージェントに <code>check.txt</code> だけを作るよう依頼し、Guard で該当の記録を開きます。</p>
+<ol>
+<li><strong>設定 → 保護 → エージェントの自動保護 → 接続</strong> (⌘,). 使用するクライアントを接続し、新しいセッションを開始します。</li>
+<li><strong>チャネルを確認</strong>。接続を確認するだけで、スナップショットは作成されません。</li>
+<li>実際のプロジェクトで作業する前に、次の状態を確認します。<strong>スナップショットを作成済み</strong>.</li>
+</ol>
+<h3 id="g-connect--1">クライアント</h3>
+<ul>
+<li><strong>Codex Desktop / CLI</strong> · Hooks で Guard のコマンドを承認します。依頼の送信から完了の通知までが記録されます。</li>
+<li><strong>Antigravity</strong> · 複数のモデル呼び出しが同じ記録に含まれることがあります。元の依頼が完了するまで待ちます。</li>
+<li><strong>Gemini CLI</strong> · エージェントのターン開始と終了、またはセッションの終了を確認します。</li>
+<li><strong>Claude Code</strong> · 依頼と、停止、失敗またはセッション終了のイベントを確認します。</li>
+</ul>
+<p><strong>ログのみ · スナップショットなし</strong>。空き容量の設定を確認するか、小さなフォルダで試します。ログだけでは復元できません。</p>
+<p><strong>接続解除</strong>。進行中の作業が終わってからクライアントの接続を解除します。</p>
+<p><a class="shot" href="../media/ja/protection.png" title="画像を開く"><img alt="エージェントの自動保護" decoding="async" loading="lazy" src="../media/ja/protection.png"/></a></p>
+</div>
+        <footer><a href="#moonpost"><small>前へ</small><span>ルートを維持し、燃料の変更を元に戻す</span></a><a href="#g-run"><small>次へ</small><span>保護された実行</span></a></footer></article><article id="g-run" data-nav="保護された実行" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">保護された実行</h1>
+        <div class="text"><p>リポジトリ外に空のフォルダを用意し、<code>touch check.txt</code> を 1 回実行します。新しいファイルが 1 つだけ作成されるはずです。</p>
+<ol>
+<li><strong>⌘N → フォルダを選択 → カスタムコマンド</strong>。鍵やパスワードを含まない対話不要のコマンドを使います。</li>
+<li><strong>他のフォルダを保護中</strong>。隠しファイルと追加のフォルダを確認します。</li>
+<li><strong>実行準備 → 実行</strong> → ファイル → 差分</li>
+</ol>
+<p><strong>設定 → インテグレーション → カスタムエージェントを追加</strong>。エージェントの実行ファイルを選びます。Node.js などの共通インタープリタでは無関係なプロセスも対象になる場合があります。</p>
+<p><strong>Cursor / GitHub Copilot</strong> · <strong>インテグレーション → イベント設定のコピー</strong>。内容を確認し、必要な項目をクライアントの設定に追加します。コピーだけでは反映されません。イベントだけではスナップショットも作成されません。</p>
+<p><strong>設定 → 監視中 → 背景でエージェントプロセスを検出</strong>。フォルダイベントは、ファイルを誰が変更したかを特定できません。変更を行う前に、復元ポイントを作成してください。</p>
+</div>
+        <footer><a href="#g-connect"><small>前へ</small><span>エージェントの自動保護</span></a><a href="#g-activity"><small>次へ</small><span>アクティビティフィード</span></a></footer></article><article id="g-activity" data-nav="アクティビティフィード" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">アクティビティフィード</h1>
+        <div class="text"><p>あるプロセスがファイルを読み、別のプロセスが同時にデータを送信したときは、関連を判断する前にそれぞれの起動元を確認します。</p>
+<ol>
+<li><strong>⇧⌘L → Agent Pulse → ツリー</strong>。PID で検索して子ノードを開きます。親プロセスと経過時間を確認します。</li>
+<li><strong>リソース</strong>。エージェントの総数には子プロセスも含まれます。棒の高さは各列の最大値に対して相対的です。</li>
+<li><strong>デスティネーション</strong>。矢印は通信の方向を示します。共通のアドレスはエージェント間の通信を確立しません。</li>
+<li><strong>⇧⌘A → アクティビティフィード → 15分 → 一時停止</strong>。表示だけが止まり、記録は続きます。</li>
+<li><strong>フラグ付き項目のみを表示</strong> · パス、エージェント、またはアドレス</li>
+</ol>
+<p><strong>ネットワーク → 今回の実行の診断</strong> · 受信 / 発信 / 接続 / インテグレーションリクエスト</p>
+<p><a class="shot" href="../media/ja/activity.png" title="画像を開く"><img alt="アクティビティフィード" decoding="async" loading="lazy" src="../media/ja/activity.png"/></a></p>
+</div>
+        <footer><a href="#g-run"><small>前へ</small><span>保護された実行</span></a><a href="#pulse"><small>次へ</small><span>作業を進める</span></a></footer></article><article id="pulse" data-nav="作業を進める" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">作業を進める</h1>
+        <div class="text"><p><a class="shot" href="../media/ja/tree.png" title="画像を開く"><img alt="Kiro, RTK, セキュリティ匿名化機能とAgent Pulseの5つのワーカーブランチ" decoding="async" loading="lazy" src="../media/ja/tree.png"/></a></p>
+<p><strong>Agent Pulse</strong>で、ノードの親、観測された活動、時間、および利用可能なファイルまたはネットワーク情報を開きます。リプレイでは、KiroはRTKおよび匿名化ツールを経てCodex、Antigravity、Claude Code、および2つのローカルワーカーQwen3およびQwen4へデリゲートします。ダウンロード可能な演習では、1つのローカルコマンドで実行できます。</p>
+<ul>
+<li>プロセスごとの<a class="picture" href="../media/ja/resources.png">リソース使用量</a>を比較します。Timelineを使用して、作業が重なっていた時間を確認し、Destinationsを使用して接続をグループ化できます。使用していないビューは、設定から非表示にできます。</li>
+<li><a class="picture" href="../media/ja/statistics.png">Statistics</a>でカレンダーをエージェントおよびモデルでフィルタリングします。色はリーダーを識別し、強度は総活動を示します。入力、キャッシュされたトークン、出力、および報告されたクォータを比較します。RTK節約値は測定値が存在する場合にのみ推定値です。値が欠落している場合は、Guardが読み取りを実行していないことを意味します。</li>
+<li><a class="picture" href="../media/ja/suspicious.png">要確認のアクティビティ</a>と<a class="picture" href="../media/ja/skills.png">スキル</a>を確認します。ダウンロードした内容を直接インタープリタに渡す処理は調査が必要です。スキルを削除する前に入手元、ファイル、呼び出し元を調べてください。警告だけでは意図は判断できません。</li>
+</ul>
+</div>
+        <footer><a href="#g-activity"><small>前へ</small><span>アクティビティフィード</span></a><a href="#replay"><small>次へ</small><span>リプレイ</span></a></footer></article><article id="replay" data-nav="リプレイ" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">リプレイ</h1>
+        <div class="text"><p><strong>すべてのグループ → アプリ別</strong> · 全グループを比較するか、アプリ別にプロセスをまとめます。2つの PID が同じチャットに属する場合があります。</p>
+<p><strong>⌥⌘L</strong> · <strong>フルスクリーンで監視</strong> · まず表示するディスプレイにウインドウを移動します。Esc で戻ります。</p>
+<h3 id="replay--1">Agent Pulse → マップ → リプレイ</h3>
+<p>エージェント、プロジェクト、チャンネルを選びます。タイムラインをクリックするか、フォーカスした状態で ← と → を使います。スペースで再生と一時停止を切り替えます。表示を変えても位置は維持されます。</p>
+<p><strong>リスクで一時停止</strong> · マークの付いたイベントで再生を一時停止します。記録は続きます。</p>
+<p><strong>ブックマークを追加 → ブックマーク</strong> · 現在のイベントを保存し、隣のメニューから戻れます。履歴を消去するとブックマークも消えます。</p>
+<h3 id="replay--2">選択区間</h3>
+<p><strong>比較 → イベント</strong> · A と B を指定するか、Shift を押してドラッグします。イベントのフィルタでリストを絞ります。区間内で利用可能な最初と最後のスナップショットを比較します。差分から編集者や時刻は特定できません。</p>
+<p><strong>比較 → スナップショット → ロールバックをプレビュー</strong> · メインウインドウで両方のスナップショットを持つ完全なセッションを選びます。イベントフィルタでファイルは絞られません。パスを確認し、残す変更のチェックを外してから承認します。Guard は競合をスキップします。</p>
+<p><strong>報告</strong> · 選択区間または表示中の範囲を PDF や TXT に書き出します。</p>
+</div>
+        <footer><a href="#pulse"><small>前へ</small><span>作業を進める</span></a><a href="#g-history"><small>次へ</small><span>セッション履歴</span></a></footer></article><article id="g-history" data-nav="セッション履歴" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">セッション履歴</h1>
+        <div class="text"><p>2 つのエージェントが <code>route.json</code> を変更した場合は両方を一時停止し、自分の変更を別の場所に保存します。</p>
+<ol>
+<li><strong>⌘2 → ⌘F</strong> · プロジェクト、ファイル、エージェント、または PID. スナップショットが取られていないセッションはログに記録されています。ファイルが変更されなかったことを確認できません。</li>
+<li><strong>マップ変更</strong> → <code>route.json</code></li>
+<li><strong>ファイル → 以前 / その後 / 差分</strong>。後の編集に残したい変更が含まれるか確認します。</li>
+<li><strong>セッションを選択 → 変更を表示 → ロールバックをプレビュー</strong> (⇧⌘R). 両方の実行を選びます。フィルタを解除し、削除も含めて選択したすべてのパスを確認してから確定します。</li>
+</ol>
+<h3 id="g-history--1">ロールバックをプレビュー</h3>
+<ul>
+<li><strong>安全</strong>。競合、履歴の欠落、変更元が不明な項目は除外されます。</li>
+<li><strong>編集をマージ</strong>。両立するテキスト編集を残し、競合が残るファイルは除外します。</li>
+<li><strong>完全に復元</strong>。各プロジェクトで選択したパスを、選択中の最初のセッション開始時に戻します。新しい変更を上書きするおそれがあります。</li>
+</ul>
+<p><strong>ロールバックを取り消す</strong>。ロールバックを取り消すには、新しい記録を開き、逆の操作の計画を確認して確定します。プロジェクトが複数ある場合は記録ごとに確認します。</p>
+<p><a class="shot" href="../media/ja/files.png" title="画像を開く"><img alt="セッション履歴" decoding="async" loading="lazy" src="../media/ja/files.png"/></a></p>
+</div>
+        <footer><a href="#replay"><small>前へ</small><span>リプレイ</span></a><a href="#g-points"><small>次へ</small><span>復元ポイント</span></a></footer></article><article id="g-points" data-nav="復元ポイント" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">復元ポイント</h1>
+        <div class="text"><p>移行前の状態を保存します。名前には日付を付けます。</p>
+<ol>
+<li><strong>⇧⌘S → リカバリーポイント名 → リカバリーポイントを保存</strong>。書き込みがすべて終わるまで待ちます。フォルダとスキップされた項目を確認します。</li>
+<li><strong>復元ポイント → Mac と比較</strong>。移行後に差分を調べ、復元したいパスだけを選びます。</li>
+<li><strong>設定 → ストレージ → Guardが実行中時にスケジュール → スケジュール用のフォルダを選択</strong>。間隔を選び、Guard は起動したままにします。</li>
+<li><strong>外部ストレージを選択</strong>。内蔵ディスクと同容量以上の対応ドライブを使います。以前のバージョンを読む間は接続しておきます。</li>
+</ol>
+<p><strong>Time Machine バックアップを開始</strong>。システム設定 で Time Machine ディスクを設定してください。Guard の復元ポイントは独立して動作します。</p>
+</div>
+        <footer><a href="#g-history"><small>前へ</small><span>セッション履歴</span></a><a href="#g-storage"><small>次へ</small><span>Guard の履歴</span></a></footer></article><article id="g-storage" data-nav="Guard の履歴" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Guard の履歴</h1>
+        <div class="text"><p>別の Mac に移る前に記録を終了し、保存済みのバージョンがあるドライブを接続します。</p>
+<ol>
+<li><strong>設定 → ストレージ → データの管理</strong> · Guard の履歴</li>
+<li><strong>書き出す → キーを保存しました → フォルダを選択してエクスポート</strong>。プロジェクトの外にアーカイブを保存します。</li>
+<li><strong>読み込む → アーカイブを選択 → アーカイブキー → アーカイブの検証</strong>。鍵とアーカイブは別々に保管します。履歴を消去する前にアーカイブを検証します。</li>
+<li><strong>インポート</strong>。自分のアーカイブだけを読み込みます。プロジェクトは変更されません。</li>
+</ol>
+<p><strong>全てをクリア</strong>。固定した復元ポイントと接続中のドライブにある関連バージョンも消去されます。</p>
+</div>
+        <footer><a href="#g-points"><small>前へ</small><span>復元ポイント</span></a><a href="#g-rules"><small>次へ</small><span>エージェント用ファイアウォール</span></a></footer></article><article id="g-rules" data-nav="エージェント用ファイアウォール" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">エージェント用ファイアウォール</h1>
+        <div class="text"><p>実際のサービスの許可期間を決める前に、架空のドメインで動作を確認します。</p>
+<ol>
+<li><strong>セキュリティ → エージェント用ファイアウォール → スマート保護</strong>。保護対象は対応ツールの呼び出しと管理対象トンネルに限られます。</li>
+<li><strong>リスクリスト → 確認する</strong>。<code>orbit.example</code> を追加します。このルールは <code>data.orbit.example</code> にも適用されます。</li>
+<li><strong>今回のみ許可 / 現在のセッション</strong>。呼び出しまたは接続 1 回、またはターンや保護された実行の終了まで有効です。</li>
+<li><strong>例外 → 削除</strong>。明示的なブロックが優先されます。</li>
+</ol>
+<p><strong>ルールを追加 → デスティネーション → ポート → 時間経過</strong> · 1時間 / 24時間</p>
+<p><strong>リスクリスト → ファイル</strong> · 読み込む / 個人リストをエクスポート / 全リストをエクスポート</p>
+<p><strong>HaGeZi TIF Mini</strong> · ダウンロード → 適用 → 8時間ごとに更新</p>
+<p><strong>HTTPSの管理 → 接続を閉じる</strong>。保護されたコマンドには認証付き CONNECT プロキシに対応するクライアントを使います。これは転送を中断する可能性があります。エージェントは再接続できます</p>
+<p><strong>エージェントのブロックリスト → フォルダをブロック</strong>。次回の保護された実行からフォルダと中身がブロックされます。保護された起動中のすべてのエージェントにルールが適用されます。その他のアプリの権限は変更されません。</p>
+<p><a class="shot" href="../media/ja/access.png" title="画像を開く"><img alt="エージェント用ファイアウォール" decoding="async" loading="lazy" src="../media/ja/access.png"/></a></p>
+</div>
+        <footer><a href="#g-storage"><small>前へ</small><span>Guard の履歴</span></a><a href="#firewall"><small>次へ</small><span>進行可能なリクエストを決定する</span></a></footer></article><article id="firewall" data-nav="進行可能なリクエストを決定する" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">進行可能なリクエストを決定する</h1>
+        <div class="text"><p><a class="shot" href="../media/ja/prompt.png" title="画像を開く"><img alt="フィクションのサブドメインの要求は親ドメインと一致する" decoding="async" loading="lazy" src="../media/ja/prompt.png"/></a></p>
+<p><strong>セキュリティ → エージェントファイアウォール</strong>で <strong>スマート保護</strong> を選択します。<strong>セキュリティ → リスクリスト</strong>で <strong>確認</strong> を選択します。<a class="picture" href="../media/ja/threats.png">目的地リスト</a>を開き、<code>orbit.example</code> を追加し、サポートされるツール呼び出し用のプロンプトポリシーを設定します。この例では <code>data.orbit.example</code> がルールに一致します。このセッション中に呼び出しをブロックまたは許可する、または保存されたルールを通じて処理できます。必要なときにない場合、既に設定された例外を削除します。</p>
+<ul>
+<li><strong>Monitoring</strong>を使用してマッチを観察し、未知の目的地については<strong>Ask First</strong>で確認し、必要な許可のみを明示的に許可する<strong>Lockdown</strong>で制限します。ルールを目的のホスト、ポート、エージェント、および期間にスコープを絞ります。<strong>File</strong>を使用してリストのインポートまたはエクスポートを行います。URLはそのホストだけを貢献します。自動リフレッシュを有効にする前に、オプションのHaGeZiリストを確認してください。</li>
+<li>互換性のある保護されたコマンドを有効にするには、<strong>HTTPSの管理</strong>を設定します。クライアントは認証済みのCONNECTプロキシが必要です。<a class="picture" href="../media/ja/connection.png">接続を閉じる</a> により、管理されたフローが終了します。ブロックルールを追加して、新たな保護された接続を防ぎます。図はシミュレートされたフローを使用しています。</li>
+<li><a class="picture" href="../media/ja/access.png">ファイルとフォルダのルール</a>は個別に確認します。エージェントを起動する前に、<a class="picture" href="../media/ja/firewall.png">現在の保護モード</a>を確認してください。</li>
+</ul>
+<p><strong>このビルドにはシステム全体のネットワークフィルタはありません。</strong> ルールの対象は、対応するクライアントのフックと管理対象のトンネルです。それ以外の通信は通過する場合があります。組織のセキュリティツール、VPN、デバイス管理は有効なままにしてください。</p>
+</div>
+        <footer><a href="#g-rules"><small>前へ</small><span>エージェント用ファイアウォール</span></a><a href="#g-skills"><small>次へ</small><span>スキル</span></a></footer></article><article id="g-skills" data-nav="スキル" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">スキル</h1>
+        <div class="text"><p>見慣れないスクリプトが実行されたら、イベントのスキルのパスとインストール済みのコピーを照合します。</p>
+<ol>
+<li><strong>⇧⌘K → スキル → ライブラリ</strong> · スキルを検索</li>
+<li><strong>セキュリティ → スキル → 今すぐ確認</strong>。Guard はインストラクションやスクリプトをローカルで検証し、実行せずに確認します。コンテキストでのフラグの確認を行います。一致が見つからないスキャンでは安全性を保証できません。</li>
+<li><strong>開始時にスキャン</strong>。警告を開き、該当行の前後とスキップされたファイルを確認します。</li>
+<li><strong>ライブラリ → 削除（ゴミ箱へ）</strong>。スキルの使用が終わるまで待ちます。削除はフォルダ全体と共有する全エージェントに影響します。必要に応じてゴミ箱から戻します。</li>
+</ol>
+<p><strong>セキュリティ → 活動</strong> · ダウンロードをインタプリタにパイプ送信 / スタートアップまたはハックの変更 / リスクリスト内のアドレス</p>
+<p><a class="shot" href="../media/ja/skills.png" title="画像を開く"><img alt="スキル" decoding="async" loading="lazy" src="../media/ja/skills.png"/></a></p>
+</div>
+        <footer><a href="#firewall"><small>前へ</small><span>進行可能なリクエストを決定する</span></a><a href="#g-reports"><small>次へ</small><span>統計</span></a></footer></article><article id="g-reports" data-nav="統計" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">統計</h1>
+        <div class="text"><p>使用量が急増したら、同じ日の集計をキャッシュ済み入力の有無で比較します。</p>
+<ol>
+<li><strong>⇧⌘U → エージェントおよびモデル → キャッシュを除外</strong>。ターゲットトークン数が存在しない場合、カレンダーの「セッション」を選択してください。</li>
+<li><strong>活動カレンダー → 日々 / 週別 / 累計</strong> · ランクを表示</li>
+<li><strong>データソースとクォータ</strong>。利用枠は選択期間に依存しません。</li>
+<li><strong>報告 → 内容を報告 → チャートの表示 → PDF / TXT</strong></li>
+</ol>
+<p><strong>概要 → 報告 → 完全報告</strong>。必要な項目またはレポート全体を選びます。共有前にプレビューを確認します。</p>
+<p><a class="shot" href="../media/ja/statistics.png" title="画像を開く"><img alt="統計" decoding="async" loading="lazy" src="../media/ja/statistics.png"/></a></p>
+</div>
+        <footer><a href="#g-skills"><small>前へ</small><span>スキル</span></a><a href="#g-isolation"><small>次へ</small><span>イソレーション</span></a></footer></article><article id="g-isolation" data-nav="イソレーション" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">イソレーション</h1>
+        <div class="text"><p>64 GiB のゲストディスクと作業用コピーの領域を確保します。機密情報を含まないテスト用プロジェクトを使います。</p>
+<ol>
+<li><strong>イソレーション → IPSW から作成 → 空のフォルダ → ベースシステムの設定</strong>。ツールをインストールしてゲストをシャットダウンします。</li>
+<li><strong>プロジェクトを選択 → 分離コピーを実行</strong>。<code>Input</code> の隠しファイルを確認し、ゲスト内でエージェントを実行します。結果を <code>Export/Project</code> または <code>Export/Other</code> に保存してゲストをシャットダウンします。</li>
+<li><strong>選択内容を確認 → プロジェクトのファイルのみ</strong>。相対パスと読み込み計画を確認してから確定します。</li>
+<li><strong>すべての変更 → その他の結果を保存する場所を選択</strong>。追加の結果には別のフォルダを選びます。</li>
+</ol>
+</div>
+        <footer><a href="#g-reports"><small>前へ</small><span>統計</span></a><a href="#g-recovery"><small>次へ</small><span>動作チェック</span></a></footer></article><article id="g-recovery" data-nav="動作チェック" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">動作チェック</h1>
+        <div class="text"><p>エージェントは表示されても有効なスナップショットがない場合は、次の依頼の前に保護の状態を確認します。</p>
+<ol>
+<li><strong>設定 → 動作チェック → 保護スコア · 24時間</strong>。完了した自動記録のうち、完全なスナップショットがある割合です。</li>
+<li><strong>復元テスト</strong>。テストには一時プロジェクトを使います。テストが成功しても過去のスナップショットは検証されません。</li>
+<li><strong>歴史とキーチェイン</strong>。キーとジャーナルへのアクセスを確認します。</li>
+<li><strong>ディアグノスティクスのエクスポート</strong>。結果と数値のみを確認してください。パスやファイル内容、キーは含めません。</li>
+</ol>
+<p><strong>設定 → 動作チェック → レイアウトをエクスポート / アピアランスのインポート</strong></p>
+</div>
+        <footer><a href="#g-isolation"><small>前へ</small><span>イソレーション</span></a><a href="#connected"><small>次へ</small><span>Veilとペアで使用</span></a></footer></article><article id="connected" data-nav="Veilとペアで使用" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Veilとペアで使用</h1>
+        <div class="text"><p>Veilでマスクされたコピーを作成し、Guardの保護を有効にし、Agent Pulseでセッションを検証します。<a class="picture" href="../media/ja/handoff.png">手渡しの確認</a>で報告されたコマンド、元のリソースへのアクセス試行、および拒否を確認します。別々のCodexの例では3つのコマンド、1回の元のリソースへのアクセス試行、1回の拒否が記録されています。アクセス回数はクライアントが報告したパスに依存します。Veilで復元された名前を確認し、提案を別途保存します。自社リポジトリにどの内容をコミットするかを決定してください。</p>
+</div>
+        <footer><a href="#g-recovery"><small>前へ</small><span>動作チェック</span></a><a href="#recovery"><small>次へ</small><span>回復のパスを確保してください</span></a></footer></article><article id="recovery" data-nav="回復のパスを確保してください" data-category="guides">
+        <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">回復のパスを確保してください</h1>
+        <div class="text"><p><strong>復元ポイント</strong>では、長期間のタスク前にフォルダの現在の状態を保存できます。<strong>設定 → ストレージ</strong>で、保持期間や空き容量を確認、または外部ストレージを選択できます。スケジュールされたスナップショットは、Guardが実行されている必要があります。Time Machineバックアップは、別途の復元オプションです。</p>
+<p><strong>データを管理…</strong> を選択して暗号化された履歴をエクスポートします。キーは別途保管し、アーカイブを確認の上、削除前に確認してください。インポートする場合は、信頼できるアーカイブのみを指定してください。報告用に必要なセクションだけを選択して共有するのではなく、履歴全体をエクスポートしないでください。</p>
+</div>
+        <footer><a href="#connected"><small>前へ</small><span>Veilとペアで使用</span></a><a href="#shortcuts"><small>次へ</small><span>ショートカットと設定</span></a></footer></article><article id="shortcuts" data-nav="ショートカットと設定" data-category="reference">
+        <div class="crumb"><span>リファレンス</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">ショートカットと設定</h1>
+        <div class="text"><p>アプリ内で使えるショートカットです。先にダイアログを閉じてください。検索の対象は現在のリストです。</p>
+<ul>
+<li><code>⌘,</code> · 設定</li>
+<li><code>⌘1</code> · 概要</li>
+<li><code>⌘2</code> · セッション履歴</li>
+<li><code>⌘N</code> · 保護された実行</li>
+<li><code>⇧⌘S</code> · 復元ポイントを作成</li>
+<li><code>⌥⌘G</code> · 保護センター</li>
+<li><code>⌥⌘L</code> · エージェント概要を別ウィンドウで開く</li>
+<li><code>⇧⌘L</code> · エージェントマップ</li>
+<li><code>⇧⌘A</code> · アクティビティフィード</li>
+<li><code>⇧⌘U</code> · 統計</li>
+<li><code>⇧⌘K</code> · スキル</li>
+</ul>
+<h3 id="shortcuts--1">設定 → 外観</h3>
+<p>システム · ライト · ダーク · MIL</p>
+<h3 id="shortcuts--2">AI Integrity Guard → 更新を確認…</h3>
+<p>更新前に実行中のタスクを終了し、作業内容を保存します。「アプリケーション」から開き直し、バージョンを確認します。</p>
+<h3 id="shortcuts--3">AI Integrity Guard → フィードバックを送信…</h3>
+<p>バージョン、操作手順、期待した結果を記入します。送信前に非公開のパス、キー、プロジェクトの内容を削除してください。</p>
+</div>
+        <footer><a href="#recovery"><small>前へ</small><span>回復のパスを確保してください</span></a><a href="#accessibility"><small>次へ</small><span>アクセシビリティ</span></a></footer></article><article id="accessibility" data-nav="アクセシビリティ" data-category="reference">
+        <div class="crumb"><span>リファレンス</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">アクセシビリティ</h1>
+        <div class="text"><p><strong>設定 → 外観 → アクセシビリティ</strong> · 色覚プロファイルまたはモノクロを選びます。図形を有効にし、コントラストを上げます。設定はアプリごとに独立しています。</p>
+<p><strong>カラーパレット</strong></p>
+<ul>
+<li>
+<p>1型色覚 · 赤</p>
+</li>
+<li>
+<p>2型色覚 · 緑</p>
+</li>
+<li>
+<p>3型色覚 · 青</p>
+</li>
+<li>
+<p>モノクロ</p>
+</li>
+<li>
+<p>図形とパターンを使用</p>
+</li>
+<li>
+<p>コントラストを上げる</p>
+</li>
+</ul>
+</div>
+        <footer><a href="#shortcuts"><small>前へ</small><span>ショートカットと設定</span></a><a href="#terminal"><small>次へ</small><span>Terminal と MCP</span></a></footer></article><article id="terminal" data-nav="Terminal と MCP" data-category="reference">
+        <div class="crumb"><span>リファレンス</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">Terminal と MCP</h1>
+        <div class="text"><p>実行されているチャンネルを所有する実行ファイルを使用します。これらのコマンドは登録、ストレージ、および回復を確認します。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --status
+"$guard" --health-json
+"$guard" --recovery-test
+"$guard" --mcp-config
+</code></pre></div>
+<p><strong>設定 → 動作チェック → MCPを設定</strong> を開き、クライアントを選んで設定を確認します。クライアントを再起動して <code>guard_status</code> を呼び出します。<code>guard_preflight</code> には <strong>承認が必要な保護タスク</strong> を有効にして再起動してください。保護付きの実行には完全なスナップショットと 90 秒以内の承認が必要です。レポートはプレビューから PDF または TXT で書き出せます。</p>
+</div>
+        <footer><a href="#accessibility"><small>前へ</small><span>アクセシビリティ</span></a><a href="#cli-reference"><small>次へ</small><span>CLI リファレンス</span></a></footer></article><article id="cli-reference" data-nav="CLI リファレンス" data-category="reference">
+        <div class="crumb"><span>リファレンス</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">CLI リファレンス</h1>
+        <div class="text"><p>ターミナルで各例を実行します。大文字のプレースホルダーは実際の値に置き換え、空白を含むパスは引用符で囲んでください。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --version
+"$guard" --help
+"$guard" --activity "Claude Code"
+"$guard" --usage
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>コマンド</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--version</code> · <code>--help</code></td>
+<td>インストール済みのバージョンと有効な引数を確認します。</td>
+</tr>
+<tr>
+<td><code>--status</code></td>
+<td>通信状態、フック、ディスクの空き容量を確認します。<code>mismatch</code> が出たら、起動中のアプリと同じ実行ファイルを使います。</td>
+</tr>
+<tr>
+<td><code>--health-json</code></td>
+<td>記録中のセッションとスナップショットの取得状況を表示します。履歴の読み取りにキーチェーンへのアクセスが必要な場合があります。</td>
+</tr>
+<tr>
+<td><code>--activity [AGENT]</code></td>
+<td>過去24時間以内に開始し、すでに完了した自動記録を集計します。バイト数がなければ未計測です。</td>
+</tr>
+<tr>
+<td><code>--usage</code></td>
+<td>本日のトークン数、実行中のセッション、キャッシュ済みの利用枠を表示します。</td>
+</tr>
+<tr>
+<td><code>--recovery-test</code></td>
+<td>一時ファイルで復元をテストします。</td>
+</tr>
+<tr>
+<td><code>--report pdf NEW_FILE</code> · <code>--report txt NEW_FILE</code></td>
+<td>新しいファイルに概要を保存します。</td>
+</tr>
+<tr>
+<td><code>--mcp-config [--with-journal] [--workflow]</code></td>
+<td>クライアントの設定を出力します。変更後にクライアントを再起動してください。</td>
+</tr>
+<tr>
+<td><code>--mcp [--with-journal] [--workflow]</code></td>
+<td>標準入出力で動くローカルサーバーです。手動テストは Control-D で終了します。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>AGENT</strong> · Codex, Antigravity, Gemini CLI, Claude Code, Kiro, Ollama, OpenCode, Cursor, GitHub Copilot, LM Studio, Windsurf, Aider, Cline, Continue.</p>
+<p>同じファイルを2回の実行で変更すると2件と数えます。開始時のスナップショットがないと変更が見落とされる場合があります。0件と判断する前に取得状況を確認してください。</p>
+<h3 id="cli-reference--1">--mcp-monitor</h3>
+<p><code>--mcp-monitor NAME -- /absolute/server [ARGS...]</code></p>
+<p>信頼できるローカルサーバーを中継する前に、現在の設定を保存します。コマンドと引数だけを置き換え、クライアントを再起動して Agent Pulse で確認します。接続を解除するには元の設定を戻します。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-json">{
+  "command": "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp",
+  "args": ["--mcp-monitor", "catalog", "--", "/absolute/path/to/catalog", "--stdio"]
+}
+</code></pre></div>
+<p>クライアントが結果を転送する場合があります。引数に機密情報を含めないでください。</p>
+</div>
+        <footer><a href="#terminal"><small>前へ</small><span>Terminal と MCP</span></a><a href="#mcp-tools"><small>次へ</small><span>MCP ツール</span></a></footer></article><article id="mcp-tools" data-nav="MCP ツール" data-category="reference">
+        <div class="crumb"><span>リファレンス</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">MCP ツール</h1>
+        <div class="text"><p>クライアントの設定を出力します。変更後にクライアントを再起動してください。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --mcp-config
+</code></pre></div>
+<h3 id="mcp-tools--1">Codex · TOML</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
+command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+args = ["--mcp"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>アクセス</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_status</code></td>
+<td>通信状態、フック、ディスクの空き容量を確認します。<code>mismatch</code> が出たら、起動中のアプリと同じ実行ファイルを使います。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--2">--with-journal</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--with-journal"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_coverage</code></td>
+<td>記録中のセッションとスナップショットの取得状況を表示します。履歴の読み取りにキーチェーンへのアクセスが必要な場合があります。</td>
+</tr>
+<tr>
+<td><code>guard_activity {"agent":"Codex"}</code></td>
+<td>過去24時間以内に開始し、すでに完了した自動記録を集計します。バイト数がなければ未計測です。</td>
+</tr>
+<tr>
+<td><code>guard_usage</code></td>
+<td>本日のトークン数、実行中のセッション、キャッシュ済みの利用枠を表示します。</td>
+</tr>
+<tr>
+<td><code>guard_report {"format":"txt"}</code> · <code>guard_report {"format":"pdf"}</code></td>
+<td>テキストまたは Base64 形式の PDF です。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--3">--workflow</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_preflight</code></td>
+<td>編集前に準備状況を確認します。</td>
+</tr>
+<tr>
+<td><code>guard_start</code></td>
+<td>フォルダを選択して承認します。<code>"snapshot": "complete"</code> が返るまで待ちます。</td>
+</tr>
+<tr>
+<td><code>guard_finish</code></td>
+<td>同じサーバーで終了し、Guard で変更を確認します。自動で元に戻ることはありません。</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>"ready": false</code> の場合は、署名済みの Guard アプリ、ストレージ、記録中のセッションを確認してから再試行します。切断後は Guard で開始時のスナップショットを確認してください。Veil の場合は <code>veil_start</code> だけで十分です。</p>
+<p>クライアントが結果を転送する場合があります。引数に機密情報を含めないでください。</p>
+<p>これらの設定はこのサーバーにのみ適用されます。クライアントのほかのファイル操作権限とシェル権限は別途確認してください。</p>
+<h3 id="mcp-tools--4">ツールが見つからない場合</h3>
+<p>サーバーを追加せずに既存の設定の引数を置き換えます。クライアントを再起動してツール一覧を確認します。更新後は実行ファイルのパスを確認してください。解除するには設定項目を削除し、再起動します。</p>
+</div>
+        <footer><a href="#cli-reference"><small>前へ</small><span>CLI リファレンス</span></a><a href="#offline"><small>次へ</small><span>オフラインモード</span></a></footer></article><article id="offline" data-nav="オフラインモード" data-category="reference">
+        <div class="crumb"><span>リファレンス</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">オフラインモード</h1>
+        <div class="text"><p><strong>設定 → プライバシー</strong>を開いて、アプリが接続した際にどの情報がMacに保存されるか、更新チェックやダウンロード、リモートインテグリティチェック、フィードバックのタイミングを確認できます。<strong>オフラインモード</strong>を有効にすると、更新チェック、ダウンロード、リモートインテグリティチェック、フィードバックの確認が停止します。ローカル署名の検証は依然として可能です。Guardは、脅威リストの更新、IP検索、およびマネージドトンネルを通じた新しい接続も一時的に停止します。</p>
+<p>各アプリで個別に有効にします。他のエージェント、ブラウザ、システムサービスの隔離は行われません。更新を受け取るには、これを無効にします。</p>
+</div>
+        <footer><a href="#mcp-tools"><small>前へ</small><span>MCP ツール</span></a><a href="#cancel"><small>次へ</small><span>実行中のタスクを制御する</span></a></footer></article><article id="cancel" data-nav="実行中のタスクを制御する" data-category="reference">
+        <div class="crumb"><span>リファレンス</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">実行中のタスクを制御する</h1>
+        <div class="text"><ul>
+<li>スナップショットとロールバックの準備では、現在のステップと経過時間が表示されます。復元が開始される前にキャンセルまたはESCキーを押してください。Guardは復元が開始された時点で、ジャーナルのコミットまたはファイルの復元を完了します。</li>
+<li>保護された CLI または MCP の起動には、完全なベースラインとローカル決定が90秒以内に必要です。接続が途切れた場合、その時点でpendingされているリクエストは失われます。</li>
+<li>Time Machineの待ちをキャンセルすると、Guardに制御が戻ります。バックアップはmacOSで継続できます。その他のエージェントは記録を維持します。</li>
+</ul>
+<p>終了前に実行中のタスクを確認します。保護を再開するには手動で Guard を開きます。履歴の集計前にメインウインドウでキーチェーンへのアクセスを承認してください。</p>
+</div>
+        <footer><a href="#offline"><small>前へ</small><span>オフラインモード</span></a><a href="#release"><small>次へ</small><span>リリースノート</span></a></footer></article><article id="release" data-nav="リリースノート" data-category="reference">
+        <div class="crumb"><span>リファレンス</span><span>/</span><bdi>0.24.2.1</bdi></div>
+        <h1 tabindex="-1">リリースノート</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">リリースノート · v0.24.2.1</a></p>
+<p><a href="#g-connect">エージェントの自動保護</a> · 接続済みエージェントではデフォルトで有効です。チェックを外すと自動記録とアドレス確認が一時停止します。再接続後も設定は維持されます。</p>
+<p><a href="#replay">リプレイ</a> · 全グループを比較するか、アプリ別にプロセスをまとめます。2つの PID が同じチャットに属する場合があります。</p>
+<p><a href="#accessibility">アクセシビリティ</a> · 色覚プロファイルまたはモノクロを選びます。図形を有効にし、コントラストを上げます。設定はアプリごとに独立しています。</p>
+<h3 id="release--1">インストール</h3>
+<p>Apple Siliconで開発者ID DMGを使用し、macOS 14以降で実行します。記録をまず終了してください。アプリは0.24.2.1を表示しています。ダウンロードは、自動更新用の4部構成バージョン0.24.2.1を使用します。ダウンロードフォルダ内のイメージは、隣接するチェックサムファイルで検証してください。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
+</code></pre></div>
+<p>インストール後に空き容量とスナップショットカバーを確認してください。活動ログだけではファイルを復元できません。</p>
+</div>
+        <footer><a href="#cancel"><small>前へ</small><span>実行中のタスクを制御する</span></a><span></span></footer></article></main>
+<aside><section><h2 id="toc-title" data-here="このページの内容" data-tasks="よく使う操作">よく使う操作</h2><div id="toc"><a href="#install">インストールと保護範囲の確認</a><a href="#moonpost">ルートを維持し、燃料の変更を元に戻す</a><a href="#connected">Veilとペアで使用</a><a href="#terminal">Terminal と MCP</a><a href="#limits">ロールバックに頼る前に</a></div></section>
+<section class="quick">
+<a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Mac 版をダウンロード</a>
+<a href="#release"><svg class="i file" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3H5v18h14V9l-6-6v6h6M9 13h6m-6 4h4"/></svg>リリースノート</a>
+<button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg>ガイドを印刷</button>
+</section>
+<section><h2>関連ガイド</h2><a class="pair" href="https://suteki.github.io/veil/0.24.2.1/ja/#connected"><img src="../../veil.png" alt="" width="26" height="26">Veil<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></section></aside>
+</div>
+<dialog id="searchbox" aria-label="ガイドを検索"><div class="query"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg>
+<input type="search" id="query" placeholder="ガイドを検索" aria-label="ガイドを検索" autocomplete="off" spellcheck="false" maxlength="120" aria-controls="hits">
+<button data-close aria-label="閉じる"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button></div>
+<div id="hits"></div><span id="count" role="status" class="sr"></span></dialog>
+<dialog id="viewer" aria-label="画像を開く"><button data-close aria-label="閉じる"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button><img alt=""></dialog>
+<template id="copy"><svg class="i copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16V3h12"/></svg><svg class="i check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></template>
+</body></html>

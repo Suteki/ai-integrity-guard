@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.22.1
 
-[Guide d’utilisation](https://suteki.github.io/ai-integrity-guard/0.22.1/fr/) · [Télécharger pour Mac](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+[Guide d’utilisation](https://suteki.github.io/ai-integrity-guard/0.22.1/fr/) · Version archivée. Le programme d’installation et le rapport de vérification ont été retirés.
 
 
 ### Premiers pas
@@ -49,7 +49,7 @@
 
 Guard peut enregistrer une snapshot locale de votre projet avant que l'agent ne soit lancé. Pendant que l'agent fonctionne, vous pouvez observer les fichiers qu'il modifie, les outils qu'il exécute et les lieux vers lesquels il se connecte. Comparez les différences entre une ou plusieurs sessions et restaurez uniquement les fichiers que vous avez sélectionnés.
 
-Guard fonctionne seul. Associez-le à [Veil](https://suteki.github.io/veil-releases/0.22.1/fr/) pour surveiller les travaux sur une copie masquée de votre code.
+Guard fonctionne seul. Associez-le à [Veil](https://suteki.github.io/veil/0.22.1/fr/) pour surveiller les travaux sur une copie masquée de votre code.
 
 ![De Kiro et cinq ouvriers à deux fichiers sélectionnés et un enregistrement de rollback](../media/en/moonpost.gif)
 
@@ -59,8 +59,7 @@ Guard fonctionne seul. Associez-le à [Veil](https://suteki.github.io/veil-relea
 
 ## Installer Guard et vérifier la protection
 
-[Télécharger pour Mac · 0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
-
+Version archivée. Le programme d’installation et le rapport de vérification ont été retirés.
 
 Pour changer la langue, ouvrez **Paramètres** et utilisez le menu globe situé en haut à droite.
 
@@ -493,10 +492,6 @@ Remplacez les arguments de l’entrée existante sans ajouter de deuxième serve
 
 ## Notes de version
 
-[Notes de version · v0.22.1.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+Version archivée. Le programme d’installation et le rapport de vérification ont été retirés.
 
 Cette version de l’application et ses captures existent en anglais, ukrainien, allemand et espagnol.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.22.1.0-arm64-DeveloperID.dmg.sha256
-```

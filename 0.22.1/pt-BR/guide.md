@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.22.1
 
-[Guia do usuário](https://suteki.github.io/ai-integrity-guard/0.22.1/pt-BR/) · [Baixar para Mac](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+[Guia do usuário](https://suteki.github.io/ai-integrity-guard/0.22.1/pt-BR/) · Edição arquivada. O instalador e o relatório de verificação foram retirados.
 
 
 ### Primeiros passos
@@ -49,7 +49,7 @@ O **AI Integrity Guard** para macOS acompanha o que os agentes de programação 
 
 O Guard pode realizar um snapshot local do seu projeto antes que o agente inicie. Durante o funcionamento do agente, é possível ver quais arquivos ele modifica, quais ferramentas ele executa e onde ele se conecta. Revise as diferenças de uma ou mais sessões e restaure apenas os arquivos que desejar.
 
-O Guard funciona sozinho. Combine-o com [Veil](https://suteki.github.io/veil-releases/0.22.1/pt-BR/) para monitorar o trabalho em uma cópia mascarada do seu código.
+O Guard funciona sozinho. Combine-o com [Veil](https://suteki.github.io/veil/0.22.1/pt-BR/) para monitorar o trabalho em uma cópia mascarada do seu código.
 
 ![De Kiro e cinco trabalhadores a dois arquivos selecionados e um registro de rollback](../media/en/moonpost.gif)
 
@@ -59,8 +59,7 @@ O Guard funciona sozinho. Combine-o com [Veil](https://suteki.github.io/veil-rel
 
 ## Instale e verifique a cobertura
 
-[Baixar para Mac · 0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
-
+Edição arquivada. O instalador e o relatório de verificação foram retirados.
 
 Para mudar o idioma, abra **Configurações** e use o menu de globo no canto superior direito.
 
@@ -493,10 +492,6 @@ Troque os argumentos na entrada existente sem adicionar outro servidor. Reinicie
 
 ## Notas da versão
 
-[Notas da versão · v0.22.1.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+Edição arquivada. O instalador e o relatório de verificação foram retirados.
 
 Esta versão do app e as capturas de tela estão disponíveis em inglês, ucraniano, alemão e espanhol.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.22.1.0-arm64-DeveloperID.dmg.sha256
-```

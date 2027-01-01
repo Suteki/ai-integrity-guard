@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.23.0.1
 
-[使用手册](https://suteki.github.io/ai-integrity-guard/0.23.0.1/zh-Hans/) · [下载 Mac 版](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+[使用手册](https://suteki.github.io/ai-integrity-guard/0.23.0.1/zh-Hans/) · 归档版本。安装程序和验证报告已下架。
 
 
 ### 快速入门
@@ -50,7 +50,7 @@
 
 Guard 可以在代理启动前对您的项目进行本地快照。在代理运行过程中，您可以查看它修改了哪些文件、运行了哪些工具以及连接了哪些位置。您可以对比一个或多个会话的差异，并仅恢复您选择的文件。
 
-Guard 独立运行。搭配 [Veil](https://suteki.github.io/veil-releases/0.23.0.1/zh-Hans/) 使用，可对你的代码的掩码副本进行监控。
+Guard 独立运行。搭配 [Veil](https://suteki.github.io/veil/0.23.0.1/zh-Hans/) 使用，可对你的代码的掩码副本进行监控。
 
 ![从Kiro和五名工人到两个选定文件和一个回滚记录](../media/en/moonpost.gif)
 
@@ -60,8 +60,7 @@ Guard 独立运行。搭配 [Veil](https://suteki.github.io/veil-releases/0.23.0
 
 ## 安装并检查覆盖率
 
-[下载 Mac 版 · 0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
-
+归档版本。安装程序和验证报告已下架。
 
 要更改语言，请打开 **设置**，并在右上角的地球图标菜单中进行选择。
 
@@ -502,15 +501,6 @@ args = ["--mcp", "--workflow"]
 
 ## 版本说明
 
-[版本说明 · v0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+归档版本。安装程序和验证报告已下架。
 
 此版本的应用和屏幕截图提供英语、乌克兰语、德语和西班牙语版本。
-
-
-使用开发者 ID DMG 在 Apple 芯片上配合 macOS 14 或更高版本。请先完成录制。该应用显示版本 0.23.0.1，其下载使用四段式版本 0.23.0.1 实现自动更新。请使用下载文件夹中的相邻校验和文件验证镜像。
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg.sha256
-```
-
-安装后检查可用空间和快照覆盖情况。仅凭活动日志无法恢复文件。

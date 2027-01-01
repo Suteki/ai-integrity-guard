@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.23.0.1
 
-[사용 설명서](https://suteki.github.io/ai-integrity-guard/0.23.0.1/ko/) · [Mac용 다운로드](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+[사용 설명서](https://suteki.github.io/ai-integrity-guard/0.23.0.1/ko/) · 보관된 버전입니다. 설치 프로그램과 검증 보고서 배포가 종료되었습니다.
 
 
 ### 시작하기
@@ -50,7 +50,7 @@
 
 Guard는 에이전트이 시작되기 전에 프로젝트의 로컬 스토리지를 캡처할 수 있습니다. 에이전트이 작업을 수행하면서 변경된 파일, 실행된 도구, 그리고 연결된 위치를 실시간으로 확인할 수 있습니다. 여러 세션의 차이를 비교하고 원하는 파일만 복원할 수 있습니다.
 
-Guard는 자체적으로 작동합니다. [Veil](https://suteki.github.io/veil-releases/0.23.0.1/ko/)과 함께 사용하면 코드의 가리킨 복사본에서 작업을 모니터링할 수 있습니다.
+Guard는 자체적으로 작동합니다. [Veil](https://suteki.github.io/veil/0.23.0.1/ko/)과 함께 사용하면 코드의 가리킨 복사본에서 작업을 모니터링할 수 있습니다.
 
 ![Kiro와 5명의 작업자에서 2개의 선택된 파일과 롤백 기록으로](../media/en/moonpost.gif)
 
@@ -60,8 +60,7 @@ Guard는 자체적으로 작동합니다. [Veil](https://suteki.github.io/veil-r
 
 ## 설치 및 보호 범위 확인
 
-[Mac용 다운로드 · 0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
-
+보관된 버전입니다. 설치 프로그램과 검증 보고서 배포가 종료되었습니다.
 
 언어를 변경하려면 **설정**을 열고 상단 우측의 지구 아이콘 메뉴를 사용하세요.
 
@@ -502,15 +501,6 @@ args = ["--mcp", "--workflow"]
 
 ## 릴리스 노트
 
-[릴리스 노트 · v0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+보관된 버전입니다. 설치 프로그램과 검증 보고서 배포가 종료되었습니다.
 
 이 버전의 앱 및 스크린샷은 영어, 우크라이나어, 독일어, 스페인어로 제공됩니다.
-
-
-Apple 시리얼 기반에서 macOS 14 이상에서 개발자 ID DMG를 사용합니다. 녹화를 먼저 완료하세요. 앱은 0.23.0.1를 표시합니다. 다운로드는 자동 업데이트를 위해 네 부분으로 구성된 버전 0.23.0.1를 사용합니다. 다운로드 폴더에 있는 이미지를 인접한 채크섬 파일과 함께 확인하세요.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg.sha256
-```
-
-설치 후 무료 스페이스와 스토리지 캡처 범위를 확인하세요. 활동 로그만으로 파일을 복원할 수 없습니다.

@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.22.1
 
-[Benutzerhandbuch](https://suteki.github.io/ai-integrity-guard/0.22.1/de/) · [Für Mac laden](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+[Benutzerhandbuch](https://suteki.github.io/ai-integrity-guard/0.22.1/de/) · Archivierte Version. Installationsdatei und Prüfbericht wurden zurückgezogen.
 
 
 ### Erste Schritte
@@ -49,7 +49,7 @@
 
 Vor dem Start eines Agenten kann Guard einen lokalen Schnappschuss deines Projekts erstellen. Während der Sitzung siehst du, welche Dateien der Agent ändert, welche Werkzeuge er aufruft und wohin er Verbindungen aufbaut. Vergleiche die Änderungen aus einer oder mehreren Sitzungen und stelle nur die ausgewählten Dateien wieder her.
 
-Guard funktioniert eigenständig. Zusammen mit [Veil](https://suteki.github.io/veil-releases/0.22.1/de/) kannst du auch die Arbeit an einer maskierten Kopie deines Codes überwachen.
+Guard funktioniert eigenständig. Zusammen mit [Veil](https://suteki.github.io/veil/0.22.1/de/) kannst du auch die Arbeit an einer maskierten Kopie deines Codes überwachen.
 
 ![Von Kiro und fünf Agenten bis zur Auswahl von zwei Dateien und dem Wiederherstellungsprotokoll](../media/de/moonpost.gif)
 
@@ -59,8 +59,7 @@ Guard funktioniert eigenständig. Zusammen mit [Veil](https://suteki.github.io/v
 
 ## Installiere Guard und prüfe den Schutz
 
-[Für Mac laden · 0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
-
+Archivierte Version. Installationsdatei und Prüfbericht wurden zurückgezogen.
 
 Öffne zum Ändern der Sprache die **Einstellungen** und wähle oben rechts das Menü mit dem Globus.
 
@@ -493,10 +492,6 @@ Ersetze die Argumente im vorhandenen Eintrag, ohne einen zweiten Server anzulege
 
 ## Versionshinweise
 
-[Versionshinweise · v0.22.1.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+Archivierte Version. Installationsdatei und Prüfbericht wurden zurückgezogen.
 
 Diese App-Version und ihre Bildschirmfotos sind auf Englisch, Ukrainisch, Deutsch und Spanisch verfügbar.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.22.1.0-arm64-DeveloperID.dmg.sha256
-```

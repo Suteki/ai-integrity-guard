@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.23.1.1
 
-[Guide d’utilisation](https://suteki.github.io/ai-integrity-guard/0.23.1.1/fr/) · [Télécharger pour Mac](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1)
+[Guide d’utilisation](https://suteki.github.io/ai-integrity-guard/0.23.1.1/fr/) · Version archivée. Le programme d’installation et le rapport de vérification ont été retirés.
 
 
 ### Premiers pas
@@ -50,7 +50,7 @@
 
 Guard peut enregistrer une snapshot locale de votre projet avant que l'agent ne soit lancé. Pendant que l'agent fonctionne, vous pouvez observer les fichiers qu'il modifie, les outils qu'il exécute et les lieux vers lesquels il se connecte. Comparez les différences entre une ou plusieurs sessions et restaurez uniquement les fichiers que vous avez sélectionnés.
 
-Guard fonctionne seul. Associez-le à [Veil](https://suteki.github.io/veil-releases/0.23.1.1/fr/) pour surveiller les travaux sur une copie masquée de votre code.
+Guard fonctionne seul. Associez-le à [Veil](https://suteki.github.io/veil/0.23.1.1/fr/) pour surveiller les travaux sur une copie masquée de votre code.
 
 ![De Kiro et cinq ouvriers à deux fichiers sélectionnés et un enregistrement de rollback](../media/fr/moonpost.gif)
 
@@ -60,8 +60,7 @@ Guard fonctionne seul. Associez-le à [Veil](https://suteki.github.io/veil-relea
 
 ## Installer Guard et vérifier la protection
 
-[Télécharger pour Mac · 0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1)
-
+Version archivée. Le programme d’installation et le rapport de vérification ont été retirés.
 
 Pour changer la langue, ouvrez **Paramètres** et utilisez le menu globe situé en haut à droite.
 
@@ -502,20 +501,6 @@ Active-le séparément dans chaque application. Il ne désactive pas d'autres ag
 
 ## Notes de version
 
-[Notes de version · v0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1)
-
+Version archivée. Le programme d’installation et le rapport de vérification ont été retirés.
 
 Choisissez parmi 15 langues dans le menu Globe. Cette mise à jour ajoute le français, le japonais, le portugais brésilien, le chinois simplifié, le coréen, l’italien, la polonaise, le chinois traditionnel, le turc, l’arabe et le néerlandais. L’arabe utilise un alignement de gauche à droite. Les commandes et le code conservent leur direction d’origine.
-
-
-
-### Installer
-
-
-Utilisez l'identifiant développeur DMG sur Apple Silicon avec macOS 14 ou une version ultérieure. Enregistrez d'abord les enregistrements. L'application affiche 0.23.1.1. Le téléchargement utilise la version à quatre parties 0.23.1.1 pour les mises à jour automatiques. Vérifiez l'image dans le dossier de téléchargement à l'aide du fichier de contrôle de somme adjoint.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
-```
-
-Vérifiez l'espace libre et la couverture des snapshots après l'installation. Un journal d'activités ne peut pas restaurer un fichier.

@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.22.1
 
-[Guida utente](https://suteki.github.io/ai-integrity-guard/0.22.1/it/) · [Scarica per Mac](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+[Guida utente](https://suteki.github.io/ai-integrity-guard/0.22.1/it/) · Edizione archiviata. Il programma di installazione e il rapporto di verifica sono stati ritirati.
 
 
 ### Primi passi
@@ -49,7 +49,7 @@
 
 Guard può fare una copia locale del tuo progetto prima che l'agente venga avviato. Mentre l'agente lavora, è possibile vedere i file modificati, gli strumenti avviati e i punti di connessione. Verifica le differenze da una o più sessioni e ripristina solamente i file selezionati.
 
-Guard funziona da solo. Associatelo con [Veil](https://suteki.github.io/veil-releases/0.22.1/it/) per monitorare il lavoro su una copia nascosta del tuo codice.
+Guard funziona da solo. Associatelo con [Veil](https://suteki.github.io/veil/0.22.1/it/) per monitorare il lavoro su una copia nascosta del tuo codice.
 
 ![Da Kiro e cinque lavoratori a due file selezionati e un record di rollback](../media/en/moonpost.gif)
 
@@ -59,8 +59,7 @@ Guard funziona da solo. Associatelo con [Veil](https://suteki.github.io/veil-rel
 
 ## Installa e verifica il livello di copertura
 
-[Scarica per Mac · 0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
-
+Edizione archiviata. Il programma di installazione e il rapporto di verifica sono stati ritirati.
 
 Per cambiare il linguaggio, apri **Impostazioni** e usa il menu con il globo nell'angolo in alto a destra.
 
@@ -493,10 +492,6 @@ Cambia gli argomenti nella voce esistente senza aggiungere altri server. Riavvia
 
 ## Note di rilascio
 
-[Note di rilascio · v0.22.1.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+Edizione archiviata. Il programma di installazione e il rapporto di verifica sono stati ritirati.
 
 Questa versione dell’app e le relative schermate sono disponibili in inglese, ucraino, tedesco e spagnolo.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.22.1.0-arm64-DeveloperID.dmg.sha256
-```

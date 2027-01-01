@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.23.0.1
 
-[Gebruikershandleiding](https://suteki.github.io/ai-integrity-guard/0.23.0.1/nl/) · [Download voor Mac](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+[Gebruikershandleiding](https://suteki.github.io/ai-integrity-guard/0.23.0.1/nl/) · Gearchiveerde editie. Het installatieprogramma en het verificatierapport zijn ingetrokken.
 
 
 ### Aan de slag
@@ -50,7 +50,7 @@
 
 Guard kan een lokale snapshot maken van je project voordat een agent begint. Terwijl de agent werkt, kun je zien welke bestanden gewijzigd worden, welke tools er worden uitgevoerd en waar de agent verbinding mee maakt. Bekijk de verschillen uit één of meerdere sessies en herstel alleen de bestanden die je selecteert.
 
-Guard werkt op zijn eigen. Paar het met [Veil](https://suteki.github.io/veil-releases/0.23.0.1/nl/) om werk te monitoren op een gecodeerde kop van je code.
+Guard werkt op zijn eigen. Paar het met [Veil](https://suteki.github.io/veil/0.23.0.1/nl/) om werk te monitoren op een gecodeerde kop van je code.
 
 ![Van Kiro en vijf werkers tot twee geselecteerde bestanden en een rollback-record](../media/en/moonpost.gif)
 
@@ -60,8 +60,7 @@ Guard werkt op zijn eigen. Paar het met [Veil](https://suteki.github.io/veil-rel
 
 ## Installeer en controleer de dekking
 
-[Download voor Mac · 0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
-
+Gearchiveerde editie. Het installatieprogramma en het verificatierapport zijn ingetrokken.
 
 Om de taal te veranderen, open **Instellingen** en gebruik het wereldkaartmenu in de bovenrechte hoek.
 
@@ -502,15 +501,6 @@ Schakel het per app apart in. Het isolateert andere agents, browsers of systeemd
 
 ## Versie-informatie
 
-[Versie-informatie · v0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+Gearchiveerde editie. Het installatieprogramma en het verificatierapport zijn ingetrokken.
 
 Deze versie van de app en de schermafbeeldingen zijn beschikbaar in het Engels, Oekraïens, Duits en Spaans.
-
-
-Gebruik de Developer ID DMG op Apple silicon met macOS 14 of nieuwer. Beëindig eerst de opnames. De app toont 0.23.0.1. De download gebruikt de vierdeelversie 0.23.0.1 voor automatische updates. Controleer het beeld in de downloadmap met de bijbehorende somherstelbestand.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg.sha256
-```
-
-Controleer de vrije ruimte en de snapshot-afdekking na installatie. Een activiteitslog bestaat niet in staat om een bestand te herstellen.

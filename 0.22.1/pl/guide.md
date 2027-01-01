@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.22.1
 
-[Podręcznik użytkownika](https://suteki.github.io/ai-integrity-guard/0.22.1/pl/) · [Pobierz na Maca](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+[Podręcznik użytkownika](https://suteki.github.io/ai-integrity-guard/0.22.1/pl/) · Wersja archiwalna. Instalator i raport weryfikacji zostały wycofane.
 
 
 ### Pierwsze kroki
@@ -49,7 +49,7 @@
 
 Guard może zarejestrować lokalną kopię Twojego projektu przed rozpoczęciem agenta. Podczas działania agenta możesz zobaczyć, które pliki zostały zmienione, jakie narzędzia zostały uruchomione oraz gdzie został nawiązany połączenie. Przeglądaj różnice z jednego lub kilku sesji i przywróć tylko te pliki, które chcesz.
 
-Guard działa samodzielnie. Zadbaj o niego wraz z [Veil](https://suteki.github.io/veil-releases/0.22.1/pl/), aby monitorować pracę na ukrytym kopiowaniu Twojego kodu.
+Guard działa samodzielnie. Zadbaj o niego wraz z [Veil](https://suteki.github.io/veil/0.22.1/pl/), aby monitorować pracę na ukrytym kopiowaniu Twojego kodu.
 
 ![Z Kiro i pięciu pracowników do dwóch wybranych plików i rekordu odwrócenia](../media/en/moonpost.gif)
 
@@ -59,8 +59,7 @@ Guard działa samodzielnie. Zadbaj o niego wraz z [Veil](https://suteki.github.i
 
 ## Zainstaluj i sprawdź pokrycie
 
-[Pobierz na Maca · 0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
-
+Wersja archiwalna. Instalator i raport weryfikacji zostały wycofane.
 
 Aby zmienić język, otwórz **Ustawienia** i skorzystaj z menu globus w prawym górnym rogu.
 
@@ -493,10 +492,6 @@ Zastąp argumenty w obecnym wpisie bez dodawania drugiego serwera. Uruchom ponow
 
 ## Informacje o wersji
 
-[Informacje o wersji · v0.22.1.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0)
+Wersja archiwalna. Instalator i raport weryfikacji zostały wycofane.
 
 Ta wersja aplikacji i zrzuty ekranu są dostępne po angielsku, ukraińsku, niemiecku i hiszpańsku.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.22.1.0-arm64-DeveloperID.dmg.sha256
-```

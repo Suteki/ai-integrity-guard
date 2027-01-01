@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.23.0.1
 
-[Benutzerhandbuch](https://suteki.github.io/ai-integrity-guard/0.23.0.1/de/) · [Für Mac laden](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+[Benutzerhandbuch](https://suteki.github.io/ai-integrity-guard/0.23.0.1/de/) · Archivierte Version. Installationsdatei und Prüfbericht wurden zurückgezogen.
 
 
 ### Erste Schritte
@@ -50,7 +50,7 @@
 
 Vor dem Start eines Agenten kann Guard einen lokalen Schnappschuss deines Projekts erstellen. Während der Sitzung siehst du, welche Dateien der Agent ändert, welche Werkzeuge er aufruft und wohin er Verbindungen aufbaut. Vergleiche die Änderungen aus einer oder mehreren Sitzungen und stelle nur die ausgewählten Dateien wieder her.
 
-Guard funktioniert eigenständig. Zusammen mit [Veil](https://suteki.github.io/veil-releases/0.23.0.1/de/) kannst du auch die Arbeit an einer maskierten Kopie deines Codes überwachen.
+Guard funktioniert eigenständig. Zusammen mit [Veil](https://suteki.github.io/veil/0.23.0.1/de/) kannst du auch die Arbeit an einer maskierten Kopie deines Codes überwachen.
 
 ![Von Kiro und fünf Agenten bis zur Auswahl von zwei Dateien und dem Wiederherstellungsprotokoll](../media/de/moonpost.gif)
 
@@ -60,8 +60,7 @@ Guard funktioniert eigenständig. Zusammen mit [Veil](https://suteki.github.io/v
 
 ## Installiere Guard und prüfe den Schutz
 
-[Für Mac laden · 0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
-
+Archivierte Version. Installationsdatei und Prüfbericht wurden zurückgezogen.
 
 Öffne zum Ändern der Sprache die **Einstellungen** und wähle oben rechts das Menü mit dem Globus.
 
@@ -502,15 +501,6 @@ Aktiviere den Modus in jeder App einzeln. Er isoliert andere Agenten, Browser un
 
 ## Versionshinweise
 
-[Versionshinweise · v0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+Archivierte Version. Installationsdatei und Prüfbericht wurden zurückgezogen.
 
 Diese App-Version und ihre Bildschirmfotos sind auf Englisch, Ukrainisch, Deutsch und Spanisch verfügbar.
-
-
-Beende laufende Aufzeichnungen und öffne das mit Developer ID signierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Die App zeigt 0.23.0.1 an. Automatische Updates verwenden die vierteilige Versionsnummer 0.23.0.1. Lade die Prüfsummendatei in denselben Ordner wie das DMG und führe dort diesen Befehl aus.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg.sha256
-```
-
-Prüfe nach der Installation den freien Speicherplatz und die Verfügbarkeit von Schnappschüssen. Ein Aktivitätsprotokoll allein kann keine Dateien wiederherstellen.

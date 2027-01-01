@@ -1,6 +1,6 @@
 # AI Integrity Guard · 0.23.0.1
 
-[Kullanım kılavuzu](https://suteki.github.io/ai-integrity-guard/0.23.0.1/tr/) · [Mac için indir](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+[Kullanım kılavuzu](https://suteki.github.io/ai-integrity-guard/0.23.0.1/tr/) · Arşivlenmiş sürüm. Yükleyici ve doğrulama raporu kaldırıldı.
 
 
 ### İlk adımlar
@@ -50,7 +50,7 @@
 
 Guard, bir agent çalışmadan önce proje üzerine yerel bir snapshot alabilir. Agent çalışırken, hangi dosyaları değiştirip, hangi araçları çalıştırdığını ve nerede bağlanıldığını görebilirsiniz. Bir veya daha fazla oturumdan farkları inceleyin ve sadece seçtiğiniz dosyaları geri yükleyin.
 
-Guard kendi başına çalışır. Kodunuzun bir maskeli örneğini izlemek için [Veil](https://suteki.github.io/veil-releases/0.23.0.1/tr/) ile birlikte kullanın.
+Guard kendi başına çalışır. Kodunuzun bir maskeli örneğini izlemek için [Veil](https://suteki.github.io/veil/0.23.0.1/tr/) ile birlikte kullanın.
 
 ![Kiro ve beş işçiden iki seçilen dosya ve bir geri alma kaydına kadar](../media/en/moonpost.gif)
 
@@ -60,8 +60,7 @@ Guard kendi başına çalışır. Kodunuzun bir maskeli örneğini izlemek için
 
 ## Yükle ve kapsamı kontrol et
 
-[Mac için indir · 0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
-
+Arşivlenmiş sürüm. Yükleyici ve doğrulama raporu kaldırıldı.
 
 Dil değiştirme için **Ayarlar**'ı açın ve sağ üstteki Dünya simgesi menüsünü kullanın.
 
@@ -502,15 +501,6 @@ Her uygulamada ayrı ayrı etkinleştirin. Diğer agent'ler, tarayıcılar veya 
 
 ## Sürüm notları
 
-[Sürüm notları · v0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1)
+Arşivlenmiş sürüm. Yükleyici ve doğrulama raporu kaldırıldı.
 
 Bu uygulama sürümü ve ekran görüntüleri İngilizce, Ukraynaca, Almanca ve İspanyolca olarak sunulur.
-
-
-Apple silikonu destekleyen Geliştirici Kimliği DMG'si ile macOS 14 veya sonraki sürümlerde çalıştırın. Kayıtları önce tamamlayın. Uygulama 0.23.0.1 sürümüne sahiptir. İndirme, otomatik güncellemeler için dört bileşenli sürüm 0.23.0.1'i kullanır. İndirme klasöründe görüntüyü, yanındaki kontrol dosyasıyla doğrulayın.
-
-```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg.sha256
-```
-
-Yükleme sonrası boş alan ve snapshot kapsamını kontrol edin. Bir aktivite log'u yalnızca bir dosyayı geri yükleyemez.
