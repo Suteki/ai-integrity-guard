@@ -1,20 +1,22 @@
-# AI Integrity Guard 0.23.0.1
+# AI Integrity Guard 0.23.1.1
 
-**English** · [Українська](NOTES.uk.md) · [Español](NOTES.es.md) · [Deutsch](NOTES.de.md) · [Guide and demo](README.md)
+**English** · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
+
+[Guide and demo](README.md)
 
 AI Integrity Guard records what coding agents change on your Mac. Take a snapshot before work starts, review the file diff and undo only the edits you select.
 
-## New in 0.23.0.1
+## New in 0.23.1.1
 
-Open **Settings → Privacy** to review local storage and network activity. Offline mode pauses the app’s network checks and downloads. It does not block other agents. Turn it off to check for updates.
+Choose from 15 languages in the globe menu. This update adds French, Japanese, Brazilian Portuguese, Simplified Chinese, Korean, Italian, Polish, Traditional Chinese, Turkish, Arabic and Dutch. Arabic uses a right-to-left layout. Commands and code keep their original direction.
 
 ## Security and privacy checks
 
-All eight developer checks passed for this installer. In a disposable macOS 26.6.2 VM, the tested local CLI and MCP tasks and offline startup sent no observed outbound packets. At default startup, the app checked for updates and the only observed destination matched `api.github.com`. The tests did not decrypt TLS or cover every workflow. This is a developer self-test, not an independent certification.
+**Swift tests** · 315 passed · 5 skipped
 
-Read `Audit-Summary-0.23.0.1.pdf` for the paired results. The signed reports and verifier are in `guard-privacy-0.23.0.1.zip`. The guide includes the verification command.
+**Security & privacy** · 8/8 · `guard-privacy-0.23.1.1.zip`
 
-**Recovery note.** An interrupted two-agent dictionary recovery test and a feedback lock test each failed once in Guard. Both passed on repeat. The causes remain unknown. Keep independent backups.
+The signed reports include the Swift totals. See the guide for scope and verification.
 
 ## Follow a session
 
@@ -35,14 +37,14 @@ Use [Moonpost](examples/moonpost-guard.zip) to follow five file changes and undo
 
 ## Languages
 
-The interface, warnings, reports and Moonpost demos are available in English, Ukrainian, Spanish and German.
+The interface, warnings, reports, guides and Moonpost demos are available in all 15 languages. Use the links at the top of this page to switch languages.
 
 ## Install
 
-Use the Developer ID DMG on Apple silicon with macOS 14 or later. Finish recordings first. The app displays 0.23.0.1. Its download uses the four-part version 0.23.0.1 for automatic updates. Verify the image in its download folder with the adjacent checksum file.
+Use the Developer ID DMG on Apple silicon with macOS 14 or later. Finish recordings first. The app displays 0.23.1.1. Its download uses the four-part version 0.23.1.1 for automatic updates. Verify the image in its download folder with the adjacent checksum file.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
 ```
 
 Check free space and snapshot coverage after installation. An activity log alone cannot restore a file.

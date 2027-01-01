@@ -1,20 +1,22 @@
-# AI Integrity Guard 0.23.0.1
+# AI Integrity Guard 0.23.1.1
 
-[English](NOTES.md) · [Українська](NOTES.uk.md) · [Español](NOTES.es.md) · **Deutsch** · [Anleitung und Demo](README.de.md)
+[English](NOTES.md) · [Українська](NOTES.uk.md) · **Deutsch** · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
+
+[Anleitung und Demo](README.de.md)
 
 AI Integrity Guard erfasst, was KI-Agenten auf deinem Mac ändern. Vergleiche das Ergebnis mit einem lokalen Schnappschuss und stelle nur die ausgewählten Dateien wieder her.
 
-## Neu in 0.23.0.1
+## Neu in 0.23.1.1
 
-Unter **Einstellungen → Datenschutz** siehst du lokale Daten und Netzwerkaktivitäten. Der Offlinemodus pausiert Netzwerkprüfungen und Downloads der App. Andere Agenten bleiben davon unberührt. Schalte ihn für Updates aus.
+Im Globusmenü stehen jetzt 15 Sprachen zur Auswahl. Neu sind Französisch, Japanisch, brasilianisches Portugiesisch, vereinfachtes Chinesisch, Koreanisch, Italienisch, Polnisch, traditionelles Chinesisch, Türkisch, Arabisch und Niederländisch. Die arabische Oberfläche läuft von rechts nach links. Befehle und Code behalten ihre Leserichtung.
 
 ## Sicherheit und Datenschutz
 
-Dieses Installationspaket bestand alle acht Prüfungen des Entwicklers. In einer virtuellen Maschine mit macOS 26.6.2 wurden bei den lokalen CLI- und MCP-Aufgaben sowie beim Start im Offlinemodus keine ausgehenden Pakete beobachtet. Mit den Standardeinstellungen suchte die App nach Updates. Das einzige beobachtete Ziel entsprach `api.github.com`. Die Tests entschlüsselten keine TLS-Inhalte und deckten nur ausgewählte Abläufe ab. Sie sind keine unabhängige Zertifizierung.
+**Swift-Tests** · 315 bestanden · 5 übersprungen
 
-Die gemeinsamen Ergebnisse stehen in `Audit-Summary-0.23.0.1.pdf`. Das Archiv `guard-privacy-0.23.0.1.zip` enthält signierte Berichte und das Prüfprogramm. Der Befehl steht in der Anleitung.
+**Sicherheit & Datenschutz** · 8/8 · `guard-privacy-0.23.1.1.zip`
 
-**Wiederherstellung.** In Guard scheiterten einmalig die Tests zur Wiederherstellung zweier Agentenwörterbücher nach einem Abbruch und zur Feedbacksperre. Bei Wiederholung bestanden beide Tests. Die Ursachen sind ungeklärt. Bewahre separate Sicherungskopien auf.
+Die signierten Berichte enthalten die Swift-Ergebnisse. Umfang und Prüfung stehen in der Anleitung.
 
 ## Verfolge eine Sitzung
 
@@ -35,14 +37,14 @@ Verfolge in [Moonpost](examples/moonpost-guard.zip) fünf Änderungen und setze 
 
 ## Sprachen
 
-Die Oberfläche, Warnungen, Berichte und Moonpost-Demos sind auf Deutsch, Englisch, Spanisch und Ukrainisch verfügbar.
+Oberfläche, Warnungen, Berichte, Anleitungen und Moonpost-Demos sind in allen 15 Sprachen verfügbar. Die Links oben wechseln die Sprache dieser Seite.
 
 ## Installation
 
-Beende laufende Aufzeichnungen und öffne das mit Developer ID signierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Die App zeigt 0.23.0.1 an. Automatische Updates verwenden die vierteilige Versionsnummer 0.23.0.1. Lade die Prüfsummendatei in denselben Ordner wie das DMG und führe dort diesen Befehl aus.
+Beende laufende Aufzeichnungen und öffne das mit Developer ID signierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Die App zeigt 0.23.1.1 an. Automatische Updates verwenden die vierteilige Versionsnummer 0.23.1.1. Lade die Prüfsummendatei in denselben Ordner wie das DMG und führe dort diesen Befehl aus.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg.sha256
 ```
 
 Prüfe nach der Installation den freien Speicherplatz und die Verfügbarkeit von Schnappschüssen. Ein Aktivitätsprotokoll allein kann keine Dateien wiederherstellen.

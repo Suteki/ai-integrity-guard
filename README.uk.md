@@ -1,10 +1,12 @@
 # AI Integrity Guard
 
-[![Версія 0.23.0.1](badges/uk/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) [![Тести Swift 309 пройдено](badges/uk/swift.svg)](#безпека-та-прозорість) [![Пропущено 5](badges/uk/skips.svg)](#безпека-та-прозорість) [![Безпека й приватність 8/8](badges/uk/checks.svg)](#безпека-та-прозорість) [![macOS Нотаризовано](badges/uk/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) [![Звіти Підписано](badges/uk/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/guard-privacy-0.23.0.1.zip)
+[![Версія 0.23.1.1](badges/uk/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Тести Swift 315 пройдено](badges/uk/swift.svg)](#безпека-та-прозорість) [![Пропущено 5](badges/uk/skips.svg)](#безпека-та-прозорість) [![Безпека й приватність 8/8](badges/uk/checks.svg)](#безпека-та-прозорість) [![macOS Нотаризовано](badges/uk/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Звіти Підписано](badges/uk/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip)
 
 [Перевірки розробника та історія релізів](#безпека-та-прозорість)
 
-[English](README.md) · **Українська** · [Español](README.es.md) · [Deutsch](README.de.md) · [Завантажити для Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Про випуск 0.23.0.1](NOTES.uk.md)
+[English](README.md) · **Українська** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
+
+[Завантажити для Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Про випуск 0.23.1.1](NOTES.uk.md)
 
 **AI Integrity Guard** для macOS показує, що роблять ШІ-агенти під час роботи з кодом, і дає змогу скасувати небажані зміни у файлах.
 
@@ -40,17 +42,20 @@ Guard працює самостійно. Разом із [Veil](https://github.c
 
 | Версія | Збірка | Тести Swift · пройдено | Пропущено | Безпека й приватність | Звіти |
 |---|---:|---:|---:|---:|---|
+| [0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) | 83 | 315 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
 | [0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) | 79 | 309 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/guard-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
 | [0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0) | 77 | · | · | · | Звіт не опубліковано |
+
+PDF підсумовує результати обох програм. ZIP містить підписані звіти для цієї програми.
 
 Для 0.23.0.1 кількість тестів Swift взято з журналів фінальних запусків. PDF містить спільні результати двох програм. У ZIP є підписані звіти про вісім перевірок.
 
 ### Як перевірити інсталятор
 
-Завантаж DMG та `guard-privacy-0.23.0.1.zip` з одного релізу. Розпакуй ZIP поруч із DMG. У папці є підписані звіти PDF і JSON, перелік компонентів та окрема утиліта перевірки. Звір відбиток публічного ключа через окремий довірений канал. У Terminal відкрий папку з `verify.py` і виконай команду з Python 3.10 або новішою версією.
+Завантаж DMG та `guard-privacy-0.23.1.1.zip` з одного релізу. Розпакуй ZIP поруч із DMG. У папці є підписані звіти PDF і JSON, перелік компонентів та окрема утиліта перевірки. Звір відбиток публічного ключа через окремий довірений канал. У Terminal відкрий папку з `verify.py` і виконай команду з Python 3.10 або новішою версією.
 
 ```sh
-python3 -B verify.py ../AI-Integrity-Guard-0.23.0.1-arm64-DeveloperID.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+python3 -B verify.py ../AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
 ```
 
 ## Збережи маршрут і поверни запас пального

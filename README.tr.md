@@ -1,0 +1,132 @@
+# AI Integrity Guard
+
+[![Sürüm 0.23.1.1](badges/tr/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Swift testleri 315 başarılı](badges/tr/swift.svg)](#güvenlik-ve-şeffaflık) [![Atlanan 5](badges/tr/skips.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip)
+
+[Geliştirici denetimleri ve sürüm geçmişi](#güvenlik-ve-şeffaflık)
+
+[English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · **Türkçe** · [العربية](README.ar.md) · [Nederlands](README.nl.md)
+
+[Mac için indir](https://github.com/Suteki/ai-integrity-guard/releases) · [Sürüm notları · 0.23.1.1](NOTES.tr.md)
+
+**AI Integrity Guard**, yapay zekâ destekli kodlama ajanlarının yaptıklarını izlemenizi ve dosyalardaki istenmeyen değişiklikleri geri almanızı sağlayan bir macOS uygulamasıdır.
+
+Guard, bir agent çalışmadan önce proje üzerine yerel bir snapshot alabilir. Agent çalışırken, hangi dosyaları değiştirip, hangi araçları çalıştırdığını ve nerede bağlanıldığını görebilirsiniz. Bir veya daha fazla oturumdan farkları inceleyin ve sadece seçtiğiniz dosyaları geri yükleyin.
+
+Guard kendi başına çalışır. Kodunuzun bir maskeli örneğini izlemek için [Veil](https://github.com/Suteki/veil-releases) ile birlikte kullanın.
+
+![Kiro ve beş işçiden iki seçilen dosya ve bir geri alma kaydına kadar](media/tr/moonpost.gif)
+
+*Moonpost, uçuş MP-07. Gerçek Guard ekranları, sanal agent ve trafiğe sahiptir. Demo, diske beş dosyayı değiştirir ve iki dosyayı geri alır. CPU, kota ve token değerleri örneklerdir.*
+
+## Yükle ve kapsamı kontrol et
+
+Dil değiştirme için **Ayarlar**'ı açın ve sağ üstteki Dünya simgesi menüsünü kullanın.
+
+1. macOS 14 veya sonraki sürümlerde Apple silikon cihazlarında, imzalı ve onaylı DMG dosyasını açın. Uygulamalar bölümüne **AI Integrity Guard**'u sürükleyip orada başlatın. Aynı anda bir örneğini aktif tutun. Uygulamayı yeniden yüklemekten önce kayıtları tamamlayın.
+2. **Ayarlar → Koruma** bölümünde istemcinizi bağlayın. Codex Desktop ve CLI, Antigravity, Gemini CLI ve Claude Code kanca olayları gönderebilir. İstenirse istemcide güveni onaylayın ve yeni bir oturum başlatın. Başka bir araç için **Korumalı çalıştırma** seçeneğini ve çalıştırılacak komutu seçin.
+3. **Sağlık Kontrolü**'nü açın ve **Yeniden Kurulum Testi**'ni kullanılamayan dosyalar üzerinde çalıştırın. Geri alım yapmadan önce proje klasörünü, depolama rezervini ve alım durumunu kontrol edin. Sadece bir bağlantılı hook'un var olması, bir kesit dosyasının mevcut olduğunu göstermez.
+
+[Aracı bağlantıları](media/tr/protection.png) · [Oturum geçmişi](media/tr/history.png) · [Canlı etkinlik](media/tr/activity.png)
+
+## Çevrimdışı modu
+
+**Ayarlar → Gizlilik** bölümüne tıklayarak, uygulamanın bağlanma sırasında ne tür verilerin kalıcı olarak saklandığını, nasıl ve nerede bağlantı kurulduğunu ve kurulu sürümü nasıl kontrol edileceğini görebilirsiniz. **Çevrimdışı modu** etkinleştirerek, güncelleme kontrolü, indirme, uzak bütünlük kontrolü ve geri bildirim işlemleri durdurulur. Yine de yerel imza doğrulaması yapılabilir. Guard, tehdit listelerinin yeniden yüklenmesi, IP adreslerinin kontrol edilmesi ve yönetilen tunnel aracılığıyla yeni bağlantılar durdurulur.
+
+Her uygulamada ayrı ayrı etkinleştirin. Diğer agent'ler, tarayıcılar veya sistem hizmetleri arasında izole edilmez. Güncelleme almayı durdurmak için devre dışı bırakın.
+
+## Güvenlik ve şeffaflık
+
+Geliştirici Swift testlerini çalıştırır ve atlananları ayrı gösterir. Sekiz denetim Swift kodunu, kaynak dosyalarındaki ve Git geçmişindeki gizli bilgileri, bağımlılıkların bilinen açıklarını, hassas çağrılardaki değişiklikleri, gizlilik bildirimini, yalıtılmış ortamda CLI ve MCP davranışını, Apple imzasını ve onayını kapsar.
+
+Geliştirici denetimleri yalnızca belirtilen derlemeleri ve senaryoları kapsar. Şifreli trafiğin içeriği incelenmemiştir. Diğer iş akışlarında veri aktarımı olasılığı göz ardı edilemez. Sonuçlar bağımsız bir sertifika niteliği taşımaz.
+
+| Sürüm | Derleme | Swift testleri · başarılı | Atlanan | Güvenlik ve gizlilik | Raporlar |
+|---|---:|---:|---:|---:|---|
+| [0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) | 83 | 315 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
+| [0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) | 79 | 309 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/guard-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
+| [0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0) | 77 | · | · | · | Rapor yayımlanmadı |
+
+PDF, iki uygulamanın sonuçlarını özetler. ZIP bu uygulamanın imzalı raporlarını içerir.
+
+0.23.0.1 için Swift test sayıları son test günlüklerinden alınmıştır. PDF her iki uygulamayı özetler. ZIP sekiz denetimin imzalı raporlarını içerir.
+
+### Yükleme dosyasını doğrulayın
+
+DMG ve aynı yayınlamadan `guard-privacy-0.23.1.1.zip`'i indirin. ZIP dosyasını DMG'ye yan yana çıkarın. Klasör, imzalı PDF ve JSON raporları, yazılım listesi ve ayrı bir doğrulayıcı içermektedir. Public anahtar parmak izini, bir başka güvenilir kanal aracılığıyla doğrulayın. Terminal'de `verify.py` içeren klasörü açın ve Python 3.10 veya sonraki bir sürümle aşağıdaki komutu çalıştırın.
+
+```sh
+python3 -B verify.py ../AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+```
+
+## Yolunu koru, yakıt değişikliğini geri al
+
+Moonpost örneğinde, bir agent, bir teslimat rotasını iyileştirirken aynı zamanda yakıt rezervini azaltır ve arka planda bir debug dosyası bırakır. Yeni rotayı koruyun ve iki istenmeyen değişimi geri alın.
+
+[Moonpost'ı indir](examples/moonpost-guard.zip) ve yeni bir klasörde çıkar. Bir model hesabı olmadan bu alıştırmayı çalıştırabilirsiniz. İçerikli README, kopyalama komutunu açıklar.
+
+1. **⌘N** tuşuna basıp sadece `Moonpost/Before` seçin, ardından **Özel komut** seçeneğini seçip aşağıdaki satırı girin.
+
+```zsh
+[[ $PWD == */Moonpost/Before ]] && /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
+```
+
+2. **Hazırla Çalıştır** seçin. Yol ve başlangıç snapshot'ı kontrol edildikten sonra **Çalıştır** seçin. [Oturum](media/tr/session.png)’u açın ve [dosya farkını](media/tr/files.png) inceleyin. 48 parsel ve üç durak var, ancak rezervde sadece 5% yakıt vardır.
+3. Sadece `flight.json` ve `debug.trace`'i seçin. **Önizleme Geri Al… → Güvenli**'yi seçin. Bir değiştirme ve bir silme beklenir. Diğer yollar görünüyorsa iptal edin.
+4. **Geri Al · 2** seçin. [Geriyi alma kaydı](media/tr/result.png)’nı kontrol edin. Reserv, 20%’e döndü. İz, kayboldu. Yol, harita ve test hâlâ var.
+
+![Bir değiştirme ve bir silme işlemi içeren güvenli önizleme](media/tr/rollback.png)
+
+Bir live batch'ı da [Agent Pulse'da](media/tr/batch.png) inceleyebilirsiniz. Birden fazla çalışmayı seçmek için **Session History**'de onları seçip birleştirilmiş önizleme ile inceleyin. Güvenli mod, çakışmaları, boşlukları ve belirsiz sahiplikleri atlar. Farklı bir politika seçmeden önce, ayni anda yapılan düzenlemeleri kontrol edin. Birden fazla agent arasında uzanan çalışmayı başlatmadan önce, bir restore point oluşturun.
+
+## İşleri takip edin
+
+![Kiro, RTK, bir anonimizator ve beş işçi dalı Agent Pulse'da](media/tr/tree.png)
+
+**Agent Pulse**’da bir düğümü, atasına, gözlenen aktiviteye, zaman ve mevcut dosya ya da ağ bilgilerine göre açın. Yeniden oynatma sırasında Kiro, RTK ve bir anonimizatöre üzerinden Codex, Antigravity, Claude Code ve iki yerel işleyici olan Qwen3 ve Qwen4’lere vekil eder. İndirilebilecek alıştırmada tek yerel komut kullanılır.
+
+- İşlemi karşılaştırmak için [resource use](media/tr/resources.png)’u kullanın. Çalışmanın hangi zamanlarda çakıştığını görmek için Timeline’i, bağlantıları gruplamak için ise Destinations’ı kullanın. Kullanılmayan görünümü Ayarlar'da gizleyin.
+- [İstatistikler](media/tr/statistics.png) bölümünde takvimi aracıya ve modele göre filtreleyin. Renk en çok kullanılan aracıyı, yoğunluk ise toplam etkinliği gösterir. Girdileri, önbellekteki belirteçleri, çıktıları ve bildirilen kotaları karşılaştırın. RTK tasarrufu yalnızca ölçüm varsa tahmin edilir. Boş değer Guard’ın ölçüm alamadığını gösterir.
+- [flagged activity](media/tr/suspicious.png) ve [skills](media/tr/skills.png)’ı inceleyin. Bir indirme, doğrudan bir yorumlayıcıya gönderildiğinde incelemeye değerdir. Bir beceriyi kaldırmadan önce kaynak, dosyalar ve çağrıcıyı inceleyin. Sadece bir uyarı, niyeti doğrulayamaz.
+
+## Hangi isteklerin devam edebileceğini belirle
+
+![Bir sanal alt alan isteği ana alanla eşleşir](media/tr/prompt.png)
+
+**Güvenlik → Agent Firewall** bölümünde **Zeka Koruma** seçin. **Güvenlik → Risk List** bölümünde **Sor** seçin. [hedef listesi](media/tr/threats.png)’yi açın, `orbit.example`’i ekleyin ve desteklenen araç çağrıları için komut politikasını seçin. Bu örnekte `data.orbit.example` kurallarına uyan bir girişdir. Bu oturum için çağırma bloklanacak ya da izin verilecek, ya da bir kaydedilmiş kurallar üzerinden yapılacaktır. Gerekirse, artık gereksiz olduğunda geçici izin kaldırılacaktır.
+
+- **İzleme** kullanarak maçları gözlemleyin, **İlk olarak Sorun** ile bilinmeyen hedeflere bakın ve **Kilitleme** ile kapsamlı istekleri açık izinlere sınırlayın. Kuralı, istenen ana bilgisayar, port, agent ve süre için kapsamaya uygulayın. **Dosya** kullanarak listeyi içeri aktarın veya dışarı aktarın. Bir URL, sadece ana bilgisayarını katkıda bulunur. Otomatik yenileme etkinleştirilmeden önce, seçili HaGeZi listesini inceleyin.
+- Bir uyumlu korumalı komut için **HTTPS Yönet**'i etkinleştirin. Müşteri, bir CONNECT proxy'siyle kimlik doğrulaması gerektirir. [Bağlantıyı kapat](media/tr/connection.png), yönetilen akışın sonunu belirler. Bir bloklama kuralları ekleyerek yeni bir korunmuş bağlantı engellenmeli. Resim, bir simülasyon akışını göstermektedir.
+- [Dosya ve klasör kurallarını](media/tr/access.png) ayrıca inceleyin. Aracıyı çalıştırmadan önce [etkin koruma modunu](media/tr/firewall.png) kontrol edin.
+
+**Bu sürümde sistem genelinde çalışan bir ağ filtresi yoktur.** Kurallar, desteklenen istemci kancalarını ve yönetilen tüneli kapsar. Diğer trafik geçebilir. Kurumsal güvenlik araçlarını, VPN bağlantılarını ve aygıt yönetimini etkin bırakın.
+
+## Veil ile eşleştirin
+
+Veil'de bir maskelenmiş kopya oluştur, Guard koruma özelliğini etkinleştir ve Agent Pulse'da oturumunu doğrula. [İşlemi incele](media/tr/handoff.png) ile bildirilen komutları, orijinala erişme girişimlerini ve reddeleri kontrol et. Ayrı bir Codex örneği üç komut, bir orijinala erişme girişimi ve bir redden kaydetti. Erişim sayısı, istemci tarafından bildirilen yollarla değişir. Veil'de geri yüklenen isimleri incele ve öneriyi ayrı bir yerde kaydet. Kendi repo'nunda neyi kabul edeceğinizi kararlaştır.
+
+## Terminal ve MCP
+
+Çalışan kanalı sahip olan yürütülebilir dosyayı kullanın. Bu komutlar kaydı, depolama ve geri kazanma işlemlerini kontrol eder.
+
+```sh
+guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --status
+"$guard" --health-json
+"$guard" --recovery-test
+"$guard" --mcp-config
+```
+
+**Ayarlar → Sağlık Kontrolü → MCP Ayarla** sekmesinde bir MCP istemcisi seçin ve bağlantı yapmadan önce yapılandırmayı inceleyin. İstemceni yeniden başlatın ve `guard_preflight` iste. Gerekli olduğunda yalnızca iş akışına erişim aktif edin. Güvenli başlangıç, yerel onay ve tam bir temel alınarak gerektirir. Guard, karar vermeniz için 90 saniye süre verir. Rapor önizleme penceresinden PDF ya da TXT raporu dışa aktarın.
+
+## Bir geri alma yolu tutun
+
+Uzun bir görevden önce **Geri yükleme noktaları** bölümünde klasörün durumunu kaydedin. **Ayarlar → Depolama** bölümünde saklama süresini ve boş alanı kontrol edin veya harici disk seçin. Zamanlanmış anlık görüntüler için Guard çalışıyor olmalıdır. Time Machine yedeği ayrı bir kurtarma seçeneğidir.
+
+**Veri Yönet...** seçeneği ile şifreli tarihleri dışa aktarabilirsiniz. Anahtarları ayrı bir yere saklayıp arşivin doğrulamasını yapın, sonra hiçbir şeyi silmeden önce bu işlemi yapın. Güvenilir arşivlerin sadece onları içeren bölümleri seçerek rapor oluşturun, tarihleri dışa aktarmadan önce.
+
+## Yüksek güvenliğe sahip bir sistemde geri alma işlemi yapmadan önce dikkatli olunması gerekir
+
+- **Snapshot hazır** olarak tam projeniz için onaylayın. Düşük boşluk, eksik izinler veya kullanılamayan klasörler sadece bir etkinlik kaydı bırakabilir. Bağımsız bir yedekleyin.
+- Bir klasör örneği, görünmeyen dosyalar ve kimlik bilgilerini de içerebilir. Dışa aktarılan arşivleri koruyun. Paylaştanızdan önce raporları okuyun. Tarih kaydını silme, geri alma için gerekli sürümleri kaldırabilir.
+- Aynı klasördeki başka bir işlemin yaptığı değişiklikler aynı farkta görülebilir. Geri alma, yüklenen verileri hatırlamaz, uzak API çağrılarını geri alır veya Mac'in tamamını geri yüklemeyi sağlar.
+- Bir bağlantı, birçok istek taşımak üzere olabilir. Şifreli trafiğin, çocuk süreçlerin ve desteklenmeyen dış araçların sadece kısmını görebilmesi mümkündür. İlgili verilerin orijinal sistemle ulaşmaması gereken işlerde, bir ayrılan guest kullanın.

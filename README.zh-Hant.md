@@ -1,0 +1,132 @@
+# AI Integrity Guard
+
+[![版本 0.23.1.1](badges/zh-Hant/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![Swift 測試 315 項通過](badges/zh-Hant/swift.svg)](#安全性與透明度) [![已略過 5](badges/zh-Hant/skips.svg)](#安全性與透明度) [![安全性與隱私權 8/8](badges/zh-Hant/checks.svg)](#安全性與透明度) [![macOS 已公證](badges/zh-Hant/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) [![報告 已簽署](badges/zh-Hant/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip)
+
+[開發者檢查與版本記錄](#安全性與透明度)
+
+[English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · **繁體中文** · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
+
+[下載 Mac 版](https://github.com/Suteki/ai-integrity-guard/releases) · [版本說明 · 0.23.1.1](NOTES.zh-Hant.md)
+
+**AI Integrity Guard** 是一款 macOS 應用程式，可追蹤 AI 程式設計代理的操作，並還原不需要的檔案變更。
+
+Guard 可在代理程序啟動前，對您的專案取一個本地快照。當代理程序運作時，您可看到它所修改的檔案、所執行的工具以及連接的位址。可比對一個或多個會話的差異，並僅恢復您選擇的檔案。
+
+Guard 會獨立運作。搭配 [Veil](https://github.com/Suteki/veil-releases) 來監控您程式碼的掩碼複本。
+
+![從 Kiro 與五名工人到兩份選定檔案與一次回滾記錄](media/zh-Hant/moonpost.gif)
+
+*Moonpost，航班 MP-07。實際的 Guard 屏蔽畫面搭配虛構的特工與通訊流量。該示範版本會在磁碟上更動五個檔案，並回滾兩個檔案。CPU、配額與令牌數值僅為範例。*
+
+## 安裝並檢查覆蓋範圍
+
+要更換語言，請開啟 **設定**，並在右上角使用地球圖標選項。
+
+1. 開啟已簽署且經公證的 DMG 檔案（適用於 Apple Silicon），並在 macOS 14 或更新版本上執行。將 **AI Integrity Guard** 拖放到「應用程式」資料夾中並啟動。請保留一個正在運行的實例。在更換應用程式之前，請完成所有錄製作業。
+2. 在 **設定 → 保護** 中，連接您的客戶端。Codex Desktop 與 CLI、Antigravity、Gemini CLI 與 Claude Code 可傳送 Hook。若出現提示，請確認客戶端的信任，然後啟動新的會話。對於其他工具，請使用 **受保護執行**，並選擇其命令。
+3. 開啟 **Health Check** 並在暫存檔上執行 **Recovery Test**。在仰賴回滾前，請檢查專案資料夾、儲存空間備援以及擷取狀態。僅有連接的 hook 並不足以證明快照存在。
+
+[代理程式連線](media/zh-Hant/protection.png) · [工作階段記錄](media/zh-Hant/history.png) · [即時活動](media/zh-Hant/activity.png)
+
+## 離線模式
+
+開啟 **設定 → 隱私** 以查看 Mac 上有哪些資料會被儲存、應用程式連線時的時間點，以及如何檢視已安裝的版本。啟用 **離線模式** 可暫停更新檢查、下載、遠端完整性驗證及意見回饋。您仍可驗證當地簽署。Guard 也會暫停威脅清單的更新、IP 查詢以及透過其管理隧道的新增連線。
+
+分別在每個應用程式中啟用。它不會隔離其他代理、瀏覽器或系統服務。若要接收更新，請關閉此功能。
+
+## 安全性與透明度
+
+開發者會執行 Swift 測試，並另外列出略過的測試數量。八項檢查涵蓋 Swift 程式碼分析、原始檔與 Git 記錄中的敏感憑證、相依套件的已知漏洞、敏感呼叫的變更、隱私權清單、隔離環境中的 CLI 與 MCP 行為，以及 Apple 簽章與公證。
+
+開發者的檢查僅涵蓋列出的建置版本與情境。檢查未分析加密流量的內容，也無法排除其他流程中傳輸資料的可能性。這些結果不代表獨立認證。
+
+| 版本 | 建置版本 | Swift 測試 · 項通過 | 已略過 | 安全性與隱私權 | 報告 |
+|---|---:|---:|---:|---:|---|
+| [0.23.1.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.1.1) | 83 | 315 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/guard-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
+| [0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) | 79 | 309 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/guard-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
+| [0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0) | 77 | · | · | · | 未發佈報告 |
+
+PDF 彙整兩款應用程式的結果。ZIP 包含此應用程式的已簽署報告。
+
+0.23.0.1 的 Swift 測試數量取自最終測試記錄。PDF 彙整兩款應用程式的結果，ZIP 則包含八項檢查的已簽署報告。
+
+### 確認安裝程式
+
+下載 DMG 檔案以及同一次發布中的 `guard-privacy-0.23.1.1.zip`。將 ZIP 檔案解壓縮至 DMG 旁邊。該資料夾內包含已簽署的 PDF 與 JSON 報告、軟體清單以及獨立驗證工具。請透過其他受信通訊管道確認公鑰指紋。在 Terminal 中，開啟包含 `verify.py` 的資料夾，並使用 Python 3.10 或更新版本執行下列指令。
+
+```sh
+python3 -B verify.py ../AI-Integrity-Guard-0.23.1.1-arm64-DeveloperID.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+```
+
+## 維持路線，撤銷燃料更換
+
+在 Moonpost 演示中，一個代理改善了遞送路線，但也減少燃料儲備，並留下一個偵錯檔案。保留新的路線，並撤銷這兩項不想要的變更。
+
+[下載 Moonpost](examples/moonpost-guard.zip) 並解壓縮至新的資料夾中。您可以在沒有模型帳戶的情況下執行此練習。內含的 README 會說明複製指令。
+
+1. 按下 **⌘N**，選擇僅 `Moonpost/Before`，選擇 **自訂命令**，並輸入下列指令。
+
+```zsh
+[[ $PWD == */Moonpost/Before ]] && /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
+```
+
+2. 選擇 **準備執行**。確認路徑與初始快照，然後選擇 **執行**。開啟 [會話](media/zh-Hant/session.png) 並檢視 [檔案差異](media/zh-Hant/files.png)。共有 48 個地塊與 3 個中轉點，但僅剩 5% 的燃油備用。
+3. 選取僅 `flight.json` 與 `debug.trace`。選擇 **預覽回滾… → 安全**。預期會有一項取代與一項刪除。若看到其他路徑，請取消操作。
+4. 選擇 **Roll Back · 2**。檢視 [回滾紀錄](media/zh-Hant/result.png)。備援已恢復至 20%。追蹤資料已消失。路徑、地圖與測試仍維持不變。
+
+![安全預覽，含一個取代與一個刪除](media/zh-Hant/rollback.png)
+
+你也可以[在 Agent Pulse 檢查進行中的整批變更](media/zh-Hant/batch.png)。在 **工作階段記錄** 中選取多次執行，檢視合併預覽。安全模式會略過有衝突、記錄缺漏或來源不明的變更。改用其他原則前，請先檢查重疊的編輯。開始多個代理程式共同參與的工作前，請先建立還原點。
+
+## 繼續工作
+
+![Kiro, RTK, 一個匿名化工具以及 Agent Pulse 中的五個工作分支](media/zh-Hant/tree.png)
+
+在 **Agent Pulse** 中，開啟節點以查看其父節點、觀察活動、時間以及可用的檔案或網路細節。在回放模式中，Kiro 透過 RTK 和匿名化工具轉交至 Codex、Antigravity、Claude Code，以及兩名本地工作人員 Qwen3 與 Qwen4。下載的練習僅需一個本地指令即可完成。
+
+- 比較 [資源使用情形](media/zh-Hant/resources.png) 由各流程來看。使用時間軸來觀察工作重疊的時間，或使用目的地來分組連接。在設定中隱藏未使用的視圖。
+- 在 [Statistics](media/zh-Hant/statistics.png) 中，依照代理與模型過濾日曆。顏色代表領袖，活動強度顯示總體活動量。比較輸入、緩存標記、輸出及報告之配額。RTK 儲存為估算值，僅在有測量資料時提供，若無值則表示 Guard 未取得讀取資料。
+- 檢視 [標記活動](media/zh-Hant/suspicious.png) 與 [技能](media/zh-Hant/skills.png)。 任何直接傳遞至解釋器的下載行為均值得調查。 在移除任何技能之前，請檢查來源、檔案及呼叫者。 僅發出警告並不足以證明意圖。
+
+## 決定哪些請求可以繼續進行
+
+![一個虛構的子域請求與父域相符](media/zh-Hant/prompt.png)
+
+在 **安全 → 代理防火牆** 中選擇 **智慧保護**。在 **安全 → 風險清單** 中選擇 **詢問**。開啟 [目的地清單](media/zh-Hant/threats.png)，新增 `orbit.example`，並為支援的工具呼叫設定提示策略。在本範例中，`data.orbit.example` 符合該規則。可針對本次會話暫時阻止或允許該呼叫，或透過已儲存的規則處理。當不再需要例外情況時，請移除該例外。
+
+- 使用 **監控** 來觀察連接，使用 **問第一** 來審查未知目的地，或使用 **封鎖** 來限制僅有明確許可的請求。針對欲規則的主機、端口、代理與時間範圍進行範圍設定。使用 **檔案** 來匯入或匯出清單。一個 URL 只貢獻其主機名稱。在套用或啟用自動更新前，請先檢視可選的 HaGeZi 清單。
+- 對於相容的保護命令，請啟用 **管理 HTTPS**。客戶端需要已驗證的 CONNECT 代理。[結束連接](media/zh-Hant/connection.png) 會終止 managed 流程。新增封鎖規則以防止新的受保護連接。圖片為模擬流程。
+- 請另外檢查[檔案與檔案夾規則](media/zh-Hant/access.png)。執行代理程式前，請先確認[目前的保護模式](media/zh-Hant/firewall.png)。
+
+**此版本未包含系統層級的網路過濾器。** 規則僅適用於用戶端支援的掛鉤及受管理的通道。其他流量仍可能通過。請保留企業安全工具、VPN 和裝置管理設定。
+
+## 與 Veil 連接
+
+在 Veil 中建立掩蔽複製，啟用 Guard 保護，並於 Agent Pulse 中驗證會話。[檢視交遞流程](media/zh-Hant/handoff.png) 以查看報告之指令、嘗試觸及原始來源以及被拒絕的紀錄。獨立的 Codex 範例記錄了三項指令，其中一項為嘗試觸及來源，另有一項為被拒絕。存取次數取決於客戶端所報告的路徑。檢視 Veil 中恢復的名稱，並另存提案。最終決定在您自己的倉庫中提交何項內容。
+
+## Terminal 與 MCP
+
+使用擁有正在運行通道的可執行檔。這些命令會檢查註冊、儲存與恢復。
+
+```sh
+guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --status
+"$guard" --health-json
+"$guard" --recovery-test
+"$guard" --mcp-config
+```
+
+在 **設定 → 健康檢查 → 設定 MCP** 中，選擇一個 MCP 用戶端，並在連接前檢視相關設定。重新啟動用戶端，並要求執行 `guard_preflight`。僅在需要時啟用工作流程存取。保護式啟動需本地批准及完整基線。Guard 會提供您 90 秒的決策時間。從報告預覽中匯出 PDF 或 TXT 報告。
+
+## 保留復原路徑
+
+在 **還原點** 中，長時間任務前保存資料夾的當前工作狀態。在 **設定 → 儲存** 中，檢查保留期限與可用空間，或選擇外部儲存。定期快照必須有 Guard 正在運行。Time Machine 備份是另一種獨立的恢復選項。
+
+使用 **管理資料…** 來導出加密的瀏覽歷史。請將金鑰另行儲存，並在清除任何資料前確認歸檔內容正確。僅導入你信任的歸檔檔。若需報告，請選擇要分享的項目區段，而不是導出完整瀏覽歷史。
+
+## 在您依賴回滾之前
+
+- 確認 **快照已準備就緒**，以精確對應專案。空間不足、缺少權限或資料夾不可用，僅能留下活動紀錄。請另存獨立備份。
+- 一個資料夾快照可能包含隱藏檔案和憑證。請保護導出的歸檔檔。分享前請先閱讀報告。清除歷史記錄可能會移除復原所需的版本。
+- 同一資料夾中其他程序所做的變更可能會出現在相同的差異中。回滾無法召回已上傳的資料、撤銷遠端 API 呼叫，或恢復整個 Mac。
+- 一個連接可以傳輸多個請求。加密流量、子過程以及外部工具可能僅部分可見。對於必須與原始環境隔離的工作，請使用獨立的客製化系統。
