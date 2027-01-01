@@ -1,5 +1,9 @@
 # AI Integrity Guard
 
+[![Release 0.23.0.1](badges/en/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) [![Swift tests 309 passed](badges/en/swift.svg)](#security-and-transparency) [![Skipped 5](badges/en/skips.svg)](#security-and-transparency) [![Security & privacy 8/8](badges/en/checks.svg)](#security-and-transparency) [![macOS Notarized](badges/en/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) [![Reports Signed](badges/en/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/guard-privacy-0.23.0.1.zip)
+
+[Developer checks and release history](#security-and-transparency)
+
 **English** · [Українська](README.uk.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Release notes · 0.23.0.1](NOTES.md)
 
 **AI Integrity Guard** is a macOS app that tracks what AI coding agents do and lets you undo unwanted file changes.
@@ -27,6 +31,19 @@ To change the language, open **Settings** and use the globe menu in the upper ri
 Open **Settings → Privacy** to see what stays on your Mac, when the app connects and how to check the installed copy. Turn on **Offline mode** to pause update checks, downloads, remote integrity checks and feedback. You can still verify the local signature. Guard also pauses threat list refreshes, IP lookups and new connections through its managed tunnel.
 
 Enable it separately in each app. It does not isolate other agents, browsers or system services. Turn it off to receive updates again.
+
+## Security and transparency
+
+The developer runs the Swift tests and reports skips separately. Eight checks cover Swift analysis, secrets in the source tree and Git history, dependency advisories, changes to sensitive calls, the privacy manifest, isolated CLI and MCP behavior, and Apple signing and notarization.
+
+These developer checks cover the listed builds and scenarios. They cannot rule out data transfers in other workflows or inspect encrypted traffic. No independent certification is implied.
+
+| Release | Build | Swift tests · passed | Skipped | Security & privacy | Reports |
+|---|---:|---:|---:|---:|---|
+| [0.23.0.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.23.0.1) | 79 | 309 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/guard-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
+| [0.22.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.22.1.0) | 77 | · | · | · | No published report |
+
+For 0.23.0.1 the Swift counts come from the final test logs. The PDF combines both apps. The ZIP contains signed reports on all eight checks.
 
 ### Verify the installer
 

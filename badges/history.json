@@ -1,0 +1,16 @@
+{
+  "app": "guard",
+  "releases": [
+    {
+      "build": "79",
+      "checks": 8,
+      "passed": 309,
+      "skipped": 5,
+      "version": "0.23.0.1"
+    },
+    {
+      "build": "77",
+      "version": "0.22.1"
+    }
+  ]
+}
