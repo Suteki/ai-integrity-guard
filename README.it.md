@@ -6,7 +6,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · **Italiano** · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-[Scarica per Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Note di rilascio · 0.23.1.1](NOTES.it.md)
+**[Guida utente](https://suteki.github.io/ai-integrity-guard/0.23.1.1/it/)** · [Scarica per Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Note di rilascio · 0.23.1.1](NOTES.it.md)
 
 **AI Integrity Guard** per macOS tiene traccia delle operazioni degli agenti di programmazione basati sull’IA e consente di annullare le modifiche indesiderate ai file.
 

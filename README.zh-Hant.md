@@ -6,7 +6,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · **繁體中文** · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-[下載 Mac 版](https://github.com/Suteki/ai-integrity-guard/releases) · [版本說明 · 0.23.1.1](NOTES.zh-Hant.md)
+**[使用手冊](https://suteki.github.io/ai-integrity-guard/0.23.1.1/zh-Hant/)** · [下載 Mac 版](https://github.com/Suteki/ai-integrity-guard/releases) · [版本說明 · 0.23.1.1](NOTES.zh-Hant.md)
 
 **AI Integrity Guard** 是一款 macOS 應用程式，可追蹤 AI 程式設計代理的操作，並還原不需要的檔案變更。
 

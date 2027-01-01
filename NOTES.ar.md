@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · **العربية** · [Nederlands](NOTES.nl.md)
 
-[الدليل والعرض التوضيحي](README.ar.md)
+**[دليل المستخدم](https://suteki.github.io/ai-integrity-guard/0.23.1.1/ar/)** · [README](README.ar.md)
 
 تُسجل وحدة "AI Integrity Guard" التغيرات التي تُحدثها أدوات البرمجة على جهاز Mac. اأخذ نسخة مُجمعة قبل بدء العمل، وراجع تفاصيل التغييرات في الملفات، ثم ألغِ التعديلات التي ترغب في إلغائها.
 

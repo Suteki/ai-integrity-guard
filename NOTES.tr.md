@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · **Türkçe** · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-[Kılavuz ve demo](README.tr.md)
+**[Kullanım kılavuzu](https://suteki.github.io/ai-integrity-guard/0.23.1.1/tr/)** · [README](README.tr.md)
 
 AI İntegrity Guard, Mac'te çalışan kod agent'lerinin neyi değiştirdiğini kaydeder. Çalışmalar başlamadan önce bir ekran al, dosya farklarını incele ve sadece seçtiğin düzenlemeleri geri al.
 

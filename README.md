@@ -6,7 +6,7 @@
 
 **English** · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-[Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Release notes · 0.23.1.1](NOTES.md)
+**[User guide](https://suteki.github.io/ai-integrity-guard/0.23.1.1/en/)** · [Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Release notes · 0.23.1.1](NOTES.md)
 
 **AI Integrity Guard** is a macOS app that tracks what AI coding agents do and lets you undo unwanted file changes.
 

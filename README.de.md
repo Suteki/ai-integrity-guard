@@ -6,7 +6,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-[Für Mac laden](https://github.com/Suteki/ai-integrity-guard/releases) · [Versionshinweise zu 0.23.1.1](NOTES.de.md)
+**[Benutzerhandbuch](https://suteki.github.io/ai-integrity-guard/0.23.1.1/de/)** · [Für Mac laden](https://github.com/Suteki/ai-integrity-guard/releases) · [Versionshinweise zu 0.23.1.1](NOTES.de.md)
 
 **AI Integrity Guard** ist eine macOS-App, die dir zeigt, was KI-Agenten beim Programmieren tun. Unerwünschte Änderungen an Dateien kannst du gezielt rückgängig machen.
 

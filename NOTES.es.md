@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · **Español** · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-[Guía y demostración](README.es.md)
+**[Guía de uso](https://suteki.github.io/ai-integrity-guard/0.23.1.1/es/)** · [README](README.es.md)
 
 AI Integrity Guard registra los cambios que hacen los agentes de programación en tu Mac. Compara el resultado con una instantánea local y recupera solo los archivos que elijas.
 

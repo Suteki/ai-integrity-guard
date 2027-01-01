@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · **한국어** · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-[가이드 및 데모](README.ko.md)
+**[사용 설명서](https://suteki.github.io/ai-integrity-guard/0.23.1.1/ko/)** · [README](README.ko.md)
 
 AI Integrity Guard는 코딩 에이전트가 맥북에서 변경하는 내용을 기록합니다. 작업이 시작되기 전에 스크린샷을 찍고, 파일 차이를 확인한 후 원하는 변경 사항만 되돌릴 수 있습니다.
 

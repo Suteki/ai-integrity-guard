@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · **Italiano** · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-[Guida e demo](README.it.md)
+**[Guida utente](https://suteki.github.io/ai-integrity-guard/0.23.1.1/it/)** · [README](README.it.md)
 
 Guarda l'Integrità AI registra le modifiche apportate dai codici agenti sul tuo Mac. Prendi una foto di ritorno prima che inizi il lavoro, esamina la differenza dei file e annulla solo le modifiche che hai scelto.
 

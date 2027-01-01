@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · **Українська** · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-[Інструкції й демо](README.uk.md)
+**[Посібник користувача](https://suteki.github.io/ai-integrity-guard/0.23.1.1/uk/)** · [README](README.uk.md)
 
 AI Integrity Guard записує зміни, які агенти вносять на Mac. Створи знімок перед початком роботи, порівняй версії файлів і відкоти лише вибрані правки.
 

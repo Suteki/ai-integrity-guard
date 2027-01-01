@@ -6,7 +6,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · **日本語** · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-[Mac 版をダウンロード](https://github.com/Suteki/ai-integrity-guard/releases) · [リリースノート · 0.23.1.1](NOTES.ja.md)
+**[ユーザガイド](https://suteki.github.io/ai-integrity-guard/0.23.1.1/ja/)** · [Mac 版をダウンロード](https://github.com/Suteki/ai-integrity-guard/releases) · [リリースノート · 0.23.1.1](NOTES.ja.md)
 
 **AI Integrity Guard** は、AI コーディングエージェントの動作を記録し、ファイルへの不要な変更を取り消せる macOS アプリです。
 

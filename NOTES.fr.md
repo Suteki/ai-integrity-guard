@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · **Français** · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-[Guide et démo](README.fr.md)
+**[Guide d’utilisation](https://suteki.github.io/ai-integrity-guard/0.23.1.1/fr/)** · [README](README.fr.md)
 
 Guard d'intégrité AI enregistre les modifications apportées par les agents de codage sur votre Mac. Prenez une snapshot avant le début du travail, examinez la différence de fichier et annulez uniquement les modifications que vous avez sélectionnées.
 

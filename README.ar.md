@@ -6,7 +6,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · **العربية** · [Nederlands](README.nl.md)
 
-[تنزيل لجهاز Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [ملاحظات الإصدار · 0.23.1.1](NOTES.ar.md)
+**[دليل المستخدم](https://suteki.github.io/ai-integrity-guard/0.23.1.1/ar/)** · [تنزيل لجهاز Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [ملاحظات الإصدار · 0.23.1.1](NOTES.ar.md)
 
 يتتبع **AI Integrity Guard** على macOS ما يفعله وكلاء البرمجة بالذكاء الاصطناعي ويتيح لك التراجع عن التغييرات غير المرغوب فيها على الملفات.
 

@@ -6,7 +6,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · **한국어** · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-[Mac용 다운로드](https://github.com/Suteki/ai-integrity-guard/releases) · [릴리스 노트 · 0.23.1.1](NOTES.ko.md)
+**[사용 설명서](https://suteki.github.io/ai-integrity-guard/0.23.1.1/ko/)** · [Mac용 다운로드](https://github.com/Suteki/ai-integrity-guard/releases) · [릴리스 노트 · 0.23.1.1](NOTES.ko.md)
 
 **AI Integrity Guard** 는 AI 코딩 에이전트의 작업을 추적하고 원하지 않는 파일 변경을 되돌릴 수 있는 macOS 앱입니다.
 

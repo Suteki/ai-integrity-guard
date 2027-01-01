@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · **繁體中文** · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-[指南與示範](README.zh-Hant.md)
+**[使用手冊](https://suteki.github.io/ai-integrity-guard/0.23.1.1/zh-Hant/)** · [README](README.zh-Hant.md)
 
 AI Integrity Guard 會記錄您的 Mac 上編碼代理所做的變更。工作開始前先取一個快照，檢視檔案差異，僅取消您選擇的編輯。
 

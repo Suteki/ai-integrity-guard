@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · **Polski** · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-[Instrukcja i demo](README.pl.md)
+**[Podręcznik użytkownika](https://suteki.github.io/ai-integrity-guard/0.23.1.1/pl/)** · [README](README.pl.md)
 
 AI Integrity Guard zapisuje, jakie zmiany wprowadzają agenty kodujące na Twoim Macu. Utwórz zrzut przed rozpoczęciem pracy, przeanalizuj różnicę plików i cofnij tylko te edycje, które zaznaczyłeś.
 

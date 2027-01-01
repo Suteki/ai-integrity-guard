@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · **简体中文** · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-[指南与演示](README.zh-Hans.md)
+**[使用手册](https://suteki.github.io/ai-integrity-guard/0.23.1.1/zh-Hans/)** · [README](README.zh-Hans.md)
 
 AI Integrity Guard 记录编码代理在您的 Mac 上所做的更改。工作开始前先进行快照，查看文件差异，仅撤销您选定的修改。
 
