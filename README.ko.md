@@ -14,6 +14,8 @@ Guard는 에이전트이 시작되기 전에 프로젝트의 로컬 스토리지
 
 Guard는 자체적으로 작동합니다. [Veil](https://github.com/Suteki/veil)과 함께 사용하면 코드의 가리킨 복사본에서 작업을 모니터링할 수 있습니다.
 
+[GateCheck](https://github.com/Suteki/gatecheck)는 macOS 보안 설정, DNS 및 Git 저장소를 변경하지 않고 점검합니다.
+
 [첫 실행](#설치-및-보호-범위-확인) · [사용 사례](#코딩-에이전트-사용-사례) · [Moonpost 체험](#경로를-유지하고-연료-변경-되돌리기) · [Veil + Guard](#veil과-연결하기) · [CLI / MCP](#터미널-및-mcp)
 
 ![Kiro와 5명의 작업자에서 2개의 선택된 파일과 롤백 기록으로](media/ko/moonpost.gif)

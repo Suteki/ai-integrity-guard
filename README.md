@@ -14,6 +14,8 @@ Guard can take a local snapshot of your project before an agent starts. As the a
 
 Guard works on its own. Pair it with [Veil](https://github.com/Suteki/veil) to monitor work on a masked copy of your code.
 
+[GateCheck](https://github.com/Suteki/gatecheck) checks macOS security settings, DNS and Git repositories without changing them.
+
 [First run](#install-and-check-coverage) · [Everyday tasks](#working-with-coding-agents) · [Try Moonpost](#keep-the-route-undo-the-fuel-change) · [Veil + Guard](#pair-with-veil) · [CLI / MCP](#terminal-and-mcp)
 
 ![From Kiro and five workers to two selected files and a rollback record](media/en/moonpost.gif)

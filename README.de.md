@@ -14,6 +14,8 @@ Vor dem Start eines Agenten kann Guard einen lokalen Schnappschuss deines Projek
 
 Guard funktioniert eigenständig. Zusammen mit [Veil](https://github.com/Suteki/veil) kannst du auch die Arbeit an einer maskierten Kopie deines Codes überwachen.
 
+[GateCheck](https://github.com/Suteki/gatecheck) prüft die Sicherheitseinstellungen von macOS, DNS und Git-Repositories, ohne Änderungen vorzunehmen.
+
 [Erster Start](#installiere-guard-und-prüfe-den-schutz) · [Praxisbeispiele](#arbeiten-mit-coding-agenten) · [Moonpost ausprobieren](#behalte-die-route-und-stelle-die-treibstoffreserve-wieder-her) · [Veil + Guard](#verbinde-guard-mit-veil) · [CLI / MCP](#terminal-und-mcp)
 
 ![Von Kiro und fünf Agenten bis zur Auswahl von zwei Dateien und dem Wiederherstellungsprotokoll](media/de/moonpost.gif)

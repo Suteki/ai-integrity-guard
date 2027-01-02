@@ -14,6 +14,8 @@ Guard kan een lokale snapshot maken van je project voordat een agent begint. Ter
 
 Guard werkt op zijn eigen. Paar het met [Veil](https://github.com/Suteki/veil) om werk te monitoren op een gecodeerde kop van je code.
 
+[GateCheck](https://github.com/Suteki/gatecheck) controleert de beveiligingsinstellingen van macOS, DNS en Git-repositories zonder iets te wijzigen.
+
 [Eerste gebruik](#installeer-en-controleer-de-dekking) · [Praktijkvoorbeelden](#werken-met-codeagenten) · [Moonpost proberen](#houd-de-route-herstel-de-brandstofwijziging) · [Veil + Guard](#paar-met-veil) · [CLI / MCP](#terminal-en-mcp)
 
 ![Van Kiro en vijf werkers tot twee geselecteerde bestanden en een rollback-record](media/nl/moonpost.gif)

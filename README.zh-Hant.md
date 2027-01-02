@@ -14,6 +14,8 @@ Guard 可在代理程序啟動前，對您的專案取一個本地快照。當�
 
 Guard 會獨立運作。搭配 [Veil](https://github.com/Suteki/veil) 來監控您程式碼的掩碼複本。
 
+[GateCheck](https://github.com/Suteki/gatecheck) 以唯讀方式檢查 macOS 安全性設定、DNS 和 Git 儲存庫。
+
 [首次使用](#安裝並檢查覆蓋範圍) · [使用情境](#使用程式設計代理程式) · [試用 Moonpost](#保留路線復原燃料儲備的變更) · [Veil + Guard](#與-veil-連接) · [CLI / MCP](#terminal-與-mcp)
 
 ![從 Kiro 與五名工人到兩份選定檔案與一次回滾記錄](media/zh-Hant/moonpost.gif)
