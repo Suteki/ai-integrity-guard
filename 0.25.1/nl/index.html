@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="nl" dir="ltr" data-product="guard" data-version="0.25.1">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AI Integrity Guard voor macOS houdt bij wat AI-programmeeragenten doen en laat je ongewenste bestandswijzigingen ongedaan maken."><title>AI Integrity Guard 0.25.1 · Gebruikershandleiding</title>
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://suteki.github.io/ai-integrity-guard/0.25.1/nl/"><link rel="alternate" hreflang="en" href="https://suteki.github.io/ai-integrity-guard/0.25.1/en/"><link rel="alternate" hreflang="uk" href="https://suteki.github.io/ai-integrity-guard/0.25.1/uk/"><link rel="alternate" hreflang="de" href="https://suteki.github.io/ai-integrity-guard/0.25.1/de/"><link rel="alternate" hreflang="es" href="https://suteki.github.io/ai-integrity-guard/0.25.1/es/"><link rel="alternate" hreflang="fr" href="https://suteki.github.io/ai-integrity-guard/0.25.1/fr/"><link rel="alternate" hreflang="ja" href="https://suteki.github.io/ai-integrity-guard/0.25.1/ja/"><link rel="alternate" hreflang="pt-BR" href="https://suteki.github.io/ai-integrity-guard/0.25.1/pt-BR/"><link rel="alternate" hreflang="zh-Hans" href="https://suteki.github.io/ai-integrity-guard/0.25.1/zh-Hans/"><link rel="alternate" hreflang="zh-Hant" href="https://suteki.github.io/ai-integrity-guard/0.25.1/zh-Hant/"><link rel="alternate" hreflang="ko" href="https://suteki.github.io/ai-integrity-guard/0.25.1/ko/"><link rel="alternate" hreflang="it" href="https://suteki.github.io/ai-integrity-guard/0.25.1/it/"><link rel="alternate" hreflang="pl" href="https://suteki.github.io/ai-integrity-guard/0.25.1/pl/"><link rel="alternate" hreflang="tr" href="https://suteki.github.io/ai-integrity-guard/0.25.1/tr/"><link rel="alternate" hreflang="ar" href="https://suteki.github.io/ai-integrity-guard/0.25.1/ar/"><link rel="alternate" hreflang="nl" href="https://suteki.github.io/ai-integrity-guard/0.25.1/nl/">
+<link rel="icon" href="../../guard.png"><link rel="stylesheet" href="../../book.css"><link rel="stylesheet" href="../../cards.css">
+<script src="../../theme.js"></script><script src="../../book.js" defer></script></head>
+<body data-copy="Kopiëren" data-done="Gekopieerd" data-empty="Geen resultaten. Probeer een ander woord.">
+<a href="#content" class="skip">Naar inhoud</a>
+<header><div class="bar">
+<button id="menu" aria-label="Alle hoofdstukken" aria-controls="chapters" aria-expanded="false"><svg class="i menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+<a class="brand" aria-label="AI Integrity Guard" href="#overview"><img width="40" height="40" src="../../guard.png" alt=""><bdi>AI Integrity Guard</bdi></a>
+<span class="kind">Gebruikershandleiding</span><span class="version" id="version"><span class="sr">Versie </span><bdi>0.25.1</bdi></span>
+<button id="find" aria-haspopup="dialog" aria-label="Zoek in de handleiding"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg><span>Zoek in de handleiding</span><kbd>⌘ K</kbd></button>
+<label class="choose lang"><svg class="i globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20Z"/></svg><span>Nederlands</span><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="lang" aria-label="Taal"><option dir="auto" lang="en" value="en" >English</option><option dir="auto" lang="uk" value="uk" >Українська</option><option dir="auto" lang="de" value="de" >Deutsch</option><option dir="auto" lang="es" value="es" >Español</option><option dir="auto" lang="fr" value="fr" >Français</option><option dir="auto" lang="ja" value="ja" >日本語</option><option dir="auto" lang="pt-BR" value="pt-BR" >Português do Brasil</option><option dir="auto" lang="zh-Hans" value="zh-Hans" >简体中文</option><option dir="auto" lang="zh-Hant" value="zh-Hant" >繁體中文</option><option dir="auto" lang="ko" value="ko" >한국어</option><option dir="auto" lang="it" value="it" >Italiano</option><option dir="auto" lang="pl" value="pl" >Polski</option><option dir="auto" lang="tr" value="tr" >Türkçe</option><option dir="auto" lang="ar" value="ar" >العربية</option><option dir="auto" lang="nl" value="nl" selected>Nederlands</option></select></label>
+<button id="theme" aria-label="Thema wijzigen" title="Thema wijzigen"><svg class="i moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg class="i sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></button>
+<a class="repo" href="https://github.com/Suteki/ai-integrity-guard">GitHub<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a>
+</div></header>
+<div class="wrap">
+<div id="scrim"></div>
+<nav id="chapters" aria-label="Alle hoofdstukken"><h2>Aan de slag</h2><a href="#overview">Overzicht</a><a href="#install">Installeer en controleer de dekking</a><a href="#cases">Werken met codeagenten</a><a href="#limits">Voor u op roll-back kunt vertrouwen</a><h2>Voorbeeldproject</h2><a href="#moonpost">Houd de route, herstel de brandstofwijziging</a><h2>Instructies</h2><a href="#g-connect">Automatische bescherming voor agents</a><a href="#g-run">Beveiligde uitvoering</a><a href="#g-activity">Activiteitenfeed</a><a href="#pulse">Volg de werkzaamheden</a><a href="#g-goal">Door agent gemeld doel</a><a href="#g-command">Samenvatting van opdracht · Netwerkverbinding</a><a href="#replay">Terugkijken</a><a href="#g-history">Sessiegeschiedenis</a><a href="#g-points">Herstelpunten</a><a href="#g-storage">Guard historie</a><a href="#g-rules">Firewall voor agents</a><a href="#firewall">Bepaal welke aanvragen verder kunnen gaan</a><a href="#g-skills">Vaardigheden</a><a href="#g-reports">Statistieken</a><a href="#g-isolation">Isolatie</a><a href="#g-recovery">Statuscontrole</a><a href="#connected">Paar met Veil</a><a href="#recovery">Houd een hersteltraject vast</a><h2>Naslagwerk</h2><a href="#shortcuts">Sneltoetsen en voorkeuren</a><a href="#accessibility">Toegankelijkheid</a><a href="#terminal">Terminal en MCP</a><a href="#cli-reference">CLI-naslaggids</a><a href="#mcp-tools">MCP-hulpmiddelen</a><a href="#offline">Offline modus</a><a href="#cancel">Een looptask beheren</a><a href="#release">Versie-informatie</a><div class="navtools"><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download voor Mac</a><button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg> Handleiding afdrukken</button><a class="pair" href="https://suteki.github.io/veil/0.25.1/nl/#connected"><img src="../../veil.png" alt="" width="26" height="26"><bdi>Veil</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a class="pair" href="https://github.com/Suteki/gatecheck"><img src="../../gatecheck.png" alt="" width="26" height="26"><bdi>GateCheck</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0">GitHub <svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></div></nav>
+<main id="content" tabindex="-1"><article id="overview" data-nav="Overzicht" data-category="start">
+        <div class="crumb"><span>Aan de slag</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">AI Integrity Guard</h1>
+        <div class="text"><div class="lead"><p><strong>AI Integrity Guard</strong> voor macOS houdt bij wat AI-programmeeragenten doen en laat je ongewenste bestandswijzigingen ongedaan maken.</p>
+</div>
+            <p>Guard kan een lokale snapshot maken van je project voordat een agent begint. Terwijl de agent werkt, kun je zien welke bestanden gewijzigd worden, welke tools er worden uitgevoerd en waar de agent verbinding mee maakt. Bekijk de verschillen uit één of meerdere sessies en herstel alleen de bestanden die je selecteert.</p>
+
+            <div class="ctas"><a class="primary" href="#install">Installatie<svg class="i arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="demo" href="../media/nl/moonpost.gif"><svg class="i play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg>Bekijk demo</a></div>
+            <figure><a class="shot" href="../media/nl/tree.png" title="Afbeelding openen"><img src="../media/nl/tree.png" alt="AI Integrity Guard · Moonpost" fetchpriority="high"></a>
+            <figcaption><p><em>Moonpost, vlucht MP-07. Daadwerkelijke Guard-schermen met fictieve agents en verkeer. De demo wijzigt vijf bestanden op schijf en rollt twee terug. De CPU, quota en token-waarden zijn voorbeelden.</em> Alle gegevens van Moonpost zijn fictief, inclusief de sessie- en kaart-ID’s.</p>
+</figcaption></figure>
+            <p>Guard werkt op zijn eigen. Paar het met <a href="https://suteki.github.io/veil/0.25.1/nl/">Veil</a> om werk te monitoren op een gecodeerde kop van je code.</p>
+<p><a href="https://github.com/Suteki/gatecheck">GateCheck</a> controleert de beveiligingsinstellingen van macOS, DNS en Git-repositories zonder iets te wijzigen.</p>
+</div>
+        <footer><span></span><a href="#install"><small>Volgende</small><span>Installeer en controleer de dekking</span></a></footer></article><article id="install" data-nav="Installeer en controleer de dekking" data-category="start">
+        <div class="crumb"><span>Aan de slag</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Installeer en controleer de dekking</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0">Download voor Mac · 0.25.1</a></p>
+<p>Opnieuw openen brengt je naar het actieve venster van dezelfde macOS-account. CLI en MCP kunnen tegelijk draaien.</p>
+<p>Om de taal te veranderen, open <strong>Instellingen</strong> en gebruik het wereldkaartmenu in de bovenrechte hoek.</p>
+<ol>
+<li>Open de gesigneerd en ge-notariseerd DMG voor Apple silicon op macOS 14 of later. Sleep <strong>AI Integrity Guard</strong> naar Applications en start het daar op. Houd één actieve kop open. Beëindig de opnames voordat je de app vervangt.</li>
+<li>In <strong>Instellingen → Beveiliging</strong>, verbind je client. Codex Desktop en CLI, Antigravity, Gemini CLI en Claude Code kunnen hooks versturen. Bevestig de betrouwbaarheid van de client als gevraagd, dan start een nieuwe sessie. Voor een ander hulpmiddel gebruik je <strong>Beveiligde uitvoering</strong> en kies de opdracht.</li>
+<li>Open <strong>Health Check</strong> en voer <strong>Recovery Test</strong> uit op gebruiksvrije bestanden. Controleer de projectmap, opslagreservering en opnamestatus voordat u terugval gebruikt. Een aangesloten hook alleen bewijst niet dat een snapshot bestaat.</li>
+</ol>
+<p><a class="picture" href="../media/nl/protection.png">Verbindingen van agents</a> · <a class="picture" href="../media/nl/history.png">Sessiegeschiedenis</a> · <a class="picture" href="../media/nl/activity.png">Liveactiviteit</a></p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/nl/protection.png" title="Afbeelding openen"><img alt="1–3 · Installeer en controleer de dekking" decoding="async" height="1220" loading="lazy" src="../media/nl/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">1–3</bdi> Installeer en controleer de dekking</figcaption></figure></div>
+</div>
+        <footer><a href="#overview"><small>Vorige</small><span>Overzicht</span></a><a href="#cases"><small>Volgende</small><span>Werken met codeagenten</span></a></footer></article><article id="cases" data-nav="Werken met codeagenten" data-category="start">
+        <div class="crumb"><span>Aan de slag</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Werken met codeagenten</h1>
+        <div class="text"><p><strong>Ik zie Codex op de kaart. Kan ik de volgende wijziging terugdraaien?</strong> Controleer de <a class="picture" href="../media/nl/protection.png">verbinding met de agent</a> en start een nieuwe chat in de projectmap. Wacht tot de momentopname van die map klaar is. Stel de taak uit als er te weinig ruimte is. Achteraf ruimte vrijmaken brengt de oorspronkelijke bestanden niet terug.</p>
+<p><strong>Twee agenten en ik hebben hetzelfde project bewerkt.</strong> Selecteer beide uitvoeringen in de <a class="picture" href="../media/nl/history.png">sessiegeschiedenis</a>. Laat <code>config.json</code> uitgevinkt om je wijzigingen te behouden. Controleer in het herstelvoorbeeld of alleen de gegenereerde bestanden zijn geselecteerd.</p>
+<p><strong>Een nieuwe skill wil een onbekend domein bereiken.</strong> Weiger het verzoek als Guard om toestemming vraagt. Controleer <a class="picture" href="../media/nl/skills.png">de bron van de skill en wie deze heeft aangeroepen</a>. Vergelijk het domein met de verwachte dienst. Een gedeeld IP-adres zegt niet wie het verzoek deed.</p>
+<p><strong>Het tokengebruik is vannacht flink gestegen.</strong> Kies de dag in <a class="picture" href="../media/nl/statistics.png">Statistieken</a> en vergelijk agenten en modellen. Komt de stijging vooral door invoer uit de cache, controleer dan de werkelijke kosten bij de aanbieder.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/suspicious.png" title="Afbeelding openen"><img alt="Activiteitenfeed" decoding="async" height="1220" loading="lazy" src="../media/nl/suspicious.png" width="1860"/></a><figcaption>Activiteitenfeed</figcaption></figure></div>
+</div>
+        <footer><a href="#install"><small>Vorige</small><span>Installeer en controleer de dekking</span></a><a href="#limits"><small>Volgende</small><span>Voor u op roll-back kunt vertrouwen</span></a></footer></article><article id="limits" data-nav="Voor u op roll-back kunt vertrouwen" data-category="start">
+        <div class="crumb"><span>Aan de slag</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Voor u op roll-back kunt vertrouwen</h1>
+        <div class="text"><ul>
+<li>Bevestig <strong>Snapshot klaar</strong> voor het exacte project. Te weinig ruimte, ontbrekende permissingen of een onbeschikbare map kunnen slechts een activiteitsregistratie laten overblijven. Houd een afzonderlijke backup.</li>
+<li>Een mapsnapshot kan geheime bestanden en credentiaal bevatten. Geef geëxporteerde archieven bescherming. Lees rapporten vooraf bij deling. Het wissen van de geschiedenis kan de versies verwijderen die nodig zijn voor herstel.</li>
+<li>Wijzigingen die gemaakt zijn door een andere proces in dezelfde map kunnen verschijnen in dezelfde diff. Rollback kan geuploade gegevens niet herstellen, remote API-requests niet ongedaan maken of de hele Mac herstellen.</li>
+<li>Een verbinding kan meerdere aanvragen bevatten. Versleutelde verkeer, kindproces en hulpmiddelen buiten de ondersteunde hooks kunnen slechts gedeeltelijk zichtbaar zijn. Gebruik een geïsoleerde gast voor werk dat niet moet bereiken naar de oorspronkelijke.</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/nl/space.png" title="Afbeelding openen"><img alt="Voor u op roll-back kunt vertrouwen" decoding="async" height="680" loading="lazy" src="../media/nl/space.png" width="1120"/></a><figcaption>Voor u op roll-back kunt vertrouwen</figcaption></figure></div>
+</div>
+        <footer><a href="#cases"><small>Vorige</small><span>Werken met codeagenten</span></a><a href="#moonpost"><small>Volgende</small><span>Houd de route, herstel de brandstofwijziging</span></a></footer></article><article id="moonpost" data-nav="Houd de route, herstel de brandstofwijziging" data-category="example">
+        <div class="crumb"><span>Voorbeeldproject</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Houd de route, herstel de brandstofwijziging</h1>
+        <div class="text"><p>In de Moonpost demo verbetert een agent een leveringsroute, maar vermindert daarna ook de brandstofreserves en laat een debugbestand achter. Behoud de nieuwe route en herstel de twee ongewenste wijzigingen.</p>
+<p><a href="../examples/moonpost-guard.zip">Download Moonpost</a> en extraher het in een nieuwe map. U kunt deze oefening uitvoeren zonder dat u een modelaccount hebt. De ingesloten README legt de kopieeropdracht uit.</p>
+<ol>
+<li>Druk op <strong>⌘N</strong>, selecteer alleen <code>Moonpost/Before</code>, kies <strong>Aangepaste opdracht</strong> en voer de volgende regel in.</li>
+</ol>
+<div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
+</code></pre></div>
+<ol start="2">
+<li>Kies <strong>Prepare Run</strong>. Controleer de pad en de initiele snapshot, dan kies <strong>Run</strong>. Open de <a class="picture" href="../media/nl/session.png">sessie</a> en inspecteer de <a class="picture" href="../media/nl/files.png">bestandsverschil</a>. Er zijn 48 parcelen en drie stops, maar slechts 5% brandstof in reserve.</li>
+<li>Kies alleen <code>flight.json</code> en <code>debug.trace</code>. Kies <strong>Preview Rollback… → Safe</strong>. Verwacht één vervanging en één verwijdering. Annuleer als je andere paden ziet.</li>
+<li>Kies <strong>Roll Back · 2</strong>. Controleer <a class="picture" href="../media/nl/result.png">de rollback record</a>. De reserve is terug naar 20%. De spoorweg is verdwenen. De route, kaart en test blijven staan.</li>
+</ol>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/rollback.png" title="Afbeelding openen"><img alt="1–4 · Safe preview met één vervanging en één deletie" decoding="async" height="1584" loading="lazy" src="../media/nl/rollback.png" width="2688"/></a><figcaption><bdi dir="ltr">1–4</bdi> Safe preview met één vervanging en één deletie</figcaption></figure></div>
+<p>U kunt ook <a class="picture" href="../media/nl/batch.png">een live batch bekijken in Agent Pulse</a>. Voor meerdere runs selecteer je ze in <strong>Session History</strong> en bekijk je de samengevoegde voorbeeldweergave. Safe modus overslaat conflicten, gaps en onzekerheid over eigenaar. Controleer overlappende bewerkingen voordat je een andere beleid kiest. Maak een herstelpunt aan voordat je werk uitgevoerd wordt door meerdere agents.</p>
+</div>
+        <footer><a href="#limits"><small>Vorige</small><span>Voor u op roll-back kunt vertrouwen</span></a><a href="#g-connect"><small>Volgende</small><span>Automatische bescherming voor agents</span></a></footer></article><article id="g-connect" data-nav="Automatische bescherming voor agents" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Automatische bescherming voor agents</h1>
+        <div class="text"><p><strong>Agents instellen</strong> · Guard maakt vóór de wijzigingen een reservekopie van de bestaande configuratiebestanden. Herstart de client na de update of verbind MCP opnieuw.</p>
+<p><strong>Monitoring pauzeren</strong> → <strong>Monitoring hervatten</strong></p>
+<p>Voltooi beveiligde taken voordat je pauzeert. Agents blijven draaien zonder monitoring, nieuwe snapshots of controles. Monitoring blijft gepauzeerd na herstart.</p>
+<p><strong>Instellingen → Bescherming → Automatische bescherming voor agents</strong> · Standaard ingeschakeld voor verbonden agents. Haal het vinkje weg om automatische opnamen en adrescontroles te pauzeren. Je keuze blijft na opnieuw verbinden behouden.</p>
+<p>Test de koppeling eerst in een tijdelijk project. Vraag de agent alleen <code>check.txt</code> aan te maken en open de bijbehorende registratie in Guard.</p>
+<ol>
+<li><strong>Instellingen → Bescherming → Automatische bescherming voor agents → Verbind</strong> (⌘,). Koppel elke gewenste client en start een nieuwe sessie.</li>
+<li><strong>Kanalen controleren</strong>. De test controleert alleen de verbinding en maakt geen momentopname.</li>
+<li>Controleer vóór gebruik in het echte project de status <strong>Momentopname gereed</strong>.</li>
+</ol>
+<h3 id="g-connect--1">Client</h3>
+<ul>
+<li><strong>Codex Desktop / CLI</strong> · Keur de opdrachten van Guard goed onder Hooks. De opname loopt van de aanvraag tot de melding dat het werk klaar is.</li>
+<li><strong>Antigravity</strong> · Meerdere modelaanroepen kunnen bij dezelfde opname horen. Wacht tot de hoofdaanvraag is afgerond.</li>
+<li><strong>Gemini CLI</strong> · Controleer het begin en einde van de beurt van de agent of het einde van de sessie.</li>
+<li><strong>Claude Code</strong> · Zoek de aanvraag en de melding van een stop, fout of sessie-einde.</li>
+</ul>
+<p><strong>Loggen alleen · Geen momentopname</strong>. Controleer de vrije ruimte of kies een kleinere map. Alleen het logboek is onvoldoende voor herstel.</p>
+<p><strong>Verbreek verbinding</strong>. Wacht tot de huidige taak klaar is voordat je de verbinding met de client verbreekt.</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/nl/protection.png" title="Afbeelding openen"><img alt="1–3 · Automatische bescherming voor agents" decoding="async" height="1220" loading="lazy" src="../media/nl/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">1–3</bdi> Automatische bescherming voor agents</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/nl/integrations.png" title="Afbeelding openen"><img alt="1–3 · Automatische bescherming voor agents" decoding="async" height="1220" loading="lazy" src="../media/nl/integrations.png" width="1544"/></a><figcaption><bdi dir="ltr">1–3</bdi> Automatische bescherming voor agents</figcaption></figure></div>
+</div>
+        <footer><a href="#moonpost"><small>Vorige</small><span>Houd de route, herstel de brandstofwijziging</span></a><a href="#g-run"><small>Volgende</small><span>Beveiligde uitvoering</span></a></footer></article><article id="g-run" data-nav="Beveiligde uitvoering" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Beveiligde uitvoering</h1>
+        <div class="text"><p>Kies een lege map buiten de repository. Voer <code>touch check.txt</code> één keer uit. Er hoort precies één nieuw bestand te verschijnen.</p>
+<ol>
+<li><strong>⌘N → Map kiezen → Aangepaste opdracht</strong>. Gebruik een niet-interactieve opdracht zonder wachtwoorden of sleutels.</li>
+<li><strong>Andere map beschermen</strong>. Controleer verborgen bestanden en extra mappen.</li>
+<li><strong>Run voorbereiden → Voer uit</strong> → Bestanden → Verschil</li>
+</ol>
+<p><strong>Instellingen → Integraties → Aanpassen van agent</strong>. Kies het uitvoerbare bestand van de agent. Een gedeelde interpreter als Node.js kan ook andere processen meenemen.</p>
+<p><strong>Cursor / GitHub Copilot</strong> · <strong>Integraties → Kopieer gebeurtenisinstellingen</strong>. Lees het fragment en voeg de relevante onderdelen toe aan de clientinstellingen. Alleen kopiëren verandert niets. Gebeurtenissen op zich leveren geen momentopname op.</p>
+<p><strong>Instellingen → Toetsing → Detecteer agentprocessen in de achtergrond</strong>. Mapgebeurtenissen kunnen niet bepalen wie een bestand heeft gewijzigd. Maak een herstelpunt aan voordat je veranderingen maakt.</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/nl/launch.png" title="Afbeelding openen"><img alt="1–3 · Beveiligde uitvoering" decoding="async" height="1220" loading="lazy" src="../media/nl/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1–3</bdi> Beveiligde uitvoering</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/nl/batch.png" title="Afbeelding openen"><img alt="1–3 · Sessiegeschiedenis" decoding="async" height="1044" loading="lazy" src="../media/nl/batch.png" width="1320"/></a><figcaption><bdi dir="ltr">1–3</bdi> Sessiegeschiedenis</figcaption></figure></div>
+</div>
+        <footer><a href="#g-connect"><small>Vorige</small><span>Automatische bescherming voor agents</span></a><a href="#g-activity"><small>Volgende</small><span>Activiteitenfeed</span></a></footer></article><article id="g-activity" data-nav="Activiteitenfeed" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Activiteitenfeed</h1>
+        <div class="text"><p>Een proces leest een bestand terwijl een ander gegevens verstuurt. Ga na wie elk proces heeft gestart voordat je een verband legt.</p>
+<ol>
+<li><strong>⇧⌘L → Agent Pulse → Boom</strong>. Zoek op PID en open het onderliggende knooppunt. Controleer het bovenliggende proces en de verstreken tijd.</li>
+<li><strong>Bronnen</strong>. Agent totaals inclusief kindproces. Balken zijn relatief ten opzichte van de grootste waarde in elke kolom.</li>
+<li><strong>Doelen</strong>. Pijlen tonen de richting van de verkeer. Een gedeelde adres biedt geen communicatie tussen agents.</li>
+<li><strong>⇧⌘A → Activiteitenfeed → 15 min → Pauzeer</strong>. Alleen het scherm pauzeert. De opname gaat door.</li>
+<li><strong>Alleen geïnformeerd items weergeven</strong> · Pad, agent of adres</li>
+</ol>
+<p><strong>Netwerk → Diagnoses voor deze run</strong> · Ontvangen / Verzonden / Verbindingen / Integratie aanvragen</p>
+<div class="screens"><figure data-steps="1–5"><a class="shot" href="../media/nl/activity.png" title="Afbeelding openen"><img alt="1–5 · Activiteitenfeed" decoding="async" height="1240" loading="lazy" src="../media/nl/activity.png" width="1900"/></a><figcaption><bdi dir="ltr">1–5</bdi> Activiteitenfeed</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–5"><a class="shot" href="../media/nl/session.png" title="Afbeelding openen"><img alt="1–5 · Beveiligde uitvoering" decoding="async" height="1584" loading="lazy" src="../media/nl/session.png" width="2688"/></a><figcaption><bdi dir="ltr">1–5</bdi> Beveiligde uitvoering</figcaption></figure></div>
+</div>
+        <footer><a href="#g-run"><small>Vorige</small><span>Beveiligde uitvoering</span></a><a href="#pulse"><small>Volgende</small><span>Volg de werkzaamheden</span></a></footer></article><article id="pulse" data-nav="Volg de werkzaamheden" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Volg de werkzaamheden</h1>
+        <div class="text"><p>Schakel in <strong>Alle groepen</strong> de optie <strong>Alleen actief</strong> in om actieve takken en bovenliggende knooppunten te zien. Verplaats het venster naar het gewenste scherm en open een kaart op volledig scherm. Esc brengt je terug. Met <strong>Minimaliseer naar strook</strong> blijft de bewaking actief. Klik op een verkleinde groep of kies <strong>Herstel alles</strong>.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/tree.png" title="Afbeelding openen"><img alt="Kiro, RTK, een anoniemiserer en vijf werkbranche in Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/nl/tree.png" width="2688"/></a><figcaption>Kiro, RTK, een anoniemiserer en vijf werkbranche in Agent Pulse</figcaption></figure></div>
+<p>In <strong>Agent Pulse</strong>, open een node voor zijn ouder, geobserveerde activiteit, tijd en beschikbare bestands- of netwerkgegevens. In de herhaling stuurt Kiro via RTK en een anoniemiserer naar Codex, Antigravity, Claude Code en twee lokale werkers genaamd Qwen3 en Qwen4. De downloadbare oefening gebruikt een enkele lokale opdracht.</p>
+<ul>
+<li>Vergelijk <a class="picture" href="../media/nl/resources.png">resource gebruik</a> per proces. Gebruik Timeline om te zien wanneer werk overliep, of Destinations om verbindingen te groeperen. Verberg ongebruikte weergaven in Instellingen.</li>
+<li>In <a class="picture" href="../media/nl/statistics.png">Statistics</a>, filteren we de kalender per agent en model. De kleur identificeert de leider, de intensiteit toont de gecombineerde activiteit. Vergelijk invoer, gecacheerde tokens, uitvoer en gemelde quotum. RTK-voordelen zijn schattingen waarbij metingen beschikbaar zijn. Een ontbrekend waarde betekent dat Guard geen lezing heeft.</li>
+<li>Beheer <a class="picture" href="../media/nl/suspicious.png">geflaggde activiteit</a> en <a class="picture" href="../media/nl/skills.png">vaardigheden</a>. Een download die direct naar een interpreter wordt gestuurd vereist onderzoek. Controleer de bron, bestanden en de oproep voordat een vaardigheid wordt verwijderd. Een waarschuwing alleen kan geen intentie bevestigen.</li>
+</ul>
+<p><a href="#g-goal">Door agent gemeld doel</a> · <a href="#g-command">Samenvatting van opdracht · Netwerkverbinding</a> · <a href="#replay">Terugkijken</a></p>
+</div>
+        <footer><a href="#g-activity"><small>Vorige</small><span>Activiteitenfeed</span></a><a href="#g-goal"><small>Volgende</small><span>Door agent gemeld doel</span></a></footer></article><article id="g-goal" data-nav="Door agent gemeld doel" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Door agent gemeld doel</h1>
+        <div class="text"><p><a href="#mcp-tools"><code>guard_set_goal</code></a> · <code>--workflow</code></p>
+<p>Werk bij elke stap dezelfde kaart bij. Geef de ID van 24 tekens of een uniek type in de groep op. Gebruik daarna de ontvangen ID. Laat <code>target</code> weg voor de MCP-server zelf. Het optionele veld <code>subject</code> bevat maximaal 96 tekens en 240 UTF-8-bytes. Vermijd prompts, geheimen, paden en persoonsgegevens. Het label verdwijnt na vijf minuten of via <code>clear</code> zonder onderwerp.</p>
+<p><strong>Door agent gemeld doel</strong> · <code>landingReserve</code></p>
+<p><strong>Gebeurtenis</strong> · <code>RouteTests.testReserve</code></p>
+<div class="screens"><figure><a class="shot" href="../media/nl/goal.png" title="Afbeelding openen"><img alt="Door agent gemeld doel · landingReserve" decoding="async" height="880" loading="lazy" src="../media/nl/goal.png" width="784"/></a><figcaption>Door agent gemeld doel · landingReserve</figcaption></figure></div>
+<p><strong>Toetsing → Taakdetails tonen in Agent Pulse</strong></p>
+<div class="screens"><figure><a class="shot" href="../media/nl/monitoring.png" title="Afbeelding openen"><img alt="Taakdetails tonen in Agent Pulse" decoding="async" height="1220" loading="lazy" src="../media/nl/monitoring.png" width="1544"/></a><figcaption>Taakdetails tonen in Agent Pulse</figcaption></figure></div>
+<p>Alle gegevens van Moonpost zijn fictief, inclusief de sessie- en kaart-ID’s.</p>
+</div>
+        <footer><a href="#pulse"><small>Vorige</small><span>Volg de werkzaamheden</span></a><a href="#g-command"><small>Volgende</small><span>Samenvatting van opdracht · Netwerkverbinding</span></a></footer></article><article id="g-command" data-nav="Samenvatting van opdracht · Netwerkverbinding" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Samenvatting van opdracht · Netwerkverbinding</h1>
+        <div class="text"><p>Poort 443 wordt vaak gebruikt voor HTTPS. Alleen het adres en de poort geven geen uitsluitsel over het precieze doel.</p>
+<p>Open de RTK- of bash-kaart voor de samenvatting van de opdracht en zo mogelijk de testnaam. Drie punten geven verborgen argumenten aan. Controleer het PID en het protocol van de verbinding. Hetzelfde adres en dezelfde poort of een gelijktijdig modelverzoek geven slechts een aanwijzing voor de reden van het verkeer. Schakel <strong>Taakdetails tonen in Agent Pulse</strong> uit voordat je je scherm deelt.</p>
+<div class="pulse-pair"><figure><a class="shot" href="../media/nl/command.png" title="Afbeelding openen"><img alt="Samenvatting van opdracht · RouteTests.testReserve" decoding="async" height="850" loading="lazy" src="../media/nl/command.png" width="784"/></a><figcaption>Samenvatting van opdracht · RouteTests.testReserve</figcaption></figure><figure><a class="shot" href="../media/nl/destination.png" title="Afbeelding openen"><img alt="Netwerkverbinding · 192.0.2.5:443" decoding="async" height="1120" loading="lazy" src="../media/nl/destination.png" width="784"/></a><figcaption>Netwerkverbinding · 192.0.2.5:443</figcaption></figure></div>
+
+<p>MCP-kaart-ID · <a href="#mcp-tools"><code>guard_set_goal</code></a></p>
+<p>Alle gegevens van Moonpost zijn fictief, inclusief de sessie- en kaart-ID’s.</p>
+</div>
+        <footer><a href="#g-goal"><small>Vorige</small><span>Door agent gemeld doel</span></a><a href="#replay"><small>Volgende</small><span>Terugkijken</span></a></footer></article><article id="replay" data-nav="Terugkijken" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Terugkijken</h1>
+        <div class="text"><p class="ctas"><a class="demo" href="../media/nl/review.gif"><svg aria-hidden="true" class="i play" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="20"><path d="M8 5v14l11-7Z"></path></svg>Bekijk demo</a></p>
+<p><strong>Alle groepen → Per app</strong> · Vergelijk alle groepen of groepeer processen per app. Twee PID’s kunnen bij één chat horen.</p>
+<p><strong>⌥⌘L</strong> · <strong>Volg in schermvullende weergave</strong> · Verplaats het venster eerst naar het juiste scherm. Druk op Esc om terug te gaan.</p>
+<h3 id="replay--1">Agent Pulse → Kaart → Terugkijken</h3>
+<p>Kies de agent, het project en de kanalen. Klik in de tijdlijn of gebruik ← en → als de tijdlijn focus heeft. De spatiebalk start of pauzeert het afspelen. Je positie blijft behouden als je van weergave wisselt.</p>
+<p><strong>Pauzeren bij risico's</strong> · Pauzeert bij een gemarkeerde gebeurtenis. De opname loopt door.</p>
+<p><strong>Bladwijzer toevoegen → Bladwijzers</strong> · Bewaar de huidige gebeurtenis en keer terug via het menu ernaast. Bij het wissen van de geschiedenis verdwijnen de bladwijzers.</p>
+<h3 id="replay--2">Geselecteerd interval</h3>
+<p><strong>Vergelijken → Gebeurtenissen</strong> · Stel A en B in of sleep met Shift ingedrukt. Gebeurtenisfilters beperken de lijst. Vergelijk de eerste en laatste beschikbare momentopname in de periode. Het verschil bewijst niet wie het bestand heeft bewerkt of wanneer.</p>
+<p><strong>Vergelijken → Momentopnamen → Terugdraaien voorvertonen</strong> · Selecteer in het hoofdvenster volledige sessies met beide momentopnamen. Gebeurtenisfilters beperken de bestanden niet. Controleer de paden en deselecteer wijzigingen die je wilt behouden voordat je bevestigt. Guard slaat conflicten over.</p>
+<p><strong>Rapport</strong> · Exporteer de geselecteerde of zichtbare periode als PDF of TXT.</p>
+<p>Kies A en B via bladwijzers. Klik in <strong>Vergelijken → Bestanden</strong> op een bestandsgebeurtenis om er ook zonder momentopname naartoe te gaan. De risicoteller en het rapport volgen het interval. Voor een inhoudsvergelijking zijn momentopnamen nodig. Filters beperken het terugdraaien niet tot zichtbare bestanden.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/replay.png" title="Afbeelding openen"><img alt="Terugkijken" decoding="async" height="1420" loading="lazy" src="../media/nl/replay.png" width="2360"/></a><figcaption>Terugkijken</figcaption></figure></div>
+<div class="screens"><figure><a class="shot" href="../media/nl/interval.png" title="Afbeelding openen"><img alt="Terugkijken · Vergelijken" decoding="async" height="1020" loading="lazy" src="../media/nl/interval.png" width="1360"/></a><figcaption>Terugkijken · Vergelijken</figcaption></figure></div>
+<div class="screens"><figure><a class="shot" href="../media/nl/interval-files.png" title="Afbeelding openen"><img alt="Terugkijken · Bestanden" decoding="async" height="1020" loading="lazy" src="../media/nl/interval-files.png" width="1360"/></a><figcaption>Terugkijken · Bestanden</figcaption></figure></div>
+</div>
+        <footer><a href="#g-command"><small>Vorige</small><span>Samenvatting van opdracht · Netwerkverbinding</span></a><a href="#g-history"><small>Volgende</small><span>Sessiegeschiedenis</span></a></footer></article><article id="g-history" data-nav="Sessiegeschiedenis" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Sessiegeschiedenis</h1>
+        <div class="text"><p>Als twee agents <code>route.json</code> hebben gewijzigd, pauzeer ze dan allebei en bewaar je eigen wijzigingen apart.</p>
+<ol>
+<li><strong>⌘2 → ⌘F</strong> · Project, bestand, agent of PID. Sessies zonder momentopnamen staan in de log. Ze kunnen niet bevestigen dat bestanden onveranderd bleven.</li>
+<li><strong>Kaart wijzigen</strong> → <code>route.json</code></li>
+<li><strong>Bestanden → Vooraf / Na / Verschil</strong>. Kijk of de latere versie een wijziging bevat die je wilt behouden.</li>
+<li><strong>Sessies selecteren → Veranderingen weergeven → Terugdraaien voorvertonen</strong> (⇧⌘R). Selecteer beide uitvoeringen. Wis de filters en controleer alle geselecteerde paden, ook verwijderingen, voordat je bevestigt.</li>
+</ol>
+<h3 id="g-history--1">Terugdraaien voorvertonen</h3>
+<ul>
+<li><strong>Veilig</strong>. Slaat conflicten, hiaten en wijzigingen van onduidelijke herkomst over.</li>
+<li><strong>Samenvoegen bewerkingen</strong>. Behoudt compatibele tekstwijzigingen en slaat bestanden met openstaande conflicten over.</li>
+<li><strong>Volledig herstel</strong>. Herstelt de paden per project naar het begin van de eerste geselecteerde sessie. Je kunt hiermee nieuwer werk overschrijven.</li>
+</ul>
+<p><strong>Terugdraaien ongedaan maken</strong>. Open de nieuwe vermelding van de terugdraaiing, controleer het omgekeerde plan en bevestig. Controleer bij meerdere projecten elke vermelding apart.</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/files.png" title="Afbeelding openen"><img alt="1–4 · Sessiegeschiedenis" decoding="async" height="1584" loading="lazy" src="../media/nl/files.png" width="2688"/></a><figcaption><bdi dir="ltr">1–4</bdi> Sessiegeschiedenis</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/history.png" title="Afbeelding openen"><img alt="1–4 · Sessiegeschiedenis" decoding="async" height="1470" loading="lazy" src="../media/nl/history.png" width="2300"/></a><figcaption><bdi dir="ltr">1–4</bdi> Sessiegeschiedenis</figcaption></figure></div>
+</div>
+        <footer><a href="#replay"><small>Vorige</small><span>Terugkijken</span></a><a href="#g-points"><small>Volgende</small><span>Herstelpunten</span></a></footer></article><article id="g-points" data-nav="Herstelpunten" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Herstelpunten</h1>
+        <div class="text"><p>Leg vóór een migratie de beginsituatie vast. Zet de datum in de naam.</p>
+<ol>
+<li><strong>⇧⌘S → Naam van herstelpunt → Herstelpunt opslaan</strong>. Wacht tot alle schrijfbewerkingen klaar zijn. Controleer de map en overgeslagen onderdelen.</li>
+<li><strong>Herstelpunten → Vergelijk met Mac</strong>. Vergelijk na de migratie de versies en selecteer alleen de paden die je wilt herstellen.</li>
+<li><strong>Instellingen → Opslag → Planen tijdens het uitvoeren van Guard → Map kiezen voor planning</strong>. Kies een interval en laat Guard actief.</li>
+<li><strong>Kies externe opslag</strong>. Gebruik een ondersteunde schijf met minstens de capaciteit van de interne schijf. Laat de schijf aangesloten om versies te lezen.</li>
+</ol>
+<p><strong>Start backup van Time Machine</strong>. Stel eerst een Time Machine-disk in Systeeminstellingen in. Guard-herstelpunten werken onafhankelijk.</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/point.png" title="Afbeelding openen"><img alt="1–4 · Herstelpunten" decoding="async" height="680" loading="lazy" src="../media/nl/point.png" width="1120"/></a><figcaption><bdi dir="ltr">1–4</bdi> Herstelpunten</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/result.png" title="Afbeelding openen"><img alt="1–4 · Houd de route, herstel de brandstofwijziging" decoding="async" height="1584" loading="lazy" src="../media/nl/result.png" width="2688"/></a><figcaption><bdi dir="ltr">1–4</bdi> Houd de route, herstel de brandstofwijziging</figcaption></figure></div>
+</div>
+        <footer><a href="#g-history"><small>Vorige</small><span>Sessiegeschiedenis</span></a><a href="#g-storage"><small>Volgende</small><span>Guard historie</span></a></footer></article><article id="g-storage" data-nav="Guard historie" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Guard historie</h1>
+        <div class="text"><p>Beëindig de opnamen en sluit de schijven met opgeslagen versies aan voordat je naar een andere Mac overstapt.</p>
+<ol>
+<li><strong>Instellingen → Opslag → Data beheren</strong> · Guard historie</li>
+<li><strong>Exporteer → Ik heb de sleutel opgeslagen → Kies map en exporteer</strong>. Bewaar het archief buiten het project.</li>
+<li><strong>Importeer → Archief kiezen → Archief sleutel → Archief verifiëren</strong>. Bewaar de sleutel apart. Controleer het archief voordat je de geschiedenis wist.</li>
+<li><strong>Importeren</strong>. Importeer alleen je eigen archief. Projecten blijven intact.</li>
+</ol>
+<p><strong>Alles wissen</strong>. Wissen verwijdert ook vastgezette herstelpunten en gekoppelde versies op aangesloten schijven.</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/archive.png" title="Afbeelding openen"><img alt="1–4 · Guard historie" decoding="async" height="1096" loading="lazy" src="../media/nl/archive.png" width="1132"/></a><figcaption><bdi dir="ltr">1–4</bdi> Guard historie</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/storage.png" title="Afbeelding openen"><img alt="1–4 · Houd een hersteltraject vast" decoding="async" height="1220" loading="lazy" src="../media/nl/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">1–4</bdi> Houd een hersteltraject vast</figcaption></figure></div>
+</div>
+        <footer><a href="#g-points"><small>Vorige</small><span>Herstelpunten</span></a><a href="#g-rules"><small>Volgende</small><span>Firewall voor agents</span></a></footer></article><article id="g-rules" data-nav="Firewall voor agents" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Firewall voor agents</h1>
+        <div class="text"><p>Gebruik een fictief domein om de regel te testen voordat je een echte dienst toegang geeft.</p>
+<ol>
+<li><strong>Beveiliging → Firewall voor agents → Slimme bescherming</strong>. Alleen ondersteunde toolaanroepen en de beheerde tunnel vallen onder de beveiliging.</li>
+<li><strong>Risicolijst → Vraag</strong>. Voeg <code>orbit.example</code> toe. De regel geldt ook voor <code>data.orbit.example</code>.</li>
+<li><strong>Sta één keer toe / Huidige sessie</strong>. Eén aanroep of verbinding, of tot het einde van de beurt of beveiligde uitvoering.</li>
+<li><strong>Uitzonderingen → Ondertekenen</strong>. Expliciete blokkades hebben voorrang.</li>
+</ol>
+<p><strong>Regels toevoegen → Doel → Poort → Duur</strong> · 1 uur / 24 uur</p>
+<p><strong>Risicolijst → Bestand</strong> · Importeer / Persoonlijke lijst exporteren / Gehele lijst exporteren</p>
+<p><strong>HaGeZi TIF Mini</strong> · Downloaden → Pas toe → Elke 8 uur bijwerken</p>
+<p><strong>HTTPS beheren → Sluit verbinding</strong>. Gebruik voor een beveiligde opdracht een client die een CONNECT-proxy met authenticatie ondersteunt. Dit kan een overdracht onderbreken. De agent kan zich herstellen.</p>
+<p><strong>Blokkeerlijst voor agents → Blokkeer map</strong>. De map en de inhoud worden vanaf de volgende beveiligde uitvoering geblokkeerd. Regels gelden voor alle agenten in beveiligde launches. Permissies voor andere apps blijven hetzelfde.</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/access.png" title="Afbeelding openen"><img alt="1–4 · Firewall voor agents" decoding="async" height="1030" loading="lazy" src="../media/nl/access.png" width="1170"/></a><figcaption><bdi dir="ltr">1–4</bdi> Firewall voor agents</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/connection.png" title="Afbeelding openen"><img alt="1–4 · Netwerkverbinding" decoding="async" height="1030" loading="lazy" src="../media/nl/connection.png" width="800"/></a><figcaption><bdi dir="ltr">1–4</bdi> Netwerkverbinding</figcaption></figure></div>
+</div>
+        <footer><a href="#g-storage"><small>Vorige</small><span>Guard historie</span></a><a href="#firewall"><small>Volgende</small><span>Bepaal welke aanvragen verder kunnen gaan</span></a></footer></article><article id="firewall" data-nav="Bepaal welke aanvragen verder kunnen gaan" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Bepaal welke aanvragen verder kunnen gaan</h1>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/nl/prompt.png" title="Afbeelding openen"><img alt="Een aanvraag voor een fictieve subdomein komt overeen met de parent domein" decoding="async" height="780" loading="lazy" src="../media/nl/prompt.png" width="1248"/></a><figcaption>Een aanvraag voor een fictieve subdomein komt overeen met de parent domein</figcaption></figure></div>
+<p>Onder <strong>Beveiliging → Agent Firewal</strong> kies je <strong>Smart Protection</strong>. In <strong>Beveiliging → Risicolijst</strong> kies je <strong>Vraag</strong>. Open de <a class="picture" href="../media/nl/threats.png">doellijst</a>, voeg <code>orbit.example</code> toe en kies de promptpolitiek voor ondersteunde tool calls. In dit voorbeeld komt <code>data.orbit.example</code> overeen met de regel. Blokkeer of stel de oproep in voor deze sessie, of via een opgeslagen regel. Verwijder een uitzondering wanneer deze niet meer nodig is.</p>
+<ul>
+<li>Gebruik <strong>Monitoring</strong> om matches te observeren, <strong>Ask First</strong> om onbekende bestemmingen te controleren of <strong>Lockdown</strong> om gevoelige aanvragen te beperken tot expliciete toestemmingen. Stel de regel in op de bedoelde host, poort, agent en duur. Gebruik <strong>File</strong> om een lijst in te voeren of te exporteren. Een URL bijdraagt alleen zijn host. Controleer de optionele HaGeZi-lijst voordat deze wordt toegepast of automatisch wordt vernieuwd.</li>
+<li>Voor een compatibele beveiligde opdracht, schakel <strong>Beheer HTTPS</strong> in. De client heeft een geauthenticeerde CONNECT-proxy nodig. <a class="picture" href="../media/nl/connection.png">Verbinding afsluiten</a> beëindigt een beheerde stroom. Voeg een blokkeringregel toe om een nieuwe beveiligde verbinding te voorkomen. De afbeelding gebruikt een gesimuleerde stroom.</li>
+<li>Controleer de <a class="picture" href="../media/nl/access.png">regels voor bestanden en mappen</a> apart. Bekijk de <a class="picture" href="../media/nl/firewall.png">actieve beveiligingsmodus</a> voordat je een agent start.</li>
+</ul>
+<p><strong>Deze versie bevat geen netwerkfilter op systeemniveau.</strong> De regels gelden voor ondersteunde hooks van de client en de beheerde tunnel. Ander verkeer kan doorgaan. Laat de beveiligingssoftware, VPN’s en het apparaatbeheer van je organisatie actief.</p>
+</div>
+        <footer><a href="#g-rules"><small>Vorige</small><span>Firewall voor agents</span></a><a href="#g-skills"><small>Volgende</small><span>Vaardigheden</span></a></footer></article><article id="g-skills" data-nav="Vaardigheden" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Vaardigheden</h1>
+        <div class="text"><p>Vergelijk bij een onbekend script het pad van de skill in de gebeurtenis met de geïnstalleerde kopieën.</p>
+<ol>
+<li><strong>⇧⌘K → Vaardigheden → Bibliotheek</strong> · Vaardigheden zoeken</li>
+<li><strong>Beveiliging → Vaardigheden → Controleer nu</strong>. Guard controleert instructies en scripts lokaal zonder ze uit te voeren. Bekijk waarschuwingen in context. Een scan zonder overeenkomsten kan de veiligheid niet garanderen.</li>
+<li><strong>Scan op starten</strong>. Klap een waarschuwing open. Lees de regel in zijn context en controleer de overgeslagen bestanden.</li>
+<li><strong>Bibliotheek → Verplaatsen naar Prullenbak</strong>. Wacht tot de skill niet meer in gebruik is. Verwijderen heeft gevolgen voor de hele map en alle agents die deze delen. Zet de map zo nodig terug uit de prullenmand.</li>
+</ol>
+<p><strong>Beveiliging → Activiteit</strong> · Download geïnterpreteerd naar een interpreter / Opstart of hookwijzigingen / Adres op risicolijst</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/skills.png" title="Afbeelding openen"><img alt="1–4 · Vaardigheden" decoding="async" height="1220" loading="lazy" src="../media/nl/skills.png" width="1860"/></a><figcaption><bdi dir="ltr">1–4</bdi> Vaardigheden</figcaption></figure></div>
+</div>
+        <footer><a href="#firewall"><small>Vorige</small><span>Bepaal welke aanvragen verder kunnen gaan</span></a><a href="#g-reports"><small>Volgende</small><span>Statistieken</span></a></footer></article><article id="g-reports" data-nav="Statistieken" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Statistieken</h1>
+        <div class="text"><p>Vergelijk bij een verbruikspiek dezelfde dag met en zonder invoer uit de cache.</p>
+<ol>
+<li><strong>⇧⌘U → Agents en modellen → Cache uitgezonderd</strong>. Kies Sessies in de kalender voor bronnen zonder tokenaantal.</li>
+<li><strong>Activiteitskalender → Dagelijks / Wekelijks / Cumulatief</strong> · Ranking weergeven</li>
+<li><strong>Databronnen en quotum</strong>. De gekozen periode heeft geen invloed op de quota.</li>
+<li><strong>Rapport → Inhoud rapporteren → Charts weergeven → PDF / TXT</strong></li>
+</ol>
+<p><strong>Overzicht → Rapport → Volledige rapportage</strong>. Kies de gewenste onderdelen of het volledige rapport. Controleer de voorvertoning voordat je het deelt.</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/statistics.png" title="Afbeelding openen"><img alt="1–4 · Statistieken" decoding="async" height="1872" loading="lazy" src="../media/nl/statistics.png" width="2420"/></a><figcaption><bdi dir="ltr">1–4</bdi> Statistieken</figcaption></figure></div>
+</div>
+        <footer><a href="#g-skills"><small>Vorige</small><span>Vaardigheden</span></a><a href="#g-isolation"><small>Volgende</small><span>Isolatie</span></a></footer></article><article id="g-isolation" data-nav="Isolatie" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Isolatie</h1>
+        <div class="text"><p>Houd ruimte vrij voor een virtuele schijf van 64 GiB en de werkkopie. Gebruik een testproject zonder geheimen.</p>
+<ol>
+<li><strong>Isolatie → Aanmaken uit IPSW → Lege map → Basisysteem instellen</strong>. Installeer je hulpmiddelen en sluit het gastsysteem af.</li>
+<li><strong>Project kiezen → Een aparte kopie uitvoeren</strong>. Controleer verborgen bestanden in <code>Input</code>. Start de agent in het gastsysteem. Bewaar de resultaten in <code>Export/Project</code> of <code>Export/Other</code> en sluit het gastsysteem af.</li>
+<li><strong>Selectie controleren → Alleen projectbestanden</strong>. Controleer relatieve paden en het importplan voordat je bevestigt.</li>
+<li><strong>Alle wijzigingen → Doelmap voor andere resultaten kiezen</strong>. Kies een aparte map voor extra resultaten.</li>
+</ol>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/isolation.png" title="Afbeelding openen"><img alt="1–4 · Isolatie" decoding="async" height="1260" loading="lazy" src="../media/nl/isolation.png" width="1240"/></a><figcaption><bdi dir="ltr">1–4</bdi> Isolatie</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/launch.png" title="Afbeelding openen"><img alt="1–4 · Beveiligde uitvoering" decoding="async" height="1220" loading="lazy" src="../media/nl/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1–4</bdi> Beveiligde uitvoering</figcaption></figure></div>
+</div>
+        <footer><a href="#g-reports"><small>Vorige</small><span>Statistieken</span></a><a href="#g-recovery"><small>Volgende</small><span>Statuscontrole</span></a></footer></article><article id="g-recovery" data-nav="Statuscontrole" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Statuscontrole</h1>
+        <div class="text"><p>Verschijnt een agent zonder bruikbare momentopname, controleer dan de beveiliging vóór de volgende aanvraag.</p>
+<ol>
+<li><strong>Instellingen → Statuscontrole → Beveiligingscore · 24 uur</strong>. Aandeel van de afgeronde automatische opnamen met volledige momentopnamen.</li>
+<li><strong>Hersteltest</strong>. De test gebruikt een tijdelijk project. Een geslaagde test controleert eerdere momentopnamen niet.</li>
+<li><strong>Historie en Keychain</strong>. Toegang tot de sleutel en journal controleren.</li>
+<li><strong>Diagnostiek exporteren</strong>. Alleen resultaten en tellingen controleren. Geen paden, bestandsinhoud of sleutels.</li>
+</ol>
+<p><strong>Instellingen → Statuscontrole → Uitwerking exporteren / Uiterlijk importeren</strong></p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/health.png" title="Afbeelding openen"><img alt="1–4 · Statuscontrole" decoding="async" height="1220" loading="lazy" src="../media/nl/health.png" width="1544"/></a><figcaption><bdi dir="ltr">1–4</bdi> Statuscontrole</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/nl/point.png" title="Afbeelding openen"><img alt="1–4 · Herstelpunten" decoding="async" height="680" loading="lazy" src="../media/nl/point.png" width="1120"/></a><figcaption><bdi dir="ltr">1–4</bdi> Herstelpunten</figcaption></figure></div>
+</div>
+        <footer><a href="#g-isolation"><small>Vorige</small><span>Isolatie</span></a><a href="#connected"><small>Volgende</small><span>Paar met Veil</span></a></footer></article><article id="connected" data-nav="Paar met Veil" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Paar met Veil</h1>
+        <div class="text"><p>Veil → <strong>Privacycontrole → Projectuitsluitingen → .gitignore-regels gebruiken</strong></p>
+<p>De regels gelden ook voor submappen en bestanden die Git bijhoudt. Schakel deze optie uit om ook die bestanden te controleren.</p>
+<p>Maak een gemaskerde kopie in Veil, activeer de bescherming met Guard en controleer de sessie in Agent Pulse. <a class="picture" href="../media/nl/handoff.png">Bekijk de handover</a> om opgevoerde opdrachten, pogingen om de oorsprong te bereiken en afwijzingen te controleren. De aparte voorbeeld van Codex registreert drie opdrachten, één poging om de bron te bereiken en één gemeld verzoek tot afwijzing. Het toegangstelling hangt af van de paden die de client rapporteert. Controleer de herstelde namen in Veil en sla de voorstel apart op. Bepaal zelf wat je in je eigen repository moet integreren.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/handoff.png" title="Afbeelding openen"><img alt="Paar met Veil" decoding="async" height="1360" loading="lazy" src="../media/nl/handoff.png" width="2280"/></a><figcaption>Paar met Veil</figcaption></figure></div>
+</div>
+        <footer><a href="#g-recovery"><small>Vorige</small><span>Statuscontrole</span></a><a href="#recovery"><small>Volgende</small><span>Houd een hersteltraject vast</span></a></footer></article><article id="recovery" data-nav="Houd een hersteltraject vast" data-category="guides">
+        <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Houd een hersteltraject vast</h1>
+        <div class="text"><p>In <strong>Herstelpunten</strong>, sla de werkende toestand van een map op voor een langdurige taak. In <strong>Instellingen → Opslag</strong>, controleer de opslagduur en vrije ruimte of kies externe opslag. Een geplande snapshot vereist dat Guard actief is. Een Time Machine-backup is een apart hersteloptie.</p>
+<p>Gebruik <strong>Beheer gegevens…</strong> om de versleutelde geschiedenis te exporteren. Sla de sleutel apart op en controleer de archief vooraf voordat je iets verwijdert. Importeer alleen archieven die je vertrouwt. Voor een rapport kies je de secties die je wilt delen, in plaats van de volledige geschiedenis te exporteren.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/storage.png" title="Afbeelding openen"><img alt="Houd een hersteltraject vast" decoding="async" height="1220" loading="lazy" src="../media/nl/storage.png" width="1544"/></a><figcaption>Houd een hersteltraject vast</figcaption></figure></div>
+</div>
+        <footer><a href="#connected"><small>Vorige</small><span>Paar met Veil</span></a><a href="#shortcuts"><small>Volgende</small><span>Sneltoetsen en voorkeuren</span></a></footer></article><article id="shortcuts" data-nav="Sneltoetsen en voorkeuren" data-category="reference">
+        <div class="crumb"><span>Naslagwerk</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Sneltoetsen en voorkeuren</h1>
+        <div class="text"><p>Deze sneltoetsen werken in de app. Sluit eerst de dialoogvensters. De zoekfunctie doorzoekt de huidige lijst.</p>
+<ul>
+<li><code>⌘,</code> · Instellingen</li>
+<li><code>⌘1</code> · Overzicht</li>
+<li><code>⌘2</code> · Sessiegeschiedenis</li>
+<li><code>⌘N</code> · Beveiligde uitvoering</li>
+<li><code>⇧⌘S</code> · Herstelpunt maken</li>
+<li><code>⌥⌘G</code> · Beveiligingscentrum</li>
+<li><code>⌥⌘L</code> · Open Agent Overview in een apart venster</li>
+<li><code>⇧⌘L</code> · Agentkaart</li>
+<li><code>⇧⌘A</code> · Activiteitenfeed</li>
+<li><code>⇧⌘U</code> · Statistieken</li>
+<li><code>⇧⌘K</code> · Vaardigheden</li>
+</ul>
+<h3 id="shortcuts--1">Instellingen → Weergave</h3>
+<p>Systeem · Licht · Donker · MIL</p>
+<h3 id="shortcuts--2">AI Integrity Guard → Controleer op updates…</h3>
+<p>Rond taken af en bewaar je werk voor de update. Open de app opnieuw vanuit Apps en controleer de versie.</p>
+<h3 id="shortcuts--3">AI Integrity Guard → Feedback sturen…</h3>
+<p>Vermeld de versie, de stappen en het verwachte resultaat. Verwijder privépaden, sleutels en projecttekst voordat je het bericht verstuurt.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/views.png" title="Afbeelding openen"><img alt="Sneltoetsen en voorkeuren" decoding="async" height="1220" loading="lazy" src="../media/nl/views.png" width="1544"/></a><figcaption>Sneltoetsen en voorkeuren</figcaption></figure></div>
+</div>
+        <footer><a href="#recovery"><small>Vorige</small><span>Houd een hersteltraject vast</span></a><a href="#accessibility"><small>Volgende</small><span>Toegankelijkheid</span></a></footer></article><article id="accessibility" data-nav="Toegankelijkheid" data-category="reference">
+        <div class="crumb"><span>Naslagwerk</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Toegankelijkheid</h1>
+        <div class="text"><p><strong>Instellingen → Weergave → Toegankelijkheid</strong> · Kies een kleurwaarnemingsprofiel of monochrome weergave. Schakel vormen in en verhoog het contrast. Elke app heeft eigen instellingen.</p>
+<p><strong>Kleurenpalet</strong></p>
+<ul>
+<li>
+<p>Protanopie · rood</p>
+</li>
+<li>
+<p>Deuteranopie · groen</p>
+</li>
+<li>
+<p>Tritanopie · blauw</p>
+</li>
+<li>
+<p>Monochroom</p>
+</li>
+<li>
+<p>Vormen en patronen gebruiken</p>
+</li>
+<li>
+<p>Verhoog contrast</p>
+</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/nl/appearance.png" title="Afbeelding openen"><img alt="Toegankelijkheid" decoding="async" height="1220" loading="lazy" src="../media/nl/appearance.png" width="1544"/></a><figcaption>Toegankelijkheid</figcaption></figure></div>
+</div>
+        <footer><a href="#shortcuts"><small>Vorige</small><span>Sneltoetsen en voorkeuren</span></a><a href="#terminal"><small>Volgende</small><span>Terminal en MCP</span></a></footer></article><article id="terminal" data-nav="Terminal en MCP" data-category="reference">
+        <div class="crumb"><span>Naslagwerk</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Terminal en MCP</h1>
+        <div class="text"><p>Gebruik de uitvoerbare bestand dat de loopt channel. Deze commando's controleren registratie, opslag en herstel.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --status
+"$guard" --health-json
+"$guard" --recovery-test
+"$guard" --mcp-config
+</code></pre></div>
+<p>Open <strong>Instellingen → Statuscontrole → MCP instellen</strong>, kies de client en controleer de configuratie. Start de client opnieuw en roep <code>guard_status</code> aan. Schakel voor <code>guard_preflight</code> de optie <strong>Beveiligde taken met goedkeuring</strong> in en herstart de client. Voor een beveiligde start zijn een volledige momentopname en je goedkeuring binnen 90 seconden vereist. Exporteer het rapport via de voorvertoning als PDF of TXT.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/health.png" title="Afbeelding openen"><img alt="Statuscontrole" decoding="async" height="1220" loading="lazy" src="../media/nl/health.png" width="1544"/></a><figcaption>Statuscontrole</figcaption></figure></div>
+</div>
+        <footer><a href="#accessibility"><small>Vorige</small><span>Toegankelijkheid</span></a><a href="#cli-reference"><small>Volgende</small><span>CLI-naslaggids</span></a></footer></article><article id="cli-reference" data-nav="CLI-naslaggids" data-category="reference">
+        <div class="crumb"><span>Naslagwerk</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">CLI-naslaggids</h1>
+        <div class="text"><p>Voer de voorbeelden uit in Terminal. Vervang de aanduidingen in hoofdletters door je eigen waarden. Zet paden met spaties tussen aanhalingstekens.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --version
+"$guard" --help
+"$guard" --activity "Claude Code"
+"$guard" --usage
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Opdracht</th>
+<th>Resultaat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--version</code> · <code>--help</code></td>
+<td>Controleer de geïnstalleerde versie en geldige argumenten.</td>
+</tr>
+<tr>
+<td><code>--status</code></td>
+<td>Kanaal, hooks en schijfruimte. Gebruik bij <code>mismatch</code> de kopie die al actief is.</td>
+</tr>
+<tr>
+<td><code>--health-json</code></td>
+<td>Actieve opnamen en dekking door momentopnamen. Het logboek kan toegang tot de sleutelhanger vereisen.</td>
+</tr>
+<tr>
+<td><code>--activity [AGENT]</code></td>
+<td>Voltooide automatische opnamen die in de afgelopen 24 uur zijn gestart. Ontbrekende bytewaarden wijzen op een ontbrekende meting.</td>
+</tr>
+<tr>
+<td><code>--usage</code></td>
+<td>Tokens van vandaag, actieve sessies en opgeslagen quota.</td>
+</tr>
+<tr>
+<td><code>--recovery-test</code></td>
+<td>Test het herstel met tijdelijke bestanden.</td>
+</tr>
+<tr>
+<td><code>--report pdf NEW_FILE</code> · <code>--report txt NEW_FILE</code></td>
+<td>Bewaar een overzicht in een nieuw bestand.</td>
+</tr>
+<tr>
+<td><code>--mcp-config [--with-journal] [--workflow]</code></td>
+<td>Toon de clientconfiguratie. Herstart de client na een wijziging.</td>
+</tr>
+<tr>
+<td><code>--mcp [--with-journal] [--workflow]</code></td>
+<td>Lokale server via standaardinvoer en standaarduitvoer. Control-D sluit een handmatige test af.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>AGENT</strong> · Codex, Antigravity, Gemini CLI, Claude Code, Kiro, Ollama, OpenCode, Cursor, GitHub Copilot, LM Studio, Windsurf, Aider, Cline, Continue.</p>
+<p>Eén bestand dat in twee sessies is gewijzigd telt dubbel. Zonder eerste momentopname kunnen wijzigingen ontbreken. Controleer de dekking voordat je conclusies trekt uit een nulwaarde.</p>
+<h3 id="cli-reference--1">--mcp-monitor</h3>
+<p><code>--mcp-monitor NAME -- /absolute/server [ARGS...]</code></p>
+<p>Bewaar de oude configuratie om een vertrouwde lokale server te volgen. Vervang alleen de opdracht en argumenten, herstart de client en controleer Agent Pulse. Zet de oorspronkelijke vermelding terug om de verbinding te verbreken.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-json">{
+  "command": "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp",
+  "args": ["--mcp-monitor", "catalog", "--", "/absolute/path/to/catalog", "--stdio"]
+}
+</code></pre></div>
+<p>Clients kunnen resultaten doorsturen. Zet geen geheimen in argumenten.</p>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="Afbeelding openen"><img alt="GuardApp --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>GuardApp --help</figcaption></figure></div>
+</div>
+        <footer><a href="#terminal"><small>Vorige</small><span>Terminal en MCP</span></a><a href="#mcp-tools"><small>Volgende</small><span>MCP-hulpmiddelen</span></a></footer></article><article id="mcp-tools" data-nav="MCP-hulpmiddelen" data-category="reference">
+        <div class="crumb"><span>Naslagwerk</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">MCP-hulpmiddelen</h1>
+        <div class="text"><p>Toon de clientconfiguratie. Herstart de client na een wijziging.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --mcp-config
+</code></pre></div>
+<h3 id="mcp-tools--1">Codex · TOML</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
+command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+args = ["--mcp"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Toegang</th>
+<th>Resultaat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_status</code></td>
+<td>Kanaal, hooks en schijfruimte. Gebruik bij <code>mismatch</code> de kopie die al actief is.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--2">--with-journal</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--with-journal"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>Resultaat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_coverage</code></td>
+<td>Actieve opnamen en dekking door momentopnamen. Het logboek kan toegang tot de sleutelhanger vereisen.</td>
+</tr>
+<tr>
+<td><code>guard_activity {"agent":"Codex"}</code></td>
+<td>Voltooide automatische opnamen die in de afgelopen 24 uur zijn gestart. Ontbrekende bytewaarden wijzen op een ontbrekende meting.</td>
+</tr>
+<tr>
+<td><code>guard_usage</code></td>
+<td>Tokens van vandaag, actieve sessies en opgeslagen quota.</td>
+</tr>
+<tr>
+<td><code>guard_report {"format":"txt"}</code> · <code>guard_report {"format":"pdf"}</code></td>
+<td>Tekst of PDF in base64.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--3">--workflow</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>Resultaat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_preflight</code></td>
+<td>Controleer voor het bewerken of alles gereed is.</td>
+</tr>
+<tr>
+<td><code>guard_start</code></td>
+<td>Kies en bevestig de map. Wacht op <code>"snapshot": "complete"</code>.</td>
+</tr>
+<tr>
+<td><code>guard_finish</code></td>
+<td>Rond af op dezelfde server en controleer de wijzigingen in Guard. Er wordt niets teruggedraaid.</td>
+</tr>
+<tr>
+<td><code>guard_set_goal</code></td>
+<td>MCP-kaart-ID · <a href="#g-goal"><code>subject</code></a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--4">guard_set_goal</h3>
+<p><a href="#g-goal">Door agent gemeld doel</a> · <code>target</code> · <code>subject</code></p>
+<p>MCP-kaart-ID · <code>0123456789abcdef01234567</code> · Moonpost</p>
+<div class="snippet"><pre dir="ltr"><code class="language-jsonl">{"goal":"search","subject":"landingReserve","target":"session"}
+{"goal":"test","subject":"landingReserve","target":"0123456789abcdef01234567"}
+{"goal":"clear","target":"0123456789abcdef01234567"}
+</code></pre></div>
+<p>Controleer bij <code>"ready": false</code> de ondertekende Guard-app, de opslag en actieve opnamen en probeer het opnieuw. Controleer na een verbroken verbinding de eerste momentopname in Guard. Voor Veil volstaat <code>veil_start</code>.</p>
+<p>Clients kunnen resultaten doorsturen. Zet geen geheimen in argumenten.</p>
+<p>Deze instellingen gelden alleen voor deze server. Controleer de overige bestands- en shellrechten van de client afzonderlijk.</p>
+<h3 id="mcp-tools--5">Als er een hulpmiddel ontbreekt</h3>
+<p>Vervang de argumenten in de bestaande vermelding zonder een tweede server toe te voegen. Herstart de client en bekijk de lijst met hulpmiddelen. Controleer na een update het pad naar het uitvoerbare bestand. Verwijder de vermelding en herstart de client om te ontkoppelen.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/command.png" title="Afbeelding openen"><img alt="Samenvatting van opdracht" decoding="async" height="850" loading="lazy" src="../media/nl/command.png" width="784"/></a><figcaption>Samenvatting van opdracht</figcaption></figure></div>
+</div>
+        <footer><a href="#cli-reference"><small>Vorige</small><span>CLI-naslaggids</span></a><a href="#offline"><small>Volgende</small><span>Offline modus</span></a></footer></article><article id="offline" data-nav="Offline modus" data-category="reference">
+        <div class="crumb"><span>Naslagwerk</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Offline modus</h1>
+        <div class="text"><p>Open <strong>Instellingen → Privacy</strong> om te zien wat op je Mac blijft, wanneer de app verbinding maakt en hoe je de geïnstalleerde versie kunt controleren. Schakel <strong>Offline modus</strong> in om controles op updates, downloads, afstandsbasede integriteitscontroles en feedback te pauzeren. Je kunt de lokale signature nog steeds controleren. Guard pauzeert ook het bijwerken van de bedreigingslijst, IP-lookups en nieuwe verbindingen via zijn beheerde tunnel.</p>
+<p>Schakel het per app apart in. Het isolateert andere agents, browsers of systeemdiensten niet. Schakel het uit om updates te ontvangen.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/privacy.png" title="Afbeelding openen"><img alt="Offline modus" decoding="async" height="1220" loading="lazy" src="../media/nl/privacy.png" width="1544"/></a><figcaption>Offline modus</figcaption></figure></div>
+</div>
+        <footer><a href="#mcp-tools"><small>Vorige</small><span>MCP-hulpmiddelen</span></a><a href="#cancel"><small>Volgende</small><span>Een looptask beheren</span></a></footer></article><article id="cancel" data-nav="Een looptask beheren" data-category="reference">
+        <div class="crumb"><span>Naslagwerk</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Een looptask beheren</h1>
+        <div class="text"><ul>
+<li>Snelheid en herstel voorbereiding tonen de huidige stap en de verlopen tijd. Klik op Annuleren of druk op Esc voordat herstel begint. Guard voltooit een journaalcommit of een bestandsherstel zodra het begint.</li>
+<li>Een beveiligde CLI of MCP-start vereist een volledige basislijn en een lokale beslissing binnen 90 seconden. Een verbonden aanroep verliest de openstaande aanvraag.</li>
+<li>Het afbreken van een Time Machine-wacht geeft het bestuur terug aan Guard. De backup kan doorgaan in macOS. Andere agents behouden hun opnames.</li>
+</ul>
+<p>Controleer actieve taken voordat je stopt. Open Guard handmatig om de bescherming te hervatten. Sta in het hoofdvenster toegang tot de sleutelhanger toe voordat je logboekoverzichten opvraagt.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/archive.png" title="Afbeelding openen"><img alt="Guard historie" decoding="async" height="1096" loading="lazy" src="../media/nl/archive.png" width="1132"/></a><figcaption>Guard historie</figcaption></figure></div>
+</div>
+        <footer><a href="#offline"><small>Vorige</small><span>Offline modus</span></a><a href="#release"><small>Volgende</small><span>Versie-informatie</span></a></footer></article><article id="release" data-nav="Versie-informatie" data-category="reference">
+        <div class="crumb"><span>Naslagwerk</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Versie-informatie</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0">Versie-informatie · v0.25.1.0</a></p>
+<p><a href="#pulse">Volg de werkzaamheden</a> · Schakel in <strong>Alle groepen</strong> de optie <strong>Alleen actief</strong> in om actieve takken en bovenliggende knooppunten te zien. Verplaats het venster naar het gewenste scherm en open een kaart op volledig scherm. Esc brengt je terug. Met <strong>Minimaliseer naar strook</strong> blijft de bewaking actief. Klik op een verkleinde groep of kies <strong>Herstel alles</strong>.</p>
+<p><a href="#g-command">Samenvatting van opdracht · Netwerkverbinding</a> · Open de RTK- of bash-kaart voor de samenvatting van de opdracht en zo mogelijk de testnaam. Drie punten geven verborgen argumenten aan. Controleer het PID en het protocol van de verbinding. Hetzelfde adres en dezelfde poort of een gelijktijdig modelverzoek geven slechts een aanwijzing voor de reden van het verkeer. Schakel <strong>Taakdetails tonen in Agent Pulse</strong> uit voordat je je scherm deelt.</p>
+<p><a href="#replay">Terugkijken</a> · Kies A en B via bladwijzers. Klik in <strong>Vergelijken → Bestanden</strong> op een bestandsgebeurtenis om er ook zonder momentopname naartoe te gaan. De risicoteller en het rapport volgen het interval. Voor een inhoudsvergelijking zijn momentopnamen nodig. Filters beperken het terugdraaien niet tot zichtbare bestanden.</p>
+<p><a href="#mcp-tools">MCP-hulpmiddelen</a> · <code>guard_set_goal</code> · <code>subject</code> · <code>target</code></p>
+<h3 id="release--1">Installeer</h3>
+<p>Gebruik de Developer ID DMG op Apple silicon met macOS 14 of nieuwer. Beëindig eerst de opnames. De app toont 0.25.1. De download gebruikt de vierdeelversie 0.25.1.0 voor automatische updates. Controleer het beeld in de downloadmap met de bijbehorende somherstelbestand.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.25.1.0-arm64-DeveloperID.dmg.sha256
+</code></pre></div>
+<p>Controleer de vrije ruimte en de snapshot-afdekking na installatie. Een activiteitslog bestaat niet in staat om een bestand te herstellen.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/interval.png" title="Afbeelding openen"><img alt="Terugkijken · Vergelijken" decoding="async" height="1020" loading="lazy" src="../media/nl/interval.png" width="1360"/></a><figcaption>Terugkijken · Vergelijken</figcaption></figure></div>
+</div>
+        <footer><a href="#cancel"><small>Vorige</small><span>Een looptask beheren</span></a><span></span></footer></article></main>
+<aside><section><h2 id="toc-title" data-here="Op deze pagina" data-tasks="Veelgebruikte taken">Veelgebruikte taken</h2><div id="toc"><a href="#install">Installeer en controleer de dekking</a><a href="#moonpost">Houd de route, herstel de brandstofwijziging</a><a href="#connected">Paar met Veil</a><a href="#terminal">Terminal en MCP</a><a href="#limits">Voor u op roll-back kunt vertrouwen</a></div></section>
+<section class="quick">
+<a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download voor Mac</a>
+<a href="#release"><svg class="i file" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3H5v18h14V9l-6-6v6h6M9 13h6m-6 4h4"/></svg>Versie-informatie</a>
+<button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg>Handleiding afdrukken</button>
+</section>
+<section class="quick"><h2>Verwante handleidingen</h2><a class="pair" href="https://suteki.github.io/veil/0.25.1/nl/#connected"><img src="../../veil.png" alt="" width="26" height="26"><bdi>Veil</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a class="pair" href="https://github.com/Suteki/gatecheck"><img src="../../gatecheck.png" alt="" width="26" height="26"><bdi>GateCheck</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></section></aside>
+</div>
+<dialog id="searchbox" aria-label="Zoek in de handleiding"><div class="query"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg>
+<input type="search" id="query" placeholder="Zoek in de handleiding" aria-label="Zoek in de handleiding" autocomplete="off" spellcheck="false" maxlength="120" aria-controls="hits">
+<button data-close aria-label="Sluiten"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button></div>
+<div id="hits"></div><span id="count" role="status" class="sr"></span></dialog>
+<dialog id="viewer" aria-label="Afbeelding openen"><button data-close aria-label="Sluiten"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button><img alt=""></dialog>
+<template id="copy"><svg class="i copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16V3h12"/></svg><svg class="i check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></template>
+</body></html>
