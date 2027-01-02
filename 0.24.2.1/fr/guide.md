@@ -54,6 +54,8 @@ Guard peut enregistrer une snapshot locale de votre projet avant que l'agent ne 
 
 Guard fonctionne seul. Associez-le à [Veil](https://suteki.github.io/veil/0.24.2.1/fr/) pour surveiller les travaux sur une copie masquée de votre code.
 
+[GateCheck](https://github.com/Suteki/gatecheck) vérifie les réglages de sécurité de macOS, le DNS et les dépôts Git sans rien modifier.
+
 ![De Kiro et cinq ouvriers à deux fichiers sélectionnés et un enregistrement de rollback](../media/fr/moonpost.gif)
 
 *Moonpost, vol MP-07. Écrans réels de Guard avec des agents fictifs et du trafic. Le démo modifie cinq fichiers sur disque et effectue un retour en arrière de deux. Les valeurs de CPU, de quota et de token sont des exemples.*

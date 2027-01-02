@@ -54,6 +54,8 @@ Guard, bir agent çalışmadan önce proje üzerine yerel bir snapshot alabilir.
 
 Guard kendi başına çalışır. Kodunuzun bir maskeli örneğini izlemek için [Veil](https://suteki.github.io/veil/0.24.2.1/tr/) ile birlikte kullanın.
 
+[GateCheck](https://github.com/Suteki/gatecheck) macOS güvenlik ayarlarını, DNS’i ve Git depolarını değişiklik yapmadan denetler.
+
 ![Kiro ve beş işçiden iki seçilen dosya ve bir geri alma kaydına kadar](../media/tr/moonpost.gif)
 
 *Moonpost, uçuş MP-07. Gerçek Guard ekranları, sanal agent ve trafiğe sahiptir. Demo, diske beş dosyayı değiştirir ve iki dosyayı geri alır. CPU, kota ve token değerleri örneklerdir.*

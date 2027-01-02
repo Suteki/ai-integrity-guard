@@ -54,6 +54,8 @@ Antes de iniciar el agente, Guard puede guardar una instantánea local del proye
 
 Guard funciona por sí solo. Combínalo con [Veil](https://suteki.github.io/veil/0.24.2.1/es/) para supervisar el trabajo con una copia enmascarada del código.
 
+[GateCheck](https://github.com/Suteki/gatecheck) revisa los ajustes de seguridad de macOS, el DNS y los repositorios de Git sin modificar nada.
+
 ![De Kiro y cinco agentes a la selección de dos archivos y el registro de la reversión](../media/es/moonpost.gif)
 
 *Moonpost, vuelo MP-07. Las pantallas de Guard son reales. Los agentes y el tráfico son ficticios. El ejemplo modifica cinco archivos en disco y revierte dos. Las cifras de CPU, cuotas y tokens son ilustrativas.*

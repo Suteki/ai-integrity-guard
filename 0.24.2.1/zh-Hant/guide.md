@@ -54,6 +54,8 @@ Guard 可在代理程序啟動前，對您的專案取一個本地快照。當�
 
 Guard 會獨立運作。搭配 [Veil](https://suteki.github.io/veil/0.24.2.1/zh-Hant/) 來監控您程式碼的掩碼複本。
 
+[GateCheck](https://github.com/Suteki/gatecheck) 以唯讀方式檢查 macOS 安全性設定、DNS 和 Git 儲存庫。
+
 ![從 Kiro 與五名工人到兩份選定檔案與一次回滾記錄](../media/zh-Hant/moonpost.gif)
 
 *Moonpost，航班 MP-07。實際的 Guard 屏蔽畫面搭配虛構的特工與通訊流量。該示範版本會在磁碟上更動五個檔案，並回滾兩個檔案。CPU、配額與令牌數值僅為範例。*

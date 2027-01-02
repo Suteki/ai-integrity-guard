@@ -54,6 +54,8 @@ Guardは、エージェントが開始される前にプロジェクトのロー
 
 Guardは独自に動作します。[Veil](https://suteki.github.io/veil/0.24.2.1/ja/)と組み合わせることで、コードのマスクされたコピー上で作業を監視できます。
 
+[GateCheck](https://github.com/Suteki/gatecheck) は macOS のセキュリティ設定、DNS、Git リポジトリを変更せずにチェックします。
+
 ![Kiro と5つのワーカーの動作、選択した2ファイル、ロールバックの記録](../media/ja/moonpost.gif)
 
 *Moonpost、飛行MP-07。実際のGuardスクリーンでフィクションの代理人とトラフィックが表示されます。デモではディスク上に5つのファイルを変更し、2つを元に戻します。CPU、クォータ、トークンの値は例です。*

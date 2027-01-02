@@ -54,6 +54,8 @@ Guard 可以在代理启动前对您的项目进行本地快照。在代理运�
 
 Guard 独立运行。搭配 [Veil](https://suteki.github.io/veil/0.24.2.1/zh-Hans/) 使用，可对你的代码的掩码副本进行监控。
 
+[GateCheck](https://github.com/Suteki/gatecheck) 以只读方式检查 macOS 安全设置、DNS 和 Git 仓库。
+
 ![从Kiro和五名工人到两个选定文件和一个回滚记录](../media/zh-Hans/moonpost.gif)
 
 *Moonpost 的 MP-07 航班。画面来自 Guard，智能体和流量均为虚构。演示会更改磁盘上的五个文件并回滚其中两个。CPU、配额和令牌数据仅用于示例。*

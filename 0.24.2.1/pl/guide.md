@@ -54,6 +54,8 @@ Guard może zarejestrować lokalną kopię Twojego projektu przed rozpoczęciem 
 
 Guard działa samodzielnie. Zadbaj o niego wraz z [Veil](https://suteki.github.io/veil/0.24.2.1/pl/), aby monitorować pracę na ukrytym kopiowaniu Twojego kodu.
 
+[GateCheck](https://github.com/Suteki/gatecheck) sprawdza ustawienia zabezpieczeń macOS, DNS i repozytoria Git bez wprowadzania zmian.
+
 ![Z Kiro i pięciu pracowników do dwóch wybranych plików i rekordu odwrócenia](../media/pl/moonpost.gif)
 
 *Moonpost, lot MP-07. Faktyczne ekranowe interfejsy Guard z fabrycznymi agentami i ruchem. Demo zmienia pięć plików na dysku i cofa dwa. Wartości CPU, limitu i tokenu to przykłady.*

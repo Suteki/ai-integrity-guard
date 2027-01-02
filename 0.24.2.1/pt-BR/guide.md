@@ -54,6 +54,8 @@ O Guard pode realizar um snapshot local do seu projeto antes que o agente inicie
 
 O Guard funciona sozinho. Combine-o com [Veil](https://suteki.github.io/veil/0.24.2.1/pt-BR/) para monitorar o trabalho em uma cópia mascarada do seu código.
 
+[GateCheck](https://github.com/Suteki/gatecheck) verifica os ajustes de segurança do macOS, o DNS e os repositórios Git sem fazer alterações.
+
 ![De Kiro e cinco trabalhadores a dois arquivos selecionados e um registro de rollback](../media/pt-BR/moonpost.gif)
 
 *Moonpost, voo MP-07. Tela real de controle do Guard com agentes fictícios e tráfego. O demonstração altera cinco arquivos no disco e realiza o rollback de dois. Os valores de CPU, cota e token são exemplos.*
