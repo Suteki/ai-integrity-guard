@@ -61,9 +61,6 @@ Deze controles van de ontwikkelaar gelden alleen voor de genoemde builds en scen
 | Versie | Build | Tests · geslaagd | Overgeslagen | Beveiliging en privacy | Rapporten |
 |---|---:|---:|---:|---:|---|
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
-| 0.23.1.1 | 83 | 315 | 5 | 8/8 | · |
-| 0.23.0.1 | 79 | 309 | 5 | 8/8 | · |
-| 0.22.1 | 77 | · | · | · | Geen rapport gepubliceerd |
 
 ### Installeer de installer
 

@@ -61,9 +61,6 @@ These developer checks cover the listed builds and scenarios. They cannot rule o
 | Release | Build | Tests · passed | Skipped | Security & privacy | Reports |
 |---|---:|---:|---:|---:|---|
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
-| 0.23.1.1 | 83 | 315 | 5 | 8/8 | · |
-| 0.23.0.1 | 79 | 309 | 5 | 8/8 | · |
-| 0.22.1 | 77 | · | · | · | No published report |
 
 ### Verify the installer
 

@@ -61,9 +61,6 @@ Guard 會獨立運作。搭配 [Veil](https://github.com/Suteki/veil) 來監控�
 | 版本 | 建置版本 | 測試 · 項通過 | 已略過 | 安全性與隱私權 | 報告 |
 |---|---:|---:|---:|---:|---|
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
-| 0.23.1.1 | 83 | 315 | 5 | 8/8 | · |
-| 0.23.0.1 | 79 | 309 | 5 | 8/8 | · |
-| 0.22.1 | 77 | · | · | · | 未發佈報告 |
 
 ### 確認安裝程式
 

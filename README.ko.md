@@ -61,9 +61,6 @@ Guard는 자체적으로 작동합니다. [Veil](https://github.com/Suteki/veil)
 | 버전 | 빌드 | 테스트 · 개 통과 | 건너뜀 | 보안 및 개인정보 보호 | 보고서 |
 |---|---:|---:|---:|---:|---|
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
-| 0.23.1.1 | 83 | 315 | 5 | 8/8 | · |
-| 0.23.0.1 | 79 | 309 | 5 | 8/8 | · |
-| 0.22.1 | 77 | · | · | · | 공개된 보고서 없음 |
 
 ### 설치 프로그램을 확인하세요
 
