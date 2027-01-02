@@ -1,22 +1,26 @@
-# AI Integrity Guard 0.24.2.1
+# AI Integrity Guard 0.25.0
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · **Nederlands**
 
-**[Gebruikershandleiding](https://suteki.github.io/ai-integrity-guard/0.24.2.1/nl/)** · [README](README.nl.md)
+**[Gebruikershandleiding](https://suteki.github.io/ai-integrity-guard/0.25.0/nl/)** · [README](README.nl.md)
 
 AI Integrity Guard voor macOS houdt bij wat AI-programmeeragenten doen en laat je ongewenste bestandswijzigingen ongedaan maken.
 
-## Nieuw in 0.24.2.1
+## Nieuw in 0.25.0
 
-- Speel een opgenomen periode af, plaats een bladwijzer bij een waarschuwing en vergelijk beschikbare bestandsversies. Een nieuw rapport vat de periode samen.
-- Volg meerdere agents op één scherm, groepeer processen per app en verplaats het overzicht naar een tweede scherm. Nieuwe kleurenpaletten, patronen en contrastopties maken de kaart beter leesbaar.
-- Als je Guard opnieuw opent, keer je terug naar het bestaande venster. Je kunt het vernieuwen van de geschiedenis annuleren en lopende opnamen bekijken voordat je stopt. Bij het opnieuw koppelen van Codex blijft de instelling voor automatische beveiliging behouden.
+- **Agents instellen** · Guard maakt vóór de wijzigingen een reservekopie van de bestaande configuratiebestanden. Herstart de client na de update of verbind MCP opnieuw.
+- **Monitoring pauzeren** → **Monitoring hervatten** · Voltooi beveiligde taken voordat je pauzeert. Agents blijven draaien zonder monitoring, nieuwe snapshots of controles. Monitoring blijft gepauzeerd na herstart.
+- Poort 443 wordt vaak gebruikt voor HTTPS. Alleen het adres en de poort geven geen uitsluitsel over het precieze doel.
+- Schakel in **Alle groepen** de optie **Alleen actief** in om actieve takken en bovenliggende knooppunten te zien. Verplaats het venster naar het gewenste scherm en open een kaart op volledig scherm. Esc brengt je terug. Met **Minimaliseer naar strook** blijft de bewaking actief. Klik op een verkleinde groep of kies **Herstel alles**.
+- Open de RTK- of bash-kaart voor de samenvatting van de opdracht en zo mogelijk de testnaam. Drie punten geven verborgen argumenten aan. Controleer het PID en het protocol van de verbinding. Hetzelfde adres en dezelfde poort of een gelijktijdig modelverzoek geven slechts een aanwijzing voor de reden van het verkeer. Schakel **Taakdetails tonen in Agent Pulse** uit voordat je je scherm deelt.
+- Kies A en B via bladwijzers. Klik in **Vergelijken → Bestanden** op een bestandsgebeurtenis om er ook zonder momentopname naartoe te gaan. De risicoteller en het rapport volgen het interval. Voor een inhoudsvergelijking zijn momentopnamen nodig. Filters beperken het terugdraaien niet tot zichtbare bestanden.
+- `guard_set_goal` · Werk bij elke stap dezelfde kaart bij. Geef de ID van 24 tekens of een uniek type in de groep op. Gebruik daarna de ontvangen ID. Laat `target` weg voor de MCP-server zelf. Het optionele veld `subject` bevat maximaal 96 tekens en 240 UTF-8-bytes. Vermijd prompts, geheimen, paden en persoonsgegevens. Het label verdwijnt na vijf minuten of via `clear` zonder onderwerp.
 
 ## Beveiligings- en privacycontroles
 
-**Tests** · 393 geslaagd · 5 overgeslagen
+**Tests** · 451 geslaagd · 5 overgeslagen
 
-**Beveiliging en privacy** · 8/8 · `guard-privacy-0.24.2.1.zip`
+**Beveiliging en privacy** · 8/8 · `guard-privacy-0.25.0.zip`
 
 ## Een sessie volgen
 
@@ -41,10 +45,10 @@ De interface, waarschuwingen, rapportages, gidsen en Moonpost-demos zijn beschik
 
 ## Installeer
 
-Gebruik de Developer ID DMG op Apple silicon met macOS 14 of nieuwer. Beëindig eerst de opnames. De app toont 0.24.2.1. De download gebruikt de vierdeelversie 0.24.2.1 voor automatische updates. Controleer het beeld in de downloadmap met de bijbehorende somherstelbestand.
+Gebruik de Developer ID DMG op Apple silicon met macOS 14 of nieuwer. Beëindig eerst de opnames. De app toont 0.25.0. De download gebruikt de vierdeelversie 0.25.0.0 voor automatische updates. Controleer het beeld in de downloadmap met de bijbehorende somherstelbestand.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.25.0.0-arm64-DeveloperID.dmg.sha256
 ```
 
 Controleer de vrije ruimte en de snapshot-afdekking na installatie. Een activiteitslog bestaat niet in staat om een bestand te herstellen.

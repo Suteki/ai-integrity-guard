@@ -1,12 +1,12 @@
 # AI Integrity Guard
 
-[![バージョン 0.24.2.1](badges/ja/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![テスト 393 件合格](badges/ja/tests.svg)](#セキュリティと透明性) [![スキップ 5](badges/ja/skips.svg)](#セキュリティと透明性) [![セキュリティとプライバシー 8/8](badges/ja/checks.svg)](#セキュリティと透明性) [![macOS 公証済み](badges/ja/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![レポート 署名済み](badges/ja/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip)
+[![バージョン 0.25.0](badges/ja/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![テスト 451 件合格](badges/ja/tests.svg)](#セキュリティと透明性) [![スキップ 5](badges/ja/skips.svg)](#セキュリティと透明性) [![セキュリティとプライバシー 8/8](badges/ja/checks.svg)](#セキュリティと透明性) [![macOS 公証済み](badges/ja/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![レポート 署名済み](badges/ja/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip)
 
 [開発者による検証とリリース履歴](#セキュリティと透明性)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · **日本語** · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[ユーザガイド](https://suteki.github.io/ai-integrity-guard/0.24.2.1/ja/)** · [Mac 版をダウンロード](https://github.com/Suteki/ai-integrity-guard/releases) · [リリースノート · 0.24.2.1](NOTES.ja.md)
+**[ユーザガイド](https://suteki.github.io/ai-integrity-guard/0.25.0/ja/)** · [Mac 版をダウンロード](https://github.com/Suteki/ai-integrity-guard/releases) · [リリースノート · 0.25.0](NOTES.ja.md)
 
 **AI Integrity Guard** は、AI コーディングエージェントの動作を記録し、ファイルへの不要な変更を取り消せる macOS アプリです。
 
@@ -22,6 +22,8 @@ Guardは独自に動作します。[Veil](https://github.com/Suteki/veil)と組�
 
 *Moonpost、飛行MP-07。実際のGuardスクリーンでフィクションの代理人とトラフィックが表示されます。デモではディスク上に5つのファイルを変更し、2つを元に戻します。CPU、クォータ、トークンの値は例です。*
 
+セッション ID とカード ID を含め、Moonpost のデータはすべて架空のものです。
+
 ## インストールと保護範囲の確認
 
 言語を変更するには、**設定**を開き、右上にある地球のアイコンをクリックします。
@@ -36,6 +38,10 @@ Guardは独自に動作します。[Veil](https://github.com/Suteki/veil)と組�
 
 初回インストール時はチェックが入っています。クライアントは個別に接続します。チェックを外すと、自動スナップショットとクライアントが報告したアドレスの確認を一時停止します。進行中の記録を終了する前に Guard が確認を求めます。 ウインドウを閉じた後も保護を続けるには **バックグラウンドで続行** を選びます。Guard を終了した場合は、手動で開くと自動起動が再開します。
 
+![インストールと保護範囲の確認](media/ja/protection.png)
+
+[エージェントの自動保護](media/ja/integrations.png) · [監視中](media/ja/monitoring.png)
+
 ## コーディングエージェントの利用例
 
 **マップに Codex が表示されています。次の編集を元に戻せますか？** [エージェントの接続](media/ja/protection.png)を確認し、プロジェクトフォルダで新しいチャットを開始します。そのフォルダのスナップショットが完成するまで待ってください。容量不足なら作業を延期します。編集後に空き容量を増やしても元のファイルは復元できません。
@@ -46,11 +52,7 @@ Guardは独自に動作します。[Veil](https://github.com/Suteki/veil)と組�
 
 **夜間にトークン使用量が急増しました。** [統計](media/ja/statistics.png)で日付を選び、エージェントとモデルを比較します。キャッシュ済み入力が増加の大半を占める場合は、プロバイダーの請求額を確認してください。
 
-## オフラインモード
-
-**設定 → プライバシー**を開いて、アプリが接続した際にどの情報がMacに保存されるか、更新チェックやダウンロード、リモートインテグリティチェック、フィードバックのタイミングを確認できます。**オフラインモード**を有効にすると、更新チェック、ダウンロード、リモートインテグリティチェック、フィードバックの確認が停止します。ローカル署名の検証は依然として可能です。Guardは、脅威リストの更新、IP検索、およびマネージドトンネルを通じた新しい接続も一時的に停止します。
-
-各アプリで個別に有効にします。他のエージェント、ブラウザ、システムサービスの隔離は行われません。更新を受け取るには、これを無効にします。
+![アクティビティフィード](media/ja/suspicious.png)
 
 ## セキュリティと透明性
 
@@ -60,17 +62,28 @@ Guardは独自に動作します。[Veil](https://github.com/Suteki/veil)と組�
 
 | バージョン | ビルド | テスト · 件合格 | スキップ | セキュリティとプライバシー | レポート |
 |---|---:|---:|---:|---:|---|
+| [0.25.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) | 114 | 451 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
+
+### オフラインモード
+
+**設定 → プライバシー**を開いて、アプリが接続した際にどの情報がMacに保存されるか、更新チェックやダウンロード、リモートインテグリティチェック、フィードバックのタイミングを確認できます。**オフラインモード**を有効にすると、更新チェック、ダウンロード、リモートインテグリティチェック、フィードバックの確認が停止します。ローカル署名の検証は依然として可能です。Guardは、脅威リストの更新、IP検索、およびマネージドトンネルを通じた新しい接続も一時的に停止します。
+
+各アプリで個別に有効にします。他のエージェント、ブラウザ、システムサービスの隔離は行われません。更新を受け取るには、これを無効にします。
+
+![オフラインモード](media/ja/privacy.png)
 
 ### インストーラーを確認する
 
-同じリリースの DMG と `guard-privacy-0.24.2.1.zip` をダウンロードします。空のフォルダに ZIP を展開し、そこに DMG を置きます。公開鍵のフィンガープリントを別の信頼できる経路で確認し、ターミナルでそのフォルダを開いて次のコマンドを実行します。検証に失敗した場合は中止してください。
+同じリリースの DMG と `guard-privacy-0.25.0.zip` をダウンロードします。空のフォルダに ZIP を展開し、そこに DMG を置きます。公開鍵のフィンガープリントを別の信頼できる経路で確認し、ターミナルでそのフォルダを開いて次のコマンドを実行します。検証に失敗した場合は中止してください。
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
 openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
 shasum -a 256 -c SHA256SUMS
 ```
+
+[アクセシビリティ](media/ja/appearance.png)
 
 ## ルートを維持し、燃料の変更を元に戻す
 
@@ -92,6 +105,8 @@ Moonpostデモでは、エージェントが配送ルートを改善する一方
 
 [Agent Pulse の進行中の変更セット](media/ja/batch.png)も確認できます。複数の実行をまとめるには、**セッション履歴** で選択してプレビューを確認します。安全モードは競合、記録の欠落、変更元が不明な項目をスキップします。別の方法を選ぶ前に編集の重複を確認してください。複数のエージェントで作業する前に復元ポイントを作成します。
 
+[保護された実行](media/ja/launch.png)
+
 ## 作業を進める
 
 ![Kiro, RTK, セキュリティ匿名化機能とAgent Pulseの5つのワーカーブランチ](media/ja/tree.png)
@@ -106,6 +121,14 @@ Moonpostデモでは、エージェントが配送ルートを改善する一方
 
 テキストの比較で **変更のみ** と **空白を表示** を使うと、見えにくい変更を探せます。**外観 → アクセシビリティ** では色覚プロファイルの選択や形と模様の有効化ができます。
 
+**すべてのグループ** で **有効のみ** をオンにすると、活動中の枝と親ノードが表示されます。ウインドウを目的のディスプレイに移してカードをフルスクリーンで開きます。Esc で戻ります。**ストリップに最小化** を選んでも監視は続きます。縮小したグループをクリックするか、**すべて復元** を選びます。
+
+RTK または bash のカードでコマンドの概要と、取得できた場合はテスト名を確認します。省略記号は非表示の引数を示します。接続の PID とプロトコルを確認してください。アドレスとポートの一致や同時刻のモデルへのリクエストは、通信理由を推測する手がかりにすぎません。画面を共有する前に **Agent Pulse にタスクの詳細を表示** をオフにします。
+
+![コマンドの概要](media/ja/command.png)
+
+![ネットワーク接続](media/ja/destination.png)
+
 ### 2 つのイベント間の変更を調べる
 
 **Agent Pulse → マップ → リプレイ**
@@ -115,6 +138,12 @@ Moonpostデモでは、エージェントが配送ルートを改善する一方
 **比較 → スナップショット**
 
 Shift キーを押しながらドラッグして A と B を指定します。イベントを比較するか、**報告** で集計結果を PDF または TXT に書き出します。メインウインドウで記録が完全なセッションを選び、ロールバックのプレビューを確認します。スナップショットはセッション全体を対象とし、イベントの絞り込みはファイル選択に影響しません。
+
+ブックマークで A と B を指定します。**比較 → ファイル** でファイルのイベントをクリックすると、スナップショットがなくてもその時点に移動できます。リスク件数とレポートには選択範囲が反映されます。内容の比較にはスナップショットが必要です。フィルタを使っても復元対象は表示中のファイルに限定されません。
+
+![リプレイ](media/ja/review.gif)
+
+[概要](media/ja/replay.png) · [リプレイ · 比較](media/ja/interval.png) · [リプレイ · ファイル](media/ja/interval-files.png) · [ショートカットと設定](media/ja/views.png)
 
 ## 進行可能なリクエストを決定する
 
@@ -132,6 +161,8 @@ Shift キーを押しながらドラッグして A と B を指定します。�
 
 Veilでマスクされたコピーを作成し、Guardの保護を有効にし、Agent Pulseでセッションを検証します。[手渡しの確認](media/ja/handoff.png)で報告されたコマンド、元のリソースへのアクセス試行、および拒否を確認します。別々のCodexの例では3つのコマンド、1回の元のリソースへのアクセス試行、1回の拒否が記録されています。アクセス回数はクライアントが報告したパスに依存します。Veilで復元された名前を確認し、提案を別途保存します。自社リポジトリにどの内容をコミットするかを決定してください。
 
+![Veilとペアで使用](media/ja/handoff.png)
+
 ## Terminal と MCP
 
 実行されているチャンネルを所有する実行ファイルを使用します。これらのコマンドは登録、ストレージ、および回復を確認します。
@@ -146,11 +177,27 @@ guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 
 **設定 → 動作チェック → MCPを設定** を開き、クライアントを選んで設定を確認します。クライアントを再起動して `guard_status` を呼び出します。`guard_preflight` には **承認が必要な保護タスク** を有効にして再起動してください。保護付きの実行には完全なスナップショットと 90 秒以内の承認が必要です。レポートはプレビューから PDF または TXT で書き出せます。
 
+![動作チェック](media/ja/health.png)
+
+![GuardApp --help](media/cli.png)
+
+`--workflow` · `guard_set_goal`
+
+各ステップで同じカードを更新します。24 文字の ID またはグループ内で一意の種類を指定し、次からは返された ID を使います。MCP サーバー自体の場合は `target` を省略します。任意の `subject` は最大 96 文字かつ UTF-8 で 240 バイト以内です。プロンプト、秘密情報、パス、個人情報を含めないでください。表示は 5 分で消えます。早く消すには件名なしで `clear` を送ります。
+
+![エージェント報告の目標](media/ja/goal.png)
+
+[イソレーション](media/ja/isolation.png)
+
 ## 回復のパスを確保してください
 
 **復元ポイント**では、長期間のタスク前にフォルダの現在の状態を保存できます。**設定 → ストレージ**で、保持期間や空き容量を確認、または外部ストレージを選択できます。スケジュールされたスナップショットは、Guardが実行されている必要があります。Time Machineバックアップは、別途の復元オプションです。
 
 **データを管理…** を選択して暗号化された履歴をエクスポートします。キーは別途保管し、アーカイブを確認の上、削除前に確認してください。インポートする場合は、信頼できるアーカイブのみを指定してください。報告用に必要なセクションだけを選択して共有するのではなく、履歴全体をエクスポートしないでください。
+
+![回復のパスを確保してください](media/ja/storage.png)
+
+[Guard の履歴](media/ja/archive.png) · [復元ポイント](media/ja/point.png)
 
 ## ロールバックに頼る前に
 
@@ -158,3 +205,5 @@ guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 - フォルダのスナップショットには、見えないファイルや認証情報も含まれる可能性があります。エクスポートされたアーカイブを保護してください。共有する前にレポートを確認してください。履歴をクリアすると、復元に必要なバージョンが削除される可能性があります。
 - 同じフォルダ内の別のプロセスによって行われた変更は、同じ差分に表示される可能性があります。ロールバックはアップロードされたデータを再取得したり、リモートAPI呼び出しを元に戻すことはできません。マック全体を復元することもできません。
 - 接続は複数のリクエストを運ぶことができます。暗号化されたトラフィックや子プロセス、外部ツールについては、サポートされているホックでは僅かにしか見えない場合があります。元の環境に達さない必要がある作業は、分離されたゲスト環境を使用してください。
+
+![ロールバックに頼る前に](media/ja/space.png)

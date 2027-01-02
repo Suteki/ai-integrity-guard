@@ -1,22 +1,26 @@
-# AI Integrity Guard 0.24.2.1
+# AI Integrity Guard 0.25.0
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · **Deutsch** · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[Benutzerhandbuch](https://suteki.github.io/ai-integrity-guard/0.24.2.1/de/)** · [README](README.de.md)
+**[Benutzerhandbuch](https://suteki.github.io/ai-integrity-guard/0.25.0/de/)** · [README](README.de.md)
 
 AI Integrity Guard erfasst, was KI-Agenten auf deinem Mac ändern. Vergleiche das Ergebnis mit einem lokalen Schnappschuss und stelle nur die ausgewählten Dateien wieder her.
 
-## Neu in 0.24.2.1
+## Neu in 0.25.0
 
-- Spiele einen aufgezeichneten Zeitraum ab, setze ein Lesezeichen bei einer Warnung und vergleiche verfügbare Dateiversionen. Ein neuer Bericht fasst den Zeitraum zusammen.
-- Beobachte mehrere Agenten gleichzeitig, gruppiere Prozesse nach App und verschiebe die Übersicht auf einen zweiten Bildschirm. Neue Farbpaletten, Muster und Kontrastoptionen erleichtern das Lesen der Karte.
-- Beim erneuten Öffnen zeigt Guard das bestehende Fenster. Du kannst die Aktualisierung des Verlaufs abbrechen und vor dem Beenden laufende Aufzeichnungen prüfen. Beim erneuten Verbinden von Codex bleibt die Einstellung für den automatischen Schutz erhalten.
+- **Agenten einrichten** · Guard sichert vorhandene Konfigurationsdateien vor jeder Änderung. Starte nach dem Update den Client neu oder verbinde MCP erneut.
+- **Überwachung pausieren** → **Überwachung fortsetzen** · Geschützte Aufgaben vor dem Pausieren abschließen. Agenten laufen ohne Überwachung, neue Snapshots oder Prüfungen weiter. Die Überwachung bleibt nach dem Neustart pausiert.
+- Port 443 wird oft für HTTPS verwendet. Adresse und Port allein verraten den genauen Zweck nicht.
+- Aktiviere unter **Alle Gruppen** die Option **Nur aktive**. Aktive Zweige und ihre übergeordneten Knoten bleiben sichtbar. Verschiebe das Fenster auf den gewünschten Bildschirm und öffne eine Karte im Vollbild. Esc führt zurück. Bei **In die Leiste minimieren** läuft die Überwachung weiter. Klicke auf eine minimierte Gruppe oder auf **Alle wiederherstellen**.
+- Die RTK- oder bash-Karte zeigt die Befehlsübersicht und, falls bekannt, den Testnamen. Auslassungspunkte markieren verborgene Argumente. Prüfe bei Verbindungen PID und Protokoll. Dieselbe Adresse und derselbe Port oder eine zeitgleiche Modellanfrage liefern nur Hinweise auf den Grund der Übertragung. Deaktiviere vor der Bildschirmfreigabe **Aufgabendetails in Agent Pulse anzeigen**.
+- Lege A und B über Lesezeichen fest. Klicke unter **Vergleichen → Dateien** auf ein Dateiereignis, um auch ohne Snapshot dorthin zu springen. Risikoanzahl und Bericht beziehen sich auf das Intervall. Der Inhaltsvergleich braucht Snapshots. Filter beschränken die Wiederherstellung nicht auf sichtbare Dateien.
+- `guard_set_goal` · Aktualisiere dieselbe Karte bei jedem Schritt. Gib ihre 24-stellige ID oder einen eindeutigen Typ in der Gruppe an. Verwende danach die zurückgegebene ID. Für den MCP-Server selbst entfällt `target`. Das optionale Feld `subject` erlaubt maximal 96 Zeichen und 240 UTF-8-Bytes. Keine Prompts, Geheimnisse, Pfade oder persönlichen Daten. Die Anzeige erlischt nach fünf Minuten oder durch `clear` ohne Betreff.
 
 ## Sicherheit und Datenschutz
 
-**Tests** · 393 bestanden · 5 übersprungen
+**Tests** · 451 bestanden · 5 übersprungen
 
-**Sicherheit & Datenschutz** · 8/8 · `guard-privacy-0.24.2.1.zip`
+**Sicherheit & Datenschutz** · 8/8 · `guard-privacy-0.25.0.zip`
 
 ## Verfolge eine Sitzung
 
@@ -41,10 +45,10 @@ Oberfläche, Warnungen, Berichte, Anleitungen und Moonpost-Demos sind in allen 1
 
 ## Installation
 
-Beende laufende Aufzeichnungen und öffne das mit Developer ID signierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Die App zeigt 0.24.2.1 an. Automatische Updates verwenden die vierteilige Versionsnummer 0.24.2.1. Lade die Prüfsummendatei in denselben Ordner wie das DMG und führe dort diesen Befehl aus.
+Beende laufende Aufzeichnungen und öffne das mit Developer ID signierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Die App zeigt 0.25.0 an. Automatische Updates verwenden die vierteilige Versionsnummer 0.25.0.0. Lade die Prüfsummendatei in denselben Ordner wie das DMG und führe dort diesen Befehl aus.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.25.0.0-arm64-DeveloperID.dmg.sha256
 ```
 
 Prüfe nach der Installation den freien Speicherplatz und die Verfügbarkeit von Schnappschüssen. Ein Aktivitätsprotokoll allein kann keine Dateien wiederherstellen.

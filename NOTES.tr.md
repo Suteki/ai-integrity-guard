@@ -1,22 +1,26 @@
-# AI Integrity Guard 0.24.2.1
+# AI Integrity Guard 0.25.0
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · **Türkçe** · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[Kullanım kılavuzu](https://suteki.github.io/ai-integrity-guard/0.24.2.1/tr/)** · [README](README.tr.md)
+**[Kullanım kılavuzu](https://suteki.github.io/ai-integrity-guard/0.25.0/tr/)** · [README](README.tr.md)
 
 AI Integrity Guard, yapay zekâ destekli kodlama ajanlarının yaptıklarını izlemenizi ve dosyalardaki istenmeyen değişiklikleri geri almanızı sağlayan bir macOS uygulamasıdır.
 
-## 0.24.2.1 sürümündeki yenilikler
+## 0.25.0 sürümündeki yenilikler
 
-- Kaydedilmiş bir zaman aralığını oynatın, uyarı içeren olaya yer imi ekleyin ve mevcut dosya sürümlerini karşılaştırın. Yeni rapor bu aralığı özetler.
-- Birden fazla ajanı aynı ekranda izleyin, işlemleri uygulamaya göre gruplayın ve genel görünümü ikinci ekrana taşıyın. Yeni renk paletleri, desenler ve kontrast seçenekleri haritayı okumayı kolaylaştırır.
-- Guard’ı yeniden açtığınızda mevcut pencereye dönersiniz. Geçmiş yenilemeyi iptal edebilir ve çıkmadan önce etkin kayıtları inceleyebilirsiniz. Codex yeniden bağlandığında otomatik koruma tercihiniz korunur.
+- **Ajanları ayarla** · Guard, değişiklik yapmadan önce mevcut yapılandırma dosyalarını yedekler. Güncellemeden sonra istemciyi yeniden başlat veya MCP bağlantısını yeniden kur.
+- **İzlemeyi duraklat** → **İzlemeyi sürdür** · Duraklatmadan önce korunan görevleri tamamlayın. Aracılar izleme, yeni anlık görüntüler veya denetimler olmadan çalışmaya devam eder. Yeniden başlattığınızda izleme duraklatılmış olarak kalır.
+- 443 numaralı bağlantı noktası genellikle HTTPS için kullanılır. Adres ve bağlantı noktası tek başına kesin amacı göstermez.
+- **Tüm gruplar** görünümünde **Sadece aktif** seçeneğini açarak etkin dalları ve üst düğümlerini görün. Pencereyi istediğiniz ekrana taşıyıp kartı tam ekran açın. Esc ile geri dönün. **Şeride küçült** ile izleme sürer. Küçültülen gruba tıklayın veya **Tümünü geri yükle** seçeneğini kullanın.
+- RTK veya bash kartında komut özetini ve varsa test adını okuyun. Üç nokta gizlenen bağımsız değişkenleri belirtir. Bağlantının PID ve protokolünü kontrol edin. Adres ve bağlantı noktası eşleşmesi veya eşzamanlı bir model isteği yalnızca aktarım nedeni hakkında ipucu verir. Ekranı paylaşmadan önce **Agent Pulse içinde görev ayrıntılarını göster** seçeneğini kapatın.
+- Yer imlerinden A ve B’yi belirleyin. **Karşılaştır → Dosyalar** bölümünde anlık görüntü olmasa bile bir dosya olayına tıklayarak o ana gidin. Risk sayısı ve rapor seçilen aralığı izler. İçeriği karşılaştırmak için anlık görüntüler gerekir. Filtreler geri almayı görünür dosyalarla sınırlamaz.
+- `guard_set_goal` · Her adımda aynı kartı güncelleyin. Kartın 24 karakterli kimliğini veya grupta yalnızca bir kez görünen bir türü belirtin. Sonra dönen kimliği kullanın. MCP sunucusu için `target` alanını boş bırakın. İsteğe bağlı `subject` en fazla 96 karakter ve 240 UTF-8 baytı alır. İstem, sır, yol ve kişisel veri eklemeyin. Etiket beş dakika sonra veya konu olmadan `clear` gönderildiğinde silinir.
 
 ## Güvenlik ve gizlilik denetimleri
 
-**Testler** · 393 başarılı · 5 atlanan
+**Testler** · 451 başarılı · 5 atlanan
 
-**Güvenlik ve gizlilik** · 8/8 · `guard-privacy-0.24.2.1.zip`
+**Güvenlik ve gizlilik** · 8/8 · `guard-privacy-0.25.0.zip`
 
 ## Bir oturumu takip et
 
@@ -41,10 +45,10 @@ Arayüz, uyarılar, raporlar, rehberler ve Moonpost demonstrasyonları 15 dilde 
 
 ## Yükle
 
-Apple silikonu destekleyen Geliştirici Kimliği DMG'si ile macOS 14 veya sonraki sürümlerde çalıştırın. Kayıtları önce tamamlayın. Uygulama 0.24.2.1 sürümüne sahiptir. İndirme, otomatik güncellemeler için dört bileşenli sürüm 0.24.2.1'i kullanır. İndirme klasöründe görüntüyü, yanındaki kontrol dosyasıyla doğrulayın.
+Apple silikonu destekleyen Geliştirici Kimliği DMG'si ile macOS 14 veya sonraki sürümlerde çalıştırın. Kayıtları önce tamamlayın. Uygulama 0.25.0 sürümüne sahiptir. İndirme, otomatik güncellemeler için dört bileşenli sürüm 0.25.0.0'i kullanır. İndirme klasöründe görüntüyü, yanındaki kontrol dosyasıyla doğrulayın.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.25.0.0-arm64-DeveloperID.dmg.sha256
 ```
 
 Yükleme sonrası boş alan ve snapshot kapsamını kontrol edin. Bir aktivite log'u yalnızca bir dosyayı geri yükleyemez.

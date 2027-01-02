@@ -1,22 +1,26 @@
-# AI Integrity Guard 0.24.2.1
+# AI Integrity Guard 0.25.0
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · **简体中文** · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[使用手册](https://suteki.github.io/ai-integrity-guard/0.24.2.1/zh-Hans/)** · [README](README.zh-Hans.md)
+**[使用手册](https://suteki.github.io/ai-integrity-guard/0.25.0/zh-Hans/)** · [README](README.zh-Hans.md)
 
 AI Integrity Guard 是一款 macOS 应用，可跟踪 AI 编程智能体的操作，并撤销不需要的文件更改。
 
-## 0.24.2.1 新增功能
+## 0.25.0 新增功能
 
-- 回放已记录的时间段，为带有警告的事件添加书签，并比较可用的文件版本。新增的报告可汇总该时间段的数据。
-- 在同一屏幕上查看多个智能体，按应用归类进程，或将概览移到第二台显示器。新增配色、图案和对比度选项，方便辨认图上的信息。
-- 再次打开 Guard 时会回到原来的窗口。现在可以取消刷新历史记录，也可以在退出前查看正在进行的记录。重新连接 Codex 会保留自动保护设置。
+- **设置智能体** · Guard 会在更改前备份现有配置文件。 更新后，请重启客户端或重新连接 MCP。
+- **暂停监控** → **恢复监控** · 暂停前请先完成受保护的任务。 代理将继续运行，但不进行监控、新快照或检查。重启后监控仍保持暂停。
+- 端口 443 常用于 HTTPS。 仅凭地址和端口无法确定具体用途。
+- 在 **所有组** 中打开 **仅活动状态**，保留活跃分支及其父节点。把窗口移到目标显示器，全屏打开卡片，按 Esc 返回。选择 **最小化为窄条** 后仍会继续监控。点击已收起的组或选择 **全部恢复**。
+- 打开 RTK 或 bash 卡片，查看命令摘要及可用的测试名称。省略号表示隐藏了参数。检查连接的 PID 和协议。地址与端口吻合或同时出现模型请求，只能作为判断传输原因的线索。共享屏幕前请关闭 **在 Agent Pulse 中显示任务详情**。
+- 用书签设置 A 和 B。在 **对比 → 文件** 中点击文件事件，即使没有快照也可以跳转。风险计数和报告随所选区间变化。比较内容需要快照。筛选不会将回滚范围限制为可见文件。
+- `guard_set_goal` · 每一步都更新同一张卡片。指定 24 个字符的 ID 或组内唯一的类型，后续使用返回的 ID。对于 MCP 服务器本身，请省略 `target`。可选的 `subject` 最多为 96 个字符且不超过 240 个 UTF-8 字节。请勿包含提示词、机密、路径或个人信息。标签会在 5 分钟后消失。若要提前清除，请发送不带主题的 `clear`。
 
 ## 安全与隐私检查
 
-**测试** · 393 项通过 · 5 已跳过
+**测试** · 451 项通过 · 5 已跳过
 
-**安全与隐私** · 8/8 · `guard-privacy-0.24.2.1.zip`
+**安全与隐私** · 8/8 · `guard-privacy-0.25.0.zip`
 
 ## 跟随会话
 
@@ -41,10 +45,10 @@ AI Integrity Guard 是一款 macOS 应用，可跟踪 AI 编程智能体的操�
 
 ## 安装
 
-使用开发者 ID DMG 在 Apple 芯片上配合 macOS 14 或更高版本。请先完成录制。该应用显示版本 0.24.2.1，其下载使用四段式版本 0.24.2.1 实现自动更新。请使用下载文件夹中的相邻校验和文件验证镜像。
+使用开发者 ID DMG 在 Apple 芯片上配合 macOS 14 或更高版本。请先完成录制。该应用显示版本 0.25.0，其下载使用四段式版本 0.25.0.0 实现自动更新。请使用下载文件夹中的相邻校验和文件验证镜像。
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.25.0.0-arm64-DeveloperID.dmg.sha256
 ```
 
 安装后检查可用空间和快照覆盖情况。仅凭活动日志无法恢复文件。

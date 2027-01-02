@@ -1,12 +1,12 @@
 # AI Integrity Guard
 
-[![Version 0.24.2.1](badges/de/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![Tests 393 bestanden](badges/de/tests.svg)](#sicherheit-und-transparenz) [![Übersprungen 5](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip)
+[![Version 0.25.0](badges/de/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![Tests 451 bestanden](badges/de/tests.svg)](#sicherheit-und-transparenz) [![Übersprungen 5](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip)
 
 [Entwicklertests und Versionsverlauf](#sicherheit-und-transparenz)
 
 [English](README.md) · [Українська](README.uk.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Benutzerhandbuch](https://suteki.github.io/ai-integrity-guard/0.24.2.1/de/)** · [Für Mac laden](https://github.com/Suteki/ai-integrity-guard/releases) · [Versionshinweise zu 0.24.2.1](NOTES.de.md)
+**[Benutzerhandbuch](https://suteki.github.io/ai-integrity-guard/0.25.0/de/)** · [Für Mac laden](https://github.com/Suteki/ai-integrity-guard/releases) · [Versionshinweise zu 0.25.0](NOTES.de.md)
 
 **AI Integrity Guard** ist eine macOS-App, die dir zeigt, was KI-Agenten beim Programmieren tun. Unerwünschte Änderungen an Dateien kannst du gezielt rückgängig machen.
 
@@ -22,6 +22,8 @@ Guard funktioniert eigenständig. Zusammen mit [Veil](https://github.com/Suteki/
 
 *Moonpost, Flug MP-07. Die Aufnahmen zeigen die echte Oberfläche von Guard mit fiktiven Agenten und simuliertem Netzwerkverkehr. Die Demo ändert fünf Dateien auf der Festplatte und setzt zwei davon zurück. CPU-Auslastung, Kontingente und Tokenzahlen sind Beispielwerte.*
 
+Die Daten von Moonpost sind fiktiv, einschließlich der Sitzungs- und Karten-IDs.
+
 ## Installiere Guard und prüfe den Schutz
 
 Öffne zum Ändern der Sprache die **Einstellungen** und wähle oben rechts das Menü mit dem Globus.
@@ -36,6 +38,10 @@ Guard funktioniert eigenständig. Zusammen mit [Veil](https://github.com/Suteki/
 
 Bei einer Neuinstallation ist das Kästchen markiert. Verbinde jeden Client einzeln. Entferne das Häkchen, um automatische Schnappschüsse und Adressprüfungen für diese Clients zu pausieren. Guard fragt nach, bevor es laufende Aufzeichnungen beendet. Wähle beim Schließen des Fensters **Im Hintergrund lassen**, damit der Schutz aktiv bleibt. Wenn du Guard beendest, öffne es einmal manuell, um den automatischen Start fortzusetzen.
 
+![Installiere Guard und prüfe den Schutz](media/de/protection.png)
+
+[Automatischer Agentenschutz](media/de/integrations.png) · [Überwachung](media/de/monitoring.png)
+
 ## Arbeiten mit Coding-Agenten
 
 **Codex ist sichtbar. Kann ich die nächste Änderung rückgängig machen?** Prüfe die [Verbindung zum Agenten](media/de/protection.png) und beginne einen neuen Chat im Projektordner. Warte auf den fertigen Schnappschuss dieses Ordners. Fehlt Platz, verschiebe die Aufgabe. Später freigegebener Speicher bringt den Ausgangszustand nicht zurück.
@@ -46,11 +52,7 @@ Bei einer Neuinstallation ist das Kästchen markiert. Verbinde jeden Client einz
 
 **Über Nacht ist der Tokenverbrauch gestiegen.** Wähle den Tag in der [Statistik](media/de/statistics.png) und vergleiche Agenten und Modelle. Entfällt der Anstieg auf Eingaben aus dem Cache, prüfe die tatsächlichen Kosten beim Anbieter.
 
-## Offlinemodus
-
-Öffne **Einstellungen → Datenschutz**, um lokale Daten, Verbindungen und die installierte App zu prüfen. Der **Offlinemodus** pausiert die Suche nach Updates, Downloads, den Onlineabgleich der Integrität und den Feedbackversand. Die lokale Signaturprüfung bleibt verfügbar. Guard pausiert auch die Aktualisierung der Bedrohungsliste, IP-Abfragen und neue Verbindungen über den verwalteten Tunnel.
-
-Aktiviere den Modus in jeder App einzeln. Er isoliert andere Agenten, Browser und Systemdienste nicht. Schalte ihn für Updates wieder aus.
+![Aktivitätsverlauf](media/de/suspicious.png)
 
 ## Sicherheit und Transparenz
 
@@ -60,17 +62,28 @@ Die Entwicklertests gelten für die aufgeführten Builds und Szenarien. Sie prü
 
 | Version | Build | Tests · bestanden | Übersprungen | Sicherheit & Datenschutz | Berichte |
 |---|---:|---:|---:|---:|---|
+| [0.25.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) | 114 | 451 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
+
+### Offlinemodus
+
+Öffne **Einstellungen → Datenschutz**, um lokale Daten, Verbindungen und die installierte App zu prüfen. Der **Offlinemodus** pausiert die Suche nach Updates, Downloads, den Onlineabgleich der Integrität und den Feedbackversand. Die lokale Signaturprüfung bleibt verfügbar. Guard pausiert auch die Aktualisierung der Bedrohungsliste, IP-Abfragen und neue Verbindungen über den verwalteten Tunnel.
+
+Aktiviere den Modus in jeder App einzeln. Er isoliert andere Agenten, Browser und Systemdienste nicht. Schalte ihn für Updates wieder aus.
+
+![Offlinemodus](media/de/privacy.png)
 
 ### Installationsdatei prüfen
 
-Lade DMG und `guard-privacy-0.24.2.1.zip` derselben Version herunter. Entpacke die ZIP-Datei in einen leeren Ordner und lege die DMG-Datei dort ab. Prüfe den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Führe die Befehle in diesem Ordner im Terminal aus. Brich bei einem Fehler ab.
+Lade DMG und `guard-privacy-0.25.0.zip` derselben Version herunter. Entpacke die ZIP-Datei in einen leeren Ordner und lege die DMG-Datei dort ab. Prüfe den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Führe die Befehle in diesem Ordner im Terminal aus. Brich bei einem Fehler ab.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
 openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
 shasum -a 256 -c SHA256SUMS
 ```
+
+[Bedienungshilfen](media/de/appearance.png)
 
 ## Behalte die Route und stelle die Treibstoffreserve wieder her
 
@@ -92,6 +105,8 @@ In der Moonpost-Demo verbessert ein Agent die Lieferroute. Gleichzeitig senkt er
 
 Auch in [Agent Pulse](media/de/batch.png) kannst du zusammengehörige Änderungen während der Arbeit prüfen. Wähle im **Sitzungsverlauf** mehrere Sitzungen für eine gemeinsame Vorschau aus. Der sichere Modus überspringt Konflikte, Lücken und Änderungen mit unklarer Zuordnung. Prüfe Überschneidungen, bevor du eine andere Richtlinie wählst. Lege vor der Arbeit mit mehreren Agenten einen Wiederherstellungspunkt an.
 
+[Geschützter Start](media/de/launch.png)
+
 ## Verfolge die Arbeit der Agenten
 
 ![Kiro, RTK, ein Anonymisierungsdienst und fünf Zweige in Agent Pulse](media/de/tree.png)
@@ -106,6 +121,14 @@ Wähle im Live-Baum **Alle Gruppen** oder **Nach App**. Drücke ⌥⌘L, verschi
 
 Nutze im Textvergleich **Nur Änderungen** und **Leerraum anzeigen**, um unsichtbare Änderungen zu finden. Unter **Erscheinungsbild → Bedienungshilfen** kannst du ein Farbsehprofil wählen oder Formen und Muster aktivieren.
 
+Aktiviere unter **Alle Gruppen** die Option **Nur aktive**. Aktive Zweige und ihre übergeordneten Knoten bleiben sichtbar. Verschiebe das Fenster auf den gewünschten Bildschirm und öffne eine Karte im Vollbild. Esc führt zurück. Bei **In die Leiste minimieren** läuft die Überwachung weiter. Klicke auf eine minimierte Gruppe oder auf **Alle wiederherstellen**.
+
+Die RTK- oder bash-Karte zeigt die Befehlsübersicht und, falls bekannt, den Testnamen. Auslassungspunkte markieren verborgene Argumente. Prüfe bei Verbindungen PID und Protokoll. Dieselbe Adresse und derselbe Port oder eine zeitgleiche Modellanfrage liefern nur Hinweise auf den Grund der Übertragung. Deaktiviere vor der Bildschirmfreigabe **Aufgabendetails in Agent Pulse anzeigen**.
+
+![Kurzfassung des Befehls](media/de/command.png)
+
+![Netzwerkverbindung](media/de/destination.png)
+
 ### Änderungen zwischen zwei Ereignissen untersuchen
 
 **Agent Pulse → Karte → Wiedergabe**
@@ -115,6 +138,12 @@ Wähle einen Agenten oder ein Projekt. Ziehe die Zeitmarke auf eine Dateiänderu
 **Vergleichen → Schnappschüsse**
 
 Markiere mit gedrückter Umschalttaste den Bereich von A bis B. Vergleiche die Ereignisse oder exportiere mit **Bericht** die Summen als PDF oder TXT. Wähle im Hauptfenster vollständige Sitzungen und prüfe die Vorschau der Rücknahme. Schnappschüsse umfassen ganze Sitzungen. Ereignisfilter grenzen die Dateiauswahl nicht ein.
+
+Lege A und B über Lesezeichen fest. Klicke unter **Vergleichen → Dateien** auf ein Dateiereignis, um auch ohne Snapshot dorthin zu springen. Risikoanzahl und Bericht beziehen sich auf das Intervall. Der Inhaltsvergleich braucht Snapshots. Filter beschränken die Wiederherstellung nicht auf sichtbare Dateien.
+
+![Wiedergabe](media/de/review.gif)
+
+[Überblick](media/de/replay.png) · [Wiedergabe · Vergleichen](media/de/interval.png) · [Wiedergabe · Dateien](media/de/interval-files.png) · [Tastenkürzel und Einstellungen](media/de/views.png)
 
 ## Entscheide, welche Anfragen du zulässt
 
@@ -132,6 +161,8 @@ Wähle unter **Sicherheit → Agent Firewall** die Option **Intelligenter Schutz
 
 Bereite in Veil eine maskierte Kopie vor, aktiviere den Schutz durch Guard und überprüfe die Sitzung in Agent Pulse. [Prüfe die Übergabe](media/de/handoff.png) auf gemeldete Befehle, Zugriffsversuche auf das Original und Ablehnungen. Das separate Codex-Beispiel enthält drei Befehle, einen Zugriffsversuch und eine gemeldete Ablehnung. Die Zählung hängt von den Pfaden ab, die der Client meldet. Prüfe in Veil die wiederhergestellten Namen und sichere den Vorschlag separat. Du entscheidest, was du im eigenen Repository eincheckst.
 
+![Verbinde Guard mit Veil](media/de/handoff.png)
+
 ## Terminal und MCP
 
 Verwende das Programm, zu dem der aktive Kanal gehört. Diese Befehle prüfen Registrierung, Speicher und Wiederherstellung.
@@ -146,11 +177,27 @@ guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 
 Öffne **Einstellungen → Systemprüfung → MCP einrichten**, wähle den Client und prüfe die Konfiguration. Starte den Client neu und rufe `guard_status` auf. Aktiviere für `guard_preflight` die Option **Geschützte Aufgaben mit Freigabe** und starte den Client neu. Ein geschützter Start erfordert einen vollständigen Schnappschuss und deine Freigabe innerhalb von 90 Sekunden. Die Berichtsvorschau bietet PDF und TXT an.
 
+![Systemprüfung](media/de/health.png)
+
+![GuardApp --help](media/cli.png)
+
+`--workflow` · `guard_set_goal`
+
+Aktualisiere dieselbe Karte bei jedem Schritt. Gib ihre 24-stellige ID oder einen eindeutigen Typ in der Gruppe an. Verwende danach die zurückgegebene ID. Für den MCP-Server selbst entfällt `target`. Das optionale Feld `subject` erlaubt maximal 96 Zeichen und 240 UTF-8-Bytes. Keine Prompts, Geheimnisse, Pfade oder persönlichen Daten. Die Anzeige erlischt nach fünf Minuten oder durch `clear` ohne Betreff.
+
+![Vom Agenten gemeldetes Ziel](media/de/goal.png)
+
+[Isolation](media/de/isolation.png)
+
 ## Bereite die Wiederherstellung vor
 
 Sichere vor einer langen Aufgabe unter **Wiederherstellungspunkte** den Zustand eines Ordners. Prüfe unter **Einstellungen → Speicher** die Aufbewahrungsdauer und den freien Platz oder wähle ein externes Laufwerk. Für geplante Schnappschüsse muss Guard laufen. Ein Time Machine-Backup bietet eine unabhängige Wiederherstellungsmöglichkeit.
 
 Exportiere den verschlüsselten Verlauf über **Daten verwalten…**. Bewahre den Schlüssel getrennt auf und prüfe das Archiv, bevor du Daten löschst. Importiere nur vertrauenswürdige Archive. Wähle für einen Bericht die benötigten Abschnitte aus, statt den ganzen Verlauf weiterzugeben.
+
+![Bereite die Wiederherstellung vor](media/de/storage.png)
+
+[Guard-Verlauf](media/de/archive.png) · [Wiederherstellungspunkte](media/de/point.png)
 
 ## Grenzen der Wiederherstellung
 
@@ -158,3 +205,5 @@ Exportiere den verschlüsselten Verlauf über **Daten verwalten…**. Bewahre de
 - Ein Schnappschuss kann versteckte Dateien und Zugangsdaten enthalten. Schütze exportierte Archive. Lies Berichte vor der Weitergabe. Beim Löschen des Verlaufs können benötigte Dateiversionen verloren gehen.
 - Änderungen anderer Prozesse im selben Ordner können im Vergleich erscheinen. Das Zurücksetzen kann keine hochgeladenen Daten zurückholen, entfernte API-Aufrufe rückgängig machen oder den gesamten Mac wiederherstellen.
 - Eine Verbindung kann viele Anfragen übertragen. Verschlüsselter Verkehr, Unterprozesse und Werkzeuge außerhalb unterstützter Hooks sind unter Umständen nur teilweise sichtbar. Nutze ein isoliertes Gastsystem, wenn der Zugriff auf das Original ausgeschlossen sein muss.
+
+![Grenzen der Wiederherstellung](media/de/space.png)
