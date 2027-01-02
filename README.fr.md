@@ -1,12 +1,12 @@
 # AI Integrity Guard
 
-[![Version 0.25.0](badges/fr/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![Tests 451 réussis](badges/fr/tests.svg)](#sécurité-et-transparence) [![Ignorés 5](badges/fr/skips.svg)](#sécurité-et-transparence) [![Sécurité et confidentialité 8/8](badges/fr/checks.svg)](#sécurité-et-transparence) [![macOS Notarisé](badges/fr/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![Rapports Signés](badges/fr/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip)
+[![Version 0.25.1](badges/fr/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Tests 452 réussis](badges/fr/tests.svg)](#sécurité-et-transparence) [![Ignorés 5](badges/fr/skips.svg)](#sécurité-et-transparence) [![Sécurité et confidentialité 8/8](badges/fr/checks.svg)](#sécurité-et-transparence) [![macOS Notarisé](badges/fr/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Rapports Signés](badges/fr/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [Contrôles du développeur et historique des versions](#sécurité-et-transparence)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Français** · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Guide d’utilisation](https://suteki.github.io/ai-integrity-guard/0.25.0/fr/)** · [Télécharger pour Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Notes de version · 0.25.0](NOTES.fr.md)
+**[Guide d’utilisation](https://suteki.github.io/ai-integrity-guard/0.25.1/fr/)** · [Télécharger pour Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Notes de version · 0.25.1](NOTES.fr.md)
 
 **AI Integrity Guard** pour macOS suit les actions des agents de programmation IA et permet d’annuler les modifications indésirables apportées aux fichiers.
 
@@ -62,6 +62,7 @@ Ces vérifications du développeur ne couvrent que les versions et les scénario
 
 | Version | Build | Tests · réussis | Ignorés | Sécurité et confidentialité | Rapports |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) | 115 | 452 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) | 114 | 451 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
 
@@ -75,7 +76,7 @@ Active-le séparément dans chaque application. Il ne désactive pas d'autres ag
 
 ### Vérifiez l'installeur
 
-Téléchargez le DMG et le `guard-privacy-0.25.0.zip` de la même version. Décompressez le ZIP dans un dossier vide et placez-y le DMG. Confirmez l’empreinte de la clé publique par un autre canal de confiance. Exécutez les commandes dans ce dossier avec Terminal. Arrêtez-vous en cas d’échec.
+Téléchargez le DMG et le `guard-privacy-0.25.1.zip` de la même version. Décompressez le ZIP dans un dossier vide et placez-y le DMG. Confirmez l’empreinte de la clé publique par un autre canal de confiance. Exécutez les commandes dans ce dossier avec Terminal. Arrêtez-vous en cas d’échec.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
@@ -158,6 +159,10 @@ Sous **Sécurité → Firewall de l'agent**, sélectionnez **Protection intellig
 **Cette version ne contient aucun filtre réseau système.** Les règles s’appliquent aux hooks pris en charge par le client et au tunnel géré. Le reste du trafic peut passer. Laissez en place les outils de sécurité de votre entreprise, les VPN et la gestion des appareils.
 
 ## Utiliser Guard avec Veil
+
+Veil → **Contrôle de confidentialité → Exclusions du projet → Utiliser les règles .gitignore**
+
+Les règles s’appliquent aux sous-dossiers et même aux fichiers suivis. Décoche cette option pour vérifier aussi ces fichiers.
 
 Créez une copie masquée dans Veil, activez la protection Guard et vérifiez la session dans Agent Pulse. [Inspectez la transmission](media/fr/handoff.png) pour les commandes enregistrées, les tentatives de rejoindre l'origine et les refus. L'exemple de Codex séparé enregistre trois commandes, une tentative de rejoindre la source et un refus signalé. Le nombre d'accès dépend des chemins rapportés par le client. Examinez les noms restaurés dans Veil et enregistrez la proposition séparément. Decidez ce que vous allez intégrer dans votre propre dépôt.
 

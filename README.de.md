@@ -1,12 +1,12 @@
 # AI Integrity Guard
 
-[![Version 0.25.0](badges/de/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![Tests 451 bestanden](badges/de/tests.svg)](#sicherheit-und-transparenz) [![Übersprungen 5](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip)
+[![Version 0.25.1](badges/de/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Tests 452 bestanden](badges/de/tests.svg)](#sicherheit-und-transparenz) [![Übersprungen 5](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [Entwicklertests und Versionsverlauf](#sicherheit-und-transparenz)
 
 [English](README.md) · [Українська](README.uk.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Benutzerhandbuch](https://suteki.github.io/ai-integrity-guard/0.25.0/de/)** · [Für Mac laden](https://github.com/Suteki/ai-integrity-guard/releases) · [Versionshinweise zu 0.25.0](NOTES.de.md)
+**[Benutzerhandbuch](https://suteki.github.io/ai-integrity-guard/0.25.1/de/)** · [Für Mac laden](https://github.com/Suteki/ai-integrity-guard/releases) · [Versionshinweise zu 0.25.1](NOTES.de.md)
 
 **AI Integrity Guard** ist eine macOS-App, die dir zeigt, was KI-Agenten beim Programmieren tun. Unerwünschte Änderungen an Dateien kannst du gezielt rückgängig machen.
 
@@ -62,6 +62,7 @@ Die Entwicklertests gelten für die aufgeführten Builds und Szenarien. Sie prü
 
 | Version | Build | Tests · bestanden | Übersprungen | Sicherheit & Datenschutz | Berichte |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) | 115 | 452 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) | 114 | 451 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
 
@@ -75,7 +76,7 @@ Aktiviere den Modus in jeder App einzeln. Er isoliert andere Agenten, Browser un
 
 ### Installationsdatei prüfen
 
-Lade DMG und `guard-privacy-0.25.0.zip` derselben Version herunter. Entpacke die ZIP-Datei in einen leeren Ordner und lege die DMG-Datei dort ab. Prüfe den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Führe die Befehle in diesem Ordner im Terminal aus. Brich bei einem Fehler ab.
+Lade DMG und `guard-privacy-0.25.1.zip` derselben Version herunter. Entpacke die ZIP-Datei in einen leeren Ordner und lege die DMG-Datei dort ab. Prüfe den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Führe die Befehle in diesem Ordner im Terminal aus. Brich bei einem Fehler ab.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
@@ -158,6 +159,10 @@ Wähle unter **Sicherheit → Agent Firewall** die Option **Intelligenter Schutz
 **Diese Version enthält keinen systemweiten Netzwerkfilter.** Die Regeln greifen bei unterstützten Client-Hooks und im verwalteten Tunnel. Anderer Verkehr kann passieren. Lass betriebliche Sicherheitssoftware, VPN und Geräteverwaltung aktiviert.
 
 ## Verbinde Guard mit Veil
+
+Veil → **Datenschutzprüfung → Projektausschlüsse → .gitignore berücksichtigen**
+
+Die Regeln gelten auch in Unterordnern und für versionierte Dateien. Deaktiviere die Option, um diese Dateien ebenfalls zu prüfen.
 
 Bereite in Veil eine maskierte Kopie vor, aktiviere den Schutz durch Guard und überprüfe die Sitzung in Agent Pulse. [Prüfe die Übergabe](media/de/handoff.png) auf gemeldete Befehle, Zugriffsversuche auf das Original und Ablehnungen. Das separate Codex-Beispiel enthält drei Befehle, einen Zugriffsversuch und eine gemeldete Ablehnung. Die Zählung hängt von den Pfaden ab, die der Client meldet. Prüfe in Veil die wiederhergestellten Namen und sichere den Vorschlag separat. Du entscheidest, was du im eigenen Repository eincheckst.
 

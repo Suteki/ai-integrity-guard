@@ -2,6 +2,13 @@
   "app": "guard",
   "releases": [
     {
+      "build": "115",
+      "checks": 8,
+      "passed": 452,
+      "skipped": 5,
+      "version": "0.25.1"
+    },
+    {
       "build": "114",
       "checks": 8,
       "passed": 451,

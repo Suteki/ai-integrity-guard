@@ -1,12 +1,12 @@
 # AI Integrity Guard
 
-[![Release 0.25.0](badges/en/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![Tests 451 passed](badges/en/tests.svg)](#security-and-transparency) [![Skipped 5](badges/en/skips.svg)](#security-and-transparency) [![Security & privacy 8/8](badges/en/checks.svg)](#security-and-transparency) [![macOS Notarized](badges/en/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![Reports Signed](badges/en/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip)
+[![Release 0.25.1](badges/en/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Tests 452 passed](badges/en/tests.svg)](#security-and-transparency) [![Skipped 5](badges/en/skips.svg)](#security-and-transparency) [![Security & privacy 8/8](badges/en/checks.svg)](#security-and-transparency) [![macOS Notarized](badges/en/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Reports Signed](badges/en/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [Developer checks and release history](#security-and-transparency)
 
 **English** · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[User guide](https://suteki.github.io/ai-integrity-guard/0.25.0/en/)** · [Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Release notes · 0.25.0](NOTES.md)
+**[User guide](https://suteki.github.io/ai-integrity-guard/0.25.1/en/)** · [Download for Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Release notes · 0.25.1](NOTES.md)
 
 **AI Integrity Guard** is a macOS app that tracks what AI coding agents do and lets you undo unwanted file changes.
 
@@ -62,6 +62,7 @@ These developer checks cover the listed builds and scenarios. They cannot rule o
 
 | Release | Build | Tests · passed | Skipped | Security & privacy | Reports |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) | 115 | 452 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) | 114 | 451 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
 
@@ -75,7 +76,7 @@ Enable it separately in each app. It does not isolate other agents, browsers or 
 
 ### Verify the installer
 
-Download the DMG and `guard-privacy-0.25.0.zip` for the same release. Extract the ZIP into an empty folder and put the DMG in that folder. Confirm the public key fingerprint through a separate trusted channel. Run the commands there in Terminal. If any check fails, stop.
+Download the DMG and `guard-privacy-0.25.1.zip` for the same release. Extract the ZIP into an empty folder and put the DMG in that folder. Confirm the public key fingerprint through a separate trusted channel. Run the commands there in Terminal. If any check fails, stop.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
@@ -158,6 +159,10 @@ Under **Security → Agent Firewall**, choose **Smart Protection**. In **Securit
 **This build has no system network filter.** Rules cover supported client hooks and the managed tunnel. Other traffic may pass. Leave corporate security tools, VPNs and device management in place.
 
 ## Pair with Veil
+
+Veil → **Privacy Check → Project exclusions → Use .gitignore rules**
+
+Rules apply in subfolders, even to tracked files. Clear this option to scan those files too.
 
 Prepare a masked copy in Veil, enable Guard protection and verify the session in Agent Pulse. [Inspect the handoff](media/en/handoff.png) for reported commands, attempts to reach the original and denials. The separate Codex example records three commands, one attempt to reach the source and one reported denial. The access count depends on paths the client reports. Review restored names in Veil and save the proposal separately. Decide what to commit in your own repository.
 

@@ -1,12 +1,12 @@
 # AI Integrity Guard
 
-[![版本 0.25.0](badges/zh-Hant/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![測試 451 項通過](badges/zh-Hant/tests.svg)](#安全性與透明度) [![已略過 5](badges/zh-Hant/skips.svg)](#安全性與透明度) [![安全性與隱私權 8/8](badges/zh-Hant/checks.svg)](#安全性與透明度) [![macOS 已公證](badges/zh-Hant/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![報告 已簽署](badges/zh-Hant/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip)
+[![版本 0.25.1](badges/zh-Hant/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![測試 452 項通過](badges/zh-Hant/tests.svg)](#安全性與透明度) [![已略過 5](badges/zh-Hant/skips.svg)](#安全性與透明度) [![安全性與隱私權 8/8](badges/zh-Hant/checks.svg)](#安全性與透明度) [![macOS 已公證](badges/zh-Hant/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![報告 已簽署](badges/zh-Hant/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [開發者檢查與版本記錄](#安全性與透明度)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · **繁體中文** · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[使用手冊](https://suteki.github.io/ai-integrity-guard/0.25.0/zh-Hant/)** · [下載 Mac 版](https://github.com/Suteki/ai-integrity-guard/releases) · [版本說明 · 0.25.0](NOTES.zh-Hant.md)
+**[使用手冊](https://suteki.github.io/ai-integrity-guard/0.25.1/zh-Hant/)** · [下載 Mac 版](https://github.com/Suteki/ai-integrity-guard/releases) · [版本說明 · 0.25.1](NOTES.zh-Hant.md)
 
 **AI Integrity Guard** 是一款 macOS 應用程式，可追蹤 AI 程式設計代理的操作，並還原不需要的檔案變更。
 
@@ -62,6 +62,7 @@ Moonpost 的所有資料均為虛構，包括工作階段和卡片 ID。
 
 | 版本 | 建置版本 | 測試 · 項通過 | 已略過 | 安全性與隱私權 | 報告 |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) | 115 | 452 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) | 114 | 451 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
 
@@ -75,7 +76,7 @@ Moonpost 的所有資料均為虛構，包括工作階段和卡片 ID。
 
 ### 確認安裝程式
 
-下載同一版本的 DMG 和 `guard-privacy-0.25.0.zip`。將 ZIP 解壓縮至空白檔案夾，並將 DMG 放入其中。透過另一個可信管道核對公開金鑰指紋。在「終端機」中進入該檔案夾並執行下列指令。如有任何檢查失敗，請停止操作。
+下載同一版本的 DMG 和 `guard-privacy-0.25.1.zip`。將 ZIP 解壓縮至空白檔案夾，並將 DMG 放入其中。透過另一個可信管道核對公開金鑰指紋。在「終端機」中進入該檔案夾並執行下列指令。如有任何檢查失敗，請停止操作。
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
@@ -158,6 +159,10 @@ shasum -a 256 -c SHA256SUMS
 **此版本未包含系統層級的網路過濾器。** 規則僅適用於用戶端支援的掛鉤及受管理的通道。其他流量仍可能通過。請保留企業安全工具、VPN 和裝置管理設定。
 
 ## 與 Veil 連接
+
+Veil → **隱私權檢查 → 專案排除項目 → 使用 .gitignore 規則**
+
+規則也適用於子資料夾和 Git 已追蹤的檔案。取消勾選即可一併檢查這些檔案。
 
 在 Veil 中建立掩蔽複製，啟用 Guard 保護，並於 Agent Pulse 中驗證會話。[檢視交遞流程](media/zh-Hant/handoff.png) 以查看報告之指令、嘗試觸及原始來源以及被拒絕的紀錄。獨立的 Codex 範例記錄了三項指令，其中一項為嘗試觸及來源，另有一項為被拒絕。存取次數取決於客戶端所報告的路徑。檢視 Veil 中恢復的名稱，並另存提案。最終決定在您自己的倉庫中提交何項內容。
 

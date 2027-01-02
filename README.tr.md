@@ -1,12 +1,12 @@
 # AI Integrity Guard
 
-[![Sürüm 0.25.0](badges/tr/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![Testler 451 başarılı](badges/tr/tests.svg)](#güvenlik-ve-şeffaflık) [![Atlanan 5](badges/tr/skips.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip)
+[![Sürüm 0.25.1](badges/tr/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Testler 452 başarılı](badges/tr/tests.svg)](#güvenlik-ve-şeffaflık) [![Atlanan 5](badges/tr/skips.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [Geliştirici denetimleri ve sürüm geçmişi](#güvenlik-ve-şeffaflık)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · **Türkçe** · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Kullanım kılavuzu](https://suteki.github.io/ai-integrity-guard/0.25.0/tr/)** · [Mac için indir](https://github.com/Suteki/ai-integrity-guard/releases) · [Sürüm notları · 0.25.0](NOTES.tr.md)
+**[Kullanım kılavuzu](https://suteki.github.io/ai-integrity-guard/0.25.1/tr/)** · [Mac için indir](https://github.com/Suteki/ai-integrity-guard/releases) · [Sürüm notları · 0.25.1](NOTES.tr.md)
 
 **AI Integrity Guard**, yapay zekâ destekli kodlama ajanlarının yaptıklarını izlemenizi ve dosyalardaki istenmeyen değişiklikleri geri almanızı sağlayan bir macOS uygulamasıdır.
 
@@ -62,6 +62,7 @@ Geliştirici denetimleri yalnızca belirtilen derlemeleri ve senaryoları kapsar
 
 | Sürüm | Derleme | Testler · başarılı | Atlanan | Güvenlik ve gizlilik | Raporlar |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) | 115 | 452 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) | 114 | 451 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
 
@@ -75,7 +76,7 @@ Her uygulamada ayrı ayrı etkinleştirin. Diğer agent'ler, tarayıcılar veya 
 
 ### Yükleme dosyasını doğrulayın
 
-Aynı sürüme ait DMG ve `guard-privacy-0.25.0.zip` dosyalarını indirin. ZIP dosyasını boş bir klasöre çıkarın ve DMG dosyasını bu klasöre koyun. Açık anahtarın parmak izini başka bir güvenilir kanaldan doğrulayın. Terminal’de bu klasöre geçip komutları çalıştırın. Herhangi bir kontrol başarısız olursa durun.
+Aynı sürüme ait DMG ve `guard-privacy-0.25.1.zip` dosyalarını indirin. ZIP dosyasını boş bir klasöre çıkarın ve DMG dosyasını bu klasöre koyun. Açık anahtarın parmak izini başka bir güvenilir kanaldan doğrulayın. Terminal’de bu klasöre geçip komutları çalıştırın. Herhangi bir kontrol başarısız olursa durun.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
@@ -158,6 +159,10 @@ Yer imlerinden A ve B’yi belirleyin. **Karşılaştır → Dosyalar** bölüm�
 **Bu sürümde sistem genelinde çalışan bir ağ filtresi yoktur.** Kurallar, desteklenen istemci kancalarını ve yönetilen tüneli kapsar. Diğer trafik geçebilir. Kurumsal güvenlik araçlarını, VPN bağlantılarını ve aygıt yönetimini etkin bırakın.
 
 ## Veil ile eşleştirin
+
+Veil → **Gizlilik denetimi → Proje istisnaları → .gitignore kurallarını uygula**
+
+Kurallar alt klasörler ve Git’in izlediği dosyalar için de geçerlidir. Bu dosyaları da denetlemek için işareti kaldır.
 
 Veil'de bir maskelenmiş kopya oluştur, Guard koruma özelliğini etkinleştir ve Agent Pulse'da oturumunu doğrula. [İşlemi incele](media/tr/handoff.png) ile bildirilen komutları, orijinala erişme girişimlerini ve reddeleri kontrol et. Ayrı bir Codex örneği üç komut, bir orijinala erişme girişimi ve bir redden kaydetti. Erişim sayısı, istemci tarafından bildirilen yollarla değişir. Veil'de geri yüklenen isimleri incele ve öneriyi ayrı bir yerde kaydet. Kendi repo'nunda neyi kabul edeceğinizi kararlaştır.
 

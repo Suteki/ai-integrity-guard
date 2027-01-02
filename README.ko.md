@@ -1,12 +1,12 @@
 # AI Integrity Guard
 
-[![버전 0.25.0](badges/ko/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![테스트 451 개 통과](badges/ko/tests.svg)](#보안-및-투명성) [![건너뜀 5](badges/ko/skips.svg)](#보안-및-투명성) [![보안 및 개인정보 보호 8/8](badges/ko/checks.svg)](#보안-및-투명성) [![macOS 공증 완료](badges/ko/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![보고서 서명 완료](badges/ko/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip)
+[![버전 0.25.1](badges/ko/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![테스트 452 개 통과](badges/ko/tests.svg)](#보안-및-투명성) [![건너뜀 5](badges/ko/skips.svg)](#보안-및-투명성) [![보안 및 개인정보 보호 8/8](badges/ko/checks.svg)](#보안-및-투명성) [![macOS 공증 완료](badges/ko/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![보고서 서명 완료](badges/ko/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [개발자 검사 및 출시 이력](#보안-및-투명성)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · **한국어** · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[사용 설명서](https://suteki.github.io/ai-integrity-guard/0.25.0/ko/)** · [Mac용 다운로드](https://github.com/Suteki/ai-integrity-guard/releases) · [릴리스 노트 · 0.25.0](NOTES.ko.md)
+**[사용 설명서](https://suteki.github.io/ai-integrity-guard/0.25.1/ko/)** · [Mac용 다운로드](https://github.com/Suteki/ai-integrity-guard/releases) · [릴리스 노트 · 0.25.1](NOTES.ko.md)
 
 **AI Integrity Guard** 는 AI 코딩 에이전트의 작업을 추적하고 원하지 않는 파일 변경을 되돌릴 수 있는 macOS 앱입니다.
 
@@ -62,6 +62,7 @@ Guard는 자체적으로 작동합니다. [Veil](https://github.com/Suteki/veil)
 
 | 버전 | 빌드 | 테스트 · 개 통과 | 건너뜀 | 보안 및 개인정보 보호 | 보고서 |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) | 115 | 452 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) | 114 | 451 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
 
@@ -75,7 +76,7 @@ Guard는 자체적으로 작동합니다. [Veil](https://github.com/Suteki/veil)
 
 ### 설치 프로그램을 확인하세요
 
-동일한 버전의 DMG와 `guard-privacy-0.25.0.zip`을 다운로드하세요. 빈 폴더에 ZIP을 풀고 DMG를 같은 폴더에 넣으세요. 신뢰할 수 있는 다른 경로로 공개 키 지문을 확인하세요. 터미널에서 해당 폴더로 이동하여 명령을 실행하세요. 검사에 실패하면 중단하세요.
+동일한 버전의 DMG와 `guard-privacy-0.25.1.zip`을 다운로드하세요. 빈 폴더에 ZIP을 풀고 DMG를 같은 폴더에 넣으세요. 신뢰할 수 있는 다른 경로로 공개 키 지문을 확인하세요. 터미널에서 해당 폴더로 이동하여 명령을 실행하세요. 검사에 실패하면 중단하세요.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
@@ -158,6 +159,10 @@ Shift를 누른 채 드래그해 A와 B를 지정하세요. 이벤트를 비교�
 **이 빌드에는 시스템 수준의 네트워크 필터가 없습니다.** 규칙은 지원되는 클라이언트 훅과 관리형 터널에 적용됩니다. 다른 트래픽은 통과할 수 있습니다. 회사의 보안 도구, VPN 및 기기 관리 설정을 유지하세요.
 
 ## Veil과 연결하기
+
+Veil → **개인정보 보호 검사 → 프로젝트 제외 항목 → .gitignore 규칙 적용**
+
+하위 폴더와 Git이 추적 중인 파일에도 적용됩니다. 해당 파일도 검사하려면 이 옵션을 해제하세요.
 
 Veil에서 마스크된 복사본을 준비하고, Guard 보호를 활성화한 후 Agent Pulse에서 세션을 확인합니다. [Handoff 검토](media/ko/handoff.png)를 통해 보고된 명령, 원본에 접근하려는 시도, 그리고 거부 사항을 확인합니다. 별도의 Codex 예제에서는 세 명령, 원본에 접근하려는 한 시도, 그리고 한 번의 거부가 기록되어 있습니다. 접근 횟수는 클라이언트가 보고한 경로에 따라 달라질 수 있습니다. Veil에서 복원된 이름을 검토하고 제안을 별도로 저장합니다. 자신의 저장소에 어떤 내용을 커밋할지 결정합니다.
 

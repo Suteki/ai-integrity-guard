@@ -1,12 +1,12 @@
 # AI Integrity Guard
 
-[![Версія 0.25.0](badges/uk/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![Тести 451 пройдено](badges/uk/tests.svg)](#безпека-та-прозорість) [![Пропущено 5](badges/uk/skips.svg)](#безпека-та-прозорість) [![Безпека й приватність 8/8](badges/uk/checks.svg)](#безпека-та-прозорість) [![macOS Нотаризовано](badges/uk/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![Звіти Підписано](badges/uk/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip)
+[![Версія 0.25.1](badges/uk/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Тести 452 пройдено](badges/uk/tests.svg)](#безпека-та-прозорість) [![Пропущено 5](badges/uk/skips.svg)](#безпека-та-прозорість) [![Безпека й приватність 8/8](badges/uk/checks.svg)](#безпека-та-прозорість) [![macOS Нотаризовано](badges/uk/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Звіти Підписано](badges/uk/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [Перевірки розробника та історія релізів](#безпека-та-прозорість)
 
 [English](README.md) · **Українська** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Посібник користувача](https://suteki.github.io/ai-integrity-guard/0.25.0/uk/)** · [Завантажити для Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Про випуск 0.25.0](NOTES.uk.md)
+**[Посібник користувача](https://suteki.github.io/ai-integrity-guard/0.25.1/uk/)** · [Завантажити для Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [Про випуск 0.25.1](NOTES.uk.md)
 
 **AI Integrity Guard** для macOS показує, що роблять ШІ-агенти під час роботи з кодом, і дає змогу скасувати небажані зміни у файлах.
 
@@ -62,6 +62,7 @@ Guard працює самостійно. Разом із [Veil](https://github.c
 
 | Версія | Збірка | Тести · пройдено | Пропущено | Безпека й приватність | Звіти |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) | 115 | 452 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) | 114 | 451 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
 
@@ -75,7 +76,7 @@ Guard працює самостійно. Разом із [Veil](https://github.c
 
 ### Як перевірити інсталятор
 
-Завантаж DMG і `guard-privacy-0.25.0.zip` одного релізу. Розпакуй ZIP у порожню папку й поклади туди DMG. Звір відбиток публічного ключа через окремий довірений канал. Відкрий цю папку в Терміналі та виконай команди. Якщо будь-яка перевірка не пройде, зупинися.
+Завантаж DMG і `guard-privacy-0.25.1.zip` одного релізу. Розпакуй ZIP у порожню папку й поклади туди DMG. Звір відбиток публічного ключа через окремий довірений канал. Відкрий цю папку в Терміналі та виконай команди. Якщо будь-яка перевірка не пройде, зупинися.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
@@ -158,6 +159,10 @@ shasum -a 256 -c SHA256SUMS
 **Ця збірка не містить системного мережевого фільтра.** Правила охоплюють підтримувані обробники клієнта й керований тунель. Інший трафік може проходити. Залиш корпоративний захист, VPN і керування пристроєм увімкненими.
 
 ## Робота з Veil
+
+Veil → **Перевірка приватності → Винятки проєкту → Враховувати .gitignore**
+
+Правила діють і у вкладених папках, навіть для файлів під контролем Git. Зніми позначку, щоб перевірити й ці файли.
 
 Підготуй масковану копію у Veil, увімкни захист Guard і перевір сесію в Пульсі агентів. У [деталях передачі](media/uk/handoff.png) видно зафіксовані команди, спроби звернення до оригіналу й відмови. В окремому прикладі Codex видно три команди, одну спробу доступу до оригіналу й одну повідомлену відмову. Лічильник залежить від шляхів, які передає клієнт. Переглянь відновлені назви у Veil та збережи пропозицію окремо. Самостійно виріши, що додати до коміту.
 

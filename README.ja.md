@@ -1,12 +1,12 @@
 # AI Integrity Guard
 
-[![バージョン 0.25.0](badges/ja/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![テスト 451 件合格](badges/ja/tests.svg)](#セキュリティと透明性) [![スキップ 5](badges/ja/skips.svg)](#セキュリティと透明性) [![セキュリティとプライバシー 8/8](badges/ja/checks.svg)](#セキュリティと透明性) [![macOS 公証済み](badges/ja/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![レポート 署名済み](badges/ja/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip)
+[![バージョン 0.25.1](badges/ja/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![テスト 452 件合格](badges/ja/tests.svg)](#セキュリティと透明性) [![スキップ 5](badges/ja/skips.svg)](#セキュリティと透明性) [![セキュリティとプライバシー 8/8](badges/ja/checks.svg)](#セキュリティと透明性) [![macOS 公証済み](badges/ja/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![レポート 署名済み](badges/ja/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [開発者による検証とリリース履歴](#セキュリティと透明性)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · **日本語** · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[ユーザガイド](https://suteki.github.io/ai-integrity-guard/0.25.0/ja/)** · [Mac 版をダウンロード](https://github.com/Suteki/ai-integrity-guard/releases) · [リリースノート · 0.25.0](NOTES.ja.md)
+**[ユーザガイド](https://suteki.github.io/ai-integrity-guard/0.25.1/ja/)** · [Mac 版をダウンロード](https://github.com/Suteki/ai-integrity-guard/releases) · [リリースノート · 0.25.1](NOTES.ja.md)
 
 **AI Integrity Guard** は、AI コーディングエージェントの動作を記録し、ファイルへの不要な変更を取り消せる macOS アプリです。
 
@@ -62,6 +62,7 @@ Guardは独自に動作します。[Veil](https://github.com/Suteki/veil)と組�
 
 | バージョン | ビルド | テスト · 件合格 | スキップ | セキュリティとプライバシー | レポート |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) | 115 | 452 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) | 114 | 451 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
 
@@ -75,7 +76,7 @@ Guardは独自に動作します。[Veil](https://github.com/Suteki/veil)と組�
 
 ### インストーラーを確認する
 
-同じリリースの DMG と `guard-privacy-0.25.0.zip` をダウンロードします。空のフォルダに ZIP を展開し、そこに DMG を置きます。公開鍵のフィンガープリントを別の信頼できる経路で確認し、ターミナルでそのフォルダを開いて次のコマンドを実行します。検証に失敗した場合は中止してください。
+同じリリースの DMG と `guard-privacy-0.25.1.zip` をダウンロードします。空のフォルダに ZIP を展開し、そこに DMG を置きます。公開鍵のフィンガープリントを別の信頼できる経路で確認し、ターミナルでそのフォルダを開いて次のコマンドを実行します。検証に失敗した場合は中止してください。
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
@@ -158,6 +159,10 @@ Shift キーを押しながらドラッグして A と B を指定します。�
 **このビルドにはシステム全体のネットワークフィルタはありません。** ルールの対象は、対応するクライアントのフックと管理対象のトンネルです。それ以外の通信は通過する場合があります。組織のセキュリティツール、VPN、デバイス管理は有効なままにしてください。
 
 ## Veilとペアで使用
+
+Veil → **プライバシーチェック → プロジェクトの除外 → .gitignore のルールを適用**
+
+サブフォルダや Git で追跡中のファイルにも適用されます。これらもチェックするには、チェックを外してください。
 
 Veilでマスクされたコピーを作成し、Guardの保護を有効にし、Agent Pulseでセッションを検証します。[手渡しの確認](media/ja/handoff.png)で報告されたコマンド、元のリソースへのアクセス試行、および拒否を確認します。別々のCodexの例では3つのコマンド、1回の元のリソースへのアクセス試行、1回の拒否が記録されています。アクセス回数はクライアントが報告したパスに依存します。Veilで復元された名前を確認し、提案を別途保存します。自社リポジトリにどの内容をコミットするかを決定してください。
 

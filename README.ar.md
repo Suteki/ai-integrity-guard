@@ -1,12 +1,12 @@
 # AI Integrity Guard
 
-[![الإصدار 0.25.0](badges/ar/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![الاختبارات 451 ناجحة](badges/ar/tests.svg)](#الأمان-والشفافية) [![تم تخطيها 5](badges/ar/skips.svg)](#الأمان-والشفافية) [![الأمان والخصوصية 8/8](badges/ar/checks.svg)](#الأمان-والشفافية) [![macOS موثّق](badges/ar/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) [![التقارير موقّعة](badges/ar/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip)
+[![الإصدار 0.25.1](badges/ar/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![الاختبارات 452 ناجحة](badges/ar/tests.svg)](#الأمان-والشفافية) [![تم تخطيها 5](badges/ar/skips.svg)](#الأمان-والشفافية) [![الأمان والخصوصية 8/8](badges/ar/checks.svg)](#الأمان-والشفافية) [![macOS موثّق](badges/ar/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![التقارير موقّعة](badges/ar/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [فحوصات المطوّر وسجل الإصدارات](#الأمان-والشفافية)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · **العربية** · [Nederlands](README.nl.md)
 
-**[دليل المستخدم](https://suteki.github.io/ai-integrity-guard/0.25.0/ar/)** · [تنزيل لجهاز Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [ملاحظات الإصدار · 0.25.0](NOTES.ar.md)
+**[دليل المستخدم](https://suteki.github.io/ai-integrity-guard/0.25.1/ar/)** · [تنزيل لجهاز Mac](https://github.com/Suteki/ai-integrity-guard/releases) · [ملاحظات الإصدار · 0.25.1](NOTES.ar.md)
 
 يتتبع **AI Integrity Guard** على macOS ما يفعله وكلاء البرمجة بالذكاء الاصطناعي ويتيح لك التراجع عن التغييرات غير المرغوب فيها على الملفات.
 
@@ -62,6 +62,7 @@
 
 | الإصدار | رقم البناء | الاختبارات · ناجحة | تم تخطيها | الأمان والخصوصية | التقارير |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) | 115 | 452 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0) | 114 | 451 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.0.0/guard-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1) | 102 | 393 | 5 | 8/8 | [ZIP](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.24.2.1/guard-privacy-0.24.2.1.zip) |
 
@@ -75,7 +76,7 @@
 
 ### تحقق من مُثبت المُستخدم
 
-نزّل ملفي DMG و`guard-privacy-0.25.0.zip` من الإصدار نفسه. فكّ ضغط ملف ZIP في مجلد فارغ وضع فيه ملف DMG. تأكد من بصمة المفتاح العام عبر قناة موثوقة أخرى. نفّذ الأوامر في هذا المجلد من خلال تطبيق الوحدة الطرفية. توقّف إذا فشل أي فحص.
+نزّل ملفي DMG و`guard-privacy-0.25.1.zip` من الإصدار نفسه. فكّ ضغط ملف ZIP في مجلد فارغ وضع فيه ملف DMG. تأكد من بصمة المفتاح العام عبر قناة موثوقة أخرى. نفّذ الأوامر في هذا المجلد من خلال تطبيق الوحدة الطرفية. توقّف إذا فشل أي فحص.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
@@ -158,6 +159,10 @@ shasum -a 256 -c SHA256SUMS
 **لا يتضمن هذا الإصدار مرشح شبكة على مستوى النظام.** تسري القواعد على نقاط الربط المدعومة في العميل والنفق المُدار. قد تمرّ حركة بيانات أخرى. أبقِ أدوات أمان المؤسسة واتصالات VPN وإدارة الأجهزة مفعّلة.
 
 ## الربط مع Veil
+
+Veil → **فحص الخصوصية → استثناءات المشروع → استخدام قواعد ‎.gitignore‎**
+
+تنطبق القواعد أيضًا على المجلدات الفرعية والملفات التي يتتبعها Git. ألغِ تحديد الخيار لفحص هذه الملفات أيضًا.
 
 أعد نسخة مُختَمَّة في Veil، ونشّط حماية Guard، ثم تحقق من الجلسة في Agent Pulse. [تحقق من انتقال البيانات](media/ar/handoff.png) للحصول على أوامر مُبلغ عنها، ومحاولات الوصول إلى المصدر، ونُفَذَت الرفض. يُظهر المثال المُفصّل من Codex ثلاث أوامر، ومحاولة واحدة للوصول إلى المصدر، ورفض واحد. تعتمد عدد المُراجع على المسارات التي يُبلغ عنها العميل. افحص الأسماء المُعادَة في Veil واحتفظ بمقترح منفصل. اتخذ قراراً بشأن ما يُقدَّم في مخزنك الخاص.
 

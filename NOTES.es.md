@@ -1,26 +1,20 @@
-# AI Integrity Guard 0.25.0
+# AI Integrity Guard 0.25.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · **Español** · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[Guía de uso](https://suteki.github.io/ai-integrity-guard/0.25.0/es/)** · [README](README.es.md)
+**[Guía de uso](https://suteki.github.io/ai-integrity-guard/0.25.1/es/)** · [README](README.es.md)
 
 AI Integrity Guard registra los cambios que hacen los agentes de programación en tu Mac. Compara el resultado con una instantánea local y recupera solo los archivos que elijas.
 
-## Novedades de 0.25.0
+## Novedades de 0.25.1
 
-- **Configurar agentes** · Guard hará una copia de seguridad de los archivos de configuración existentes antes de modificarlos. Tras actualizar, reinicia el cliente o vuelve a conectar MCP.
-- **Pausar supervisión** → **Reanudar supervisión** · Finaliza las tareas protegidas antes de pausar. Los agentes siguen ejecutándose sin supervisión, nuevas instantáneas ni comprobaciones. La supervisión seguirá en pausa tras reiniciar.
-- El puerto 443 se suele usar para HTTPS. La dirección y el puerto por sí solos no revelan el propósito exacto.
-- En **Todos los grupos**, activa **Solo activos** para ver las ramas activas y sus nodos superiores. Mueve la ventana al monitor que prefieras y abre una tarjeta a pantalla completa. Esc vuelve a la vista anterior. **Minimizar en la barra** mantiene la supervisión. Pulsa un grupo minimizado o elige **Restaurar todo**.
-- Abre la tarjeta de RTK o bash para ver el resumen del comando y el nombre de la prueba si está disponible. Los puntos suspensivos ocultan argumentos. Comprueba el PID y el protocolo de la conexión. Una dirección y un puerto coincidentes o una solicitud simultánea al modelo solo dan pistas sobre el motivo del tráfico. Desactiva **Mostrar detalles de la tarea en Agent Pulse** antes de compartir la pantalla.
-- Define A y B con marcadores. En **Comparar → Archivos**, pulsa un evento de archivo para ir a él incluso sin instantánea. El recuento de riesgos y el informe siguen el intervalo. Para comparar contenidos necesitas instantáneas. Los filtros no limitan la reversión a los archivos visibles.
-- `guard_set_goal` · Actualiza la misma tarjeta en cada paso. Indica su ID de 24 caracteres o un tipo único en el grupo. Reutiliza el ID devuelto. Omite `target` para el propio servidor MCP. El campo opcional `subject` admite hasta 96 caracteres y 240 bytes UTF-8. Omite instrucciones, secretos, rutas y datos personales. La etiqueta dura cinco minutos o hasta enviar `clear` sin asunto.
+- Veil → **Comprobación de privacidad → Exclusiones del proyecto → Usar las reglas de .gitignore** · Las reglas se aplican también en subcarpetas y a los archivos bajo control de Git. Desmarca esta opción para revisarlos también.
 
 ## Seguridad y privacidad
 
-**Pruebas** · 451 superadas · 5 omitidas
+**Pruebas** · 452 superadas · 5 omitidas
 
-**Seguridad y privacidad** · 8/8 · `guard-privacy-0.25.0.zip`
+**Seguridad y privacidad** · 8/8 · `guard-privacy-0.25.1.zip`
 
 ## Sigue una sesión
 
@@ -45,10 +39,10 @@ La interfaz, los avisos, los informes, las guías y las demostraciones de Moonpo
 
 ## Instalación
 
-Finaliza las grabaciones y abre el DMG firmado con Developer ID en un Mac con chip de Apple y macOS 14 o posterior. La app muestra 0.25.0. Para las actualizaciones automáticas se usa el número de cuatro partes 0.25.0.0. Descarga el archivo de suma de verificación junto al DMG y ejecuta este comando en esa carpeta.
+Finaliza las grabaciones y abre el DMG firmado con Developer ID en un Mac con chip de Apple y macOS 14 o posterior. La app muestra 0.25.1. Para las actualizaciones automáticas se usa el número de cuatro partes 0.25.1.0. Descarga el archivo de suma de verificación junto al DMG y ejecuta este comando en esa carpeta.
 
 ```sh
-shasum -a 256 -c AI-Integrity-Guard-0.25.0.0-arm64-DeveloperID.dmg.sha256
+shasum -a 256 -c AI-Integrity-Guard-0.25.1.0-arm64-DeveloperID.dmg.sha256
 ```
 
 Después de instalar la aplicación, comprueba el espacio libre y la cobertura de las instantáneas. Un registro de actividad por sí solo no permite restaurar archivos.
