@@ -1,6 +1,6 @@
 # AI Integrity Guard
 
-[![버전 0.25.1](badges/ko/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![테스트 452 개 통과](badges/ko/tests.svg)](#보안-및-투명성) [![건너뜀 5](badges/ko/skips.svg)](#보안-및-투명성) [![보안 및 개인정보 보호 8/8](badges/ko/checks.svg)](#보안-및-투명성) [![macOS 공증 완료](badges/ko/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![보고서 서명 완료](badges/ko/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
+[![버전 0.25.1](badges/ko/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![테스트 457/457](badges/ko/total.svg)](#보안-및-투명성) [![별도 테스트 5/5](badges/ko/separate.svg)](#보안-및-투명성) [![보안 및 개인정보 보호 8/8](badges/ko/checks.svg)](#보안-및-투명성) [![macOS 공증 완료](badges/ko/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![보고서 서명 완료](badges/ko/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [개발자 검사 및 출시 이력](#보안-및-투명성)
 
@@ -55,6 +55,8 @@ Guard는 자체적으로 작동합니다. [Veil](https://github.com/Suteki/veil)
 ![활동 피드](media/ko/suspicious.png)
 
 ## 보안 및 투명성
+
+**0.25.1 · 2027-01-02** · 테스트 457개가 모두 통과했습니다. 처음에 건너뛴 5개도 별도로 실행해 모두 통과했습니다. 아래 표는 서명된 보고서의 최초 결과를 보여 줍니다.
 
 개발자가 이 설치 파일의 테스트 통계, 부하 테스트, 보안 및 개인정보 보호 검사 결과 요약에 서명합니다. 건너뛴 테스트는 별도로 집계합니다.
 

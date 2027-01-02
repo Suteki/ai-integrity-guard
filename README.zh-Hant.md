@@ -1,6 +1,6 @@
 # AI Integrity Guard
 
-[![版本 0.25.1](badges/zh-Hant/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![測試 452 項通過](badges/zh-Hant/tests.svg)](#安全性與透明度) [![已略過 5](badges/zh-Hant/skips.svg)](#安全性與透明度) [![安全性與隱私權 8/8](badges/zh-Hant/checks.svg)](#安全性與透明度) [![macOS 已公證](badges/zh-Hant/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![報告 已簽署](badges/zh-Hant/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
+[![版本 0.25.1](badges/zh-Hant/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![測試 457/457](badges/zh-Hant/total.svg)](#安全性與透明度) [![個別測試 5/5](badges/zh-Hant/separate.svg)](#安全性與透明度) [![安全性與隱私權 8/8](badges/zh-Hant/checks.svg)](#安全性與透明度) [![macOS 已公證](badges/zh-Hant/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![報告 已簽署](badges/zh-Hant/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [開發者檢查與版本記錄](#安全性與透明度)
 
@@ -55,6 +55,8 @@ Moonpost 的所有資料均為虛構，包括工作階段和卡片 ID。
 ![活動動態](media/zh-Hant/suspicious.png)
 
 ## 安全性與透明度
+
+**0.25.1 · 2027-01-02** · 全部 457 項測試均已通過。首次執行時略過的 5 項測試已個別執行並全數通過。下表列出已簽署報告中的原始結果。
 
 開發者會簽署此安裝程式的測試統計、壓力測試、安全性與隱私權檢查摘要。略過的測試會分開統計。
 

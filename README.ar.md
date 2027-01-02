@@ -1,6 +1,6 @@
 # AI Integrity Guard
 
-[![الإصدار 0.25.1](badges/ar/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![الاختبارات 452 ناجحة](badges/ar/tests.svg)](#الأمان-والشفافية) [![تم تخطيها 5](badges/ar/skips.svg)](#الأمان-والشفافية) [![الأمان والخصوصية 8/8](badges/ar/checks.svg)](#الأمان-والشفافية) [![macOS موثّق](badges/ar/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![التقارير موقّعة](badges/ar/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
+[![الإصدار 0.25.1](badges/ar/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![الاختبارات 457/457](badges/ar/total.svg)](#الأمان-والشفافية) [![اختبارات منفصلة 5/5](badges/ar/separate.svg)](#الأمان-والشفافية) [![الأمان والخصوصية 8/8](badges/ar/checks.svg)](#الأمان-والشفافية) [![macOS موثّق](badges/ar/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![التقارير موقّعة](badges/ar/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [فحوصات المطوّر وسجل الإصدارات](#الأمان-والشفافية)
 
@@ -55,6 +55,8 @@
 ![موجز النشاط](media/ar/suspicious.png)
 
 ## الأمان والشفافية
+
+**0.25.1 · 2027-01-02** · نجحت الاختبارات كلها وعددها 457. شغّلنا الاختبارات الخمسة التي تخطيناها في البداية بشكل منفصل ونجحت كلها. يعرض الجدول أدناه النتائج الأصلية الواردة في التقارير الموقّعة.
 
 يوقّع المطوّر ملخص نتائج الاختبارات واختبارات الضغط وفحوصات الأمان والخصوصية لهذا المثبّت. تُحتسب الاختبارات المتخطاة بشكل منفصل.
 

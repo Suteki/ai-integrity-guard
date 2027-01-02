@@ -1,6 +1,6 @@
 # AI Integrity Guard
 
-[![バージョン 0.25.1](badges/ja/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![テスト 452 件合格](badges/ja/tests.svg)](#セキュリティと透明性) [![スキップ 5](badges/ja/skips.svg)](#セキュリティと透明性) [![セキュリティとプライバシー 8/8](badges/ja/checks.svg)](#セキュリティと透明性) [![macOS 公証済み](badges/ja/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![レポート 署名済み](badges/ja/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
+[![バージョン 0.25.1](badges/ja/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![テスト 457/457](badges/ja/total.svg)](#セキュリティと透明性) [![個別テスト 5/5](badges/ja/separate.svg)](#セキュリティと透明性) [![セキュリティとプライバシー 8/8](badges/ja/checks.svg)](#セキュリティと透明性) [![macOS 公証済み](badges/ja/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![レポート 署名済み](badges/ja/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [開発者による検証とリリース履歴](#セキュリティと透明性)
 
@@ -55,6 +55,8 @@ Guardは独自に動作します。[Veil](https://github.com/Suteki/veil)と組�
 ![アクティビティフィード](media/ja/suspicious.png)
 
 ## セキュリティと透明性
+
+**0.25.1 · 2027-01-02** · 全457件のテストに合格しました。初回にスキップした5件も個別に実行し、すべて合格しました。下の表には署名済みレポートの初回の結果を記載しています。
 
 開発者は、このインストーラのテスト件数、負荷試験、セキュリティとプライバシーの確認結果をまとめて署名します。スキップしたテストは別に集計します。
 

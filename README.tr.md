@@ -1,6 +1,6 @@
 # AI Integrity Guard
 
-[![Sürüm 0.25.1](badges/tr/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Testler 452 başarılı](badges/tr/tests.svg)](#güvenlik-ve-şeffaflık) [![Atlanan 5](badges/tr/skips.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
+[![Sürüm 0.25.1](badges/tr/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Testler 457/457](badges/tr/total.svg)](#güvenlik-ve-şeffaflık) [![Ayrı testler 5/5](badges/tr/separate.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [Geliştirici denetimleri ve sürüm geçmişi](#güvenlik-ve-şeffaflık)
 
@@ -55,6 +55,8 @@ Yeni kurulumda bu kutu işaretlidir. Her istemciyi ayrı bağlayın. Bu istemcil
 ![Etkinlik akışı](media/tr/suspicious.png)
 
 ## Güvenlik ve şeffaflık
+
+**0.25.1 · 2027-01-02** · 457 testin tümü geçti. İlk çalıştırmada atlanan 5 test de ayrı olarak çalıştırıldı ve geçti. Aşağıdaki tabloda imzalı raporlardaki ilk sonuçlar yer alıyor.
 
 Geliştirici bu yükleyicinin test sayılarını, yük testlerini, güvenlik ve gizlilik kontrollerini özetleyen raporu imzalar. Atlanan testler ayrı sayılır.
 

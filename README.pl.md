@@ -1,6 +1,6 @@
 # AI Integrity Guard
 
-[![Wersja 0.25.1](badges/pl/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Testy 452 zaliczone](badges/pl/tests.svg)](#bezpieczeństwo-i-przejrzystość) [![Pominięte 5](badges/pl/skips.svg)](#bezpieczeństwo-i-przejrzystość) [![Bezpieczeństwo i prywatność 8/8](badges/pl/checks.svg)](#bezpieczeństwo-i-przejrzystość) [![macOS Notaryzacja Apple](badges/pl/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Raporty Podpisane](badges/pl/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
+[![Wersja 0.25.1](badges/pl/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Testy 457/457](badges/pl/total.svg)](#bezpieczeństwo-i-przejrzystość) [![Testy osobne 5/5](badges/pl/separate.svg)](#bezpieczeństwo-i-przejrzystość) [![Bezpieczeństwo i prywatność 8/8](badges/pl/checks.svg)](#bezpieczeństwo-i-przejrzystość) [![macOS Notaryzacja Apple](badges/pl/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Raporty Podpisane](badges/pl/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [Kontrole dewelopera i historia wersji](#bezpieczeństwo-i-przejrzystość)
 
@@ -55,6 +55,8 @@ Po pierwszej instalacji pole jest zaznaczone. Podłącz każdego klienta osobno.
 ![Kanał aktywności](media/pl/suspicious.png)
 
 ## Bezpieczeństwo i przejrzystość
+
+**0.25.1 · 2027-01-02** · Wszystkie testy (457) zakończyły się powodzeniem. Dotyczy to również 5 testów pominiętych za pierwszym razem i uruchomionych osobno. Tabela zawiera pierwotne wyniki z podpisanych raportów.
 
 Deweloper podpisuje podsumowanie testów, prób obciążeniowych oraz kontroli bezpieczeństwa i prywatności tego instalatora. Pominięte testy są liczone oddzielnie.
 

@@ -1,6 +1,6 @@
 # AI Integrity Guard
 
-[![Версія 0.25.1](badges/uk/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Тести 452 пройдено](badges/uk/tests.svg)](#безпека-та-прозорість) [![Пропущено 5](badges/uk/skips.svg)](#безпека-та-прозорість) [![Безпека й приватність 8/8](badges/uk/checks.svg)](#безпека-та-прозорість) [![macOS Нотаризовано](badges/uk/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Звіти Підписано](badges/uk/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
+[![Версія 0.25.1](badges/uk/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Тести 457/457](badges/uk/total.svg)](#безпека-та-прозорість) [![Перевірено окремо 5/5](badges/uk/separate.svg)](#безпека-та-прозорість) [![Безпека й приватність 8/8](badges/uk/checks.svg)](#безпека-та-прозорість) [![macOS Нотаризовано](badges/uk/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Звіти Підписано](badges/uk/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [Перевірки розробника та історія релізів](#безпека-та-прозорість)
 
@@ -55,6 +55,8 @@ Guard працює самостійно. Разом із [Veil](https://github.c
 ![Стрічка дій](media/uk/suspicious.png)
 
 ## Безпека та прозорість
+
+**0.25.1 · 2027-01-02** · Усі 457 тестів пройшли успішно. П’ять тестів, пропущених під час основного запуску, пройшли окремо. У таблиці нижче наведено початкові результати з підписаних звітів.
 
 Розробник підписує підсумок тестів, навантажувальних випробувань і перевірок безпеки та приватності для цього інсталятора. Пропущені тести вказано окремо.
 

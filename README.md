@@ -1,6 +1,6 @@
 # AI Integrity Guard
 
-[![Release 0.25.1](badges/en/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Tests 452 passed](badges/en/tests.svg)](#security-and-transparency) [![Skipped 5](badges/en/skips.svg)](#security-and-transparency) [![Security & privacy 8/8](badges/en/checks.svg)](#security-and-transparency) [![macOS Notarized](badges/en/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Reports Signed](badges/en/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
+[![Release 0.25.1](badges/en/release.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Tests 457/457](badges/en/total.svg)](#security-and-transparency) [![Tested separately 5/5](badges/en/separate.svg)](#security-and-transparency) [![Security & privacy 8/8](badges/en/checks.svg)](#security-and-transparency) [![macOS Notarized](badges/en/apple.svg)](https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.1.0) [![Reports Signed](badges/en/reports.svg)](https://github.com/Suteki/ai-integrity-guard/releases/download/v0.25.1.0/guard-privacy-0.25.1.zip)
 
 [Developer checks and release history](#security-and-transparency)
 
@@ -55,6 +55,8 @@ On a new installation the box is checked. Connect each client separately. Unchec
 ![Activity Feed](media/en/suspicious.png)
 
 ## Security and transparency
+
+**0.25.1 · 2027-01-02** · All 457 tests passed. The 5 tests skipped in the signed run passed separately. The table below shows the original signed results.
 
 The developer signs a summary of test counts, stress tests, security and privacy checks for this installer. Skipped tests are counted separately.
 
