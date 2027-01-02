@@ -43,10 +43,20 @@
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">Descargar para Mac · 0.24.2.1</a></p>
 <p>Al abrir de nuevo la app vuelves a la ventana activa de la misma cuenta de macOS. CLI y MCP pueden funcionar en paralelo.</p>
 <p>Para cambiar el idioma, abre <strong>Ajustes</strong> y usa el menú del globo terráqueo de la esquina superior derecha.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/appearance.png" title="Abrir imagen"><img alt="Ajustes" decoding="async" height="1220" loading="lazy" src="../media/es/appearance.png" width="1544"/></a><figcaption>Ajustes</figcaption></figure></div>
 <ol>
-<li>Abre el DMG firmado y notarizado en un Mac con chip de Apple y macOS 14 o posterior. Arrastra <strong>AI Integrity Guard</strong> a Aplicaciones y ábrelo desde allí. Mantén una sola copia activa. Finaliza las grabaciones antes de sustituir la app.</li>
-<li>Conecta tu cliente en <strong>Ajustes → Protección</strong>. Codex Desktop y CLI, Antigravity, Gemini CLI y Claude Code admiten hooks. Si el cliente te pide que confirmes la confianza en los hooks, revísalos y abre una sesión nueva. Para otra herramienta, usa <strong>Ejecución protegida</strong> e indica su comando.</li>
-<li>Abre <strong>Comprobación del estado</strong> y ejecuta <strong>Prueba de recuperación</strong> con archivos desechables. Comprueba la carpeta, la reserva de espacio y el estado de la captura. Que un hook esté conectado no garantiza que exista una instantánea.</li>
+<li>
+<p>Abre el DMG firmado y notarizado en un Mac con chip de Apple y macOS 14 o posterior. Arrastra <strong>AI Integrity Guard</strong> a Aplicaciones y ábrelo desde allí. Mantén una sola copia activa. Finaliza las grabaciones antes de sustituir la app.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/es/welcome.png" title="Abrir imagen"><img alt="1 · AI Integrity Guard" decoding="async" height="1400" loading="lazy" src="../media/es/welcome.png" width="2220"/></a><figcaption><bdi dir="ltr">1</bdi> AI Integrity Guard</figcaption></figure></div>
+</li>
+<li>
+<p>Conecta tu cliente en <strong>Ajustes → Protección</strong>. Codex Desktop y CLI, Antigravity, Gemini CLI y Claude Code admiten hooks. Si el cliente te pide que confirmes la confianza en los hooks, revísalos y abre una sesión nueva. Para otra herramienta, usa <strong>Ejecución protegida</strong> e indica su comando.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/es/protection.png" title="Abrir imagen"><img alt="2 · Protección automática de agentes" decoding="async" height="1220" loading="lazy" src="../media/es/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">2</bdi> Protección automática de agentes</figcaption></figure></div>
+</li>
+<li>
+<p>Abre <strong>Comprobación del estado</strong> y ejecuta <strong>Prueba de recuperación</strong> con archivos desechables. Comprueba la carpeta, la reserva de espacio y el estado de la captura. Que un hook esté conectado no garantiza que exista una instantánea.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/es/health.png" title="Abrir imagen"><img alt="3 · Comprobación del estado" decoding="async" height="1220" loading="lazy" src="../media/es/health.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> Comprobación del estado</figcaption></figure></div>
+</li>
 </ol>
 <p><a class="picture" href="../media/es/protection.png">Conexión de agentes</a> · <a class="picture" href="../media/es/history.png">Historial de sesiones</a> · <a class="picture" href="../media/es/activity.png">Actividad en directo</a></p>
 </div>
@@ -54,9 +64,13 @@
         <div class="crumb"><span>Primeros pasos</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Trabajo con agentes</h1>
         <div class="text"><p><strong>Veo Codex. ¿Podré deshacer el próximo cambio?</strong> Comprueba la <a class="picture" href="../media/es/protection.png">conexión del agente</a> y abre un chat nuevo en la carpeta del proyecto. Espera a que esté lista la instantánea de esa carpeta. Si falta espacio, aplaza la tarea. Liberarlo después no recupera los originales.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/protection.png" title="Abrir imagen"><img alt="Protección automática de agentes" decoding="async" height="1220" loading="lazy" src="../media/es/protection.png" width="1544"/></a><figcaption>Protección automática de agentes</figcaption></figure></div>
 <p><strong>Dos agentes y yo modificamos el mismo proyecto.</strong> Selecciona las dos ejecuciones en el <a class="picture" href="../media/es/history.png">historial de sesiones</a>. Deja <code>config.json</code> sin marcar para conservar tus cambios. Comprueba en la vista previa que solo se revertirán los archivos generados.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/history.png" title="Abrir imagen"><img alt="Historial de sesiones" decoding="async" height="1470" loading="lazy" src="../media/es/history.png" width="2300"/></a><figcaption>Historial de sesiones</figcaption></figure></div>
 <p><strong>Una habilidad nueva intenta contactar con un dominio desconocido.</strong> Si Guard pide permiso, rechaza la solicitud. Revisa <a class="picture" href="../media/es/skills.png">el origen de la habilidad y quién la invocó</a>. Compara el dominio con el servicio previsto. Una IP compartida no identifica al responsable.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/skills.png" title="Abrir imagen"><img alt="Habilidades" decoding="async" height="1220" loading="lazy" src="../media/es/skills.png" width="1860"/></a><figcaption>Habilidades</figcaption></figure></div>
 <p><strong>El consumo de tokens se disparó durante la noche.</strong> Elige el día en <a class="picture" href="../media/es/statistics.png">Estadísticas</a> y compara agentes y modelos. Si el aumento proviene de la entrada en caché, consulta el importe real en la factura del proveedor.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/statistics.png" title="Abrir imagen"><img alt="Estadísticas" decoding="async" height="1872" loading="lazy" src="../media/es/statistics.png" width="2420"/></a><figcaption>Estadísticas</figcaption></figure></div>
 </div>
         <footer><a href="#install"><small>Anterior</small><span>Instala Guard y comprueba la cobertura</span></a><a href="#limits"><small>Siguiente</small><span>Límites de la reversión</span></a></footer></article><article id="limits" data-nav="Límites de la reversión" data-category="start">
         <div class="crumb"><span>Primeros pasos</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -67,6 +81,7 @@
 <li>Los cambios de otros procesos en la misma carpeta pueden aparecer en la comparación. Una reversión no retira datos enviados, no anula llamadas a API remotas ni restaura todo el Mac.</li>
 <li>Una conexión puede transportar muchas solicitudes. El tráfico cifrado, los subprocesos y las herramientas que no usan hooks compatibles pueden ser visibles solo en parte. Si el agente no debe acceder al original, usa un sistema invitado aislado.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/es/space.png" title="Abrir imagen"><img alt="Solo registro · Sin instantánea" decoding="async" height="680" loading="lazy" src="../media/es/space.png" width="1120"/></a><figcaption>Solo registro · Sin instantánea</figcaption></figure></div>
 </div>
         <footer><a href="#cases"><small>Anterior</small><span>Trabajo con agentes</span></a><a href="#moonpost"><small>Siguiente</small><span>Conserva la ruta y recupera la reserva de combustible</span></a></footer></article><article id="moonpost" data-nav="Conserva la ruta y recupera la reserva de combustible" data-category="example">
         <div class="crumb"><span>Proyecto de ejemplo</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -78,23 +93,42 @@
 </ol>
 <div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
 </code></pre></div>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/es/launch.png" title="Abrir imagen"><img alt="1 · Ejecución protegida" decoding="async" height="1220" loading="lazy" src="../media/es/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Ejecución protegida</figcaption></figure></div>
 <ol start="2">
-<li>Pulsa <strong>Preparar ejecución</strong>. Comprueba la ruta y la instantánea inicial. Pulsa <strong>Ejecutar</strong>. Abre la <a class="picture" href="../media/es/session.png">sesión</a> y examina las <a class="picture" href="../media/es/files.png">diferencias</a>. Hay 48 paquetes y tres paradas, pero solo queda un 5 % de reserva.</li>
-<li>Marca únicamente <code>flight.json</code> y <code>debug.trace</code>. Elige <strong>Previsualizar reversión… → Seguro</strong>. Debe aparecer una sustitución y una eliminación. Si ves otras rutas, cancela.</li>
-<li>Pulsa <strong>Revertir · 2</strong> y revisa el <a class="picture" href="../media/es/result.png">registro de la reversión</a>. La reserva vuelve al 20 % y el archivo de depuración desaparece. Se conservan la ruta, el mapa y la prueba.</li>
+<li>
+<p>Pulsa <strong>Preparar ejecución</strong>. Comprueba la ruta y la instantánea inicial. Pulsa <strong>Ejecutar</strong>. Abre la <a class="picture" href="../media/es/session.png">sesión</a> y examina las <a class="picture" href="../media/es/files.png">diferencias</a>. Hay 48 paquetes y tres paradas, pero solo queda un 5 % de reserva.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/es/session.png" title="Abrir imagen"><img alt="2 · Historial de sesiones · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/es/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Historial de sesiones · Moonpost</figcaption></figure> <figure data-steps="2"><a class="shot" href="../media/es/files.png" title="Abrir imagen"><img alt="2 · Archivos → Antes / Después / Diferencias" decoding="async" height="1584" loading="lazy" src="../media/es/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Archivos → Antes / Después / Diferencias</figcaption></figure></div>
+</li>
+<li>
+<p>Marca únicamente <code>flight.json</code> y <code>debug.trace</code>. Elige <strong>Previsualizar reversión… → Seguro</strong>. Debe aparecer una sustitución y una eliminación. Si ves otras rutas, cancela.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/es/rollback.png" title="Abrir imagen"><img alt="3 · Vista previa en modo seguro con una sustitución y una eliminación" decoding="async" height="1584" loading="lazy" src="../media/es/rollback.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Vista previa en modo seguro con una sustitución y una eliminación</figcaption></figure></div>
+</li>
+<li>
+<p>Pulsa <strong>Revertir · 2</strong> y revisa el <a class="picture" href="../media/es/result.png">registro de la reversión</a>. La reserva vuelve al 20 % y el archivo de depuración desaparece. Se conservan la ruta, el mapa y la prueba.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/es/result.png" title="Abrir imagen"><img alt="4 · Historial de sesiones · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/es/result.png" width="2688"/></a><figcaption><bdi dir="ltr">4</bdi> Historial de sesiones · Moonpost</figcaption></figure></div>
+</li>
 </ol>
-<p><a class="shot" href="../media/es/rollback.png" title="Abrir imagen"><img alt="Vista previa en modo seguro con una sustitución y una eliminación" decoding="async" loading="lazy" src="../media/es/rollback.png"/></a></p>
 <p>También puedes revisar <a class="picture" href="../media/es/batch.png">los cambios agrupados en Agent Pulse</a>. Para varias ejecuciones, selecciónalas en <strong>Historial de sesiones</strong> y revisa la vista previa conjunta. El modo seguro omite conflictos, lagunas en el historial y cambios de autoría incierta. Comprueba si hay ediciones superpuestas antes de cambiar de política. Crea un punto de restauración antes de trabajar con varios agentes.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/batch.png" title="Abrir imagen"><img alt="Seleccionar sesiones → Ver cambios → Previsualizar reversión" decoding="async" height="1044" loading="lazy" src="../media/es/batch.png" width="1320"/></a><figcaption>Seleccionar sesiones → Ver cambios → Previsualizar reversión</figcaption></figure></div>
 </div>
         <footer><a href="#limits"><small>Anterior</small><span>Límites de la reversión</span></a><a href="#g-connect"><small>Siguiente</small><span>Protección automática de agentes</span></a></footer></article><article id="g-connect" data-nav="Protección automática de agentes" data-category="guides">
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Protección automática de agentes</h1>
         <div class="text"><p><strong>Ajustes → Protección → Protección automática de agentes</strong> · Se activa de forma predeterminada para los agentes conectados. Desmarca la casilla para pausar la grabación automática y la revisión de direcciones. La opción se mantiene al reconectar.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/paused.png" title="Abrir imagen"><img alt="Ajustes → Protección → Protección automática de agentes" decoding="async" height="1220" loading="lazy" src="../media/es/paused.png" width="1544"/></a><figcaption>Ajustes → Protección → Protección automática de agentes</figcaption></figure></div>
 <p>Prueba la integración en un proyecto desechable. Pide al agente que cree solo <code>check.txt</code> y abre el registro correspondiente en Guard.</p>
 <ol>
-<li><strong>Ajustes → Protección → Protección automática de agentes → Conectar</strong> (⌘,). Conecta cada cliente que uses e inicia una sesión nueva.</li>
-<li><strong>Comprobar canal</strong>. La prueba solo confirma la comunicación. No crea una instantánea.</li>
-<li>Antes de confiarle el proyecto real, busca el estado <strong>Instantánea lista</strong>.</li>
+<li>
+<p><strong>Ajustes → Protección → Protección automática de agentes → Conectar</strong> (⌘,). Conecta cada cliente que uses e inicia una sesión nueva.</p>
+</li>
+<li>
+<p><strong>Comprobar canal</strong>. La prueba solo confirma la comunicación. No crea una instantánea.</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/es/protection.png" title="Abrir imagen"><img alt="1–2 · Protección automática de agentes" decoding="async" height="1220" loading="lazy" src="../media/es/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">1–2</bdi> Protección automática de agentes</figcaption></figure></div>
+</li>
+<li>
+<p>Antes de confiarle el proyecto real, busca el estado <strong>Instantánea lista</strong>.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/es/session.png" title="Abrir imagen"><img alt="3 · Instantánea lista" decoding="async" height="1584" loading="lazy" src="../media/es/session.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Instantánea lista</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-connect--1">Cliente</h3>
 <ul>
@@ -104,70 +138,120 @@
 <li><strong>Claude Code</strong> · Comprueba la petición y el evento de parada, fallo o fin de sesión.</li>
 </ul>
 <p><strong>Solo registro · Sin instantánea</strong>. Comprueba el espacio reservado o usa una carpeta menor. El registro por sí solo no permite restaurar archivos.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/space.png" title="Abrir imagen"><img alt="Solo registro · Sin instantánea" decoding="async" height="680" loading="lazy" src="../media/es/space.png" width="1120"/></a><figcaption>Solo registro · Sin instantánea</figcaption></figure></div>
 <p><strong>Desconectar</strong>. Espera a que termine la tarea antes de desconectar el cliente.</p>
-<p><a class="shot" href="../media/es/protection.png" title="Abrir imagen"><img alt="Protección automática de agentes" decoding="async" loading="lazy" src="../media/es/protection.png"/></a></p>
 </div>
         <footer><a href="#moonpost"><small>Anterior</small><span>Conserva la ruta y recupera la reserva de combustible</span></a><a href="#g-run"><small>Siguiente</small><span>Ejecución protegida</span></a></footer></article><article id="g-run" data-nav="Ejecución protegida" data-category="guides">
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Ejecución protegida</h1>
         <div class="text"><p>Elige una carpeta vacía fuera del repositorio. Ejecuta <code>touch check.txt</code> una sola vez. Debería aparecer un único archivo nuevo.</p>
 <ol>
-<li><strong>⌘N → Elegir carpeta → Comando personalizado</strong>. Elige un comando no interactivo sin contraseñas ni claves.</li>
-<li><strong>Proteger otra carpeta</strong>. Comprueba los archivos ocultos y las carpetas adicionales.</li>
-<li><strong>Preparar ejecución → Ejecutar</strong> → Archivos → Diferencias</li>
+<li>
+<p><strong>⌘N → Elegir carpeta → Comando personalizado</strong>. Elige un comando no interactivo sin contraseñas ni claves.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/es/launch.png" title="Abrir imagen"><img alt="1 · Ejecución protegida" decoding="async" height="1220" loading="lazy" src="../media/es/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Ejecución protegida</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Proteger otra carpeta</strong>. Comprueba los archivos ocultos y las carpetas adicionales.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/es/folders.png" title="Abrir imagen"><img alt="2 · Proteger otra carpeta" decoding="async" height="1220" loading="lazy" src="../media/es/folders.png" width="1120"/></a><figcaption><bdi dir="ltr">2</bdi> Proteger otra carpeta</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Preparar ejecución → Ejecutar</strong> → Archivos → Diferencias</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/es/files.png" title="Abrir imagen"><img alt="3 · Archivos → Antes / Después / Diferencias" decoding="async" height="1584" loading="lazy" src="../media/es/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Archivos → Antes / Después / Diferencias</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Ajustes → Integraciones → Añadir agente personalizado</strong>. Selecciona el ejecutable del agente. Un intérprete compartido como Node.js puede incluir procesos ajenos.</p>
 <p><strong>Cursor / GitHub Copilot</strong> · <strong>Integraciones → Copiar ajustes de eventos</strong>. Revisa el fragmento e integra las entradas pertinentes en la configuración del cliente. Copiar no cambia nada por sí solo. Los eventos solos no crean instantáneas.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/integrations.png" title="Abrir imagen"><img alt="Ajustes → Integraciones → Añadir agente personalizado" decoding="async" height="1220" loading="lazy" src="../media/es/integrations.png" width="1544"/></a><figcaption>Ajustes → Integraciones → Añadir agente personalizado</figcaption></figure></div>
 <p><strong>Ajustes → Supervisión → Detectar procesos de agentes en segundo plano</strong>. Los eventos de carpeta no identifican quién modificó un archivo. Crea un punto de restauración antes de hacer cambios.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/monitoring.png" title="Abrir imagen"><img alt="Ajustes → Supervisión → Detectar procesos de agentes en segundo plano" decoding="async" height="1220" loading="lazy" src="../media/es/monitoring.png" width="1544"/></a><figcaption>Ajustes → Supervisión → Detectar procesos de agentes en segundo plano</figcaption></figure></div>
 </div>
         <footer><a href="#g-connect"><small>Anterior</small><span>Protección automática de agentes</span></a><a href="#g-activity"><small>Siguiente</small><span>Registro de actividad</span></a></footer></article><article id="g-activity" data-nav="Registro de actividad" data-category="guides">
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Registro de actividad</h1>
         <div class="text"><p>Si un proceso lee un archivo mientras otro envía datos, comprueba quién inició cada proceso antes de relacionarlos.</p>
 <ol>
-<li><strong>⇧⌘L → Agent Pulse → Árbol</strong>. Busca por PID y abre el nodo hijo. Comprueba el proceso padre y el tiempo transcurrido.</li>
-<li><strong>Recursos</strong>. Los totales de cada agente incluyen los procesos secundarios. Las barras se muestran en relación con el valor máximo de cada columna.</li>
-<li><strong>Destinos</strong>. Las flechas indican el sentido del tráfico. Compartir una dirección no demuestra que los agentes se comuniquen entre sí.</li>
-<li><strong>⇧⌘A → Registro de actividad → 15 min → Pausar</strong>. Solo se pausa la vista. La grabación continúa.</li>
-<li><strong>Mostrar solo entradas marcadas</strong> · Ruta, agente o dirección</li>
+<li>
+<p><strong>⇧⌘L → Agent Pulse → Árbol</strong>. Busca por PID y abre el nodo hijo. Comprueba el proceso padre y el tiempo transcurrido.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/es/tree.png" title="Abrir imagen"><img alt="1 · Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/es/tree.png" width="2688"/></a><figcaption><bdi dir="ltr">1</bdi> Agent Pulse</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Recursos</strong>. Los totales de cada agente incluyen los procesos secundarios. Las barras se muestran en relación con el valor máximo de cada columna.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/es/resources.png" title="Abrir imagen"><img alt="2 · Recursos" decoding="async" height="1584" loading="lazy" src="../media/es/resources.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Recursos</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Destinos</strong>. Las flechas indican el sentido del tráfico. Compartir una dirección no demuestra que los agentes se comuniquen entre sí.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/es/destinations.png" title="Abrir imagen"><img alt="3 · Destinos" decoding="async" height="1440" loading="lazy" src="../media/es/destinations.png" width="2160"/></a><figcaption><bdi dir="ltr">3</bdi> Destinos</figcaption></figure></div>
+</li>
+<li>
+<p><strong>⇧⌘A → Registro de actividad → 15 min → Pausar</strong>. Solo se pausa la vista. La grabación continúa.</p>
+</li>
+<li>
+<p><strong>Mostrar solo entradas marcadas</strong> · Ruta, agente o dirección</p>
+<div class="screens"><figure data-steps="4–5"><a class="shot" href="../media/es/activity.png" title="Abrir imagen"><img alt="4–5 · Registro de actividad" decoding="async" height="1240" loading="lazy" src="../media/es/activity.png" width="1900"/></a><figcaption><bdi dir="ltr">4–5</bdi> Registro de actividad</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Red → Diagnóstico de esta ejecución</strong> · Recibido / Enviado / Conexiones / Solicitudes de integración</p>
-<p><a class="shot" href="../media/es/activity.png" title="Abrir imagen"><img alt="Registro de actividad" decoding="async" loading="lazy" src="../media/es/activity.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/es/session.png" title="Abrir imagen"><img alt="Red → Diagnóstico de esta ejecución" decoding="async" height="1584" loading="lazy" src="../media/es/session.png" width="2688"/></a><figcaption>Red → Diagnóstico de esta ejecución</figcaption></figure></div>
 </div>
         <footer><a href="#g-run"><small>Anterior</small><span>Ejecución protegida</span></a><a href="#pulse"><small>Siguiente</small><span>Sigue el trabajo de los agentes</span></a></footer></article><article id="pulse" data-nav="Sigue el trabajo de los agentes" data-category="guides">
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Sigue el trabajo de los agentes</h1>
-        <div class="text"><p><a class="shot" href="../media/es/tree.png" title="Abrir imagen"><img alt="Kiro, RTK, un anonimizador y cinco ramas en Agent Pulse" decoding="async" loading="lazy" src="../media/es/tree.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/es/tree.png" title="Abrir imagen"><img alt="Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/es/tree.png" width="2688"/></a><figcaption>Agent Pulse</figcaption></figure></div>
 <p>En <strong>Agent Pulse</strong>, abre un nodo para identificar su origen, la actividad observada, el tiempo y los datos disponibles de archivos o red. En la demostración, Kiro delega a través de RTK y un anonimizador en Codex, Antigravity, Claude Code y dos agentes locales llamados Qwen3 y Qwen4. El ejercicio descargable ejecuta un único comando local.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/processes.png" title="Abrir imagen"><img alt="Agent Pulse · PID" decoding="async" height="1560" loading="lazy" src="../media/es/processes.png" width="2280"/></a><figcaption>Agent Pulse · PID</figcaption></figure> <figure><a class="shot" href="../media/es/board.png" title="Abrir imagen"><img alt="Agent Pulse · Sigue el trabajo de los agentes" decoding="async" height="1600" loading="lazy" src="../media/es/board.png" width="2400"/></a><figcaption>Agent Pulse · Sigue el trabajo de los agentes</figcaption></figure></div>
 <ul>
 <li>Compara el <a class="picture" href="../media/es/resources.png">consumo de recursos</a> por proceso. La vista Cronología muestra las tareas que coincidieron en el tiempo. En Destinos puedes agrupar las conexiones. Oculta las vistas que no uses en Ajustes.</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/es/resources.png" title="Abrir imagen"><img alt="Recursos" decoding="async" height="1584" loading="lazy" src="../media/es/resources.png" width="2688"/></a><figcaption>Recursos</figcaption></figure> <figure><a class="shot" href="../media/es/timeline.png" title="Abrir imagen"><img alt="Agent Pulse · Registro de actividad" decoding="async" height="1560" loading="lazy" src="../media/es/timeline.png" width="2360"/></a><figcaption>Agent Pulse · Registro de actividad</figcaption></figure> <figure><a class="shot" href="../media/es/destinations.png" title="Abrir imagen"><img alt="Destinos" decoding="async" height="1440" loading="lazy" src="../media/es/destinations.png" width="2160"/></a><figcaption>Destinos</figcaption></figure> <figure><a class="shot" href="../media/es/views.png" title="Abrir imagen"><img alt="Atajos y preferencias" decoding="async" height="1220" loading="lazy" src="../media/es/views.png" width="1544"/></a><figcaption>Atajos y preferencias</figcaption></figure></div>
+<ul>
 <li>En <a class="picture" href="../media/es/statistics.png">Estadísticas</a>, filtra el calendario por agente y modelo. El color identifica al más activo y la intensidad refleja la actividad conjunta. Compara los tokens de entrada, en caché y de salida, además de las cuotas comunicadas. El ahorro de RTK es una estimación basada en las mediciones disponibles. Un dato ausente indica que Guard no dispone de esa lectura.</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/es/statistics.png" title="Abrir imagen"><img alt="Estadísticas" decoding="async" height="1872" loading="lazy" src="../media/es/statistics.png" width="2420"/></a><figcaption>Estadísticas</figcaption></figure></div>
+<ul>
 <li>Revisa la <a class="picture" href="../media/es/suspicious.png">actividad marcada</a> y las <a class="picture" href="../media/es/skills.png">habilidades</a>. Una descarga que pasa directamente a un intérprete merece una revisión. Comprueba el origen, los archivos y quién invocó la habilidad antes de eliminarla. Una alerta por sí sola no demuestra una intención maliciosa.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/es/suspicious.png" title="Abrir imagen"><img alt="Seguridad → Actividad" decoding="async" height="1220" loading="lazy" src="../media/es/suspicious.png" width="1860"/></a><figcaption>Seguridad → Actividad</figcaption></figure> <figure><a class="shot" href="../media/es/skills.png" title="Abrir imagen"><img alt="Habilidades" decoding="async" height="1220" loading="lazy" src="../media/es/skills.png" width="1860"/></a><figcaption>Habilidades</figcaption></figure></div>
 </div>
         <footer><a href="#g-activity"><small>Anterior</small><span>Registro de actividad</span></a><a href="#replay"><small>Siguiente</small><span>Repetición</span></a></footer></article><article id="replay" data-nav="Repetición" data-category="guides">
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Repetición</h1>
         <div class="text"><p><strong>Todos los grupos → Por aplicación</strong> · Compara todos los grupos o reúne los procesos por aplicación. Dos PID pueden pertenecer al mismo chat.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/board.png" title="Abrir imagen"><img alt="Agent Pulse · Sigue el trabajo de los agentes" decoding="async" height="1600" loading="lazy" src="../media/es/board.png" width="2400"/></a><figcaption>Agent Pulse · Sigue el trabajo de los agentes</figcaption></figure></div>
 <p><strong>⌥⌘L</strong> · <strong>Observar a pantalla completa</strong> · Primero mueve la ventana a la pantalla deseada. Pulsa Esc para volver.</p>
 <h3 id="replay--1">Agent Pulse → Mapa → Repetición</h3>
 <p>Elige agente, proyecto y canales. Haz clic en la línea de tiempo o usa ← y → cuando tenga el foco. La barra espaciadora inicia o pausa la reproducción. Cambiar de vista conserva la posición.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/replay.png" title="Abrir imagen"><img alt="Repetición" decoding="async" height="1420" loading="lazy" src="../media/es/replay.png" width="2360"/></a><figcaption>Repetición</figcaption></figure></div>
 <p><strong>Pausar en riesgos</strong> · Pausa la reproducción en cada evento marcado. La grabación continúa.</p>
 <p><strong>Añadir marcador → Marcadores</strong> · Guarda el evento actual y vuelve a él con el menú adyacente. Al borrar el historial se eliminan los marcadores.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/clock.png" title="Abrir imagen"><img alt="Repetición" decoding="async" height="1264" loading="lazy" src="../media/es/clock.png" width="2260"/></a><figcaption>Repetición</figcaption></figure></div>
 <h3 id="replay--2">Intervalo seleccionado</h3>
 <p><strong>Comparar → Eventos</strong> · Fija A y B o arrastra con Mayús. Los filtros de eventos acotan la lista. Compara la primera y la última instantánea disponibles en el intervalo. La diferencia no prueba quién editó el archivo ni cuándo.</p>
 <p><strong>Comparar → Instantáneas → Previsualizar reversión</strong> · En la ventana principal, elige sesiones completas con ambas instantáneas. Los filtros de eventos no limitan los archivos. Revisa las rutas y desmarca los cambios que no quieras revertir antes de confirmar. Guard omite los conflictos.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/interval.png" title="Abrir imagen"><img alt="Comparar → Eventos" decoding="async" height="1020" loading="lazy" src="../media/es/interval.png" width="1360"/></a><figcaption>Comparar → Eventos</figcaption></figure></div>
 <p><strong>Informe</strong> · Exporta el intervalo seleccionado o visible a PDF o TXT.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/summary.png" title="Abrir imagen"><img alt="Estadísticas · PDF" decoding="async" height="1252" loading="lazy" src="../media/es/summary.png" width="1840"/></a><figcaption>Estadísticas · PDF</figcaption></figure></div>
 </div>
         <footer><a href="#pulse"><small>Anterior</small><span>Sigue el trabajo de los agentes</span></a><a href="#g-history"><small>Siguiente</small><span>Historial de sesiones</span></a></footer></article><article id="g-history" data-nav="Historial de sesiones" data-category="guides">
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Historial de sesiones</h1>
         <div class="text"><p>Si dos agentes cambiaron <code>route.json</code>, pausa ambos y guarda tus propias modificaciones por separado.</p>
 <ol>
-<li><strong>⌘2 → ⌘F</strong> · Proyecto, archivo, agente o PID. Las sesiones sin instantáneas figuran en el registro. No permiten confirmar que los archivos sigan intactos.</li>
-<li><strong>Mapa de cambios</strong> → <code>route.json</code></li>
-<li><strong>Archivos → Antes / Después / Diferencias</strong>. Comprueba si la versión posterior contiene cambios que quieres conservar.</li>
-<li><strong>Seleccionar sesiones → Ver cambios → Previsualizar reversión</strong> (⇧⌘R). Selecciona ambas ejecuciones. Quita los filtros y comprueba todas las rutas seleccionadas, incluidas las eliminaciones, antes de confirmar.</li>
+<li>
+<p><strong>⌘2 → ⌘F</strong> · Proyecto, archivo, agente o PID. Las sesiones sin instantáneas figuran en el registro. No permiten confirmar que los archivos sigan intactos.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/es/history.png" title="Abrir imagen"><img alt="1 · Historial de sesiones" decoding="async" height="1470" loading="lazy" src="../media/es/history.png" width="2300"/></a><figcaption><bdi dir="ltr">1</bdi> Historial de sesiones</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Mapa de cambios</strong> → <code>route.json</code></p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/es/session.png" title="Abrir imagen"><img alt="2 · Mapa de cambios" decoding="async" height="1584" loading="lazy" src="../media/es/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Mapa de cambios</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Archivos → Antes / Después / Diferencias</strong>. Comprueba si la versión posterior contiene cambios que quieres conservar.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/es/files.png" title="Abrir imagen"><img alt="3 · Archivos → Antes / Después / Diferencias" decoding="async" height="1584" loading="lazy" src="../media/es/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Archivos → Antes / Después / Diferencias</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Seleccionar sesiones → Ver cambios → Previsualizar reversión</strong> (⇧⌘R). Selecciona ambas ejecuciones. Quita los filtros y comprueba todas las rutas seleccionadas, incluidas las eliminaciones, antes de confirmar.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/es/batch.png" title="Abrir imagen"><img alt="4 · Seleccionar sesiones → Ver cambios → Previsualizar reversión" decoding="async" height="1044" loading="lazy" src="../media/es/batch.png" width="1320"/></a><figcaption><bdi dir="ltr">4</bdi> Seleccionar sesiones → Ver cambios → Previsualizar reversión</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-history--1">Previsualizar reversión</h3>
 <ul>
@@ -175,18 +259,31 @@
 <li><strong>Combinar cambios</strong>. Conserva los cambios de texto compatibles. Omite archivos con conflictos pendientes.</li>
 <li><strong>Restauración completa</strong>. Restaura las rutas de cada proyecto al inicio de la primera sesión seleccionada. Podrías sobrescribir cambios posteriores.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/es/rollback.png" title="Abrir imagen"><img alt="Historial de sesiones" decoding="async" height="1584" loading="lazy" src="../media/es/rollback.png" width="2688"/></a><figcaption>Historial de sesiones</figcaption></figure></div>
 <p><strong>Deshacer reversión</strong>. Para deshacer la reversión, abre el nuevo registro, revisa el plan inverso y confírmalo. Si hay varios proyectos, revisa cada registro por separado.</p>
-<p><a class="shot" href="../media/es/files.png" title="Abrir imagen"><img alt="Historial de sesiones" decoding="async" loading="lazy" src="../media/es/files.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/es/result.png" title="Abrir imagen"><img alt="Historial de sesiones · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/es/result.png" width="2688"/></a><figcaption>Historial de sesiones · Moonpost</figcaption></figure></div>
 </div>
         <footer><a href="#replay"><small>Anterior</small><span>Repetición</span></a><a href="#g-points"><small>Siguiente</small><span>Puntos de restauración</span></a></footer></article><article id="g-points" data-nav="Puntos de restauración" data-category="guides">
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Puntos de restauración</h1>
         <div class="text"><p>Guarda el estado inicial antes de una migración. Incluye la fecha en el nombre.</p>
 <ol>
-<li><strong>⇧⌘S → Nombre del punto de restauración → Guardar punto de restauración</strong>. Espera a que terminen las escrituras. Revisa la carpeta y los elementos omitidos.</li>
-<li><strong>Puntos de restauración → Comparar con el Mac</strong>. Tras la migración, compara las diferencias y elige solo las rutas que quieras restaurar.</li>
-<li><strong>Ajustes → Almacenamiento → Programar mientras Guard esté en ejecución → Elegir carpeta para la programación</strong>. Elige el intervalo y mantén Guard en ejecución.</li>
-<li><strong>Elegir almacenamiento externo</strong>. Usa una unidad compatible con una capacidad al menos igual a la del disco interno. Déjala conectada para leer las versiones.</li>
+<li>
+<p><strong>⇧⌘S → Nombre del punto de restauración → Guardar punto de restauración</strong>. Espera a que terminen las escrituras. Revisa la carpeta y los elementos omitidos.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/es/point.png" title="Abrir imagen"><img alt="1 · Puntos de restauración" decoding="async" height="680" loading="lazy" src="../media/es/point.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Puntos de restauración</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Puntos de restauración → Comparar con el Mac</strong>. Tras la migración, compara las diferencias y elige solo las rutas que quieras restaurar.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/es/files.png" title="Abrir imagen"><img alt="2 · Archivos → Antes / Después / Diferencias" decoding="async" height="1584" loading="lazy" src="../media/es/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Archivos → Antes / Después / Diferencias</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Ajustes → Almacenamiento → Programar mientras Guard esté en ejecución → Elegir carpeta para la programación</strong>. Elige el intervalo y mantén Guard en ejecución.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/es/storage.png" title="Abrir imagen"><img alt="3 · Ajustes → Almacenamiento → Gestionar datos" decoding="async" height="1220" loading="lazy" src="../media/es/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> Ajustes → Almacenamiento → Gestionar datos</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Elegir almacenamiento externo</strong>. Usa una unidad compatible con una capacidad al menos igual a la del disco interno. Déjala conectada para leer las versiones.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/es/drives.png" title="Abrir imagen"><img alt="4 · Elegir almacenamiento externo" decoding="async" height="1220" loading="lazy" src="../media/es/drives.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> Elegir almacenamiento externo</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Iniciar copia de seguridad de Time Machine</strong>. Primero configura un disco de Time Machine en Ajustes del Sistema. Los puntos de restauración de Guard funcionan de forma independiente.</p>
 </div>
@@ -195,77 +292,138 @@
         <h1 tabindex="-1">Historial de Guard</h1>
         <div class="text"><p>Antes de cambiar de Mac, finaliza las grabaciones y conecta las unidades que contienen versiones guardadas.</p>
 <ol>
-<li><strong>Ajustes → Almacenamiento → Gestionar datos</strong> · Historial de Guard</li>
-<li><strong>Exportar → He guardado la clave → Elegir carpeta y exportar</strong>. Guarda el archivo fuera del proyecto.</li>
-<li><strong>Importar → Elegir archivo → Clave del archivo → Verificar archivo</strong>. Guarda la clave separada del archivo. Verifica el archivo antes de borrar el historial.</li>
-<li><strong>Importar</strong>. Importa solo tus propios archivos. Los proyectos quedan intactos.</li>
+<li>
+<p><strong>Ajustes → Almacenamiento → Gestionar datos</strong> · Historial de Guard</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/es/storage.png" title="Abrir imagen"><img alt="1 · Ajustes → Almacenamiento → Gestionar datos" decoding="async" height="1220" loading="lazy" src="../media/es/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">1</bdi> Ajustes → Almacenamiento → Gestionar datos</figcaption></figure> <figure data-steps="1"><a class="shot" href="../media/es/archive.png" title="Abrir imagen"><img alt="1 · Historial de Guard" decoding="async" height="1096" loading="lazy" src="../media/es/archive.png" width="1132"/></a><figcaption><bdi dir="ltr">1</bdi> Historial de Guard</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Exportar → He guardado la clave → Elegir carpeta y exportar</strong>. Guarda el archivo fuera del proyecto.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/es/export.png" title="Abrir imagen"><img alt="2 · Exportar → He guardado la clave → Elegir carpeta y exportar" decoding="async" height="1096" loading="lazy" src="../media/es/export.png" width="1132"/></a><figcaption><bdi dir="ltr">2</bdi> Exportar → He guardado la clave → Elegir carpeta y exportar</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Importar → Elegir archivo → Clave del archivo → Verificar archivo</strong>. Guarda la clave separada del archivo. Verifica el archivo antes de borrar el historial.</p>
+</li>
+<li>
+<p><strong>Importar</strong>. Importa solo tus propios archivos. Los proyectos quedan intactos.</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/es/import.png" title="Abrir imagen"><img alt="3–4 · Importar → Elegir archivo → Clave del archivo → Verificar archivo" decoding="async" height="1096" loading="lazy" src="../media/es/import.png" width="1132"/></a><figcaption><bdi dir="ltr">3–4</bdi> Importar → Elegir archivo → Clave del archivo → Verificar archivo</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Borrar todo</strong>. El borrado incluye puntos fijados y versiones vinculadas en las unidades conectadas.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/clear.png" title="Abrir imagen"><img alt="Borrar todo" decoding="async" height="1096" loading="lazy" src="../media/es/clear.png" width="1132"/></a><figcaption>Borrar todo</figcaption></figure></div>
 </div>
         <footer><a href="#g-points"><small>Anterior</small><span>Puntos de restauración</span></a><a href="#g-rules"><small>Siguiente</small><span>Agent Firewall</span></a></footer></article><article id="g-rules" data-nav="Agent Firewall" data-category="guides">
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Agent Firewall</h1>
         <div class="text"><p>Prueba con un dominio ficticio antes de decidir cuánto tiempo autorizar un servicio real.</p>
 <ol>
-<li><strong>Seguridad → Agent Firewall → Protección inteligente</strong>. Solo cubre las llamadas a herramientas compatibles y el túnel gestionado.</li>
-<li><strong>Lista de riesgos → Preguntar</strong>. Añade <code>orbit.example</code>. La regla también cubre <code>data.orbit.example</code>.</li>
-<li><strong>Permitir una vez / Sesión actual</strong>. Una llamada o conexión, o hasta el final del turno o la ejecución protegida.</li>
-<li><strong>Excepciones → Revocar</strong>. Los bloqueos explícitos tienen prioridad.</li>
+<li>
+<p><strong>Seguridad → Agent Firewall → Protección inteligente</strong>. Solo cubre las llamadas a herramientas compatibles y el túnel gestionado.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/es/firewall.png" title="Abrir imagen"><img alt="1 · Agent Firewall" decoding="async" height="1220" loading="lazy" src="../media/es/firewall.png" width="1860"/></a><figcaption><bdi dir="ltr">1</bdi> Agent Firewall</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Lista de riesgos → Preguntar</strong>. Añade <code>orbit.example</code>. La regla también cubre <code>data.orbit.example</code>.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/es/threats.png" title="Abrir imagen"><img alt="2 · Lista de riesgos → Preguntar" decoding="async" height="1220" loading="lazy" src="../media/es/threats.png" width="1860"/></a><figcaption><bdi dir="ltr">2</bdi> Lista de riesgos → Preguntar</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Permitir una vez / Sesión actual</strong>. Una llamada o conexión, o hasta el final del turno o la ejecución protegida.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/es/prompt.png" title="Abrir imagen"><img alt="3 · Permitir una vez / Sesión actual" decoding="async" height="780" loading="lazy" src="../media/es/prompt.png" width="1248"/></a><figcaption><bdi dir="ltr">3</bdi> Permitir una vez / Sesión actual</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Excepciones → Revocar</strong>. Los bloqueos explícitos tienen prioridad.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/es/access.png" title="Abrir imagen"><img alt="4 · Excepciones → Revocar" decoding="async" height="1030" loading="lazy" src="../media/es/access.png" width="1170"/></a><figcaption><bdi dir="ltr">4</bdi> Excepciones → Revocar</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Añadir regla → Destino → Puerto → Duración</strong> · Durante 1 hora / Durante 24 horas</p>
+<div class="screens"><figure><a class="shot" href="../media/es/firewall.png" title="Abrir imagen"><img alt="Añadir regla → Destino → Puerto → Duración" decoding="async" height="1220" loading="lazy" src="../media/es/firewall.png" width="1860"/></a><figcaption>Añadir regla → Destino → Puerto → Duración</figcaption></figure></div>
 <p><strong>Lista de riesgos → Archivo</strong> · Importar / Exportar lista personal / Exportar la lista completa</p>
 <p><strong>HaGeZi TIF Mini</strong> · Descargar → Aplicar → Actualizar cada 8 horas</p>
+<div class="screens"><figure><a class="shot" href="../media/es/threats.png" title="Abrir imagen"><img alt="HaGeZi TIF Mini" decoding="async" height="1220" loading="lazy" src="../media/es/threats.png" width="1860"/></a><figcaption>HaGeZi TIF Mini</figcaption></figure></div>
 <p><strong>Gestionar HTTPS → Cerrar conexión</strong>. Para un comando protegido, usa un cliente compatible con un proxy CONNECT con autenticación. Esto podría interrumpir una transferencia. El agente podrá volver a conectarse.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/connection.png" title="Abrir imagen"><img alt="Gestionar HTTPS → Cerrar conexión" decoding="async" height="1030" loading="lazy" src="../media/es/connection.png" width="800"/></a><figcaption>Gestionar HTTPS → Cerrar conexión</figcaption></figure></div>
 <p><strong>Lista de bloqueo de agentes → Bloquear carpeta</strong>. La carpeta y todo su contenido se bloquean desde la próxima ejecución protegida. Las reglas se aplican a todos los agentes en los inicios protegidos. Los permisos de las demás apps no cambian.</p>
-<p><a class="shot" href="../media/es/access.png" title="Abrir imagen"><img alt="Agent Firewall" decoding="async" loading="lazy" src="../media/es/access.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/es/blocks.png" title="Abrir imagen"><img alt="Lista de bloqueo de agentes → Bloquear carpeta" decoding="async" height="1030" loading="lazy" src="../media/es/blocks.png" width="1170"/></a><figcaption>Lista de bloqueo de agentes → Bloquear carpeta</figcaption></figure></div>
 </div>
         <footer><a href="#g-storage"><small>Anterior</small><span>Historial de Guard</span></a><a href="#firewall"><small>Siguiente</small><span>Decide qué solicitudes permitir</span></a></footer></article><article id="firewall" data-nav="Decide qué solicitudes permitir" data-category="guides">
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Decide qué solicitudes permitir</h1>
-        <div class="text"><p><a class="shot" href="../media/es/prompt.png" title="Abrir imagen"><img alt="Una solicitud a un subdominio ficticio coincide con la regla del dominio superior" decoding="async" loading="lazy" src="../media/es/prompt.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/es/prompt.png" title="Abrir imagen"><img alt="Una solicitud a un subdominio ficticio coincide con la regla del dominio superior" decoding="async" height="780" loading="lazy" src="../media/es/prompt.png" width="1248"/></a><figcaption>Una solicitud a un subdominio ficticio coincide con la regla del dominio superior</figcaption></figure></div>
 <p>En <strong>Seguridad → Agent Firewall</strong>, elige <strong>Protección inteligente</strong>. En <strong>Seguridad → Lista de riesgos</strong>, elige <strong>Preguntar</strong>. Abre la <a class="picture" href="../media/es/threats.png">lista de destinos</a>, añade <code>orbit.example</code> y elige la política de consulta para las llamadas compatibles. La regla también cubre <code>data.orbit.example</code>. Puedes bloquear la llamada o permitirla una vez, durante la sesión o mediante una regla guardada. Retira las excepciones permanentes cuando dejes de necesitarlas.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/firewall.png" title="Abrir imagen"><img alt="Agent Firewall" decoding="async" height="1220" loading="lazy" src="../media/es/firewall.png" width="1860"/></a><figcaption>Agent Firewall</figcaption></figure> <figure><a class="shot" href="../media/es/threats.png" title="Abrir imagen"><img alt="Lista de riesgos → Preguntar" decoding="async" height="1220" loading="lazy" src="../media/es/threats.png" width="1860"/></a><figcaption>Lista de riesgos → Preguntar</figcaption></figure></div>
 <ul>
 <li>Usa <strong>Supervisión</strong> para observar coincidencias, <strong>Preguntar primero</strong> para revisar destinos desconocidos o <strong>Bloqueo estricto</strong> para exigir permisos explícitos en las solicitudes cubiertas. Delimita el servidor, el puerto, el agente y la duración de cada regla. Importa o exporta listas desde <strong>Archivo</strong>. De una URL se toma solo el nombre del servidor. Revisa la lista opcional de HaGeZi antes de aplicarla o activar su actualización automática.</li>
 <li>Para un comando protegido compatible, activa <strong>Gestionar HTTPS</strong>. El cliente debe admitir un proxy CONNECT con autenticación. <a class="picture" href="../media/es/connection.png">Cerrar conexión</a> interrumpe un flujo gestionado. Añade una regla de bloqueo para impedir nuevas conexiones cubiertas. La captura muestra un flujo simulado.</li>
 <li>Revisa por separado las <a class="picture" href="../media/es/access.png">reglas de archivos y carpetas</a>. Comprueba el <a class="picture" href="../media/es/firewall.png">modo de protección activo</a> antes de iniciar el agente.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/es/connection.png" title="Abrir imagen"><img alt="Gestionar HTTPS → Cerrar conexión" decoding="async" height="1030" loading="lazy" src="../media/es/connection.png" width="800"/></a><figcaption>Gestionar HTTPS → Cerrar conexión</figcaption></figure> <figure><a class="shot" href="../media/es/access.png" title="Abrir imagen"><img alt="Excepciones → Revocar" decoding="async" height="1030" loading="lazy" src="../media/es/access.png" width="1170"/></a><figcaption>Excepciones → Revocar</figcaption></figure></div>
 <p><strong>Esta versión no incluye un filtro de red del sistema.</strong> Las reglas se aplican a los hooks compatibles y al túnel gestionado. Otros flujos pueden pasar. Mantén activas las protecciones corporativas, la VPN y la gestión del dispositivo.</p>
 </div>
         <footer><a href="#g-rules"><small>Anterior</small><span>Agent Firewall</span></a><a href="#g-skills"><small>Siguiente</small><span>Habilidades</span></a></footer></article><article id="g-skills" data-nav="Habilidades" data-category="guides">
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Habilidades</h1>
         <div class="text"><p>Si se ejecuta un script desconocido, compara la ruta de la habilidad del evento con las copias instaladas.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/groups.png" title="Abrir imagen"><img alt="Habilidades" decoding="async" height="1184" loading="lazy" src="../media/es/groups.png" width="1340"/></a><figcaption>Habilidades</figcaption></figure></div>
 <ol>
-<li><strong>⇧⌘K → Habilidades → Biblioteca</strong> · Buscar habilidades</li>
-<li><strong>Seguridad → Habilidades → Comprobar ahora</strong>. Guard comprueba las instrucciones y los scripts en tu Mac sin ejecutarlos. Revisa las marcas en su contexto. Un análisis sin coincidencias no garantiza la seguridad.</li>
-<li><strong>Analizar al iniciar</strong>. Despliega una alerta. Lee la línea en su contexto y revisa los archivos omitidos.</li>
-<li><strong>Biblioteca → Mover a la papelera</strong>. Espera a que deje de utilizarse la habilidad. Eliminar la copia afecta a toda la carpeta y a los agentes que la comparten. Si hace falta, recupérala de la Papelera.</li>
+<li>
+<p><strong>⇧⌘K → Habilidades → Biblioteca</strong> · Buscar habilidades</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/es/library.png" title="Abrir imagen"><img alt="1 · ⇧⌘K → Habilidades → Biblioteca" decoding="async" height="1530" loading="lazy" src="../media/es/library.png" width="1724"/></a><figcaption><bdi dir="ltr">1</bdi> ⇧⌘K → Habilidades → Biblioteca</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Seguridad → Habilidades → Comprobar ahora</strong>. Guard comprueba las instrucciones y los scripts en tu Mac sin ejecutarlos. Revisa las marcas en su contexto. Un análisis sin coincidencias no garantiza la seguridad.</p>
+</li>
+<li>
+<p><strong>Analizar al iniciar</strong>. Despliega una alerta. Lee la línea en su contexto y revisa los archivos omitidos.</p>
+<div class="screens"><figure data-steps="2–3"><a class="shot" href="../media/es/skills.png" title="Abrir imagen"><img alt="2–3 · Habilidades" decoding="async" height="1220" loading="lazy" src="../media/es/skills.png" width="1860"/></a><figcaption><bdi dir="ltr">2–3</bdi> Habilidades</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Biblioteca → Mover a la papelera</strong>. Espera a que deje de utilizarse la habilidad. Eliminar la copia afecta a toda la carpeta y a los agentes que la comparten. Si hace falta, recupérala de la Papelera.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/es/library.png" title="Abrir imagen"><img alt="4 · ⇧⌘K → Habilidades → Biblioteca" decoding="async" height="1530" loading="lazy" src="../media/es/library.png" width="1724"/></a><figcaption><bdi dir="ltr">4</bdi> ⇧⌘K → Habilidades → Biblioteca</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Seguridad → Actividad</strong> · Descarga enviada directamente a un intérprete / Cambios en el inicio o en los hooks / Dirección en la lista de riesgos</p>
-<p><a class="shot" href="../media/es/skills.png" title="Abrir imagen"><img alt="Habilidades" decoding="async" loading="lazy" src="../media/es/skills.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/es/suspicious.png" title="Abrir imagen"><img alt="Seguridad → Actividad" decoding="async" height="1220" loading="lazy" src="../media/es/suspicious.png" width="1860"/></a><figcaption>Seguridad → Actividad</figcaption></figure></div>
 </div>
         <footer><a href="#firewall"><small>Anterior</small><span>Decide qué solicitudes permitir</span></a><a href="#g-reports"><small>Siguiente</small><span>Estadísticas</span></a></footer></article><article id="g-reports" data-nav="Estadísticas" data-category="guides">
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Estadísticas</h1>
         <div class="text"><p>Si el consumo se dispara, compara el mismo día con y sin las entradas en caché.</p>
 <ol>
-<li><strong>⇧⌘U → Agentes y modelos → Sin incluir la caché</strong>. En el calendario, elige Sesiones para las fuentes sin recuentos de tokens.</li>
-<li><strong>Calendario de actividad → Diario / Semanal / Acumulado</strong> · Mostrar clasificación</li>
-<li><strong>Fuentes de datos y cuotas</strong>. Las cuotas no dependen del periodo seleccionado.</li>
-<li><strong>Informe → Contenido del informe → Mostrar gráficos → PDF / TXT</strong></li>
+<li>
+<p><strong>⇧⌘U → Agentes y modelos → Sin incluir la caché</strong>. En el calendario, elige Sesiones para las fuentes sin recuentos de tokens.</p>
+</li>
+<li>
+<p><strong>Calendario de actividad → Diario / Semanal / Acumulado</strong> · Mostrar clasificación</p>
+</li>
+<li>
+<p><strong>Fuentes de datos y cuotas</strong>. Las cuotas no dependen del periodo seleccionado.</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/es/statistics.png" title="Abrir imagen"><img alt="1–3 · Estadísticas" decoding="async" height="1872" loading="lazy" src="../media/es/statistics.png" width="2420"/></a><figcaption><bdi dir="ltr">1–3</bdi> Estadísticas</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Informe → Contenido del informe → Mostrar gráficos → PDF / TXT</strong></p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/es/summary.png" title="Abrir imagen"><img alt="4 · Estadísticas · PDF" decoding="async" height="1252" loading="lazy" src="../media/es/summary.png" width="1840"/></a><figcaption><bdi dir="ltr">4</bdi> Estadísticas · PDF</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Resumen → Informe → Informe completo</strong>. Elige las secciones necesarias o el informe completo. Revisa la vista previa antes de compartirlo.</p>
-<p><a class="shot" href="../media/es/statistics.png" title="Abrir imagen"><img alt="Estadísticas" decoding="async" loading="lazy" src="../media/es/statistics.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/es/text.png" title="Abrir imagen"><img alt="Estadísticas · TXT" decoding="async" height="1140" loading="lazy" src="../media/es/text.png" width="1320"/></a><figcaption>Estadísticas · TXT</figcaption></figure></div>
 </div>
         <footer><a href="#g-skills"><small>Anterior</small><span>Habilidades</span></a><a href="#g-isolation"><small>Siguiente</small><span>Aislamiento</span></a></footer></article><article id="g-isolation" data-nav="Aislamiento" data-category="guides">
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Aislamiento</h1>
         <div class="text"><p>Deja espacio para un disco virtual de 64 GiB y su copia de trabajo. Usa un proyecto de prueba sin secretos.</p>
 <ol>
-<li><strong>Aislamiento → Crear a partir de IPSW → Carpeta vacía → Configurar sistema básico</strong>. Instala tus herramientas y apaga el sistema invitado.</li>
-<li><strong>Elegir proyecto → Ejecutar una copia independiente</strong>. Revisa los archivos ocultos en <code>Input</code>. Ejecuta el agente en el sistema invitado. Guarda los resultados en <code>Export/Project</code> o <code>Export/Other</code> y apaga el sistema invitado.</li>
-<li><strong>Revisar selección → Solo archivos del proyecto</strong>. Revisa las rutas relativas y el plan de importación antes de confirmar.</li>
-<li><strong>Todos los cambios → Elegir destino para otros resultados</strong>. Elige una carpeta aparte para los resultados adicionales.</li>
+<li>
+<p><strong>Aislamiento → Crear a partir de IPSW → Carpeta vacía → Configurar sistema básico</strong>. Instala tus herramientas y apaga el sistema invitado.</p>
+</li>
+<li>
+<p><strong>Elegir proyecto → Ejecutar una copia independiente</strong>. Revisa los archivos ocultos en <code>Input</code>. Ejecuta el agente en el sistema invitado. Guarda los resultados en <code>Export/Project</code> o <code>Export/Other</code> y apaga el sistema invitado.</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/es/isolation.png" title="Abrir imagen"><img alt="1–2 · Aislamiento → Crear a partir de IPSW → Carpeta vacía → Configurar sistema básico" decoding="async" height="1260" loading="lazy" src="../media/es/isolation.png" width="1240"/></a><figcaption><bdi dir="ltr">1–2</bdi> Aislamiento → Crear a partir de IPSW → Carpeta vacía → Configurar sistema básico</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Revisar selección → Solo archivos del proyecto</strong>. Revisa las rutas relativas y el plan de importación antes de confirmar.</p>
+</li>
+<li>
+<p><strong>Todos los cambios → Elegir destino para otros resultados</strong>. Elige una carpeta aparte para los resultados adicionales.</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/es/guest-import.png" title="Abrir imagen"><img alt="3–4 · Revisar selección → Solo archivos del proyecto" decoding="async" height="1260" loading="lazy" src="../media/es/guest-import.png" width="1240"/></a><figcaption><bdi dir="ltr">3–4</bdi> Revisar selección → Solo archivos del proyecto</figcaption></figure></div>
+</li>
 </ol>
 </div>
         <footer><a href="#g-reports"><small>Anterior</small><span>Estadísticas</span></a><a href="#g-recovery"><small>Siguiente</small><span>Comprobación del estado</span></a></footer></article><article id="g-recovery" data-nav="Comprobación del estado" data-category="guides">
@@ -273,10 +431,20 @@
         <h1 tabindex="-1">Comprobación del estado</h1>
         <div class="text"><p>Si un agente aparece sin una instantánea válida, revisa la protección antes de la próxima petición.</p>
 <ol>
-<li><strong>Ajustes → Comprobación del estado → Puntuación de protección · 24 horas</strong>. Porcentaje de grabaciones automáticas finalizadas con instantáneas completas.</li>
-<li><strong>Prueba de recuperación</strong>. La prueba usa un proyecto temporal. Superar la prueba no verifica las instantáneas anteriores.</li>
-<li><strong>Historial y llavero</strong>. Comprueba el acceso a la clave y al diario.</li>
-<li><strong>Exportar diagnóstico</strong>. Solo resultados y recuentos de la comprobación. Sin rutas, contenido de archivos ni claves.</li>
+<li>
+<p><strong>Ajustes → Comprobación del estado → Puntuación de protección · 24 horas</strong>. Porcentaje de grabaciones automáticas finalizadas con instantáneas completas.</p>
+</li>
+<li>
+<p><strong>Prueba de recuperación</strong>. La prueba usa un proyecto temporal. Superar la prueba no verifica las instantáneas anteriores.</p>
+</li>
+<li>
+<p><strong>Historial y llavero</strong>. Comprueba el acceso a la clave y al diario.</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/es/health.png" title="Abrir imagen"><img alt="1–3 · Comprobación del estado" decoding="async" height="1220" loading="lazy" src="../media/es/health.png" width="1544"/></a><figcaption><bdi dir="ltr">1–3</bdi> Comprobación del estado</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Exportar diagnóstico</strong>. Solo resultados y recuentos de la comprobación. Sin rutas, contenido de archivos ni claves.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/es/diagnostics.png" title="Abrir imagen"><img alt="4 · JSON · Comprobación del estado" decoding="async" height="1220" loading="lazy" src="../media/es/diagnostics.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> JSON · Comprobación del estado</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Ajustes → Comprobación del estado → Exportar apariencia / Importar apariencia</strong></p>
 </div>
@@ -284,12 +452,15 @@
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Combina Guard con Veil</h1>
         <div class="text"><p>Prepara una copia enmascarada en Veil, activa la protección de Guard y verifica la sesión en Agent Pulse. <a class="picture" href="../media/es/handoff.png">Revisa la transferencia</a> para ver los comandos registrados, los intentos de acceder al original y las denegaciones. El ejemplo independiente de Codex registra tres comandos, un intento de acceso al código fuente y una denegación. El recuento depende de las rutas que comunique el cliente. En Veil, revisa los nombres restaurados y guarda la propuesta por separado. Decide qué incluir en el commit de tu repositorio.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/handoff.png" title="Abrir imagen"><img alt="AI Integrity Guard · Agent Pulse" decoding="async" height="1360" loading="lazy" src="../media/es/handoff.png" width="2280"/></a><figcaption>AI Integrity Guard · Agent Pulse</figcaption></figure></div>
 </div>
         <footer><a href="#g-recovery"><small>Anterior</small><span>Comprobación del estado</span></a><a href="#recovery"><small>Siguiente</small><span>Prepara la recuperación</span></a></footer></article><article id="recovery" data-nav="Prepara la recuperación" data-category="guides">
         <div class="crumb"><span>Instrucciones</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Prepara la recuperación</h1>
         <div class="text"><p>En <strong>Puntos de restauración</strong>, guarda el estado de una carpeta antes de una tarea larga. Revisa la retención y el espacio disponible o elige una unidad externa en <strong>Ajustes → Almacenamiento</strong>. Las instantáneas programadas requieren que Guard esté abierto. Time Machine ofrece una vía independiente de recuperación.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/point.png" title="Abrir imagen"><img alt="Puntos de restauración" decoding="async" height="680" loading="lazy" src="../media/es/point.png" width="1120"/></a><figcaption>Puntos de restauración</figcaption></figure> <figure><a class="shot" href="../media/es/storage.png" title="Abrir imagen"><img alt="Ajustes → Almacenamiento → Gestionar datos" decoding="async" height="1220" loading="lazy" src="../media/es/storage.png" width="1544"/></a><figcaption>Ajustes → Almacenamiento → Gestionar datos</figcaption></figure></div>
 <p>Usa <strong>Gestionar datos…</strong> para exportar el historial cifrado. Guarda la clave por separado y verifica el archivo antes de borrar datos. Importa solo archivos de confianza. Para compartir un informe, elige las secciones necesarias en lugar de exportar el historial.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/archive.png" title="Abrir imagen"><img alt="Historial de Guard" decoding="async" height="1096" loading="lazy" src="../media/es/archive.png" width="1132"/></a><figcaption>Historial de Guard</figcaption></figure> <figure><a class="shot" href="../media/es/export.png" title="Abrir imagen"><img alt="Gestionar datos…" decoding="async" height="1096" loading="lazy" src="../media/es/export.png" width="1132"/></a><figcaption>Gestionar datos…</figcaption></figure></div>
 </div>
         <footer><a href="#connected"><small>Anterior</small><span>Combina Guard con Veil</span></a><a href="#shortcuts"><small>Siguiente</small><span>Atajos y preferencias</span></a></footer></article><article id="shortcuts" data-nav="Atajos y preferencias" data-category="reference">
         <div class="crumb"><span>Referencia</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -308,17 +479,22 @@
 <li><code>⇧⌘U</code> · Estadísticas</li>
 <li><code>⇧⌘K</code> · Habilidades</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/es/views.png" title="Abrir imagen"><img alt="Atajos y preferencias" decoding="async" height="1220" loading="lazy" src="../media/es/views.png" width="1544"/></a><figcaption>Atajos y preferencias</figcaption></figure></div>
 <h3 id="shortcuts--1">Ajustes → Apariencia</h3>
 <p>Sistema · Claro · Oscuro · MIL</p>
+<div class="screens"><figure><a class="shot" href="../media/es/appearance.png" title="Abrir imagen"><img alt="Ajustes → Apariencia" decoding="async" height="1220" loading="lazy" src="../media/es/appearance.png" width="1544"/></a><figcaption>Ajustes → Apariencia</figcaption></figure></div>
 <h3 id="shortcuts--2">AI Integrity Guard → Buscar actualizaciones…</h3>
 <p>Termina las tareas y guarda el trabajo antes de actualizar. Vuelve a abrir la aplicación desde Aplicaciones y comprueba la versión.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/updates.png" title="Abrir imagen"><img alt="AI Integrity Guard → Buscar actualizaciones…" decoding="async" height="872" loading="lazy" src="../media/es/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → Buscar actualizaciones…</figcaption></figure></div>
 <h3 id="shortcuts--3">AI Integrity Guard → Enviar comentarios…</h3>
 <p>Indica la versión, los pasos y el resultado esperado. Elimina rutas privadas, claves y texto del proyecto antes de enviar.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/feedback.png" title="Abrir imagen"><img alt="AI Integrity Guard → Enviar comentarios…" decoding="async" height="1208" loading="lazy" src="../media/es/feedback.png" width="1084"/></a><figcaption>AI Integrity Guard → Enviar comentarios…</figcaption></figure></div>
 </div>
         <footer><a href="#recovery"><small>Anterior</small><span>Prepara la recuperación</span></a><a href="#accessibility"><small>Siguiente</small><span>Accesibilidad</span></a></footer></article><article id="accessibility" data-nav="Accesibilidad" data-category="reference">
         <div class="crumb"><span>Referencia</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Accesibilidad</h1>
         <div class="text"><p><strong>Ajustes → Apariencia → Accesibilidad</strong> · Elige un perfil de visión del color o el modo monocromo. Activa las formas y aumenta el contraste. Cada app tiene sus propios ajustes.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/appearance.png" title="Abrir imagen"><img alt="Accesibilidad" decoding="async" height="1220" loading="lazy" src="../media/es/appearance.png" width="1544"/></a><figcaption>Accesibilidad</figcaption></figure></div>
 <p><strong>Paleta de colores</strong></p>
 <ul>
 <li>
@@ -351,7 +527,9 @@
 "$guard" --recovery-test
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="Abrir imagen"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <p>Abre <strong>Ajustes → Comprobación del estado → Configurar MCP</strong>, elige el cliente y revisa la configuración. Reinicia el cliente y ejecuta <code>guard_status</code>. Para usar <code>guard_preflight</code>, activa <strong>Tareas protegidas con aprobación</strong> y reinicia el cliente. El inicio protegido requiere una instantánea completa y tu aprobación en 90 segundos. Desde la vista previa del informe puedes exportar a PDF o TXT.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/health.png" title="Abrir imagen"><img alt="Comprobación del estado" decoding="async" height="1220" loading="lazy" src="../media/es/health.png" width="1544"/></a><figcaption>Comprobación del estado</figcaption></figure> <figure><a class="shot" href="../media/es/mcp.png" title="Abrir imagen"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/es/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 </div>
         <footer><a href="#accessibility"><small>Anterior</small><span>Accesibilidad</span></a><a href="#cli-reference"><small>Siguiente</small><span>Referencia de la CLI</span></a></footer></article><article id="cli-reference" data-nav="Referencia de la CLI" data-category="reference">
         <div class="crumb"><span>Referencia</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -363,6 +541,7 @@
 "$guard" --activity "Claude Code"
 "$guard" --usage
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="Abrir imagen"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -428,6 +607,7 @@
 <div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/es/mcp.png" title="Abrir imagen"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/es/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 <h3 id="mcp-tools--1">Codex · TOML</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
 command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
@@ -476,6 +656,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/es/text.png" title="Abrir imagen"><img alt="Estadísticas · TXT" decoding="async" height="1140" loading="lazy" src="../media/es/text.png" width="1320"/></a><figcaption>Estadísticas · TXT</figcaption></figure></div>
 <h3 id="mcp-tools--3">--workflow</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
 </code></pre></div>
@@ -501,6 +682,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/es/session.png" title="Abrir imagen"><img alt="Historial de sesiones" decoding="async" height="1584" loading="lazy" src="../media/es/session.png" width="2688"/></a><figcaption>Historial de sesiones</figcaption></figure></div>
 <p>Si aparece <code>"ready": false</code>, comprueba la aplicación firmada de Guard, el almacenamiento y las grabaciones activas antes de volver a intentarlo. Tras una desconexión, revisa la instantánea inicial en Guard. Para Veil basta con <code>veil_start</code>.</p>
 <p>El cliente puede reenviar los resultados. Evita incluir secretos en los argumentos.</p>
 <p>Estos ajustes solo se aplican a este servidor. Revisa por separado los demás permisos de archivos y shell del cliente.</p>
@@ -511,6 +693,7 @@ args = ["--mcp"]
         <div class="crumb"><span>Referencia</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Modo sin conexión</h1>
         <div class="text"><p>Abre <strong>Ajustes → Privacidad</strong> para consultar los datos locales, las conexiones y la integridad de la app. Activa <strong>Modo sin conexión</strong> para suspender la búsqueda y descarga de actualizaciones, la verificación remota y el envío de comentarios. Puedes seguir verificando la firma local. Guard también suspende las actualizaciones de la lista de amenazas, las consultas de IP y las nuevas conexiones por su túnel gestionado.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/privacy.png" title="Abrir imagen"><img alt="Modo sin conexión" decoding="async" height="1220" loading="lazy" src="../media/es/privacy.png" width="1544"/></a><figcaption>Modo sin conexión</figcaption></figure></div>
 <p>Actívalo en cada app por separado. No aísla a otros agentes, navegadores ni servicios del sistema. Desactívalo para volver a recibir actualizaciones.</p>
 </div>
         <footer><a href="#mcp-tools"><small>Anterior</small><span>Herramientas MCP</span></a><a href="#cancel"><small>Siguiente</small><span>Controla una tarea en curso</span></a></footer></article><article id="cancel" data-nav="Controla una tarea en curso" data-category="reference">
@@ -521,6 +704,7 @@ args = ["--mcp"]
 <li>Para iniciar una sesión protegida desde CLI o MCP se necesita un estado inicial completo y aprobación local en 90 segundos. Si el cliente se desconecta, se anula la solicitud pendiente.</li>
 <li>Si dejas de esperar a Time Machine, recuperas el control de Guard. macOS puede continuar el respaldo. Las demás grabaciones siguen activas.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/es/cancel.png" title="Abrir imagen"><img alt="Controla una tarea en curso" decoding="async" height="1096" loading="lazy" src="../media/es/cancel.png" width="1132"/></a><figcaption>Controla una tarea en curso</figcaption></figure></div>
 <p>Revisa las tareas activas antes de salir. Abre Guard a mano para reanudar la protección. Autoriza el acceso al llavero en la ventana principal antes de pedir resúmenes del registro.</p>
 </div>
         <footer><a href="#offline"><small>Anterior</small><span>Modo sin conexión</span></a><a href="#release"><small>Siguiente</small><span>Notas de la versión</span></a></footer></article><article id="release" data-nav="Notas de la versión" data-category="reference">
@@ -528,13 +712,17 @@ args = ["--mcp"]
         <h1 tabindex="-1">Notas de la versión</h1>
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">Notas de la versión · v0.24.2.1</a></p>
 <p><a href="#g-connect">Protección automática de agentes</a> · Se activa de forma predeterminada para los agentes conectados. Desmarca la casilla para pausar la grabación automática y la revisión de direcciones. La opción se mantiene al reconectar.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/protection.png" title="Abrir imagen"><img alt="Protección automática de agentes" decoding="async" height="1220" loading="lazy" src="../media/es/protection.png" width="1544"/></a><figcaption>Protección automática de agentes</figcaption></figure></div>
 <p><a href="#replay">Repetición</a> · Compara todos los grupos o reúne los procesos por aplicación. Dos PID pueden pertenecer al mismo chat.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/replay.png" title="Abrir imagen"><img alt="Repetición" decoding="async" height="1420" loading="lazy" src="../media/es/replay.png" width="2360"/></a><figcaption>Repetición</figcaption></figure></div>
 <p><a href="#accessibility">Accesibilidad</a> · Elige un perfil de visión del color o el modo monocromo. Activa las formas y aumenta el contraste. Cada app tiene sus propios ajustes.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/appearance.png" title="Abrir imagen"><img alt="Accesibilidad" decoding="async" height="1220" loading="lazy" src="../media/es/appearance.png" width="1544"/></a><figcaption>Accesibilidad</figcaption></figure></div>
 <h3 id="release--1">Instalación</h3>
 <p>Finaliza las grabaciones y abre el DMG firmado con Developer ID en un Mac con chip de Apple y macOS 14 o posterior. La app muestra 0.24.2.1. Para las actualizaciones automáticas se usa el número de cuatro partes 0.24.2.1. Descarga el archivo de suma de verificación junto al DMG y ejecuta este comando en esa carpeta.</p>
 <div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 </code></pre></div>
 <p>Después de instalar la aplicación, comprueba el espacio libre y la cobertura de las instantáneas. Un registro de actividad por sí solo no permite restaurar archivos.</p>
+<div class="screens"><figure><a class="shot" href="../media/es/updates.png" title="Abrir imagen"><img alt="AI Integrity Guard → Buscar actualizaciones…" decoding="async" height="872" loading="lazy" src="../media/es/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → Buscar actualizaciones…</figcaption></figure></div>
 </div>
         <footer><a href="#cancel"><small>Anterior</small><span>Controla una tarea en curso</span></a><span></span></footer></article></main>
 <aside><section><h2 id="toc-title" data-here="En esta página" data-tasks="Tareas habituales">Tareas habituales</h2><div id="toc"><a href="#install">Instala Guard y comprueba la cobertura</a><a href="#moonpost">Conserva la ruta y recupera la reserva de combustible</a><a href="#connected">Combina Guard con Veil</a><a href="#terminal">Terminal y MCP</a><a href="#limits">Límites de la reversión</a></div></section>

@@ -43,10 +43,20 @@
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">Mac 版をダウンロード · 0.24.2.1</a></p>
 <p>再起動すると同じ macOS アカウントで作業中のウインドウに戻ります。CLI と MCP は並行して使えます。</p>
 <p>言語を変更するには、<strong>設定</strong>を開き、右上にある地球のアイコンをクリックします。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/appearance.png" title="画像を開く"><img alt="設定" decoding="async" height="1220" loading="lazy" src="../media/ja/appearance.png" width="1544"/></a><figcaption>設定</figcaption></figure></div>
 <ol>
-<li>macOS 14以降で、Apple Silicon対応の署名済み・証明済みDMGファイルを開きます。<strong>AI Integrity Guard</strong>をApplicationsにドラッグしてインストールし、その場所から起動します。1つのインスタンスを常に実行維持してください。アプリを置き換える前に、記録を終了させてください。</li>
-<li><strong>設定 → 保護</strong>でクライアントを接続します。Codex Desktop および CLI、Antigravity、Gemini CLI および Claude Code はホークを送信できます。信頼の確認が求められた場合は、そのクライアントで信頼を確認した後、新しいセッションを開始します。他のツールについては、<strong>保護実行</strong>を使用し、そのコマンドを選択します。</li>
-<li><strong>Health Check</strong>を開き、ディスポジブルファイルに対して<strong>Recovery Test</strong>を実行します。ロールバックに頼る前に、プロジェクトフォルダ、ストレージリザーブ、キャプチャステータスを確認してください。単に接続されたホックがあることだけでは、スナップショットが存在するとは言えません。</li>
+<li>
+<p>macOS 14以降で、Apple Silicon対応の署名済み・証明済みDMGファイルを開きます。<strong>AI Integrity Guard</strong>をApplicationsにドラッグしてインストールし、その場所から起動します。1つのインスタンスを常に実行維持してください。アプリを置き換える前に、記録を終了させてください。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/ja/welcome.png" title="画像を開く"><img alt="1 · AI Integrity Guard" decoding="async" height="1400" loading="lazy" src="../media/ja/welcome.png" width="2220"/></a><figcaption><bdi dir="ltr">1</bdi> AI Integrity Guard</figcaption></figure></div>
+</li>
+<li>
+<p><strong>設定 → 保護</strong>でクライアントを接続します。Codex Desktop および CLI、Antigravity、Gemini CLI および Claude Code はホークを送信できます。信頼の確認が求められた場合は、そのクライアントで信頼を確認した後、新しいセッションを開始します。他のツールについては、<strong>保護実行</strong>を使用し、そのコマンドを選択します。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/ja/protection.png" title="画像を開く"><img alt="2 · エージェントの自動保護" decoding="async" height="1220" loading="lazy" src="../media/ja/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">2</bdi> エージェントの自動保護</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Health Check</strong>を開き、ディスポジブルファイルに対して<strong>Recovery Test</strong>を実行します。ロールバックに頼る前に、プロジェクトフォルダ、ストレージリザーブ、キャプチャステータスを確認してください。単に接続されたホックがあることだけでは、スナップショットが存在するとは言えません。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/ja/health.png" title="画像を開く"><img alt="3 · 動作チェック" decoding="async" height="1220" loading="lazy" src="../media/ja/health.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> 動作チェック</figcaption></figure></div>
+</li>
 </ol>
 <p><a class="picture" href="../media/ja/protection.png">エージェントの接続</a> · <a class="picture" href="../media/ja/history.png">セッション履歴</a> · <a class="picture" href="../media/ja/activity.png">リアルタイムのアクティビティ</a></p>
 </div>
@@ -54,9 +64,13 @@
         <div class="crumb"><span>はじめに</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">コーディングエージェントの利用例</h1>
         <div class="text"><p><strong>マップに Codex が表示されています。次の編集を元に戻せますか？</strong> <a class="picture" href="../media/ja/protection.png">エージェントの接続</a>を確認し、プロジェクトフォルダで新しいチャットを開始します。そのフォルダのスナップショットが完成するまで待ってください。容量不足なら作業を延期します。編集後に空き容量を増やしても元のファイルは復元できません。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/protection.png" title="画像を開く"><img alt="エージェントの自動保護" decoding="async" height="1220" loading="lazy" src="../media/ja/protection.png" width="1544"/></a><figcaption>エージェントの自動保護</figcaption></figure></div>
 <p><strong>自分と 2 つのエージェントが同じプロジェクトを編集しました。</strong> <a class="picture" href="../media/ja/history.png">セッション履歴</a>で両方の実行を選びます。自分の変更を残すには <code>config.json</code> を選択せず、ロールバックのプレビューで生成されたファイルだけが対象になっていることを確認します。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/history.png" title="画像を開く"><img alt="セッション履歴" decoding="async" height="1470" loading="lazy" src="../media/ja/history.png" width="2300"/></a><figcaption>セッション履歴</figcaption></figure></div>
 <p><strong>新しいスキルが見覚えのないドメインへの接続を求めています。</strong> Guard が許可を求めたら保留中の要求を拒否します。<a class="picture" href="../media/ja/skills.png">スキルの入手元と呼び出し元</a>を確認し、接続先が想定したサービスと一致するか調べます。共有 IP アドレスだけでは呼び出し元を特定できません。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/skills.png" title="画像を開く"><img alt="スキル" decoding="async" height="1220" loading="lazy" src="../media/ja/skills.png" width="1860"/></a><figcaption>スキル</figcaption></figure></div>
 <p><strong>夜間にトークン使用量が急増しました。</strong> <a class="picture" href="../media/ja/statistics.png">統計</a>で日付を選び、エージェントとモデルを比較します。キャッシュ済み入力が増加の大半を占める場合は、プロバイダーの請求額を確認してください。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/statistics.png" title="画像を開く"><img alt="統計" decoding="async" height="1872" loading="lazy" src="../media/ja/statistics.png" width="2420"/></a><figcaption>統計</figcaption></figure></div>
 </div>
         <footer><a href="#install"><small>前へ</small><span>インストールと保護範囲の確認</span></a><a href="#limits"><small>次へ</small><span>ロールバックに頼る前に</span></a></footer></article><article id="limits" data-nav="ロールバックに頼る前に" data-category="start">
         <div class="crumb"><span>はじめに</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -67,6 +81,7 @@
 <li>同じフォルダ内の別のプロセスによって行われた変更は、同じ差分に表示される可能性があります。ロールバックはアップロードされたデータを再取得したり、リモートAPI呼び出しを元に戻すことはできません。マック全体を復元することもできません。</li>
 <li>接続は複数のリクエストを運ぶことができます。暗号化されたトラフィックや子プロセス、外部ツールについては、サポートされているホックでは僅かにしか見えない場合があります。元の環境に達さない必要がある作業は、分離されたゲスト環境を使用してください。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/ja/space.png" title="画像を開く"><img alt="ログのみ · スナップショットなし" decoding="async" height="680" loading="lazy" src="../media/ja/space.png" width="1120"/></a><figcaption>ログのみ · スナップショットなし</figcaption></figure></div>
 </div>
         <footer><a href="#cases"><small>前へ</small><span>コーディングエージェントの利用例</span></a><a href="#moonpost"><small>次へ</small><span>ルートを維持し、燃料の変更を元に戻す</span></a></footer></article><article id="moonpost" data-nav="ルートを維持し、燃料の変更を元に戻す" data-category="example">
         <div class="crumb"><span>サンプルプロジェクト</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -78,23 +93,42 @@
 </ol>
 <div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
 </code></pre></div>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/ja/launch.png" title="画像を開く"><img alt="1 · 保護された実行" decoding="async" height="1220" loading="lazy" src="../media/ja/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> 保護された実行</figcaption></figure></div>
 <ol start="2">
-<li><strong>Prepare Run</strong>を選択します。パスと初期スナップショットを確認の上、<strong>Run</strong>をクリックします。<a class="picture" href="../media/ja/session.png">セッション</a>を開き、<a class="picture" href="../media/ja/files.png">ファイル差分</a>を確認します。48のパルツと3つのストップがありますが、残存燃料は5%に過ぎません。</li>
-<li><code>flight.json</code> および <code>debug.trace</code> を選択します。<strong>プレビュー ロールバック… → セーフ</strong> を選択します。1つの置き換えと1つの削除が予想されます。他のパスが表示された場合はキャンセルします。</li>
-<li><strong>Roll Back · 2</strong> を選択します。<a class="picture" href="../media/ja/result.png">ロールバック記録</a> を確認します。予備は 20% に戻りました。トレースは消えました。ルート、マップ、テストはそのまま残っています。</li>
+<li>
+<p><strong>Prepare Run</strong>を選択します。パスと初期スナップショットを確認の上、<strong>Run</strong>をクリックします。<a class="picture" href="../media/ja/session.png">セッション</a>を開き、<a class="picture" href="../media/ja/files.png">ファイル差分</a>を確認します。48のパルツと3つのストップがありますが、残存燃料は5%に過ぎません。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/ja/session.png" title="画像を開く"><img alt="2 · セッション履歴 · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/ja/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> セッション履歴 · Moonpost</figcaption></figure> <figure data-steps="2"><a class="shot" href="../media/ja/files.png" title="画像を開く"><img alt="2 · ファイル → 以前 / その後 / 差分" decoding="async" height="1584" loading="lazy" src="../media/ja/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> ファイル → 以前 / その後 / 差分</figcaption></figure></div>
+</li>
+<li>
+<p><code>flight.json</code> および <code>debug.trace</code> を選択します。<strong>プレビュー ロールバック… → セーフ</strong> を選択します。1つの置き換えと1つの削除が予想されます。他のパスが表示された場合はキャンセルします。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/ja/rollback.png" title="画像を開く"><img alt="3 · 安全なプレビュー（1つの置換と1つの削除）" decoding="async" height="1584" loading="lazy" src="../media/ja/rollback.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> 安全なプレビュー（1つの置換と1つの削除）</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Roll Back · 2</strong> を選択します。<a class="picture" href="../media/ja/result.png">ロールバック記録</a> を確認します。予備は 20% に戻りました。トレースは消えました。ルート、マップ、テストはそのまま残っています。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/ja/result.png" title="画像を開く"><img alt="4 · セッション履歴 · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/ja/result.png" width="2688"/></a><figcaption><bdi dir="ltr">4</bdi> セッション履歴 · Moonpost</figcaption></figure></div>
+</li>
 </ol>
-<p><a class="shot" href="../media/ja/rollback.png" title="画像を開く"><img alt="安全なプレビュー（1つの置換と1つの削除）" decoding="async" loading="lazy" src="../media/ja/rollback.png"/></a></p>
 <p><a class="picture" href="../media/ja/batch.png">Agent Pulse の進行中の変更セット</a>も確認できます。複数の実行をまとめるには、<strong>セッション履歴</strong> で選択してプレビューを確認します。安全モードは競合、記録の欠落、変更元が不明な項目をスキップします。別の方法を選ぶ前に編集の重複を確認してください。複数のエージェントで作業する前に復元ポイントを作成します。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/batch.png" title="画像を開く"><img alt="セッションを選択 → 変更を表示 → ロールバックをプレビュー" decoding="async" height="1044" loading="lazy" src="../media/ja/batch.png" width="1320"/></a><figcaption>セッションを選択 → 変更を表示 → ロールバックをプレビュー</figcaption></figure></div>
 </div>
         <footer><a href="#limits"><small>前へ</small><span>ロールバックに頼る前に</span></a><a href="#g-connect"><small>次へ</small><span>エージェントの自動保護</span></a></footer></article><article id="g-connect" data-nav="エージェントの自動保護" data-category="guides">
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">エージェントの自動保護</h1>
         <div class="text"><p><strong>設定 → 保護 → エージェントの自動保護</strong> · 接続済みエージェントではデフォルトで有効です。チェックを外すと自動記録とアドレス確認が一時停止します。再接続後も設定は維持されます。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/paused.png" title="画像を開く"><img alt="設定 → 保護 → エージェントの自動保護" decoding="async" height="1220" loading="lazy" src="../media/ja/paused.png" width="1544"/></a><figcaption>設定 → 保護 → エージェントの自動保護</figcaption></figure></div>
 <p>まず一時プロジェクトで連携を試します。エージェントに <code>check.txt</code> だけを作るよう依頼し、Guard で該当の記録を開きます。</p>
 <ol>
-<li><strong>設定 → 保護 → エージェントの自動保護 → 接続</strong> (⌘,). 使用するクライアントを接続し、新しいセッションを開始します。</li>
-<li><strong>チャネルを確認</strong>。接続を確認するだけで、スナップショットは作成されません。</li>
-<li>実際のプロジェクトで作業する前に、次の状態を確認します。<strong>スナップショットを作成済み</strong>.</li>
+<li>
+<p><strong>設定 → 保護 → エージェントの自動保護 → 接続</strong> (⌘,). 使用するクライアントを接続し、新しいセッションを開始します。</p>
+</li>
+<li>
+<p><strong>チャネルを確認</strong>。接続を確認するだけで、スナップショットは作成されません。</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/ja/protection.png" title="画像を開く"><img alt="1–2 · エージェントの自動保護" decoding="async" height="1220" loading="lazy" src="../media/ja/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">1–2</bdi> エージェントの自動保護</figcaption></figure></div>
+</li>
+<li>
+<p>実際のプロジェクトで作業する前に、次の状態を確認します。<strong>スナップショットを作成済み</strong>.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/ja/session.png" title="画像を開く"><img alt="3 · スナップショットを作成済み" decoding="async" height="1584" loading="lazy" src="../media/ja/session.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> スナップショットを作成済み</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-connect--1">クライアント</h3>
 <ul>
@@ -104,70 +138,120 @@
 <li><strong>Claude Code</strong> · 依頼と、停止、失敗またはセッション終了のイベントを確認します。</li>
 </ul>
 <p><strong>ログのみ · スナップショットなし</strong>。空き容量の設定を確認するか、小さなフォルダで試します。ログだけでは復元できません。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/space.png" title="画像を開く"><img alt="ログのみ · スナップショットなし" decoding="async" height="680" loading="lazy" src="../media/ja/space.png" width="1120"/></a><figcaption>ログのみ · スナップショットなし</figcaption></figure></div>
 <p><strong>接続解除</strong>。進行中の作業が終わってからクライアントの接続を解除します。</p>
-<p><a class="shot" href="../media/ja/protection.png" title="画像を開く"><img alt="エージェントの自動保護" decoding="async" loading="lazy" src="../media/ja/protection.png"/></a></p>
 </div>
         <footer><a href="#moonpost"><small>前へ</small><span>ルートを維持し、燃料の変更を元に戻す</span></a><a href="#g-run"><small>次へ</small><span>保護された実行</span></a></footer></article><article id="g-run" data-nav="保護された実行" data-category="guides">
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">保護された実行</h1>
         <div class="text"><p>リポジトリ外に空のフォルダを用意し、<code>touch check.txt</code> を 1 回実行します。新しいファイルが 1 つだけ作成されるはずです。</p>
 <ol>
-<li><strong>⌘N → フォルダを選択 → カスタムコマンド</strong>。鍵やパスワードを含まない対話不要のコマンドを使います。</li>
-<li><strong>他のフォルダを保護中</strong>。隠しファイルと追加のフォルダを確認します。</li>
-<li><strong>実行準備 → 実行</strong> → ファイル → 差分</li>
+<li>
+<p><strong>⌘N → フォルダを選択 → カスタムコマンド</strong>。鍵やパスワードを含まない対話不要のコマンドを使います。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/ja/launch.png" title="画像を開く"><img alt="1 · 保護された実行" decoding="async" height="1220" loading="lazy" src="../media/ja/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> 保護された実行</figcaption></figure></div>
+</li>
+<li>
+<p><strong>他のフォルダを保護中</strong>。隠しファイルと追加のフォルダを確認します。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/ja/folders.png" title="画像を開く"><img alt="2 · 他のフォルダを保護中" decoding="async" height="1220" loading="lazy" src="../media/ja/folders.png" width="1120"/></a><figcaption><bdi dir="ltr">2</bdi> 他のフォルダを保護中</figcaption></figure></div>
+</li>
+<li>
+<p><strong>実行準備 → 実行</strong> → ファイル → 差分</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/ja/files.png" title="画像を開く"><img alt="3 · ファイル → 以前 / その後 / 差分" decoding="async" height="1584" loading="lazy" src="../media/ja/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> ファイル → 以前 / その後 / 差分</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>設定 → インテグレーション → カスタムエージェントを追加</strong>。エージェントの実行ファイルを選びます。Node.js などの共通インタープリタでは無関係なプロセスも対象になる場合があります。</p>
 <p><strong>Cursor / GitHub Copilot</strong> · <strong>インテグレーション → イベント設定のコピー</strong>。内容を確認し、必要な項目をクライアントの設定に追加します。コピーだけでは反映されません。イベントだけではスナップショットも作成されません。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/integrations.png" title="画像を開く"><img alt="設定 → インテグレーション → カスタムエージェントを追加" decoding="async" height="1220" loading="lazy" src="../media/ja/integrations.png" width="1544"/></a><figcaption>設定 → インテグレーション → カスタムエージェントを追加</figcaption></figure></div>
 <p><strong>設定 → 監視中 → 背景でエージェントプロセスを検出</strong>。フォルダイベントは、ファイルを誰が変更したかを特定できません。変更を行う前に、復元ポイントを作成してください。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/monitoring.png" title="画像を開く"><img alt="設定 → 監視中 → 背景でエージェントプロセスを検出" decoding="async" height="1220" loading="lazy" src="../media/ja/monitoring.png" width="1544"/></a><figcaption>設定 → 監視中 → 背景でエージェントプロセスを検出</figcaption></figure></div>
 </div>
         <footer><a href="#g-connect"><small>前へ</small><span>エージェントの自動保護</span></a><a href="#g-activity"><small>次へ</small><span>アクティビティフィード</span></a></footer></article><article id="g-activity" data-nav="アクティビティフィード" data-category="guides">
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">アクティビティフィード</h1>
         <div class="text"><p>あるプロセスがファイルを読み、別のプロセスが同時にデータを送信したときは、関連を判断する前にそれぞれの起動元を確認します。</p>
 <ol>
-<li><strong>⇧⌘L → Agent Pulse → ツリー</strong>。PID で検索して子ノードを開きます。親プロセスと経過時間を確認します。</li>
-<li><strong>リソース</strong>。エージェントの総数には子プロセスも含まれます。棒の高さは各列の最大値に対して相対的です。</li>
-<li><strong>デスティネーション</strong>。矢印は通信の方向を示します。共通のアドレスはエージェント間の通信を確立しません。</li>
-<li><strong>⇧⌘A → アクティビティフィード → 15分 → 一時停止</strong>。表示だけが止まり、記録は続きます。</li>
-<li><strong>フラグ付き項目のみを表示</strong> · パス、エージェント、またはアドレス</li>
+<li>
+<p><strong>⇧⌘L → Agent Pulse → ツリー</strong>。PID で検索して子ノードを開きます。親プロセスと経過時間を確認します。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/ja/tree.png" title="画像を開く"><img alt="1 · Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/ja/tree.png" width="2688"/></a><figcaption><bdi dir="ltr">1</bdi> Agent Pulse</figcaption></figure></div>
+</li>
+<li>
+<p><strong>リソース</strong>。エージェントの総数には子プロセスも含まれます。棒の高さは各列の最大値に対して相対的です。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/ja/resources.png" title="画像を開く"><img alt="2 · リソース" decoding="async" height="1584" loading="lazy" src="../media/ja/resources.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> リソース</figcaption></figure></div>
+</li>
+<li>
+<p><strong>デスティネーション</strong>。矢印は通信の方向を示します。共通のアドレスはエージェント間の通信を確立しません。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/ja/destinations.png" title="画像を開く"><img alt="3 · デスティネーション" decoding="async" height="1440" loading="lazy" src="../media/ja/destinations.png" width="2160"/></a><figcaption><bdi dir="ltr">3</bdi> デスティネーション</figcaption></figure></div>
+</li>
+<li>
+<p><strong>⇧⌘A → アクティビティフィード → 15分 → 一時停止</strong>。表示だけが止まり、記録は続きます。</p>
+</li>
+<li>
+<p><strong>フラグ付き項目のみを表示</strong> · パス、エージェント、またはアドレス</p>
+<div class="screens"><figure data-steps="4–5"><a class="shot" href="../media/ja/activity.png" title="画像を開く"><img alt="4–5 · アクティビティフィード" decoding="async" height="1240" loading="lazy" src="../media/ja/activity.png" width="1900"/></a><figcaption><bdi dir="ltr">4–5</bdi> アクティビティフィード</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>ネットワーク → 今回の実行の診断</strong> · 受信 / 発信 / 接続 / インテグレーションリクエスト</p>
-<p><a class="shot" href="../media/ja/activity.png" title="画像を開く"><img alt="アクティビティフィード" decoding="async" loading="lazy" src="../media/ja/activity.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/ja/session.png" title="画像を開く"><img alt="ネットワーク → 今回の実行の診断" decoding="async" height="1584" loading="lazy" src="../media/ja/session.png" width="2688"/></a><figcaption>ネットワーク → 今回の実行の診断</figcaption></figure></div>
 </div>
         <footer><a href="#g-run"><small>前へ</small><span>保護された実行</span></a><a href="#pulse"><small>次へ</small><span>作業を進める</span></a></footer></article><article id="pulse" data-nav="作業を進める" data-category="guides">
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">作業を進める</h1>
-        <div class="text"><p><a class="shot" href="../media/ja/tree.png" title="画像を開く"><img alt="Kiro, RTK, セキュリティ匿名化機能とAgent Pulseの5つのワーカーブランチ" decoding="async" loading="lazy" src="../media/ja/tree.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/ja/tree.png" title="画像を開く"><img alt="Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/ja/tree.png" width="2688"/></a><figcaption>Agent Pulse</figcaption></figure></div>
 <p><strong>Agent Pulse</strong>で、ノードの親、観測された活動、時間、および利用可能なファイルまたはネットワーク情報を開きます。リプレイでは、KiroはRTKおよび匿名化ツールを経てCodex、Antigravity、Claude Code、および2つのローカルワーカーQwen3およびQwen4へデリゲートします。ダウンロード可能な演習では、1つのローカルコマンドで実行できます。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/processes.png" title="画像を開く"><img alt="Agent Pulse · PID" decoding="async" height="1560" loading="lazy" src="../media/ja/processes.png" width="2280"/></a><figcaption>Agent Pulse · PID</figcaption></figure> <figure><a class="shot" href="../media/ja/board.png" title="画像を開く"><img alt="Agent Pulse · 作業を進める" decoding="async" height="1600" loading="lazy" src="../media/ja/board.png" width="2400"/></a><figcaption>Agent Pulse · 作業を進める</figcaption></figure></div>
 <ul>
 <li>プロセスごとの<a class="picture" href="../media/ja/resources.png">リソース使用量</a>を比較します。Timelineを使用して、作業が重なっていた時間を確認し、Destinationsを使用して接続をグループ化できます。使用していないビューは、設定から非表示にできます。</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/ja/resources.png" title="画像を開く"><img alt="リソース" decoding="async" height="1584" loading="lazy" src="../media/ja/resources.png" width="2688"/></a><figcaption>リソース</figcaption></figure> <figure><a class="shot" href="../media/ja/timeline.png" title="画像を開く"><img alt="Agent Pulse · アクティビティフィード" decoding="async" height="1560" loading="lazy" src="../media/ja/timeline.png" width="2360"/></a><figcaption>Agent Pulse · アクティビティフィード</figcaption></figure> <figure><a class="shot" href="../media/ja/destinations.png" title="画像を開く"><img alt="デスティネーション" decoding="async" height="1440" loading="lazy" src="../media/ja/destinations.png" width="2160"/></a><figcaption>デスティネーション</figcaption></figure> <figure><a class="shot" href="../media/ja/views.png" title="画像を開く"><img alt="ショートカットと設定" decoding="async" height="1220" loading="lazy" src="../media/ja/views.png" width="1544"/></a><figcaption>ショートカットと設定</figcaption></figure></div>
+<ul>
 <li><a class="picture" href="../media/ja/statistics.png">Statistics</a>でカレンダーをエージェントおよびモデルでフィルタリングします。色はリーダーを識別し、強度は総活動を示します。入力、キャッシュされたトークン、出力、および報告されたクォータを比較します。RTK節約値は測定値が存在する場合にのみ推定値です。値が欠落している場合は、Guardが読み取りを実行していないことを意味します。</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/ja/statistics.png" title="画像を開く"><img alt="統計" decoding="async" height="1872" loading="lazy" src="../media/ja/statistics.png" width="2420"/></a><figcaption>統計</figcaption></figure></div>
+<ul>
 <li><a class="picture" href="../media/ja/suspicious.png">要確認のアクティビティ</a>と<a class="picture" href="../media/ja/skills.png">スキル</a>を確認します。ダウンロードした内容を直接インタープリタに渡す処理は調査が必要です。スキルを削除する前に入手元、ファイル、呼び出し元を調べてください。警告だけでは意図は判断できません。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/ja/suspicious.png" title="画像を開く"><img alt="セキュリティ → 活動" decoding="async" height="1220" loading="lazy" src="../media/ja/suspicious.png" width="1860"/></a><figcaption>セキュリティ → 活動</figcaption></figure> <figure><a class="shot" href="../media/ja/skills.png" title="画像を開く"><img alt="スキル" decoding="async" height="1220" loading="lazy" src="../media/ja/skills.png" width="1860"/></a><figcaption>スキル</figcaption></figure></div>
 </div>
         <footer><a href="#g-activity"><small>前へ</small><span>アクティビティフィード</span></a><a href="#replay"><small>次へ</small><span>リプレイ</span></a></footer></article><article id="replay" data-nav="リプレイ" data-category="guides">
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">リプレイ</h1>
         <div class="text"><p><strong>すべてのグループ → アプリ別</strong> · 全グループを比較するか、アプリ別にプロセスをまとめます。2つの PID が同じチャットに属する場合があります。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/board.png" title="画像を開く"><img alt="Agent Pulse · 作業を進める" decoding="async" height="1600" loading="lazy" src="../media/ja/board.png" width="2400"/></a><figcaption>Agent Pulse · 作業を進める</figcaption></figure></div>
 <p><strong>⌥⌘L</strong> · <strong>フルスクリーンで監視</strong> · まず表示するディスプレイにウインドウを移動します。Esc で戻ります。</p>
 <h3 id="replay--1">Agent Pulse → マップ → リプレイ</h3>
 <p>エージェント、プロジェクト、チャンネルを選びます。タイムラインをクリックするか、フォーカスした状態で ← と → を使います。スペースで再生と一時停止を切り替えます。表示を変えても位置は維持されます。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/replay.png" title="画像を開く"><img alt="リプレイ" decoding="async" height="1420" loading="lazy" src="../media/ja/replay.png" width="2360"/></a><figcaption>リプレイ</figcaption></figure></div>
 <p><strong>リスクで一時停止</strong> · マークの付いたイベントで再生を一時停止します。記録は続きます。</p>
 <p><strong>ブックマークを追加 → ブックマーク</strong> · 現在のイベントを保存し、隣のメニューから戻れます。履歴を消去するとブックマークも消えます。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/clock.png" title="画像を開く"><img alt="リプレイ" decoding="async" height="1264" loading="lazy" src="../media/ja/clock.png" width="2260"/></a><figcaption>リプレイ</figcaption></figure></div>
 <h3 id="replay--2">選択区間</h3>
 <p><strong>比較 → イベント</strong> · A と B を指定するか、Shift を押してドラッグします。イベントのフィルタでリストを絞ります。区間内で利用可能な最初と最後のスナップショットを比較します。差分から編集者や時刻は特定できません。</p>
 <p><strong>比較 → スナップショット → ロールバックをプレビュー</strong> · メインウインドウで両方のスナップショットを持つ完全なセッションを選びます。イベントフィルタでファイルは絞られません。パスを確認し、残す変更のチェックを外してから承認します。Guard は競合をスキップします。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/interval.png" title="画像を開く"><img alt="比較 → イベント" decoding="async" height="1020" loading="lazy" src="../media/ja/interval.png" width="1360"/></a><figcaption>比較 → イベント</figcaption></figure></div>
 <p><strong>報告</strong> · 選択区間または表示中の範囲を PDF や TXT に書き出します。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/summary.png" title="画像を開く"><img alt="統計 · PDF" decoding="async" height="1252" loading="lazy" src="../media/ja/summary.png" width="1840"/></a><figcaption>統計 · PDF</figcaption></figure></div>
 </div>
         <footer><a href="#pulse"><small>前へ</small><span>作業を進める</span></a><a href="#g-history"><small>次へ</small><span>セッション履歴</span></a></footer></article><article id="g-history" data-nav="セッション履歴" data-category="guides">
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">セッション履歴</h1>
         <div class="text"><p>2 つのエージェントが <code>route.json</code> を変更した場合は両方を一時停止し、自分の変更を別の場所に保存します。</p>
 <ol>
-<li><strong>⌘2 → ⌘F</strong> · プロジェクト、ファイル、エージェント、または PID. スナップショットが取られていないセッションはログに記録されています。ファイルが変更されなかったことを確認できません。</li>
-<li><strong>マップ変更</strong> → <code>route.json</code></li>
-<li><strong>ファイル → 以前 / その後 / 差分</strong>。後の編集に残したい変更が含まれるか確認します。</li>
-<li><strong>セッションを選択 → 変更を表示 → ロールバックをプレビュー</strong> (⇧⌘R). 両方の実行を選びます。フィルタを解除し、削除も含めて選択したすべてのパスを確認してから確定します。</li>
+<li>
+<p><strong>⌘2 → ⌘F</strong> · プロジェクト、ファイル、エージェント、または PID. スナップショットが取られていないセッションはログに記録されています。ファイルが変更されなかったことを確認できません。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/ja/history.png" title="画像を開く"><img alt="1 · セッション履歴" decoding="async" height="1470" loading="lazy" src="../media/ja/history.png" width="2300"/></a><figcaption><bdi dir="ltr">1</bdi> セッション履歴</figcaption></figure></div>
+</li>
+<li>
+<p><strong>マップ変更</strong> → <code>route.json</code></p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/ja/session.png" title="画像を開く"><img alt="2 · マップ変更" decoding="async" height="1584" loading="lazy" src="../media/ja/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> マップ変更</figcaption></figure></div>
+</li>
+<li>
+<p><strong>ファイル → 以前 / その後 / 差分</strong>。後の編集に残したい変更が含まれるか確認します。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/ja/files.png" title="画像を開く"><img alt="3 · ファイル → 以前 / その後 / 差分" decoding="async" height="1584" loading="lazy" src="../media/ja/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> ファイル → 以前 / その後 / 差分</figcaption></figure></div>
+</li>
+<li>
+<p><strong>セッションを選択 → 変更を表示 → ロールバックをプレビュー</strong> (⇧⌘R). 両方の実行を選びます。フィルタを解除し、削除も含めて選択したすべてのパスを確認してから確定します。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/ja/batch.png" title="画像を開く"><img alt="4 · セッションを選択 → 変更を表示 → ロールバックをプレビュー" decoding="async" height="1044" loading="lazy" src="../media/ja/batch.png" width="1320"/></a><figcaption><bdi dir="ltr">4</bdi> セッションを選択 → 変更を表示 → ロールバックをプレビュー</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-history--1">ロールバックをプレビュー</h3>
 <ul>
@@ -175,18 +259,31 @@
 <li><strong>編集をマージ</strong>。両立するテキスト編集を残し、競合が残るファイルは除外します。</li>
 <li><strong>完全に復元</strong>。各プロジェクトで選択したパスを、選択中の最初のセッション開始時に戻します。新しい変更を上書きするおそれがあります。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/ja/rollback.png" title="画像を開く"><img alt="セッション履歴" decoding="async" height="1584" loading="lazy" src="../media/ja/rollback.png" width="2688"/></a><figcaption>セッション履歴</figcaption></figure></div>
 <p><strong>ロールバックを取り消す</strong>。ロールバックを取り消すには、新しい記録を開き、逆の操作の計画を確認して確定します。プロジェクトが複数ある場合は記録ごとに確認します。</p>
-<p><a class="shot" href="../media/ja/files.png" title="画像を開く"><img alt="セッション履歴" decoding="async" loading="lazy" src="../media/ja/files.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/ja/result.png" title="画像を開く"><img alt="セッション履歴 · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/ja/result.png" width="2688"/></a><figcaption>セッション履歴 · Moonpost</figcaption></figure></div>
 </div>
         <footer><a href="#replay"><small>前へ</small><span>リプレイ</span></a><a href="#g-points"><small>次へ</small><span>復元ポイント</span></a></footer></article><article id="g-points" data-nav="復元ポイント" data-category="guides">
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">復元ポイント</h1>
         <div class="text"><p>移行前の状態を保存します。名前には日付を付けます。</p>
 <ol>
-<li><strong>⇧⌘S → リカバリーポイント名 → リカバリーポイントを保存</strong>。書き込みがすべて終わるまで待ちます。フォルダとスキップされた項目を確認します。</li>
-<li><strong>復元ポイント → Mac と比較</strong>。移行後に差分を調べ、復元したいパスだけを選びます。</li>
-<li><strong>設定 → ストレージ → Guardが実行中時にスケジュール → スケジュール用のフォルダを選択</strong>。間隔を選び、Guard は起動したままにします。</li>
-<li><strong>外部ストレージを選択</strong>。内蔵ディスクと同容量以上の対応ドライブを使います。以前のバージョンを読む間は接続しておきます。</li>
+<li>
+<p><strong>⇧⌘S → リカバリーポイント名 → リカバリーポイントを保存</strong>。書き込みがすべて終わるまで待ちます。フォルダとスキップされた項目を確認します。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/ja/point.png" title="画像を開く"><img alt="1 · 復元ポイント" decoding="async" height="680" loading="lazy" src="../media/ja/point.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> 復元ポイント</figcaption></figure></div>
+</li>
+<li>
+<p><strong>復元ポイント → Mac と比較</strong>。移行後に差分を調べ、復元したいパスだけを選びます。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/ja/files.png" title="画像を開く"><img alt="2 · ファイル → 以前 / その後 / 差分" decoding="async" height="1584" loading="lazy" src="../media/ja/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> ファイル → 以前 / その後 / 差分</figcaption></figure></div>
+</li>
+<li>
+<p><strong>設定 → ストレージ → Guardが実行中時にスケジュール → スケジュール用のフォルダを選択</strong>。間隔を選び、Guard は起動したままにします。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/ja/storage.png" title="画像を開く"><img alt="3 · 設定 → ストレージ → データの管理" decoding="async" height="1220" loading="lazy" src="../media/ja/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> 設定 → ストレージ → データの管理</figcaption></figure></div>
+</li>
+<li>
+<p><strong>外部ストレージを選択</strong>。内蔵ディスクと同容量以上の対応ドライブを使います。以前のバージョンを読む間は接続しておきます。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/ja/drives.png" title="画像を開く"><img alt="4 · 外部ストレージを選択" decoding="async" height="1220" loading="lazy" src="../media/ja/drives.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> 外部ストレージを選択</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Time Machine バックアップを開始</strong>。システム設定 で Time Machine ディスクを設定してください。Guard の復元ポイントは独立して動作します。</p>
 </div>
@@ -195,77 +292,138 @@
         <h1 tabindex="-1">Guard の履歴</h1>
         <div class="text"><p>別の Mac に移る前に記録を終了し、保存済みのバージョンがあるドライブを接続します。</p>
 <ol>
-<li><strong>設定 → ストレージ → データの管理</strong> · Guard の履歴</li>
-<li><strong>書き出す → キーを保存しました → フォルダを選択してエクスポート</strong>。プロジェクトの外にアーカイブを保存します。</li>
-<li><strong>読み込む → アーカイブを選択 → アーカイブキー → アーカイブの検証</strong>。鍵とアーカイブは別々に保管します。履歴を消去する前にアーカイブを検証します。</li>
-<li><strong>インポート</strong>。自分のアーカイブだけを読み込みます。プロジェクトは変更されません。</li>
+<li>
+<p><strong>設定 → ストレージ → データの管理</strong> · Guard の履歴</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/ja/storage.png" title="画像を開く"><img alt="1 · 設定 → ストレージ → データの管理" decoding="async" height="1220" loading="lazy" src="../media/ja/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">1</bdi> 設定 → ストレージ → データの管理</figcaption></figure> <figure data-steps="1"><a class="shot" href="../media/ja/archive.png" title="画像を開く"><img alt="1 · Guard の履歴" decoding="async" height="1096" loading="lazy" src="../media/ja/archive.png" width="1132"/></a><figcaption><bdi dir="ltr">1</bdi> Guard の履歴</figcaption></figure></div>
+</li>
+<li>
+<p><strong>書き出す → キーを保存しました → フォルダを選択してエクスポート</strong>。プロジェクトの外にアーカイブを保存します。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/ja/export.png" title="画像を開く"><img alt="2 · 書き出す → キーを保存しました → フォルダを選択してエクスポート" decoding="async" height="1096" loading="lazy" src="../media/ja/export.png" width="1132"/></a><figcaption><bdi dir="ltr">2</bdi> 書き出す → キーを保存しました → フォルダを選択してエクスポート</figcaption></figure></div>
+</li>
+<li>
+<p><strong>読み込む → アーカイブを選択 → アーカイブキー → アーカイブの検証</strong>。鍵とアーカイブは別々に保管します。履歴を消去する前にアーカイブを検証します。</p>
+</li>
+<li>
+<p><strong>インポート</strong>。自分のアーカイブだけを読み込みます。プロジェクトは変更されません。</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/ja/import.png" title="画像を開く"><img alt="3–4 · 読み込む → アーカイブを選択 → アーカイブキー → アーカイブの検証" decoding="async" height="1096" loading="lazy" src="../media/ja/import.png" width="1132"/></a><figcaption><bdi dir="ltr">3–4</bdi> 読み込む → アーカイブを選択 → アーカイブキー → アーカイブの検証</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>全てをクリア</strong>。固定した復元ポイントと接続中のドライブにある関連バージョンも消去されます。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/clear.png" title="画像を開く"><img alt="全てをクリア" decoding="async" height="1096" loading="lazy" src="../media/ja/clear.png" width="1132"/></a><figcaption>全てをクリア</figcaption></figure></div>
 </div>
         <footer><a href="#g-points"><small>前へ</small><span>復元ポイント</span></a><a href="#g-rules"><small>次へ</small><span>エージェント用ファイアウォール</span></a></footer></article><article id="g-rules" data-nav="エージェント用ファイアウォール" data-category="guides">
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">エージェント用ファイアウォール</h1>
         <div class="text"><p>実際のサービスの許可期間を決める前に、架空のドメインで動作を確認します。</p>
 <ol>
-<li><strong>セキュリティ → エージェント用ファイアウォール → スマート保護</strong>。保護対象は対応ツールの呼び出しと管理対象トンネルに限られます。</li>
-<li><strong>リスクリスト → 確認する</strong>。<code>orbit.example</code> を追加します。このルールは <code>data.orbit.example</code> にも適用されます。</li>
-<li><strong>今回のみ許可 / 現在のセッション</strong>。呼び出しまたは接続 1 回、またはターンや保護された実行の終了まで有効です。</li>
-<li><strong>例外 → 削除</strong>。明示的なブロックが優先されます。</li>
+<li>
+<p><strong>セキュリティ → エージェント用ファイアウォール → スマート保護</strong>。保護対象は対応ツールの呼び出しと管理対象トンネルに限られます。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/ja/firewall.png" title="画像を開く"><img alt="1 · エージェント用ファイアウォール" decoding="async" height="1220" loading="lazy" src="../media/ja/firewall.png" width="1860"/></a><figcaption><bdi dir="ltr">1</bdi> エージェント用ファイアウォール</figcaption></figure></div>
+</li>
+<li>
+<p><strong>リスクリスト → 確認する</strong>。<code>orbit.example</code> を追加します。このルールは <code>data.orbit.example</code> にも適用されます。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/ja/threats.png" title="画像を開く"><img alt="2 · リスクリスト → 確認する" decoding="async" height="1220" loading="lazy" src="../media/ja/threats.png" width="1860"/></a><figcaption><bdi dir="ltr">2</bdi> リスクリスト → 確認する</figcaption></figure></div>
+</li>
+<li>
+<p><strong>今回のみ許可 / 現在のセッション</strong>。呼び出しまたは接続 1 回、またはターンや保護された実行の終了まで有効です。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/ja/prompt.png" title="画像を開く"><img alt="3 · 今回のみ許可 / 現在のセッション" decoding="async" height="780" loading="lazy" src="../media/ja/prompt.png" width="1248"/></a><figcaption><bdi dir="ltr">3</bdi> 今回のみ許可 / 現在のセッション</figcaption></figure></div>
+</li>
+<li>
+<p><strong>例外 → 削除</strong>。明示的なブロックが優先されます。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/ja/access.png" title="画像を開く"><img alt="4 · 例外 → 削除" decoding="async" height="1030" loading="lazy" src="../media/ja/access.png" width="1170"/></a><figcaption><bdi dir="ltr">4</bdi> 例外 → 削除</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>ルールを追加 → デスティネーション → ポート → 時間経過</strong> · 1時間 / 24時間</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/firewall.png" title="画像を開く"><img alt="ルールを追加 → デスティネーション → ポート → 時間経過" decoding="async" height="1220" loading="lazy" src="../media/ja/firewall.png" width="1860"/></a><figcaption>ルールを追加 → デスティネーション → ポート → 時間経過</figcaption></figure></div>
 <p><strong>リスクリスト → ファイル</strong> · 読み込む / 個人リストをエクスポート / 全リストをエクスポート</p>
 <p><strong>HaGeZi TIF Mini</strong> · ダウンロード → 適用 → 8時間ごとに更新</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/threats.png" title="画像を開く"><img alt="HaGeZi TIF Mini" decoding="async" height="1220" loading="lazy" src="../media/ja/threats.png" width="1860"/></a><figcaption>HaGeZi TIF Mini</figcaption></figure></div>
 <p><strong>HTTPSの管理 → 接続を閉じる</strong>。保護されたコマンドには認証付き CONNECT プロキシに対応するクライアントを使います。これは転送を中断する可能性があります。エージェントは再接続できます</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/connection.png" title="画像を開く"><img alt="HTTPSの管理 → 接続を閉じる" decoding="async" height="1030" loading="lazy" src="../media/ja/connection.png" width="800"/></a><figcaption>HTTPSの管理 → 接続を閉じる</figcaption></figure></div>
 <p><strong>エージェントのブロックリスト → フォルダをブロック</strong>。次回の保護された実行からフォルダと中身がブロックされます。保護された起動中のすべてのエージェントにルールが適用されます。その他のアプリの権限は変更されません。</p>
-<p><a class="shot" href="../media/ja/access.png" title="画像を開く"><img alt="エージェント用ファイアウォール" decoding="async" loading="lazy" src="../media/ja/access.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/ja/blocks.png" title="画像を開く"><img alt="エージェントのブロックリスト → フォルダをブロック" decoding="async" height="1030" loading="lazy" src="../media/ja/blocks.png" width="1170"/></a><figcaption>エージェントのブロックリスト → フォルダをブロック</figcaption></figure></div>
 </div>
         <footer><a href="#g-storage"><small>前へ</small><span>Guard の履歴</span></a><a href="#firewall"><small>次へ</small><span>進行可能なリクエストを決定する</span></a></footer></article><article id="firewall" data-nav="進行可能なリクエストを決定する" data-category="guides">
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">進行可能なリクエストを決定する</h1>
-        <div class="text"><p><a class="shot" href="../media/ja/prompt.png" title="画像を開く"><img alt="フィクションのサブドメインの要求は親ドメインと一致する" decoding="async" loading="lazy" src="../media/ja/prompt.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/ja/prompt.png" title="画像を開く"><img alt="フィクションのサブドメインの要求は親ドメインと一致する" decoding="async" height="780" loading="lazy" src="../media/ja/prompt.png" width="1248"/></a><figcaption>フィクションのサブドメインの要求は親ドメインと一致する</figcaption></figure></div>
 <p><strong>セキュリティ → エージェントファイアウォール</strong>で <strong>スマート保護</strong> を選択します。<strong>セキュリティ → リスクリスト</strong>で <strong>確認</strong> を選択します。<a class="picture" href="../media/ja/threats.png">目的地リスト</a>を開き、<code>orbit.example</code> を追加し、サポートされるツール呼び出し用のプロンプトポリシーを設定します。この例では <code>data.orbit.example</code> がルールに一致します。このセッション中に呼び出しをブロックまたは許可する、または保存されたルールを通じて処理できます。必要なときにない場合、既に設定された例外を削除します。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/firewall.png" title="画像を開く"><img alt="エージェント用ファイアウォール" decoding="async" height="1220" loading="lazy" src="../media/ja/firewall.png" width="1860"/></a><figcaption>エージェント用ファイアウォール</figcaption></figure> <figure><a class="shot" href="../media/ja/threats.png" title="画像を開く"><img alt="リスクリスト → 確認する" decoding="async" height="1220" loading="lazy" src="../media/ja/threats.png" width="1860"/></a><figcaption>リスクリスト → 確認する</figcaption></figure></div>
 <ul>
 <li><strong>Monitoring</strong>を使用してマッチを観察し、未知の目的地については<strong>Ask First</strong>で確認し、必要な許可のみを明示的に許可する<strong>Lockdown</strong>で制限します。ルールを目的のホスト、ポート、エージェント、および期間にスコープを絞ります。<strong>File</strong>を使用してリストのインポートまたはエクスポートを行います。URLはそのホストだけを貢献します。自動リフレッシュを有効にする前に、オプションのHaGeZiリストを確認してください。</li>
 <li>互換性のある保護されたコマンドを有効にするには、<strong>HTTPSの管理</strong>を設定します。クライアントは認証済みのCONNECTプロキシが必要です。<a class="picture" href="../media/ja/connection.png">接続を閉じる</a> により、管理されたフローが終了します。ブロックルールを追加して、新たな保護された接続を防ぎます。図はシミュレートされたフローを使用しています。</li>
 <li><a class="picture" href="../media/ja/access.png">ファイルとフォルダのルール</a>は個別に確認します。エージェントを起動する前に、<a class="picture" href="../media/ja/firewall.png">現在の保護モード</a>を確認してください。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/ja/connection.png" title="画像を開く"><img alt="HTTPSの管理 → 接続を閉じる" decoding="async" height="1030" loading="lazy" src="../media/ja/connection.png" width="800"/></a><figcaption>HTTPSの管理 → 接続を閉じる</figcaption></figure> <figure><a class="shot" href="../media/ja/access.png" title="画像を開く"><img alt="例外 → 削除" decoding="async" height="1030" loading="lazy" src="../media/ja/access.png" width="1170"/></a><figcaption>例外 → 削除</figcaption></figure></div>
 <p><strong>このビルドにはシステム全体のネットワークフィルタはありません。</strong> ルールの対象は、対応するクライアントのフックと管理対象のトンネルです。それ以外の通信は通過する場合があります。組織のセキュリティツール、VPN、デバイス管理は有効なままにしてください。</p>
 </div>
         <footer><a href="#g-rules"><small>前へ</small><span>エージェント用ファイアウォール</span></a><a href="#g-skills"><small>次へ</small><span>スキル</span></a></footer></article><article id="g-skills" data-nav="スキル" data-category="guides">
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">スキル</h1>
         <div class="text"><p>見慣れないスクリプトが実行されたら、イベントのスキルのパスとインストール済みのコピーを照合します。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/groups.png" title="画像を開く"><img alt="スキル" decoding="async" height="1184" loading="lazy" src="../media/ja/groups.png" width="1340"/></a><figcaption>スキル</figcaption></figure></div>
 <ol>
-<li><strong>⇧⌘K → スキル → ライブラリ</strong> · スキルを検索</li>
-<li><strong>セキュリティ → スキル → 今すぐ確認</strong>。Guard はインストラクションやスクリプトをローカルで検証し、実行せずに確認します。コンテキストでのフラグの確認を行います。一致が見つからないスキャンでは安全性を保証できません。</li>
-<li><strong>開始時にスキャン</strong>。警告を開き、該当行の前後とスキップされたファイルを確認します。</li>
-<li><strong>ライブラリ → 削除（ゴミ箱へ）</strong>。スキルの使用が終わるまで待ちます。削除はフォルダ全体と共有する全エージェントに影響します。必要に応じてゴミ箱から戻します。</li>
+<li>
+<p><strong>⇧⌘K → スキル → ライブラリ</strong> · スキルを検索</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/ja/library.png" title="画像を開く"><img alt="1 · ⇧⌘K → スキル → ライブラリ" decoding="async" height="1530" loading="lazy" src="../media/ja/library.png" width="1724"/></a><figcaption><bdi dir="ltr">1</bdi> ⇧⌘K → スキル → ライブラリ</figcaption></figure></div>
+</li>
+<li>
+<p><strong>セキュリティ → スキル → 今すぐ確認</strong>。Guard はインストラクションやスクリプトをローカルで検証し、実行せずに確認します。コンテキストでのフラグの確認を行います。一致が見つからないスキャンでは安全性を保証できません。</p>
+</li>
+<li>
+<p><strong>開始時にスキャン</strong>。警告を開き、該当行の前後とスキップされたファイルを確認します。</p>
+<div class="screens"><figure data-steps="2–3"><a class="shot" href="../media/ja/skills.png" title="画像を開く"><img alt="2–3 · スキル" decoding="async" height="1220" loading="lazy" src="../media/ja/skills.png" width="1860"/></a><figcaption><bdi dir="ltr">2–3</bdi> スキル</figcaption></figure></div>
+</li>
+<li>
+<p><strong>ライブラリ → 削除（ゴミ箱へ）</strong>。スキルの使用が終わるまで待ちます。削除はフォルダ全体と共有する全エージェントに影響します。必要に応じてゴミ箱から戻します。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/ja/library.png" title="画像を開く"><img alt="4 · ⇧⌘K → スキル → ライブラリ" decoding="async" height="1530" loading="lazy" src="../media/ja/library.png" width="1724"/></a><figcaption><bdi dir="ltr">4</bdi> ⇧⌘K → スキル → ライブラリ</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>セキュリティ → 活動</strong> · ダウンロードをインタプリタにパイプ送信 / スタートアップまたはハックの変更 / リスクリスト内のアドレス</p>
-<p><a class="shot" href="../media/ja/skills.png" title="画像を開く"><img alt="スキル" decoding="async" loading="lazy" src="../media/ja/skills.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/ja/suspicious.png" title="画像を開く"><img alt="セキュリティ → 活動" decoding="async" height="1220" loading="lazy" src="../media/ja/suspicious.png" width="1860"/></a><figcaption>セキュリティ → 活動</figcaption></figure></div>
 </div>
         <footer><a href="#firewall"><small>前へ</small><span>進行可能なリクエストを決定する</span></a><a href="#g-reports"><small>次へ</small><span>統計</span></a></footer></article><article id="g-reports" data-nav="統計" data-category="guides">
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">統計</h1>
         <div class="text"><p>使用量が急増したら、同じ日の集計をキャッシュ済み入力の有無で比較します。</p>
 <ol>
-<li><strong>⇧⌘U → エージェントおよびモデル → キャッシュを除外</strong>。ターゲットトークン数が存在しない場合、カレンダーの「セッション」を選択してください。</li>
-<li><strong>活動カレンダー → 日々 / 週別 / 累計</strong> · ランクを表示</li>
-<li><strong>データソースとクォータ</strong>。利用枠は選択期間に依存しません。</li>
-<li><strong>報告 → 内容を報告 → チャートの表示 → PDF / TXT</strong></li>
+<li>
+<p><strong>⇧⌘U → エージェントおよびモデル → キャッシュを除外</strong>。ターゲットトークン数が存在しない場合、カレンダーの「セッション」を選択してください。</p>
+</li>
+<li>
+<p><strong>活動カレンダー → 日々 / 週別 / 累計</strong> · ランクを表示</p>
+</li>
+<li>
+<p><strong>データソースとクォータ</strong>。利用枠は選択期間に依存しません。</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/ja/statistics.png" title="画像を開く"><img alt="1–3 · 統計" decoding="async" height="1872" loading="lazy" src="../media/ja/statistics.png" width="2420"/></a><figcaption><bdi dir="ltr">1–3</bdi> 統計</figcaption></figure></div>
+</li>
+<li>
+<p><strong>報告 → 内容を報告 → チャートの表示 → PDF / TXT</strong></p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/ja/summary.png" title="画像を開く"><img alt="4 · 統計 · PDF" decoding="async" height="1252" loading="lazy" src="../media/ja/summary.png" width="1840"/></a><figcaption><bdi dir="ltr">4</bdi> 統計 · PDF</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>概要 → 報告 → 完全報告</strong>。必要な項目またはレポート全体を選びます。共有前にプレビューを確認します。</p>
-<p><a class="shot" href="../media/ja/statistics.png" title="画像を開く"><img alt="統計" decoding="async" loading="lazy" src="../media/ja/statistics.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/ja/text.png" title="画像を開く"><img alt="統計 · TXT" decoding="async" height="1140" loading="lazy" src="../media/ja/text.png" width="1320"/></a><figcaption>統計 · TXT</figcaption></figure></div>
 </div>
         <footer><a href="#g-skills"><small>前へ</small><span>スキル</span></a><a href="#g-isolation"><small>次へ</small><span>イソレーション</span></a></footer></article><article id="g-isolation" data-nav="イソレーション" data-category="guides">
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">イソレーション</h1>
         <div class="text"><p>64 GiB のゲストディスクと作業用コピーの領域を確保します。機密情報を含まないテスト用プロジェクトを使います。</p>
 <ol>
-<li><strong>イソレーション → IPSW から作成 → 空のフォルダ → ベースシステムの設定</strong>。ツールをインストールしてゲストをシャットダウンします。</li>
-<li><strong>プロジェクトを選択 → 分離コピーを実行</strong>。<code>Input</code> の隠しファイルを確認し、ゲスト内でエージェントを実行します。結果を <code>Export/Project</code> または <code>Export/Other</code> に保存してゲストをシャットダウンします。</li>
-<li><strong>選択内容を確認 → プロジェクトのファイルのみ</strong>。相対パスと読み込み計画を確認してから確定します。</li>
-<li><strong>すべての変更 → その他の結果を保存する場所を選択</strong>。追加の結果には別のフォルダを選びます。</li>
+<li>
+<p><strong>イソレーション → IPSW から作成 → 空のフォルダ → ベースシステムの設定</strong>。ツールをインストールしてゲストをシャットダウンします。</p>
+</li>
+<li>
+<p><strong>プロジェクトを選択 → 分離コピーを実行</strong>。<code>Input</code> の隠しファイルを確認し、ゲスト内でエージェントを実行します。結果を <code>Export/Project</code> または <code>Export/Other</code> に保存してゲストをシャットダウンします。</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/ja/isolation.png" title="画像を開く"><img alt="1–2 · イソレーション → IPSW から作成 → 空のフォルダ → ベースシステムの設定" decoding="async" height="1260" loading="lazy" src="../media/ja/isolation.png" width="1240"/></a><figcaption><bdi dir="ltr">1–2</bdi> イソレーション → IPSW から作成 → 空のフォルダ → ベースシステムの設定</figcaption></figure></div>
+</li>
+<li>
+<p><strong>選択内容を確認 → プロジェクトのファイルのみ</strong>。相対パスと読み込み計画を確認してから確定します。</p>
+</li>
+<li>
+<p><strong>すべての変更 → その他の結果を保存する場所を選択</strong>。追加の結果には別のフォルダを選びます。</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/ja/guest-import.png" title="画像を開く"><img alt="3–4 · 選択内容を確認 → プロジェクトのファイルのみ" decoding="async" height="1260" loading="lazy" src="../media/ja/guest-import.png" width="1240"/></a><figcaption><bdi dir="ltr">3–4</bdi> 選択内容を確認 → プロジェクトのファイルのみ</figcaption></figure></div>
+</li>
 </ol>
 </div>
         <footer><a href="#g-reports"><small>前へ</small><span>統計</span></a><a href="#g-recovery"><small>次へ</small><span>動作チェック</span></a></footer></article><article id="g-recovery" data-nav="動作チェック" data-category="guides">
@@ -273,10 +431,20 @@
         <h1 tabindex="-1">動作チェック</h1>
         <div class="text"><p>エージェントは表示されても有効なスナップショットがない場合は、次の依頼の前に保護の状態を確認します。</p>
 <ol>
-<li><strong>設定 → 動作チェック → 保護スコア · 24時間</strong>。完了した自動記録のうち、完全なスナップショットがある割合です。</li>
-<li><strong>復元テスト</strong>。テストには一時プロジェクトを使います。テストが成功しても過去のスナップショットは検証されません。</li>
-<li><strong>歴史とキーチェイン</strong>。キーとジャーナルへのアクセスを確認します。</li>
-<li><strong>ディアグノスティクスのエクスポート</strong>。結果と数値のみを確認してください。パスやファイル内容、キーは含めません。</li>
+<li>
+<p><strong>設定 → 動作チェック → 保護スコア · 24時間</strong>。完了した自動記録のうち、完全なスナップショットがある割合です。</p>
+</li>
+<li>
+<p><strong>復元テスト</strong>。テストには一時プロジェクトを使います。テストが成功しても過去のスナップショットは検証されません。</p>
+</li>
+<li>
+<p><strong>歴史とキーチェイン</strong>。キーとジャーナルへのアクセスを確認します。</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/ja/health.png" title="画像を開く"><img alt="1–3 · 動作チェック" decoding="async" height="1220" loading="lazy" src="../media/ja/health.png" width="1544"/></a><figcaption><bdi dir="ltr">1–3</bdi> 動作チェック</figcaption></figure></div>
+</li>
+<li>
+<p><strong>ディアグノスティクスのエクスポート</strong>。結果と数値のみを確認してください。パスやファイル内容、キーは含めません。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/ja/diagnostics.png" title="画像を開く"><img alt="4 · JSON · 動作チェック" decoding="async" height="1220" loading="lazy" src="../media/ja/diagnostics.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> JSON · 動作チェック</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>設定 → 動作チェック → レイアウトをエクスポート / アピアランスのインポート</strong></p>
 </div>
@@ -284,12 +452,15 @@
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Veilとペアで使用</h1>
         <div class="text"><p>Veilでマスクされたコピーを作成し、Guardの保護を有効にし、Agent Pulseでセッションを検証します。<a class="picture" href="../media/ja/handoff.png">手渡しの確認</a>で報告されたコマンド、元のリソースへのアクセス試行、および拒否を確認します。別々のCodexの例では3つのコマンド、1回の元のリソースへのアクセス試行、1回の拒否が記録されています。アクセス回数はクライアントが報告したパスに依存します。Veilで復元された名前を確認し、提案を別途保存します。自社リポジトリにどの内容をコミットするかを決定してください。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/handoff.png" title="画像を開く"><img alt="AI Integrity Guard · Agent Pulse" decoding="async" height="1360" loading="lazy" src="../media/ja/handoff.png" width="2280"/></a><figcaption>AI Integrity Guard · Agent Pulse</figcaption></figure></div>
 </div>
         <footer><a href="#g-recovery"><small>前へ</small><span>動作チェック</span></a><a href="#recovery"><small>次へ</small><span>回復のパスを確保してください</span></a></footer></article><article id="recovery" data-nav="回復のパスを確保してください" data-category="guides">
         <div class="crumb"><span>操作ガイド</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">回復のパスを確保してください</h1>
         <div class="text"><p><strong>復元ポイント</strong>では、長期間のタスク前にフォルダの現在の状態を保存できます。<strong>設定 → ストレージ</strong>で、保持期間や空き容量を確認、または外部ストレージを選択できます。スケジュールされたスナップショットは、Guardが実行されている必要があります。Time Machineバックアップは、別途の復元オプションです。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/point.png" title="画像を開く"><img alt="復元ポイント" decoding="async" height="680" loading="lazy" src="../media/ja/point.png" width="1120"/></a><figcaption>復元ポイント</figcaption></figure> <figure><a class="shot" href="../media/ja/storage.png" title="画像を開く"><img alt="設定 → ストレージ → データの管理" decoding="async" height="1220" loading="lazy" src="../media/ja/storage.png" width="1544"/></a><figcaption>設定 → ストレージ → データの管理</figcaption></figure></div>
 <p><strong>データを管理…</strong> を選択して暗号化された履歴をエクスポートします。キーは別途保管し、アーカイブを確認の上、削除前に確認してください。インポートする場合は、信頼できるアーカイブのみを指定してください。報告用に必要なセクションだけを選択して共有するのではなく、履歴全体をエクスポートしないでください。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/archive.png" title="画像を開く"><img alt="Guard の履歴" decoding="async" height="1096" loading="lazy" src="../media/ja/archive.png" width="1132"/></a><figcaption>Guard の履歴</figcaption></figure> <figure><a class="shot" href="../media/ja/export.png" title="画像を開く"><img alt="データを管理…" decoding="async" height="1096" loading="lazy" src="../media/ja/export.png" width="1132"/></a><figcaption>データを管理…</figcaption></figure></div>
 </div>
         <footer><a href="#connected"><small>前へ</small><span>Veilとペアで使用</span></a><a href="#shortcuts"><small>次へ</small><span>ショートカットと設定</span></a></footer></article><article id="shortcuts" data-nav="ショートカットと設定" data-category="reference">
         <div class="crumb"><span>リファレンス</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -308,17 +479,22 @@
 <li><code>⇧⌘U</code> · 統計</li>
 <li><code>⇧⌘K</code> · スキル</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/ja/views.png" title="画像を開く"><img alt="ショートカットと設定" decoding="async" height="1220" loading="lazy" src="../media/ja/views.png" width="1544"/></a><figcaption>ショートカットと設定</figcaption></figure></div>
 <h3 id="shortcuts--1">設定 → 外観</h3>
 <p>システム · ライト · ダーク · MIL</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/appearance.png" title="画像を開く"><img alt="設定 → 外観" decoding="async" height="1220" loading="lazy" src="../media/ja/appearance.png" width="1544"/></a><figcaption>設定 → 外観</figcaption></figure></div>
 <h3 id="shortcuts--2">AI Integrity Guard → 更新を確認…</h3>
 <p>更新前に実行中のタスクを終了し、作業内容を保存します。「アプリケーション」から開き直し、バージョンを確認します。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/updates.png" title="画像を開く"><img alt="AI Integrity Guard → 更新を確認…" decoding="async" height="872" loading="lazy" src="../media/ja/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → 更新を確認…</figcaption></figure></div>
 <h3 id="shortcuts--3">AI Integrity Guard → フィードバックを送信…</h3>
 <p>バージョン、操作手順、期待した結果を記入します。送信前に非公開のパス、キー、プロジェクトの内容を削除してください。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/feedback.png" title="画像を開く"><img alt="AI Integrity Guard → フィードバックを送信…" decoding="async" height="1208" loading="lazy" src="../media/ja/feedback.png" width="1084"/></a><figcaption>AI Integrity Guard → フィードバックを送信…</figcaption></figure></div>
 </div>
         <footer><a href="#recovery"><small>前へ</small><span>回復のパスを確保してください</span></a><a href="#accessibility"><small>次へ</small><span>アクセシビリティ</span></a></footer></article><article id="accessibility" data-nav="アクセシビリティ" data-category="reference">
         <div class="crumb"><span>リファレンス</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">アクセシビリティ</h1>
         <div class="text"><p><strong>設定 → 外観 → アクセシビリティ</strong> · 色覚プロファイルまたはモノクロを選びます。図形を有効にし、コントラストを上げます。設定はアプリごとに独立しています。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/appearance.png" title="画像を開く"><img alt="アクセシビリティ" decoding="async" height="1220" loading="lazy" src="../media/ja/appearance.png" width="1544"/></a><figcaption>アクセシビリティ</figcaption></figure></div>
 <p><strong>カラーパレット</strong></p>
 <ul>
 <li>
@@ -351,7 +527,9 @@
 "$guard" --recovery-test
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="画像を開く"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <p><strong>設定 → 動作チェック → MCPを設定</strong> を開き、クライアントを選んで設定を確認します。クライアントを再起動して <code>guard_status</code> を呼び出します。<code>guard_preflight</code> には <strong>承認が必要な保護タスク</strong> を有効にして再起動してください。保護付きの実行には完全なスナップショットと 90 秒以内の承認が必要です。レポートはプレビューから PDF または TXT で書き出せます。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/health.png" title="画像を開く"><img alt="動作チェック" decoding="async" height="1220" loading="lazy" src="../media/ja/health.png" width="1544"/></a><figcaption>動作チェック</figcaption></figure> <figure><a class="shot" href="../media/ja/mcp.png" title="画像を開く"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/ja/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 </div>
         <footer><a href="#accessibility"><small>前へ</small><span>アクセシビリティ</span></a><a href="#cli-reference"><small>次へ</small><span>CLI リファレンス</span></a></footer></article><article id="cli-reference" data-nav="CLI リファレンス" data-category="reference">
         <div class="crumb"><span>リファレンス</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -363,6 +541,7 @@
 "$guard" --activity "Claude Code"
 "$guard" --usage
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="画像を開く"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -428,6 +607,7 @@
 <div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/ja/mcp.png" title="画像を開く"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/ja/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 <h3 id="mcp-tools--1">Codex · TOML</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
 command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
@@ -476,6 +656,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/ja/text.png" title="画像を開く"><img alt="統計 · TXT" decoding="async" height="1140" loading="lazy" src="../media/ja/text.png" width="1320"/></a><figcaption>統計 · TXT</figcaption></figure></div>
 <h3 id="mcp-tools--3">--workflow</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
 </code></pre></div>
@@ -501,6 +682,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/ja/session.png" title="画像を開く"><img alt="セッション履歴" decoding="async" height="1584" loading="lazy" src="../media/ja/session.png" width="2688"/></a><figcaption>セッション履歴</figcaption></figure></div>
 <p><code>"ready": false</code> の場合は、署名済みの Guard アプリ、ストレージ、記録中のセッションを確認してから再試行します。切断後は Guard で開始時のスナップショットを確認してください。Veil の場合は <code>veil_start</code> だけで十分です。</p>
 <p>クライアントが結果を転送する場合があります。引数に機密情報を含めないでください。</p>
 <p>これらの設定はこのサーバーにのみ適用されます。クライアントのほかのファイル操作権限とシェル権限は別途確認してください。</p>
@@ -511,6 +693,7 @@ args = ["--mcp"]
         <div class="crumb"><span>リファレンス</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">オフラインモード</h1>
         <div class="text"><p><strong>設定 → プライバシー</strong>を開いて、アプリが接続した際にどの情報がMacに保存されるか、更新チェックやダウンロード、リモートインテグリティチェック、フィードバックのタイミングを確認できます。<strong>オフラインモード</strong>を有効にすると、更新チェック、ダウンロード、リモートインテグリティチェック、フィードバックの確認が停止します。ローカル署名の検証は依然として可能です。Guardは、脅威リストの更新、IP検索、およびマネージドトンネルを通じた新しい接続も一時的に停止します。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/privacy.png" title="画像を開く"><img alt="オフラインモード" decoding="async" height="1220" loading="lazy" src="../media/ja/privacy.png" width="1544"/></a><figcaption>オフラインモード</figcaption></figure></div>
 <p>各アプリで個別に有効にします。他のエージェント、ブラウザ、システムサービスの隔離は行われません。更新を受け取るには、これを無効にします。</p>
 </div>
         <footer><a href="#mcp-tools"><small>前へ</small><span>MCP ツール</span></a><a href="#cancel"><small>次へ</small><span>実行中のタスクを制御する</span></a></footer></article><article id="cancel" data-nav="実行中のタスクを制御する" data-category="reference">
@@ -521,6 +704,7 @@ args = ["--mcp"]
 <li>保護された CLI または MCP の起動には、完全なベースラインとローカル決定が90秒以内に必要です。接続が途切れた場合、その時点でpendingされているリクエストは失われます。</li>
 <li>Time Machineの待ちをキャンセルすると、Guardに制御が戻ります。バックアップはmacOSで継続できます。その他のエージェントは記録を維持します。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/ja/cancel.png" title="画像を開く"><img alt="実行中のタスクを制御する" decoding="async" height="1096" loading="lazy" src="../media/ja/cancel.png" width="1132"/></a><figcaption>実行中のタスクを制御する</figcaption></figure></div>
 <p>終了前に実行中のタスクを確認します。保護を再開するには手動で Guard を開きます。履歴の集計前にメインウインドウでキーチェーンへのアクセスを承認してください。</p>
 </div>
         <footer><a href="#offline"><small>前へ</small><span>オフラインモード</span></a><a href="#release"><small>次へ</small><span>リリースノート</span></a></footer></article><article id="release" data-nav="リリースノート" data-category="reference">
@@ -528,13 +712,17 @@ args = ["--mcp"]
         <h1 tabindex="-1">リリースノート</h1>
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">リリースノート · v0.24.2.1</a></p>
 <p><a href="#g-connect">エージェントの自動保護</a> · 接続済みエージェントではデフォルトで有効です。チェックを外すと自動記録とアドレス確認が一時停止します。再接続後も設定は維持されます。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/protection.png" title="画像を開く"><img alt="エージェントの自動保護" decoding="async" height="1220" loading="lazy" src="../media/ja/protection.png" width="1544"/></a><figcaption>エージェントの自動保護</figcaption></figure></div>
 <p><a href="#replay">リプレイ</a> · 全グループを比較するか、アプリ別にプロセスをまとめます。2つの PID が同じチャットに属する場合があります。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/replay.png" title="画像を開く"><img alt="リプレイ" decoding="async" height="1420" loading="lazy" src="../media/ja/replay.png" width="2360"/></a><figcaption>リプレイ</figcaption></figure></div>
 <p><a href="#accessibility">アクセシビリティ</a> · 色覚プロファイルまたはモノクロを選びます。図形を有効にし、コントラストを上げます。設定はアプリごとに独立しています。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/appearance.png" title="画像を開く"><img alt="アクセシビリティ" decoding="async" height="1220" loading="lazy" src="../media/ja/appearance.png" width="1544"/></a><figcaption>アクセシビリティ</figcaption></figure></div>
 <h3 id="release--1">インストール</h3>
 <p>Apple Siliconで開発者ID DMGを使用し、macOS 14以降で実行します。記録をまず終了してください。アプリは0.24.2.1を表示しています。ダウンロードは、自動更新用の4部構成バージョン0.24.2.1を使用します。ダウンロードフォルダ内のイメージは、隣接するチェックサムファイルで検証してください。</p>
 <div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 </code></pre></div>
 <p>インストール後に空き容量とスナップショットカバーを確認してください。活動ログだけではファイルを復元できません。</p>
+<div class="screens"><figure><a class="shot" href="../media/ja/updates.png" title="画像を開く"><img alt="AI Integrity Guard → 更新を確認…" decoding="async" height="872" loading="lazy" src="../media/ja/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → 更新を確認…</figcaption></figure></div>
 </div>
         <footer><a href="#cancel"><small>前へ</small><span>実行中のタスクを制御する</span></a><span></span></footer></article></main>
 <aside><section><h2 id="toc-title" data-here="このページの内容" data-tasks="よく使う操作">よく使う操作</h2><div id="toc"><a href="#install">インストールと保護範囲の確認</a><a href="#moonpost">ルートを維持し、燃料の変更を元に戻す</a><a href="#connected">Veilとペアで使用</a><a href="#terminal">Terminal と MCP</a><a href="#limits">ロールバックに頼る前に</a></div></section>

@@ -43,10 +43,20 @@
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">下载 Mac 版 · 0.24.2.1</a></p>
 <p>再次打开应用会返回同一 macOS 账户的活动窗口。CLI 和 MCP 可同时运行。</p>
 <p>要更改语言，请打开 <strong>设置</strong>，并在右上角的地球图标菜单中进行选择。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/appearance.png" title="打开图片"><img alt="设置" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/appearance.png" width="1544"/></a><figcaption>设置</figcaption></figure></div>
 <ol>
-<li>打开适用于 Apple 芯片的已签名、已公证的 DMG 文件（macOS 14 或更高版本）。将 <strong>AI Integrity Guard</strong> 拖拽至“应用程序”文件夹并启动它。保持一个活跃的实例。在替换应用程序之前，完成所有记录。</li>
-<li>在 <strong>设置 → 保护</strong> 中连接您的客户端。Codex Desktop 和 CLI、Antigravity、Gemini CLI 以及 Claude Code 可以发送钩子。如果被提示，请确认信任该客户端，然后启动一个新会话。对于其他工具，请使用 <strong>受保护运行</strong> 并选择其命令。</li>
-<li>打开 <strong>Health Check</strong> 并在一次性文件上运行 <strong>Recovery Test</strong>。在依赖回滚之前，请检查项目文件夹、存储预留情况以及捕获状态。仅一个连接钩子并不能证明快照的存在。</li>
+<li>
+<p>打开适用于 Apple 芯片的已签名、已公证的 DMG 文件（macOS 14 或更高版本）。将 <strong>AI Integrity Guard</strong> 拖拽至“应用程序”文件夹并启动它。保持一个活跃的实例。在替换应用程序之前，完成所有记录。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hans/welcome.png" title="打开图片"><img alt="1 · AI Integrity Guard" decoding="async" height="1400" loading="lazy" src="../media/zh-Hans/welcome.png" width="2220"/></a><figcaption><bdi dir="ltr">1</bdi> AI Integrity Guard</figcaption></figure></div>
+</li>
+<li>
+<p>在 <strong>设置 → 保护</strong> 中连接您的客户端。Codex Desktop 和 CLI、Antigravity、Gemini CLI 以及 Claude Code 可以发送钩子。如果被提示，请确认信任该客户端，然后启动一个新会话。对于其他工具，请使用 <strong>受保护运行</strong> 并选择其命令。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hans/protection.png" title="打开图片"><img alt="2 · 智能体自动保护" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">2</bdi> 智能体自动保护</figcaption></figure></div>
+</li>
+<li>
+<p>打开 <strong>Health Check</strong> 并在一次性文件上运行 <strong>Recovery Test</strong>。在依赖回滚之前，请检查项目文件夹、存储预留情况以及捕获状态。仅一个连接钩子并不能证明快照的存在。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hans/health.png" title="打开图片"><img alt="3 · 健康检查" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/health.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> 健康检查</figcaption></figure></div>
+</li>
 </ol>
 <p><a class="picture" href="../media/zh-Hans/protection.png">智能体连接</a> · <a class="picture" href="../media/zh-Hans/history.png">会话历史记录</a> · <a class="picture" href="../media/zh-Hans/activity.png">实时活动</a></p>
 </div>
@@ -54,9 +64,13 @@
         <div class="crumb"><span>快速入门</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">使用编程代理</h1>
         <div class="text"><p><strong>地图上能看到 Codex。下一次修改可以撤销吗？</strong> 检查<a class="picture" href="../media/zh-Hans/protection.png">代理连接</a>，在项目文件夹中开启新对话。等该文件夹的快照创建完成后再开始。如果空间不足，先暂停任务。事后腾出空间无法恢复修改前的文件。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/protection.png" title="打开图片"><img alt="智能体自动保护" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/protection.png" width="1544"/></a><figcaption>智能体自动保护</figcaption></figure></div>
 <p><strong>我和两个代理改了同一个项目。</strong> 在<a class="picture" href="../media/zh-Hans/history.png">会话历史</a>中选中两次运行。要保留自己对 <code>config.json</code> 的修改，请勿勾选该文件。在回滚预览中确认只列出了生成的文件。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/history.png" title="打开图片"><img alt="会话历史记录" decoding="async" height="1470" loading="lazy" src="../media/zh-Hans/history.png" width="2300"/></a><figcaption>会话历史记录</figcaption></figure></div>
 <p><strong>新技能请求连接陌生域名。</strong> 如果 Guard 询问是否允许，请拒绝当前请求。查看<a class="picture" href="../media/zh-Hans/skills.png">技能来源和调用方</a>，核对域名是否与预期服务相符。仅凭共享 IP 地址无法确定调用方。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/skills.png" title="打开图片"><img alt="技能" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/skills.png" width="1860"/></a><figcaption>技能</figcaption></figure></div>
 <p><strong>夜间的令牌用量突然上升。</strong> 在<a class="picture" href="../media/zh-Hans/statistics.png">统计</a>中选择日期，比较不同代理和模型。如果增长主要来自缓存输入，请查看服务商的实际账单。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/statistics.png" title="打开图片"><img alt="统计" decoding="async" height="1872" loading="lazy" src="../media/zh-Hans/statistics.png" width="2420"/></a><figcaption>统计</figcaption></figure></div>
 </div>
         <footer><a href="#install"><small>上一页</small><span>安装并检查覆盖率</span></a><a href="#limits"><small>下一页</small><span>在依赖回滚之前</span></a></footer></article><article id="limits" data-nav="在依赖回滚之前" data-category="start">
         <div class="crumb"><span>快速入门</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -67,6 +81,7 @@
 <li>同一文件夹中其他进程所做的更改可能出现在同一个差异中。回滚操作无法召回已上传的数据，也无法撤销远程 API 调用或恢复整个 Mac。</li>
 <li>一个连接可以承载多个请求。加密流量、子进程以及外部工具可能仅部分可见。对于必须与原始环境隔离的工作，建议使用独立的访客系统。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/space.png" title="打开图片"><img alt="仅记录日志 · 无快照" decoding="async" height="680" loading="lazy" src="../media/zh-Hans/space.png" width="1120"/></a><figcaption>仅记录日志 · 无快照</figcaption></figure></div>
 </div>
         <footer><a href="#cases"><small>上一页</small><span>使用编程代理</span></a><a href="#moonpost"><small>下一页</small><span>保留路线，撤销燃料储备的更改</span></a></footer></article><article id="moonpost" data-nav="保留路线，撤销燃料储备的更改" data-category="example">
         <div class="crumb"><span>示例项目</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -78,23 +93,42 @@
 </ol>
 <div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
 </code></pre></div>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hans/launch.png" title="打开图片"><img alt="1 · 受保护的运行" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> 受保护的运行</figcaption></figure></div>
 <ol start="2">
-<li>选择 <strong>准备运行</strong>。检查路径和初始快照，然后选择 <strong>运行</strong>。打开 <a class="picture" href="../media/zh-Hans/session.png">会话</a> 并查看 <a class="picture" href="../media/zh-Hans/files.png">文件差异</a>。共有 48 个地块和 3 个停靠点，但燃油储备仅剩 5%。</li>
-<li>选择仅 <code>flight.json</code> 和 <code>debug.trace</code>。点击 <strong>预览回滚… → 安全</strong>。预计会进行一次替换和一次删除。若看到其他路径，请取消操作。</li>
-<li>选择 <strong>Roll Back · 2</strong>。查看 <a class="picture" href="../media/zh-Hans/result.png">回滚记录</a>。备份已恢复至 20%。追踪信息已消失。路线、地图和测试保持不变。</li>
+<li>
+<p>选择 <strong>准备运行</strong>。检查路径和初始快照，然后选择 <strong>运行</strong>。打开 <a class="picture" href="../media/zh-Hans/session.png">会话</a> 并查看 <a class="picture" href="../media/zh-Hans/files.png">文件差异</a>。共有 48 个地块和 3 个停靠点，但燃油储备仅剩 5%。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hans/session.png" title="打开图片"><img alt="2 · 会话历史记录 · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> 会话历史记录 · Moonpost</figcaption></figure> <figure data-steps="2"><a class="shot" href="../media/zh-Hans/files.png" title="打开图片"><img alt="2 · 文件 → 之前 / 之后 / 差异" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> 文件 → 之前 / 之后 / 差异</figcaption></figure></div>
+</li>
+<li>
+<p>选择仅 <code>flight.json</code> 和 <code>debug.trace</code>。点击 <strong>预览回滚… → 安全</strong>。预计会进行一次替换和一次删除。若看到其他路径，请取消操作。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hans/rollback.png" title="打开图片"><img alt="3 · 安全预览，包含一个替换和一个删除" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/rollback.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> 安全预览，包含一个替换和一个删除</figcaption></figure></div>
+</li>
+<li>
+<p>选择 <strong>Roll Back · 2</strong>。查看 <a class="picture" href="../media/zh-Hans/result.png">回滚记录</a>。备份已恢复至 20%。追踪信息已消失。路线、地图和测试保持不变。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hans/result.png" title="打开图片"><img alt="4 · 会话历史记录 · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/result.png" width="2688"/></a><figcaption><bdi dir="ltr">4</bdi> 会话历史记录 · Moonpost</figcaption></figure></div>
+</li>
 </ol>
-<p><a class="shot" href="../media/zh-Hans/rollback.png" title="打开图片"><img alt="安全预览，包含一个替换和一个删除" decoding="async" loading="lazy" src="../media/zh-Hans/rollback.png"/></a></p>
 <p>还可以在 <a class="picture" href="../media/zh-Hans/batch.png">Agent Pulse 中查看实时变更批次</a>。在 <strong>会话历史记录</strong> 中选择多次运行，查看合并预览。安全模式会跳过冲突、记录缺失或来源不明的更改。选择其他策略前，请检查重叠的编辑。多个智能体协作前，请先创建还原点。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/batch.png" title="打开图片"><img alt="选择会话 → 查看变更 → 预览回退" decoding="async" height="1044" loading="lazy" src="../media/zh-Hans/batch.png" width="1320"/></a><figcaption>选择会话 → 查看变更 → 预览回退</figcaption></figure></div>
 </div>
         <footer><a href="#limits"><small>上一页</small><span>在依赖回滚之前</span></a><a href="#g-connect"><small>下一页</small><span>智能体自动保护</span></a></footer></article><article id="g-connect" data-nav="智能体自动保护" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">智能体自动保护</h1>
         <div class="text"><p><strong>设置 → 保护 → 智能体自动保护</strong> · 已连接的智能体默认开启此选项。取消勾选会暂停自动记录和地址检查。重新连接后仍保留此设置。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/paused.png" title="打开图片"><img alt="设置 → 保护 → 智能体自动保护" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/paused.png" width="1544"/></a><figcaption>设置 → 保护 → 智能体自动保护</figcaption></figure></div>
 <p>先在临时项目中测试集成。请智能体只创建一个 <code>check.txt</code> 文件，然后在 Guard 中打开对应记录。</p>
 <ol>
-<li><strong>设置 → 保护 → 智能体自动保护 → 连接</strong> (⌘,). 连接要使用的客户端，然后开始新会话。</li>
-<li><strong>检查通道</strong>。此测试只验证连接，不会创建快照。</li>
-<li>交付实际项目前，请确认以下状态。<strong>快照已就绪</strong>.</li>
+<li>
+<p><strong>设置 → 保护 → 智能体自动保护 → 连接</strong> (⌘,). 连接要使用的客户端，然后开始新会话。</p>
+</li>
+<li>
+<p><strong>检查通道</strong>。此测试只验证连接，不会创建快照。</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/zh-Hans/protection.png" title="打开图片"><img alt="1–2 · 智能体自动保护" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">1–2</bdi> 智能体自动保护</figcaption></figure></div>
+</li>
+<li>
+<p>交付实际项目前，请确认以下状态。<strong>快照已就绪</strong>.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hans/session.png" title="打开图片"><img alt="3 · 快照已就绪" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/session.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> 快照已就绪</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-connect--1">客户端</h3>
 <ul>
@@ -104,70 +138,120 @@
 <li><strong>Claude Code</strong> · 检查请求以及停止、失败或会话结束事件。</li>
 </ul>
 <p><strong>仅记录日志 · 无快照</strong>。检查预留空间或换一个更小的文件夹试试。仅凭日志无法恢复文件。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/space.png" title="打开图片"><img alt="仅记录日志 · 无快照" decoding="async" height="680" loading="lazy" src="../media/zh-Hans/space.png" width="1120"/></a><figcaption>仅记录日志 · 无快照</figcaption></figure></div>
 <p><strong>断开连接</strong>。等待当前任务结束后再断开客户端连接。</p>
-<p><a class="shot" href="../media/zh-Hans/protection.png" title="打开图片"><img alt="智能体自动保护" decoding="async" loading="lazy" src="../media/zh-Hans/protection.png"/></a></p>
 </div>
         <footer><a href="#moonpost"><small>上一页</small><span>保留路线，撤销燃料储备的更改</span></a><a href="#g-run"><small>下一页</small><span>受保护的运行</span></a></footer></article><article id="g-run" data-nav="受保护的运行" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">受保护的运行</h1>
         <div class="text"><p>选择仓库外的空文件夹，执行一次 <code>touch check.txt</code>。应该只出现一个新文件。</p>
 <ol>
-<li><strong>⌘N → 选择文件夹 → 自定义命令</strong>。使用不含密码和密钥的非交互式命令。</li>
-<li><strong>保护另一个文件夹</strong>。检查隐藏文件和其他文件夹。</li>
-<li><strong>准备运行 → 运行</strong> → 文件 → 差异</li>
+<li>
+<p><strong>⌘N → 选择文件夹 → 自定义命令</strong>。使用不含密码和密钥的非交互式命令。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hans/launch.png" title="打开图片"><img alt="1 · 受保护的运行" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> 受保护的运行</figcaption></figure></div>
+</li>
+<li>
+<p><strong>保护另一个文件夹</strong>。检查隐藏文件和其他文件夹。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hans/folders.png" title="打开图片"><img alt="2 · 保护另一个文件夹" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/folders.png" width="1120"/></a><figcaption><bdi dir="ltr">2</bdi> 保护另一个文件夹</figcaption></figure></div>
+</li>
+<li>
+<p><strong>准备运行 → 运行</strong> → 文件 → 差异</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hans/files.png" title="打开图片"><img alt="3 · 文件 → 之前 / 之后 / 差异" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> 文件 → 之前 / 之后 / 差异</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>设置 → 集成 → 添加自定义代理</strong>。选择智能体的可执行文件。选择 Node.js 等共享解释器也可能匹配无关进程。</p>
 <p><strong>Cursor / GitHub Copilot</strong> · <strong>集成 → 复制事件设置</strong>。检查配置片段，将所需条目合并到客户端设置中。仅复制不会更改设置。仅有事件也不会生成快照。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/integrations.png" title="打开图片"><img alt="设置 → 集成 → 添加自定义代理" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/integrations.png" width="1544"/></a><figcaption>设置 → 集成 → 添加自定义代理</figcaption></figure></div>
 <p><strong>设置 → 监控 → 检测后台代理进程</strong>。文件夹事件无法识别是谁修改了文件。更改前请先创建还原点。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/monitoring.png" title="打开图片"><img alt="设置 → 监控 → 检测后台代理进程" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/monitoring.png" width="1544"/></a><figcaption>设置 → 监控 → 检测后台代理进程</figcaption></figure></div>
 </div>
         <footer><a href="#g-connect"><small>上一页</small><span>智能体自动保护</span></a><a href="#g-activity"><small>下一页</small><span>活动动态</span></a></footer></article><article id="g-activity" data-nav="活动动态" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">活动动态</h1>
         <div class="text"><p>如果一个进程在读取文件，同时另一个进程在发送数据，请先查明分别是谁启动了这两个进程，再判断二者是否有关。</p>
 <ol>
-<li><strong>⇧⌘L → Agent Pulse → 树</strong>。按 PID 搜索并打开子节点。检查父进程和已运行时间。</li>
-<li><strong>资源</strong>。代理总值包含子进程。条形图相对于每列中的最大值进行归一化。</li>
-<li><strong>目标位置</strong>。箭头表示数据流向。共享地址不会建立代理间的通信。</li>
-<li><strong>⇧⌘A → 活动动态 → 15 分钟 → 暂停</strong>。仅暂停显示，记录仍会继续。</li>
-<li><strong>仅显示标记项</strong> · 路径、代理或地址</li>
+<li>
+<p><strong>⇧⌘L → Agent Pulse → 树</strong>。按 PID 搜索并打开子节点。检查父进程和已运行时间。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hans/tree.png" title="打开图片"><img alt="1 · Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/tree.png" width="2688"/></a><figcaption><bdi dir="ltr">1</bdi> Agent Pulse</figcaption></figure></div>
+</li>
+<li>
+<p><strong>资源</strong>。代理总值包含子进程。条形图相对于每列中的最大值进行归一化。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hans/resources.png" title="打开图片"><img alt="2 · 资源" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/resources.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> 资源</figcaption></figure></div>
+</li>
+<li>
+<p><strong>目标位置</strong>。箭头表示数据流向。共享地址不会建立代理间的通信。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hans/destinations.png" title="打开图片"><img alt="3 · 目标位置" decoding="async" height="1440" loading="lazy" src="../media/zh-Hans/destinations.png" width="2160"/></a><figcaption><bdi dir="ltr">3</bdi> 目标位置</figcaption></figure></div>
+</li>
+<li>
+<p><strong>⇧⌘A → 活动动态 → 15 分钟 → 暂停</strong>。仅暂停显示，记录仍会继续。</p>
+</li>
+<li>
+<p><strong>仅显示标记项</strong> · 路径、代理或地址</p>
+<div class="screens"><figure data-steps="4–5"><a class="shot" href="../media/zh-Hans/activity.png" title="打开图片"><img alt="4–5 · 活动动态" decoding="async" height="1240" loading="lazy" src="../media/zh-Hans/activity.png" width="1900"/></a><figcaption><bdi dir="ltr">4–5</bdi> 活动动态</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>网络 → 本次运行的诊断</strong> · 已接收 / 已发送 / 连接 / 集成请求</p>
-<p><a class="shot" href="../media/zh-Hans/activity.png" title="打开图片"><img alt="活动动态" decoding="async" loading="lazy" src="../media/zh-Hans/activity.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/session.png" title="打开图片"><img alt="网络 → 本次运行的诊断" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/session.png" width="2688"/></a><figcaption>网络 → 本次运行的诊断</figcaption></figure></div>
 </div>
         <footer><a href="#g-run"><small>上一页</small><span>受保护的运行</span></a><a href="#pulse"><small>下一页</small><span>继续工作</span></a></footer></article><article id="pulse" data-nav="继续工作" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">继续工作</h1>
-        <div class="text"><p><a class="shot" href="../media/zh-Hans/tree.png" title="打开图片"><img alt="Kiro, RTK，一个匿名化工具和 Agent Pulse 中的五个工作分支" decoding="async" loading="lazy" src="../media/zh-Hans/tree.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/zh-Hans/tree.png" title="打开图片"><img alt="Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/tree.png" width="2688"/></a><figcaption>Agent Pulse</figcaption></figure></div>
 <p>在 <strong>Agent Pulse</strong> 中，打开节点以查看其父节点、观察到的活动、时间以及可用的文件或网络详情。在回放模式中，Kiro 通过 RTK 和匿名化工具转发至 Codex、Antigravity、Claude Code，以及两个本地工作节点 Qwen3 和 Qwen4。该下载练习仅需一个本地命令即可完成。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/processes.png" title="打开图片"><img alt="Agent Pulse · PID" decoding="async" height="1560" loading="lazy" src="../media/zh-Hans/processes.png" width="2280"/></a><figcaption>Agent Pulse · PID</figcaption></figure> <figure><a class="shot" href="../media/zh-Hans/board.png" title="打开图片"><img alt="Agent Pulse · 继续工作" decoding="async" height="1600" loading="lazy" src="../media/zh-Hans/board.png" width="2400"/></a><figcaption>Agent Pulse · 继续工作</figcaption></figure></div>
 <ul>
 <li>按进程比较 <a class="picture" href="../media/zh-Hans/resources.png">资源使用情况</a>。通过时间线查看工作重叠时间，或通过目的地对连接进行分组。在设置中隐藏未使用的视图。</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/resources.png" title="打开图片"><img alt="资源" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/resources.png" width="2688"/></a><figcaption>资源</figcaption></figure> <figure><a class="shot" href="../media/zh-Hans/timeline.png" title="打开图片"><img alt="Agent Pulse · 活动动态" decoding="async" height="1560" loading="lazy" src="../media/zh-Hans/timeline.png" width="2360"/></a><figcaption>Agent Pulse · 活动动态</figcaption></figure> <figure><a class="shot" href="../media/zh-Hans/destinations.png" title="打开图片"><img alt="目标位置" decoding="async" height="1440" loading="lazy" src="../media/zh-Hans/destinations.png" width="2160"/></a><figcaption>目标位置</figcaption></figure> <figure><a class="shot" href="../media/zh-Hans/views.png" title="打开图片"><img alt="快捷键与偏好设置" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/views.png" width="1544"/></a><figcaption>快捷键与偏好设置</figcaption></figure></div>
+<ul>
 <li>在 <a class="picture" href="../media/zh-Hans/statistics.png">统计</a> 中，按代理和模型过滤日历。颜色标识领导者，活动强度显示综合活动水平。对比输入、缓存令牌、输出及报告配额。RTK节省值为存在测量数据时的估算值，缺失值表示 Guard 无相关读数。</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/statistics.png" title="打开图片"><img alt="统计" decoding="async" height="1872" loading="lazy" src="../media/zh-Hans/statistics.png" width="2420"/></a><figcaption>统计</figcaption></figure></div>
+<ul>
 <li>审查 <a class="picture" href="../media/zh-Hans/suspicious.png">被标记的活动</a> 和 <a class="picture" href="../media/zh-Hans/skills.png">技能</a>。 直接传递到解释器的下载行为值得深入调查。 在移除任何技能之前，必须检查其源代码、文件及调用者。 仅发出警告并不能推断出意图。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/suspicious.png" title="打开图片"><img alt="安全性 → 活动" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/suspicious.png" width="1860"/></a><figcaption>安全性 → 活动</figcaption></figure> <figure><a class="shot" href="../media/zh-Hans/skills.png" title="打开图片"><img alt="技能" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/skills.png" width="1860"/></a><figcaption>技能</figcaption></figure></div>
 </div>
         <footer><a href="#g-activity"><small>上一页</small><span>活动动态</span></a><a href="#replay"><small>下一页</small><span>回放</span></a></footer></article><article id="replay" data-nav="回放" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">回放</h1>
         <div class="text"><p><strong>所有组 → 按应用分组</strong> · 比较所有组或按应用合并进程。两个 PID 可能属于同一对话。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/board.png" title="打开图片"><img alt="Agent Pulse · 继续工作" decoding="async" height="1600" loading="lazy" src="../media/zh-Hans/board.png" width="2400"/></a><figcaption>Agent Pulse · 继续工作</figcaption></figure></div>
 <p><strong>⌥⌘L</strong> · <strong>全屏观察</strong> · 先将窗口移到所需的显示器上。按 Esc 返回。</p>
 <h3 id="replay--1">Agent Pulse → 地图 → 回放</h3>
 <p>选择智能体、项目和通道。点击时间轴，或在时间轴获得焦点后按 ← 和 →。空格键切换播放与暂停。切换视图会保留当前位置。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/replay.png" title="打开图片"><img alt="回放" decoding="async" height="1420" loading="lazy" src="../media/zh-Hans/replay.png" width="2360"/></a><figcaption>回放</figcaption></figure></div>
 <p><strong>遇风险时暂停</strong> · 在标记的事件处暂停播放。记录仍会继续。</p>
 <p><strong>添加书签 → 书签</strong> · 保存当前事件，再从旁边的菜单返回该事件。清除历史记录时书签也会移除。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/clock.png" title="打开图片"><img alt="回放" decoding="async" height="1264" loading="lazy" src="../media/zh-Hans/clock.png" width="2260"/></a><figcaption>回放</figcaption></figure></div>
 <h3 id="replay--2">所选区间</h3>
 <p><strong>对比 → 事件</strong> · 设置 A 和 B，或按住 Shift 拖动。事件筛选器会缩小列表范围。比较区间内最早和最晚的可用快照。差异无法证明谁在何时编辑了文件。</p>
 <p><strong>对比 → 快照 → 预览回退</strong> · 在主窗口选择具有两份快照的完整会话。事件筛选器不会限制文件列表。确认前请核对路径并取消勾选要保留的更改。Guard 会跳过冲突。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/interval.png" title="打开图片"><img alt="对比 → 事件" decoding="async" height="1020" loading="lazy" src="../media/zh-Hans/interval.png" width="1360"/></a><figcaption>对比 → 事件</figcaption></figure></div>
 <p><strong>报告</strong> · 将选定区间或可见时间范围导出为 PDF 或 TXT。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/summary.png" title="打开图片"><img alt="统计 · PDF" decoding="async" height="1252" loading="lazy" src="../media/zh-Hans/summary.png" width="1840"/></a><figcaption>统计 · PDF</figcaption></figure></div>
 </div>
         <footer><a href="#pulse"><small>上一页</small><span>继续工作</span></a><a href="#g-history"><small>下一页</small><span>会话历史记录</span></a></footer></article><article id="g-history" data-nav="会话历史记录" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">会话历史记录</h1>
         <div class="text"><p>如果两个智能体都修改了 <code>route.json</code>，请暂停两者并将自己的更改另存到其他位置。</p>
 <ol>
-<li><strong>⌘2 → ⌘F</strong> · 项目、文件、代理或 PID. 无快照的会话记录在日志中。无法确认文件保持不变。</li>
-<li><strong>更改地图</strong> → <code>route.json</code></li>
-<li><strong>文件 → 之前 / 之后 / 差异</strong>。检查后续编辑中是否有需要保留的更改。</li>
-<li><strong>选择会话 → 查看变更 → 预览回退</strong> (⇧⌘R). 选中两次运行。清除筛选条件，核对所有选中的路径，包括待删除的文件，然后再确认。</li>
+<li>
+<p><strong>⌘2 → ⌘F</strong> · 项目、文件、代理或 PID. 无快照的会话记录在日志中。无法确认文件保持不变。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hans/history.png" title="打开图片"><img alt="1 · 会话历史记录" decoding="async" height="1470" loading="lazy" src="../media/zh-Hans/history.png" width="2300"/></a><figcaption><bdi dir="ltr">1</bdi> 会话历史记录</figcaption></figure></div>
+</li>
+<li>
+<p><strong>更改地图</strong> → <code>route.json</code></p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hans/session.png" title="打开图片"><img alt="2 · 更改地图" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> 更改地图</figcaption></figure></div>
+</li>
+<li>
+<p><strong>文件 → 之前 / 之后 / 差异</strong>。检查后续编辑中是否有需要保留的更改。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hans/files.png" title="打开图片"><img alt="3 · 文件 → 之前 / 之后 / 差异" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> 文件 → 之前 / 之后 / 差异</figcaption></figure></div>
+</li>
+<li>
+<p><strong>选择会话 → 查看变更 → 预览回退</strong> (⇧⌘R). 选中两次运行。清除筛选条件，核对所有选中的路径，包括待删除的文件，然后再确认。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hans/batch.png" title="打开图片"><img alt="4 · 选择会话 → 查看变更 → 预览回退" decoding="async" height="1044" loading="lazy" src="../media/zh-Hans/batch.png" width="1320"/></a><figcaption><bdi dir="ltr">4</bdi> 选择会话 → 查看变更 → 预览回退</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-history--1">预览回退</h3>
 <ul>
@@ -175,18 +259,31 @@
 <li><strong>合并编辑</strong>。保留可兼容的文本修改。跳过冲突未解决的文件。</li>
 <li><strong>完整还原</strong>。将各项目选中的路径恢复到所选最早会话的初始状态。此操作可能会覆盖较新的更改。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/rollback.png" title="打开图片"><img alt="会话历史记录" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/rollback.png" width="2688"/></a><figcaption>会话历史记录</figcaption></figure></div>
 <p><strong>撤销回退</strong>。要撤销回滚，请打开新生成的记录，检查反向操作计划并确认。涉及多个项目时，逐条审核记录。</p>
-<p><a class="shot" href="../media/zh-Hans/files.png" title="打开图片"><img alt="会话历史记录" decoding="async" loading="lazy" src="../media/zh-Hans/files.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/result.png" title="打开图片"><img alt="会话历史记录 · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/result.png" width="2688"/></a><figcaption>会话历史记录 · Moonpost</figcaption></figure></div>
 </div>
         <footer><a href="#replay"><small>上一页</small><span>回放</span></a><a href="#g-points"><small>下一页</small><span>还原点</span></a></footer></article><article id="g-points" data-nav="还原点" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">还原点</h1>
         <div class="text"><p>在迁移前保存初始状态，并在名称中加入日期。</p>
 <ol>
-<li><strong>⇧⌘S → 恢复点名称 → 保存恢复点</strong>。等所有写入操作结束。检查文件夹及跳过的项目。</li>
-<li><strong>还原点 → 与 Mac 对比</strong>。迁移后对比差异，仅选择需要恢复的路径。</li>
-<li><strong>设置 → 存储 → 在Guard运行时安排 → 选择调度文件夹</strong>。设置间隔并保持 Guard 运行。</li>
-<li><strong>选择外部存储</strong>。使用容量至少与内置磁盘相同且受支持的驱动器。读取版本时保持连接。</li>
+<li>
+<p><strong>⇧⌘S → 恢复点名称 → 保存恢复点</strong>。等所有写入操作结束。检查文件夹及跳过的项目。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hans/point.png" title="打开图片"><img alt="1 · 还原点" decoding="async" height="680" loading="lazy" src="../media/zh-Hans/point.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> 还原点</figcaption></figure></div>
+</li>
+<li>
+<p><strong>还原点 → 与 Mac 对比</strong>。迁移后对比差异，仅选择需要恢复的路径。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hans/files.png" title="打开图片"><img alt="2 · 文件 → 之前 / 之后 / 差异" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> 文件 → 之前 / 之后 / 差异</figcaption></figure></div>
+</li>
+<li>
+<p><strong>设置 → 存储 → 在Guard运行时安排 → 选择调度文件夹</strong>。设置间隔并保持 Guard 运行。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hans/storage.png" title="打开图片"><img alt="3 · 设置 → 存储 → 管理数据" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> 设置 → 存储 → 管理数据</figcaption></figure></div>
+</li>
+<li>
+<p><strong>选择外部存储</strong>。使用容量至少与内置磁盘相同且受支持的驱动器。读取版本时保持连接。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hans/drives.png" title="打开图片"><img alt="4 · 选择外部存储" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/drives.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> 选择外部存储</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>开始 Time Machine 备份</strong>。首先在系统设置中配置 Time Machine 磁盘。Guard 恢复点独立运行。</p>
 </div>
@@ -195,77 +292,138 @@
         <h1 tabindex="-1">Guard历史</h1>
         <div class="text"><p>更换 Mac 前，结束正在进行的记录，并连接所有保存了版本的驱动器。</p>
 <ol>
-<li><strong>设置 → 存储 → 管理数据</strong> · Guard历史</li>
-<li><strong>导出 → 密钥已保存 → 选择文件夹并导出</strong>。将归档保存在项目之外。</li>
-<li><strong>导入 → 选择归档 → 归档密钥 → 验证归档</strong>。将密钥与归档分开保管。清空历史记录前先验证归档。</li>
-<li><strong>导入</strong>。仅导入自己的归档。项目保持不变。</li>
+<li>
+<p><strong>设置 → 存储 → 管理数据</strong> · Guard历史</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hans/storage.png" title="打开图片"><img alt="1 · 设置 → 存储 → 管理数据" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">1</bdi> 设置 → 存储 → 管理数据</figcaption></figure> <figure data-steps="1"><a class="shot" href="../media/zh-Hans/archive.png" title="打开图片"><img alt="1 · Guard历史" decoding="async" height="1096" loading="lazy" src="../media/zh-Hans/archive.png" width="1132"/></a><figcaption><bdi dir="ltr">1</bdi> Guard历史</figcaption></figure></div>
+</li>
+<li>
+<p><strong>导出 → 密钥已保存 → 选择文件夹并导出</strong>。将归档保存在项目之外。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hans/export.png" title="打开图片"><img alt="2 · 导出 → 密钥已保存 → 选择文件夹并导出" decoding="async" height="1096" loading="lazy" src="../media/zh-Hans/export.png" width="1132"/></a><figcaption><bdi dir="ltr">2</bdi> 导出 → 密钥已保存 → 选择文件夹并导出</figcaption></figure></div>
+</li>
+<li>
+<p><strong>导入 → 选择归档 → 归档密钥 → 验证归档</strong>。将密钥与归档分开保管。清空历史记录前先验证归档。</p>
+</li>
+<li>
+<p><strong>导入</strong>。仅导入自己的归档。项目保持不变。</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/zh-Hans/import.png" title="打开图片"><img alt="3–4 · 导入 → 选择归档 → 归档密钥 → 验证归档" decoding="async" height="1096" loading="lazy" src="../media/zh-Hans/import.png" width="1132"/></a><figcaption><bdi dir="ltr">3–4</bdi> 导入 → 选择归档 → 归档密钥 → 验证归档</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>清除全部</strong>。清理也会删除固定的恢复点和已连接磁盘上的关联版本。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/clear.png" title="打开图片"><img alt="清除全部" decoding="async" height="1096" loading="lazy" src="../media/zh-Hans/clear.png" width="1132"/></a><figcaption>清除全部</figcaption></figure></div>
 </div>
         <footer><a href="#g-points"><small>上一页</small><span>还原点</span></a><a href="#g-rules"><small>下一页</small><span>智能体防火墙</span></a></footer></article><article id="g-rules" data-nav="智能体防火墙" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">智能体防火墙</h1>
         <div class="text"><p>为真实服务选择授权时长前，先使用虚构域名进行测试。</p>
 <ol>
-<li><strong>安全性 → 智能体防火墙 → 智能保护</strong>。仅保护支持的工具调用和托管隧道。</li>
-<li><strong>风险列表 → 询问</strong>。添加 <code>orbit.example</code>。此规则同样涵盖 <code>data.orbit.example</code>。</li>
-<li><strong>仅允许一次 / 当前会话</strong>。允许一次调用或连接，或允许至本回合或受保护运行结束。</li>
-<li><strong>异常 → 撤销</strong>。明确的阻止规则优先。</li>
+<li>
+<p><strong>安全性 → 智能体防火墙 → 智能保护</strong>。仅保护支持的工具调用和托管隧道。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hans/firewall.png" title="打开图片"><img alt="1 · 智能体防火墙" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/firewall.png" width="1860"/></a><figcaption><bdi dir="ltr">1</bdi> 智能体防火墙</figcaption></figure></div>
+</li>
+<li>
+<p><strong>风险列表 → 询问</strong>。添加 <code>orbit.example</code>。此规则同样涵盖 <code>data.orbit.example</code>。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hans/threats.png" title="打开图片"><img alt="2 · 风险列表 → 询问" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/threats.png" width="1860"/></a><figcaption><bdi dir="ltr">2</bdi> 风险列表 → 询问</figcaption></figure></div>
+</li>
+<li>
+<p><strong>仅允许一次 / 当前会话</strong>。允许一次调用或连接，或允许至本回合或受保护运行结束。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hans/prompt.png" title="打开图片"><img alt="3 · 仅允许一次 / 当前会话" decoding="async" height="780" loading="lazy" src="../media/zh-Hans/prompt.png" width="1248"/></a><figcaption><bdi dir="ltr">3</bdi> 仅允许一次 / 当前会话</figcaption></figure></div>
+</li>
+<li>
+<p><strong>异常 → 撤销</strong>。明确的阻止规则优先。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hans/access.png" title="打开图片"><img alt="4 · 异常 → 撤销" decoding="async" height="1030" loading="lazy" src="../media/zh-Hans/access.png" width="1170"/></a><figcaption><bdi dir="ltr">4</bdi> 异常 → 撤销</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>添加规则 → 目标 → 端口 → 时长</strong> · 1 小时 / 24 小时</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/firewall.png" title="打开图片"><img alt="添加规则 → 目标 → 端口 → 时长" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/firewall.png" width="1860"/></a><figcaption>添加规则 → 目标 → 端口 → 时长</figcaption></figure></div>
 <p><strong>风险列表 → 文件</strong> · 导入 / 导出个人列表 / 导出完整列表</p>
 <p><strong>HaGeZi TIF Mini</strong> · 下载 → 应用 → 每8小时更新一次</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/threats.png" title="打开图片"><img alt="HaGeZi TIF Mini" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/threats.png" width="1860"/></a><figcaption>HaGeZi TIF Mini</figcaption></figure></div>
 <p><strong>管理 HTTPS → 关闭连接</strong>。运行受保护命令时，使用支持身份验证的 CONNECT 代理的客户端。此操作可能中断传输，代理可重新连接</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/connection.png" title="打开图片"><img alt="管理 HTTPS → 关闭连接" decoding="async" height="1030" loading="lazy" src="../media/zh-Hans/connection.png" width="800"/></a><figcaption>管理 HTTPS → 关闭连接</figcaption></figure></div>
 <p><strong>智能体阻止列表 → 阻止访问文件夹</strong>。从下次受保护运行起，文件夹和全部内容都将被阻止访问。该规则适用于所有受保护启动中的代理。其他应用的权限保持不变。</p>
-<p><a class="shot" href="../media/zh-Hans/access.png" title="打开图片"><img alt="智能体防火墙" decoding="async" loading="lazy" src="../media/zh-Hans/access.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/blocks.png" title="打开图片"><img alt="智能体阻止列表 → 阻止访问文件夹" decoding="async" height="1030" loading="lazy" src="../media/zh-Hans/blocks.png" width="1170"/></a><figcaption>智能体阻止列表 → 阻止访问文件夹</figcaption></figure></div>
 </div>
         <footer><a href="#g-storage"><small>上一页</small><span>Guard历史</span></a><a href="#firewall"><small>下一页</small><span>决定哪些请求可以继续处理</span></a></footer></article><article id="firewall" data-nav="决定哪些请求可以继续处理" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">决定哪些请求可以继续处理</h1>
-        <div class="text"><p><a class="shot" href="../media/zh-Hans/prompt.png" title="打开图片"><img alt="一个虚构的子域名请求匹配父域名" decoding="async" loading="lazy" src="../media/zh-Hans/prompt.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/zh-Hans/prompt.png" title="打开图片"><img alt="一个虚构的子域名请求匹配父域名" decoding="async" height="780" loading="lazy" src="../media/zh-Hans/prompt.png" width="1248"/></a><figcaption>一个虚构的子域名请求匹配父域名</figcaption></figure></div>
 <p>在 <strong>安全 → Agent 防火墙</strong> 中选择 <strong>智能防护</strong>。在 <strong>安全 → 风险列表</strong> 中选择 <strong>询问</strong>。打开 <a class="picture" href="../media/zh-Hans/threats.png">目标列表</a>，添加 <code>orbit.example</code>，并为支持的工具调用选择提示策略。在本例中，<code>data.orbit.example</code> 匹配该规则。可临时阻止或允许该调用，仅在本次会话中生效，或通过已保存的规则进行管理。当不再需要例外情况时，可移除该例外。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/firewall.png" title="打开图片"><img alt="智能体防火墙" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/firewall.png" width="1860"/></a><figcaption>智能体防火墙</figcaption></figure> <figure><a class="shot" href="../media/zh-Hans/threats.png" title="打开图片"><img alt="风险列表 → 询问" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/threats.png" width="1860"/></a><figcaption>风险列表 → 询问</figcaption></figure></div>
 <ul>
 <li>使用 <strong>监控</strong> 来观察匹配项，使用 <strong>先询问</strong> 来审查未知目的地，或使用 <strong>封锁</strong> 来限制请求仅限于明确的权限。将规则作用范围限定在目标主机、端口、代理和持续时间。使用 <strong>文件</strong> 导入或导出列表。一个 URL 只贡献其主机部分。在应用该列表或开启自动刷新前，请先查看可选的 HaGeZi 列表。</li>
 <li>对于兼容的受保护命令，需启用 <strong>管理 HTTPS</strong>。客户端需要一个已认证的 CONNECT 代理。<a class="picture" href="../media/zh-Hans/connection.png">关闭连接</a> 会终止一个管理流程。添加一个阻断规则，以防止新的受保护连接建立。图片中使用的是模拟流程。</li>
 <li>单独检查<a class="picture" href="../media/zh-Hans/access.png">文件和文件夹规则</a>。运行智能体前，请先查看<a class="picture" href="../media/zh-Hans/firewall.png">当前保护模式</a>。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/connection.png" title="打开图片"><img alt="管理 HTTPS → 关闭连接" decoding="async" height="1030" loading="lazy" src="../media/zh-Hans/connection.png" width="800"/></a><figcaption>管理 HTTPS → 关闭连接</figcaption></figure> <figure><a class="shot" href="../media/zh-Hans/access.png" title="打开图片"><img alt="异常 → 撤销" decoding="async" height="1030" loading="lazy" src="../media/zh-Hans/access.png" width="1170"/></a><figcaption>异常 → 撤销</figcaption></figure></div>
 <p><strong>此版本不含系统级网络过滤器。</strong> 规则仅适用于受支持的客户端钩子和托管隧道。其他流量仍可能通过。请保留企业安全工具、VPN 和设备管理配置。</p>
 </div>
         <footer><a href="#g-rules"><small>上一页</small><span>智能体防火墙</span></a><a href="#g-skills"><small>下一页</small><span>技能</span></a></footer></article><article id="g-skills" data-nav="技能" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">技能</h1>
         <div class="text"><p>如果有陌生脚本运行，请将事件中的技能路径与已安装的副本进行比对。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/groups.png" title="打开图片"><img alt="技能" decoding="async" height="1184" loading="lazy" src="../media/zh-Hans/groups.png" width="1340"/></a><figcaption>技能</figcaption></figure></div>
 <ol>
-<li><strong>⇧⌘K → 技能 → 库</strong> · 搜索技能</li>
-<li><strong>安全性 → 技能 → 立即检查</strong>。Guard 会本地检查指令和脚本而不执行它们。在上下文中查看警告标志。扫描未发现匹配项不能保证安全。</li>
-<li><strong>启动时扫描</strong>。展开警告，结合上下文检查对应行，并查看跳过的文件。</li>
-<li><strong>库 → 移至废纸篓</strong>。等技能停止使用后再移除。移除副本会影响整个文件夹及所有共享该副本的智能体。必要时可从废纸篓恢复。</li>
+<li>
+<p><strong>⇧⌘K → 技能 → 库</strong> · 搜索技能</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hans/library.png" title="打开图片"><img alt="1 · ⇧⌘K → 技能 → 库" decoding="async" height="1530" loading="lazy" src="../media/zh-Hans/library.png" width="1724"/></a><figcaption><bdi dir="ltr">1</bdi> ⇧⌘K → 技能 → 库</figcaption></figure></div>
+</li>
+<li>
+<p><strong>安全性 → 技能 → 立即检查</strong>。Guard 会本地检查指令和脚本而不执行它们。在上下文中查看警告标志。扫描未发现匹配项不能保证安全。</p>
+</li>
+<li>
+<p><strong>启动时扫描</strong>。展开警告，结合上下文检查对应行，并查看跳过的文件。</p>
+<div class="screens"><figure data-steps="2–3"><a class="shot" href="../media/zh-Hans/skills.png" title="打开图片"><img alt="2–3 · 技能" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/skills.png" width="1860"/></a><figcaption><bdi dir="ltr">2–3</bdi> 技能</figcaption></figure></div>
+</li>
+<li>
+<p><strong>库 → 移至废纸篓</strong>。等技能停止使用后再移除。移除副本会影响整个文件夹及所有共享该副本的智能体。必要时可从废纸篓恢复。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hans/library.png" title="打开图片"><img alt="4 · ⇧⌘K → 技能 → 库" decoding="async" height="1530" loading="lazy" src="../media/zh-Hans/library.png" width="1724"/></a><figcaption><bdi dir="ltr">4</bdi> ⇧⌘K → 技能 → 库</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>安全性 → 活动</strong> · 下载并传递至解释器 / 启动或钩子变更 / 地址在风险列表中</p>
-<p><a class="shot" href="../media/zh-Hans/skills.png" title="打开图片"><img alt="技能" decoding="async" loading="lazy" src="../media/zh-Hans/skills.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/suspicious.png" title="打开图片"><img alt="安全性 → 活动" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/suspicious.png" width="1860"/></a><figcaption>安全性 → 活动</figcaption></figure></div>
 </div>
         <footer><a href="#firewall"><small>上一页</small><span>决定哪些请求可以继续处理</span></a><a href="#g-reports"><small>下一页</small><span>统计</span></a></footer></article><article id="g-reports" data-nav="统计" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">统计</h1>
         <div class="text"><p>用量突然上升时，请对比同一天计入和排除缓存输入后的结果。</p>
 <ol>
-<li><strong>⇧⌘U → 代理与模型 → 排除缓存</strong>。未配置令牌计数的来源，请在日历中选择会话。</li>
-<li><strong>活动日历 → 每日 / 每周 / 累计</strong> · 显示排名</li>
-<li><strong>数据源及配额</strong>。配额与所选时间段无关。</li>
-<li><strong>报告 → 报告内容 → 显示图表 → PDF / TXT</strong></li>
+<li>
+<p><strong>⇧⌘U → 代理与模型 → 排除缓存</strong>。未配置令牌计数的来源，请在日历中选择会话。</p>
+</li>
+<li>
+<p><strong>活动日历 → 每日 / 每周 / 累计</strong> · 显示排名</p>
+</li>
+<li>
+<p><strong>数据源及配额</strong>。配额与所选时间段无关。</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/zh-Hans/statistics.png" title="打开图片"><img alt="1–3 · 统计" decoding="async" height="1872" loading="lazy" src="../media/zh-Hans/statistics.png" width="2420"/></a><figcaption><bdi dir="ltr">1–3</bdi> 统计</figcaption></figure></div>
+</li>
+<li>
+<p><strong>报告 → 报告内容 → 显示图表 → PDF / TXT</strong></p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hans/summary.png" title="打开图片"><img alt="4 · 统计 · PDF" decoding="async" height="1252" loading="lazy" src="../media/zh-Hans/summary.png" width="1840"/></a><figcaption><bdi dir="ltr">4</bdi> 统计 · PDF</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>概览 → 报告 → 完整报告</strong>。选择所需章节或完整报告，共享前先查看预览。</p>
-<p><a class="shot" href="../media/zh-Hans/statistics.png" title="打开图片"><img alt="统计" decoding="async" loading="lazy" src="../media/zh-Hans/statistics.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/text.png" title="打开图片"><img alt="统计 · TXT" decoding="async" height="1140" loading="lazy" src="../media/zh-Hans/text.png" width="1320"/></a><figcaption>统计 · TXT</figcaption></figure></div>
 </div>
         <footer><a href="#g-skills"><small>上一页</small><span>技能</span></a><a href="#g-isolation"><small>下一页</small><span>隔离</span></a></footer></article><article id="g-isolation" data-nav="隔离" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">隔离</h1>
         <div class="text"><p>为 64 GiB 的虚拟磁盘及工作副本预留空间。使用不含敏感数据的测试项目。</p>
 <ol>
-<li><strong>隔离 → 从 IPSW 创建 → 空文件夹 → 配置基础系统</strong>。安装工具并关闭虚拟机。</li>
-<li><strong>选择项目 → 执行独立副本</strong>。检查 <code>Input</code> 中的隐藏文件。在虚拟机中运行智能体。将结果保存到 <code>Export/Project</code> 或 <code>Export/Other</code>，再关闭虚拟机。</li>
-<li><strong>检查所选项 → 仅项目文件</strong>。确认前检查相对路径及导入计划。</li>
-<li><strong>所有变更 → 选择其他结果的保存位置</strong>。为其他结果单独选择一个文件夹。</li>
+<li>
+<p><strong>隔离 → 从 IPSW 创建 → 空文件夹 → 配置基础系统</strong>。安装工具并关闭虚拟机。</p>
+</li>
+<li>
+<p><strong>选择项目 → 执行独立副本</strong>。检查 <code>Input</code> 中的隐藏文件。在虚拟机中运行智能体。将结果保存到 <code>Export/Project</code> 或 <code>Export/Other</code>，再关闭虚拟机。</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/zh-Hans/isolation.png" title="打开图片"><img alt="1–2 · 隔离 → 从 IPSW 创建 → 空文件夹 → 配置基础系统" decoding="async" height="1260" loading="lazy" src="../media/zh-Hans/isolation.png" width="1240"/></a><figcaption><bdi dir="ltr">1–2</bdi> 隔离 → 从 IPSW 创建 → 空文件夹 → 配置基础系统</figcaption></figure></div>
+</li>
+<li>
+<p><strong>检查所选项 → 仅项目文件</strong>。确认前检查相对路径及导入计划。</p>
+</li>
+<li>
+<p><strong>所有变更 → 选择其他结果的保存位置</strong>。为其他结果单独选择一个文件夹。</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/zh-Hans/guest-import.png" title="打开图片"><img alt="3–4 · 检查所选项 → 仅项目文件" decoding="async" height="1260" loading="lazy" src="../media/zh-Hans/guest-import.png" width="1240"/></a><figcaption><bdi dir="ltr">3–4</bdi> 检查所选项 → 仅项目文件</figcaption></figure></div>
+</li>
 </ol>
 </div>
         <footer><a href="#g-reports"><small>上一页</small><span>统计</span></a><a href="#g-recovery"><small>下一页</small><span>健康检查</span></a></footer></article><article id="g-recovery" data-nav="健康检查" data-category="guides">
@@ -273,10 +431,20 @@
         <h1 tabindex="-1">健康检查</h1>
         <div class="text"><p>如果能看到智能体但没有可用快照，请在下次请求前检查保护状态。</p>
 <ol>
-<li><strong>设置 → 健康检查 → 保护评分 · 24小时</strong>。已完成的自动记录中具有完整快照的比例。</li>
-<li><strong>恢复测试</strong>。测试使用临时项目。测试通过并不表示之前的快照已通过验证。</li>
-<li><strong>历史记录与钥匙串</strong>。检查密钥和日志的访问权限</li>
-<li><strong>正在导出诊断信息</strong>。仅检查结果和数量。不包含路径、文件内容或密钥。</li>
+<li>
+<p><strong>设置 → 健康检查 → 保护评分 · 24小时</strong>。已完成的自动记录中具有完整快照的比例。</p>
+</li>
+<li>
+<p><strong>恢复测试</strong>。测试使用临时项目。测试通过并不表示之前的快照已通过验证。</p>
+</li>
+<li>
+<p><strong>历史记录与钥匙串</strong>。检查密钥和日志的访问权限</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/zh-Hans/health.png" title="打开图片"><img alt="1–3 · 健康检查" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/health.png" width="1544"/></a><figcaption><bdi dir="ltr">1–3</bdi> 健康检查</figcaption></figure></div>
+</li>
+<li>
+<p><strong>正在导出诊断信息</strong>。仅检查结果和数量。不包含路径、文件内容或密钥。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hans/diagnostics.png" title="打开图片"><img alt="4 · JSON · 健康检查" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/diagnostics.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> JSON · 健康检查</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>设置 → 健康检查 → 导出外观 / 导入外观</strong></p>
 </div>
@@ -284,12 +452,15 @@
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">与 Veil 配对</h1>
         <div class="text"><p>在 Veil 中创建一个掩码副本，启用 Guard 保护，并在 Agent Pulse 中验证会话。<a class="picture" href="../media/zh-Hans/handoff.png">检查交接情况</a> 以查看报告的命令、尝试访问原始源以及被拒绝的情况。单独的 Codex 示例记录了三条命令，一次尝试访问源，以及一次被拒绝的情况。访问次数取决于客户端报告的路径。检查 Veil 中恢复的名称，并将提案另存为独立文件。最终决定在您自己的仓库中提交哪些内容。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/handoff.png" title="打开图片"><img alt="AI Integrity Guard · Agent Pulse" decoding="async" height="1360" loading="lazy" src="../media/zh-Hans/handoff.png" width="2280"/></a><figcaption>AI Integrity Guard · Agent Pulse</figcaption></figure></div>
 </div>
         <footer><a href="#g-recovery"><small>上一页</small><span>健康检查</span></a><a href="#recovery"><small>下一页</small><span>保持一条恢复路径</span></a></footer></article><article id="recovery" data-nav="保持一条恢复路径" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">保持一条恢复路径</h1>
         <div class="text"><p>在 <strong>恢复点</strong> 中，可在执行长时间任务前保存文件夹的当前工作状态。在 <strong>设置 → 存储</strong> 中，可检查保留策略和可用空间，或选择外部存储。定时快照需要 Guard 正在运行。Time Machine 备份是另一种独立的恢复选项。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/point.png" title="打开图片"><img alt="还原点" decoding="async" height="680" loading="lazy" src="../media/zh-Hans/point.png" width="1120"/></a><figcaption>还原点</figcaption></figure> <figure><a class="shot" href="../media/zh-Hans/storage.png" title="打开图片"><img alt="设置 → 存储 → 管理数据" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/storage.png" width="1544"/></a><figcaption>设置 → 存储 → 管理数据</figcaption></figure></div>
 <p>使用 <strong>管理数据…</strong> 导出加密的历史记录。请将密钥单独保存，并在清除任何数据前验证归档文件。仅导入你信任的归档文件。如需报告，请选择你希望分享的段落，而不是导出完整历史记录。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/archive.png" title="打开图片"><img alt="Guard历史" decoding="async" height="1096" loading="lazy" src="../media/zh-Hans/archive.png" width="1132"/></a><figcaption>Guard历史</figcaption></figure> <figure><a class="shot" href="../media/zh-Hans/export.png" title="打开图片"><img alt="管理数据…" decoding="async" height="1096" loading="lazy" src="../media/zh-Hans/export.png" width="1132"/></a><figcaption>管理数据…</figcaption></figure></div>
 </div>
         <footer><a href="#connected"><small>上一页</small><span>与 Veil 配对</span></a><a href="#shortcuts"><small>下一页</small><span>快捷键与偏好设置</span></a></footer></article><article id="shortcuts" data-nav="快捷键与偏好设置" data-category="reference">
         <div class="crumb"><span>参考资料</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -308,17 +479,22 @@
 <li><code>⇧⌘U</code> · 统计</li>
 <li><code>⇧⌘K</code> · 技能</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/views.png" title="打开图片"><img alt="快捷键与偏好设置" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/views.png" width="1544"/></a><figcaption>快捷键与偏好设置</figcaption></figure></div>
 <h3 id="shortcuts--1">设置 → 外观</h3>
 <p>系统 · 浅色 · 深色 · MIL</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/appearance.png" title="打开图片"><img alt="设置 → 外观" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/appearance.png" width="1544"/></a><figcaption>设置 → 外观</figcaption></figure></div>
 <h3 id="shortcuts--2">AI Integrity Guard → 检查更新…</h3>
 <p>更新前请完成正在执行的任务并保存工作。从“应用程序”重新打开应用并检查版本。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/updates.png" title="打开图片"><img alt="AI Integrity Guard → 检查更新…" decoding="async" height="872" loading="lazy" src="../media/zh-Hans/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → 检查更新…</figcaption></figure></div>
 <h3 id="shortcuts--3">AI Integrity Guard → 提供反馈…</h3>
 <p>请说明版本、操作步骤和预期结果。发送前移除私人路径、密钥和项目内容。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/feedback.png" title="打开图片"><img alt="AI Integrity Guard → 提供反馈…" decoding="async" height="1208" loading="lazy" src="../media/zh-Hans/feedback.png" width="1084"/></a><figcaption>AI Integrity Guard → 提供反馈…</figcaption></figure></div>
 </div>
         <footer><a href="#recovery"><small>上一页</small><span>保持一条恢复路径</span></a><a href="#accessibility"><small>下一页</small><span>辅助功能</span></a></footer></article><article id="accessibility" data-nav="辅助功能" data-category="reference">
         <div class="crumb"><span>参考资料</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">辅助功能</h1>
         <div class="text"><p><strong>设置 → 外观 → 辅助功能</strong> · 选择色觉配置或单色模式。开启形状并提高对比度。每个应用可独立设置。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/appearance.png" title="打开图片"><img alt="辅助功能" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/appearance.png" width="1544"/></a><figcaption>辅助功能</figcaption></figure></div>
 <p><strong>调色板</strong></p>
 <ul>
 <li>
@@ -351,7 +527,9 @@
 "$guard" --recovery-test
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="打开图片"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <p>打开 <strong>设置 → 健康检查 → 配置 MCP</strong>，选择客户端并检查配置。重启客户端并调用 <code>guard_status</code>。要使用 <code>guard_preflight</code>，请启用 <strong>已保护任务需审批</strong> 并重启客户端。受保护的启动需要完整快照，且须在 90 秒内确认。报告可从预览中导出为 PDF 或 TXT。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/health.png" title="打开图片"><img alt="健康检查" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/health.png" width="1544"/></a><figcaption>健康检查</figcaption></figure> <figure><a class="shot" href="../media/zh-Hans/mcp.png" title="打开图片"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/zh-Hans/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 </div>
         <footer><a href="#accessibility"><small>上一页</small><span>辅助功能</span></a><a href="#cli-reference"><small>下一页</small><span>CLI 参考</span></a></footer></article><article id="cli-reference" data-nav="CLI 参考" data-category="reference">
         <div class="crumb"><span>参考资料</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -363,6 +541,7 @@
 "$guard" --activity "Claude Code"
 "$guard" --usage
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="打开图片"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -428,6 +607,7 @@
 <div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/mcp.png" title="打开图片"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/zh-Hans/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 <h3 id="mcp-tools--1">Codex · TOML</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
 command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
@@ -476,6 +656,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/text.png" title="打开图片"><img alt="统计 · TXT" decoding="async" height="1140" loading="lazy" src="../media/zh-Hans/text.png" width="1320"/></a><figcaption>统计 · TXT</figcaption></figure></div>
 <h3 id="mcp-tools--3">--workflow</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
 </code></pre></div>
@@ -501,6 +682,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/session.png" title="打开图片"><img alt="会话历史记录" decoding="async" height="1584" loading="lazy" src="../media/zh-Hans/session.png" width="2688"/></a><figcaption>会话历史记录</figcaption></figure></div>
 <p>如果出现 <code>"ready": false</code>，请先检查已签名的 Guard 应用、存储空间和正在进行的记录，再重试。断开连接后，请在 Guard 中检查初始快照。使用 Veil 时只需 <code>veil_start</code>。</p>
 <p>客户端可能会转发结果。请勿在参数中填写机密信息。</p>
 <p>这些设置只适用于此服务器。请单独检查客户端的其他文件和 Shell 权限。</p>
@@ -511,6 +693,7 @@ args = ["--mcp"]
         <div class="crumb"><span>参考资料</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">离线模式</h1>
         <div class="text"><p>打开 <strong>设置 → 隐私</strong> 可查看 Mac 上保留了哪些数据、应用连接时的行为以及如何检查已安装版本。开启 <strong>离线模式</strong> 可暂停更新检查、下载、远程完整性校验和反馈功能。您仍可验证本地签名。Guard 也会暂停威胁列表的刷新、IP 查询以及通过其管理隧道的新连接。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/privacy.png" title="打开图片"><img alt="离线模式" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/privacy.png" width="1544"/></a><figcaption>离线模式</figcaption></figure></div>
 <p>在每个应用中单独启用它。它不会隔离其他代理、浏览器或系统服务。如需接收更新，请将其关闭。</p>
 </div>
         <footer><a href="#mcp-tools"><small>上一页</small><span>MCP 工具</span></a><a href="#cancel"><small>下一页</small><span>控制正在运行的任务</span></a></footer></article><article id="cancel" data-nav="控制正在运行的任务" data-category="reference">
@@ -521,6 +704,7 @@ args = ["--mcp"]
 <li>一个受保护的 CLI 或 MCP 启动需要完整的基线以及本地决策，时长不得超过 90 秒。断开连接的调用者将丢失待处理请求。</li>
 <li>取消 Time Machine 等待会将控制权返回给 Guard。备份可以在 macOS 中继续进行。其他代理保持其记录。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/cancel.png" title="打开图片"><img alt="控制正在运行的任务" decoding="async" height="1096" loading="lazy" src="../media/zh-Hans/cancel.png" width="1132"/></a><figcaption>控制正在运行的任务</figcaption></figure></div>
 <p>退出前查看活动任务。手动打开 Guard 即可恢复保护。请求日志摘要前，请在主窗口授权访问钥匙串。</p>
 </div>
         <footer><a href="#offline"><small>上一页</small><span>离线模式</span></a><a href="#release"><small>下一页</small><span>版本说明</span></a></footer></article><article id="release" data-nav="版本说明" data-category="reference">
@@ -528,13 +712,17 @@ args = ["--mcp"]
         <h1 tabindex="-1">版本说明</h1>
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">版本说明 · v0.24.2.1</a></p>
 <p><a href="#g-connect">智能体自动保护</a> · 已连接的智能体默认开启此选项。取消勾选会暂停自动记录和地址检查。重新连接后仍保留此设置。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/protection.png" title="打开图片"><img alt="智能体自动保护" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/protection.png" width="1544"/></a><figcaption>智能体自动保护</figcaption></figure></div>
 <p><a href="#replay">回放</a> · 比较所有组或按应用合并进程。两个 PID 可能属于同一对话。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/replay.png" title="打开图片"><img alt="回放" decoding="async" height="1420" loading="lazy" src="../media/zh-Hans/replay.png" width="2360"/></a><figcaption>回放</figcaption></figure></div>
 <p><a href="#accessibility">辅助功能</a> · 选择色觉配置或单色模式。开启形状并提高对比度。每个应用可独立设置。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/appearance.png" title="打开图片"><img alt="辅助功能" decoding="async" height="1220" loading="lazy" src="../media/zh-Hans/appearance.png" width="1544"/></a><figcaption>辅助功能</figcaption></figure></div>
 <h3 id="release--1">安装</h3>
 <p>使用开发者 ID DMG 在 Apple 芯片上配合 macOS 14 或更高版本。请先完成录制。该应用显示版本 0.24.2.1，其下载使用四段式版本 0.24.2.1 实现自动更新。请使用下载文件夹中的相邻校验和文件验证镜像。</p>
 <div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 </code></pre></div>
 <p>安装后检查可用空间和快照覆盖情况。仅凭活动日志无法恢复文件。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hans/updates.png" title="打开图片"><img alt="AI Integrity Guard → 检查更新…" decoding="async" height="872" loading="lazy" src="../media/zh-Hans/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → 检查更新…</figcaption></figure></div>
 </div>
         <footer><a href="#cancel"><small>上一页</small><span>控制正在运行的任务</span></a><span></span></footer></article></main>
 <aside><section><h2 id="toc-title" data-here="本页内容" data-tasks="常用操作">常用操作</h2><div id="toc"><a href="#install">安装并检查覆盖率</a><a href="#moonpost">保留路线，撤销燃料储备的更改</a><a href="#connected">与 Veil 配对</a><a href="#terminal">终端和MCP</a><a href="#limits">在依赖回滚之前</a></div></section>

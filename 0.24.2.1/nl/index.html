@@ -43,10 +43,20 @@
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">Download voor Mac · 0.24.2.1</a></p>
 <p>Opnieuw openen brengt je naar het actieve venster van dezelfde macOS-account. CLI en MCP kunnen tegelijk draaien.</p>
 <p>Om de taal te veranderen, open <strong>Instellingen</strong> en gebruik het wereldkaartmenu in de bovenrechte hoek.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/appearance.png" title="Afbeelding openen"><img alt="Instellingen" decoding="async" height="1220" loading="lazy" src="../media/nl/appearance.png" width="1544"/></a><figcaption>Instellingen</figcaption></figure></div>
 <ol>
-<li>Open de gesigneerd en ge-notariseerd DMG voor Apple silicon op macOS 14 of later. Sleep <strong>AI Integrity Guard</strong> naar Applications en start het daar op. Houd één actieve kop open. Beëindig de opnames voordat je de app vervangt.</li>
-<li>In <strong>Instellingen → Beveiliging</strong>, verbind je client. Codex Desktop en CLI, Antigravity, Gemini CLI en Claude Code kunnen hooks versturen. Bevestig de betrouwbaarheid van de client als gevraagd, dan start een nieuwe sessie. Voor een ander hulpmiddel gebruik je <strong>Beveiligde uitvoering</strong> en kies de opdracht.</li>
-<li>Open <strong>Health Check</strong> en voer <strong>Recovery Test</strong> uit op gebruiksvrije bestanden. Controleer de projectmap, opslagreservering en opnamestatus voordat u terugval gebruikt. Een aangesloten hook alleen bewijst niet dat een snapshot bestaat.</li>
+<li>
+<p>Open de gesigneerd en ge-notariseerd DMG voor Apple silicon op macOS 14 of later. Sleep <strong>AI Integrity Guard</strong> naar Applications en start het daar op. Houd één actieve kop open. Beëindig de opnames voordat je de app vervangt.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/nl/welcome.png" title="Afbeelding openen"><img alt="1 · AI Integrity Guard" decoding="async" height="1400" loading="lazy" src="../media/nl/welcome.png" width="2220"/></a><figcaption><bdi dir="ltr">1</bdi> AI Integrity Guard</figcaption></figure></div>
+</li>
+<li>
+<p>In <strong>Instellingen → Beveiliging</strong>, verbind je client. Codex Desktop en CLI, Antigravity, Gemini CLI en Claude Code kunnen hooks versturen. Bevestig de betrouwbaarheid van de client als gevraagd, dan start een nieuwe sessie. Voor een ander hulpmiddel gebruik je <strong>Beveiligde uitvoering</strong> en kies de opdracht.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/nl/protection.png" title="Afbeelding openen"><img alt="2 · Automatische bescherming voor agents" decoding="async" height="1220" loading="lazy" src="../media/nl/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">2</bdi> Automatische bescherming voor agents</figcaption></figure></div>
+</li>
+<li>
+<p>Open <strong>Health Check</strong> en voer <strong>Recovery Test</strong> uit op gebruiksvrije bestanden. Controleer de projectmap, opslagreservering en opnamestatus voordat u terugval gebruikt. Een aangesloten hook alleen bewijst niet dat een snapshot bestaat.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/nl/health.png" title="Afbeelding openen"><img alt="3 · Statuscontrole" decoding="async" height="1220" loading="lazy" src="../media/nl/health.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> Statuscontrole</figcaption></figure></div>
+</li>
 </ol>
 <p><a class="picture" href="../media/nl/protection.png">Verbindingen van agents</a> · <a class="picture" href="../media/nl/history.png">Sessiegeschiedenis</a> · <a class="picture" href="../media/nl/activity.png">Liveactiviteit</a></p>
 </div>
@@ -54,9 +64,13 @@
         <div class="crumb"><span>Aan de slag</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Werken met codeagenten</h1>
         <div class="text"><p><strong>Ik zie Codex op de kaart. Kan ik de volgende wijziging terugdraaien?</strong> Controleer de <a class="picture" href="../media/nl/protection.png">verbinding met de agent</a> en start een nieuwe chat in de projectmap. Wacht tot de momentopname van die map klaar is. Stel de taak uit als er te weinig ruimte is. Achteraf ruimte vrijmaken brengt de oorspronkelijke bestanden niet terug.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/protection.png" title="Afbeelding openen"><img alt="Automatische bescherming voor agents" decoding="async" height="1220" loading="lazy" src="../media/nl/protection.png" width="1544"/></a><figcaption>Automatische bescherming voor agents</figcaption></figure></div>
 <p><strong>Twee agenten en ik hebben hetzelfde project bewerkt.</strong> Selecteer beide uitvoeringen in de <a class="picture" href="../media/nl/history.png">sessiegeschiedenis</a>. Laat <code>config.json</code> uitgevinkt om je wijzigingen te behouden. Controleer in het herstelvoorbeeld of alleen de gegenereerde bestanden zijn geselecteerd.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/history.png" title="Afbeelding openen"><img alt="Sessiegeschiedenis" decoding="async" height="1470" loading="lazy" src="../media/nl/history.png" width="2300"/></a><figcaption>Sessiegeschiedenis</figcaption></figure></div>
 <p><strong>Een nieuwe skill wil een onbekend domein bereiken.</strong> Weiger het verzoek als Guard om toestemming vraagt. Controleer <a class="picture" href="../media/nl/skills.png">de bron van de skill en wie deze heeft aangeroepen</a>. Vergelijk het domein met de verwachte dienst. Een gedeeld IP-adres zegt niet wie het verzoek deed.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/skills.png" title="Afbeelding openen"><img alt="Vaardigheden" decoding="async" height="1220" loading="lazy" src="../media/nl/skills.png" width="1860"/></a><figcaption>Vaardigheden</figcaption></figure></div>
 <p><strong>Het tokengebruik is vannacht flink gestegen.</strong> Kies de dag in <a class="picture" href="../media/nl/statistics.png">Statistieken</a> en vergelijk agenten en modellen. Komt de stijging vooral door invoer uit de cache, controleer dan de werkelijke kosten bij de aanbieder.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/statistics.png" title="Afbeelding openen"><img alt="Statistieken" decoding="async" height="1872" loading="lazy" src="../media/nl/statistics.png" width="2420"/></a><figcaption>Statistieken</figcaption></figure></div>
 </div>
         <footer><a href="#install"><small>Vorige</small><span>Installeer en controleer de dekking</span></a><a href="#limits"><small>Volgende</small><span>Voor u op roll-back kunt vertrouwen</span></a></footer></article><article id="limits" data-nav="Voor u op roll-back kunt vertrouwen" data-category="start">
         <div class="crumb"><span>Aan de slag</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -67,6 +81,7 @@
 <li>Wijzigingen die gemaakt zijn door een andere proces in dezelfde map kunnen verschijnen in dezelfde diff. Rollback kan geuploade gegevens niet herstellen, remote API-requests niet ongedaan maken of de hele Mac herstellen.</li>
 <li>Een verbinding kan meerdere aanvragen bevatten. Versleutelde verkeer, kindproces en hulpmiddelen buiten de ondersteunde hooks kunnen slechts gedeeltelijk zichtbaar zijn. Gebruik een geïsoleerde gast voor werk dat niet moet bereiken naar de oorspronkelijke.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/nl/space.png" title="Afbeelding openen"><img alt="Loggen alleen · Geen momentopname" decoding="async" height="680" loading="lazy" src="../media/nl/space.png" width="1120"/></a><figcaption>Loggen alleen · Geen momentopname</figcaption></figure></div>
 </div>
         <footer><a href="#cases"><small>Vorige</small><span>Werken met codeagenten</span></a><a href="#moonpost"><small>Volgende</small><span>Houd de route, herstel de brandstofwijziging</span></a></footer></article><article id="moonpost" data-nav="Houd de route, herstel de brandstofwijziging" data-category="example">
         <div class="crumb"><span>Voorbeeldproject</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -78,23 +93,42 @@
 </ol>
 <div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
 </code></pre></div>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/nl/launch.png" title="Afbeelding openen"><img alt="1 · Beveiligde uitvoering" decoding="async" height="1220" loading="lazy" src="../media/nl/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Beveiligde uitvoering</figcaption></figure></div>
 <ol start="2">
-<li>Kies <strong>Prepare Run</strong>. Controleer de pad en de initiele snapshot, dan kies <strong>Run</strong>. Open de <a class="picture" href="../media/nl/session.png">sessie</a> en inspecteer de <a class="picture" href="../media/nl/files.png">bestandsverschil</a>. Er zijn 48 parcelen en drie stops, maar slechts 5% brandstof in reserve.</li>
-<li>Kies alleen <code>flight.json</code> en <code>debug.trace</code>. Kies <strong>Preview Rollback… → Safe</strong>. Verwacht één vervanging en één verwijdering. Annuleer als je andere paden ziet.</li>
-<li>Kies <strong>Roll Back · 2</strong>. Controleer <a class="picture" href="../media/nl/result.png">de rollback record</a>. De reserve is terug naar 20%. De spoorweg is verdwenen. De route, kaart en test blijven staan.</li>
+<li>
+<p>Kies <strong>Prepare Run</strong>. Controleer de pad en de initiele snapshot, dan kies <strong>Run</strong>. Open de <a class="picture" href="../media/nl/session.png">sessie</a> en inspecteer de <a class="picture" href="../media/nl/files.png">bestandsverschil</a>. Er zijn 48 parcelen en drie stops, maar slechts 5% brandstof in reserve.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/nl/session.png" title="Afbeelding openen"><img alt="2 · Sessiegeschiedenis · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/nl/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Sessiegeschiedenis · Moonpost</figcaption></figure> <figure data-steps="2"><a class="shot" href="../media/nl/files.png" title="Afbeelding openen"><img alt="2 · Bestanden → Vooraf / Na / Verschil" decoding="async" height="1584" loading="lazy" src="../media/nl/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Bestanden → Vooraf / Na / Verschil</figcaption></figure></div>
+</li>
+<li>
+<p>Kies alleen <code>flight.json</code> en <code>debug.trace</code>. Kies <strong>Preview Rollback… → Safe</strong>. Verwacht één vervanging en één verwijdering. Annuleer als je andere paden ziet.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/nl/rollback.png" title="Afbeelding openen"><img alt="3 · Safe preview met één vervanging en één deletie" decoding="async" height="1584" loading="lazy" src="../media/nl/rollback.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Safe preview met één vervanging en één deletie</figcaption></figure></div>
+</li>
+<li>
+<p>Kies <strong>Roll Back · 2</strong>. Controleer <a class="picture" href="../media/nl/result.png">de rollback record</a>. De reserve is terug naar 20%. De spoorweg is verdwenen. De route, kaart en test blijven staan.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/nl/result.png" title="Afbeelding openen"><img alt="4 · Sessiegeschiedenis · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/nl/result.png" width="2688"/></a><figcaption><bdi dir="ltr">4</bdi> Sessiegeschiedenis · Moonpost</figcaption></figure></div>
+</li>
 </ol>
-<p><a class="shot" href="../media/nl/rollback.png" title="Afbeelding openen"><img alt="Safe preview met één vervanging en één deletie" decoding="async" loading="lazy" src="../media/nl/rollback.png"/></a></p>
 <p>U kunt ook <a class="picture" href="../media/nl/batch.png">een live batch bekijken in Agent Pulse</a>. Voor meerdere runs selecteer je ze in <strong>Session History</strong> en bekijk je de samengevoegde voorbeeldweergave. Safe modus overslaat conflicten, gaps en onzekerheid over eigenaar. Controleer overlappende bewerkingen voordat je een andere beleid kiest. Maak een herstelpunt aan voordat je werk uitgevoerd wordt door meerdere agents.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/batch.png" title="Afbeelding openen"><img alt="Sessies selecteren → Veranderingen weergeven → Terugdraaien voorvertonen" decoding="async" height="1044" loading="lazy" src="../media/nl/batch.png" width="1320"/></a><figcaption>Sessies selecteren → Veranderingen weergeven → Terugdraaien voorvertonen</figcaption></figure></div>
 </div>
         <footer><a href="#limits"><small>Vorige</small><span>Voor u op roll-back kunt vertrouwen</span></a><a href="#g-connect"><small>Volgende</small><span>Automatische bescherming voor agents</span></a></footer></article><article id="g-connect" data-nav="Automatische bescherming voor agents" data-category="guides">
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Automatische bescherming voor agents</h1>
         <div class="text"><p><strong>Instellingen → Bescherming → Automatische bescherming voor agents</strong> · Standaard ingeschakeld voor verbonden agents. Haal het vinkje weg om automatische opnamen en adrescontroles te pauzeren. Je keuze blijft na opnieuw verbinden behouden.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/paused.png" title="Afbeelding openen"><img alt="Instellingen → Bescherming → Automatische bescherming voor agents" decoding="async" height="1220" loading="lazy" src="../media/nl/paused.png" width="1544"/></a><figcaption>Instellingen → Bescherming → Automatische bescherming voor agents</figcaption></figure></div>
 <p>Test de koppeling eerst in een tijdelijk project. Vraag de agent alleen <code>check.txt</code> aan te maken en open de bijbehorende registratie in Guard.</p>
 <ol>
-<li><strong>Instellingen → Bescherming → Automatische bescherming voor agents → Verbind</strong> (⌘,). Koppel elke gewenste client en start een nieuwe sessie.</li>
-<li><strong>Kanalen controleren</strong>. De test controleert alleen de verbinding en maakt geen momentopname.</li>
-<li>Controleer vóór gebruik in het echte project de status <strong>Momentopname gereed</strong>.</li>
+<li>
+<p><strong>Instellingen → Bescherming → Automatische bescherming voor agents → Verbind</strong> (⌘,). Koppel elke gewenste client en start een nieuwe sessie.</p>
+</li>
+<li>
+<p><strong>Kanalen controleren</strong>. De test controleert alleen de verbinding en maakt geen momentopname.</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/nl/protection.png" title="Afbeelding openen"><img alt="1–2 · Automatische bescherming voor agents" decoding="async" height="1220" loading="lazy" src="../media/nl/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">1–2</bdi> Automatische bescherming voor agents</figcaption></figure></div>
+</li>
+<li>
+<p>Controleer vóór gebruik in het echte project de status <strong>Momentopname gereed</strong>.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/nl/session.png" title="Afbeelding openen"><img alt="3 · Momentopname gereed" decoding="async" height="1584" loading="lazy" src="../media/nl/session.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Momentopname gereed</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-connect--1">Client</h3>
 <ul>
@@ -104,70 +138,120 @@
 <li><strong>Claude Code</strong> · Zoek de aanvraag en de melding van een stop, fout of sessie-einde.</li>
 </ul>
 <p><strong>Loggen alleen · Geen momentopname</strong>. Controleer de vrije ruimte of kies een kleinere map. Alleen het logboek is onvoldoende voor herstel.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/space.png" title="Afbeelding openen"><img alt="Loggen alleen · Geen momentopname" decoding="async" height="680" loading="lazy" src="../media/nl/space.png" width="1120"/></a><figcaption>Loggen alleen · Geen momentopname</figcaption></figure></div>
 <p><strong>Verbreek verbinding</strong>. Wacht tot de huidige taak klaar is voordat je de verbinding met de client verbreekt.</p>
-<p><a class="shot" href="../media/nl/protection.png" title="Afbeelding openen"><img alt="Automatische bescherming voor agents" decoding="async" loading="lazy" src="../media/nl/protection.png"/></a></p>
 </div>
         <footer><a href="#moonpost"><small>Vorige</small><span>Houd de route, herstel de brandstofwijziging</span></a><a href="#g-run"><small>Volgende</small><span>Beveiligde uitvoering</span></a></footer></article><article id="g-run" data-nav="Beveiligde uitvoering" data-category="guides">
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Beveiligde uitvoering</h1>
         <div class="text"><p>Kies een lege map buiten de repository. Voer <code>touch check.txt</code> één keer uit. Er hoort precies één nieuw bestand te verschijnen.</p>
 <ol>
-<li><strong>⌘N → Map kiezen → Aangepaste opdracht</strong>. Gebruik een niet-interactieve opdracht zonder wachtwoorden of sleutels.</li>
-<li><strong>Andere map beschermen</strong>. Controleer verborgen bestanden en extra mappen.</li>
-<li><strong>Run voorbereiden → Voer uit</strong> → Bestanden → Verschil</li>
+<li>
+<p><strong>⌘N → Map kiezen → Aangepaste opdracht</strong>. Gebruik een niet-interactieve opdracht zonder wachtwoorden of sleutels.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/nl/launch.png" title="Afbeelding openen"><img alt="1 · Beveiligde uitvoering" decoding="async" height="1220" loading="lazy" src="../media/nl/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Beveiligde uitvoering</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Andere map beschermen</strong>. Controleer verborgen bestanden en extra mappen.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/nl/folders.png" title="Afbeelding openen"><img alt="2 · Andere map beschermen" decoding="async" height="1220" loading="lazy" src="../media/nl/folders.png" width="1120"/></a><figcaption><bdi dir="ltr">2</bdi> Andere map beschermen</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Run voorbereiden → Voer uit</strong> → Bestanden → Verschil</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/nl/files.png" title="Afbeelding openen"><img alt="3 · Bestanden → Vooraf / Na / Verschil" decoding="async" height="1584" loading="lazy" src="../media/nl/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Bestanden → Vooraf / Na / Verschil</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Instellingen → Integraties → Aanpassen van agent</strong>. Kies het uitvoerbare bestand van de agent. Een gedeelde interpreter als Node.js kan ook andere processen meenemen.</p>
 <p><strong>Cursor / GitHub Copilot</strong> · <strong>Integraties → Kopieer gebeurtenisinstellingen</strong>. Lees het fragment en voeg de relevante onderdelen toe aan de clientinstellingen. Alleen kopiëren verandert niets. Gebeurtenissen op zich leveren geen momentopname op.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/integrations.png" title="Afbeelding openen"><img alt="Instellingen → Integraties → Aanpassen van agent" decoding="async" height="1220" loading="lazy" src="../media/nl/integrations.png" width="1544"/></a><figcaption>Instellingen → Integraties → Aanpassen van agent</figcaption></figure></div>
 <p><strong>Instellingen → Toetsing → Detecteer agentprocessen in de achtergrond</strong>. Mapgebeurtenissen kunnen niet bepalen wie een bestand heeft gewijzigd. Maak een herstelpunt aan voordat je veranderingen maakt.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/monitoring.png" title="Afbeelding openen"><img alt="Instellingen → Toetsing → Detecteer agentprocessen in de achtergrond" decoding="async" height="1220" loading="lazy" src="../media/nl/monitoring.png" width="1544"/></a><figcaption>Instellingen → Toetsing → Detecteer agentprocessen in de achtergrond</figcaption></figure></div>
 </div>
         <footer><a href="#g-connect"><small>Vorige</small><span>Automatische bescherming voor agents</span></a><a href="#g-activity"><small>Volgende</small><span>Activiteitenfeed</span></a></footer></article><article id="g-activity" data-nav="Activiteitenfeed" data-category="guides">
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Activiteitenfeed</h1>
         <div class="text"><p>Een proces leest een bestand terwijl een ander gegevens verstuurt. Ga na wie elk proces heeft gestart voordat je een verband legt.</p>
 <ol>
-<li><strong>⇧⌘L → Agent Pulse → Boom</strong>. Zoek op PID en open het onderliggende knooppunt. Controleer het bovenliggende proces en de verstreken tijd.</li>
-<li><strong>Bronnen</strong>. Agent totaals inclusief kindproces. Balken zijn relatief ten opzichte van de grootste waarde in elke kolom.</li>
-<li><strong>Doelen</strong>. Pijlen tonen de richting van de verkeer. Een gedeelde adres biedt geen communicatie tussen agents.</li>
-<li><strong>⇧⌘A → Activiteitenfeed → 15 min → Pauzeer</strong>. Alleen het scherm pauzeert. De opname gaat door.</li>
-<li><strong>Alleen geïnformeerd items weergeven</strong> · Pad, agent of adres</li>
+<li>
+<p><strong>⇧⌘L → Agent Pulse → Boom</strong>. Zoek op PID en open het onderliggende knooppunt. Controleer het bovenliggende proces en de verstreken tijd.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/nl/tree.png" title="Afbeelding openen"><img alt="1 · Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/nl/tree.png" width="2688"/></a><figcaption><bdi dir="ltr">1</bdi> Agent Pulse</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Bronnen</strong>. Agent totaals inclusief kindproces. Balken zijn relatief ten opzichte van de grootste waarde in elke kolom.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/nl/resources.png" title="Afbeelding openen"><img alt="2 · Bronnen" decoding="async" height="1584" loading="lazy" src="../media/nl/resources.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Bronnen</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Doelen</strong>. Pijlen tonen de richting van de verkeer. Een gedeelde adres biedt geen communicatie tussen agents.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/nl/destinations.png" title="Afbeelding openen"><img alt="3 · Doelen" decoding="async" height="1440" loading="lazy" src="../media/nl/destinations.png" width="2160"/></a><figcaption><bdi dir="ltr">3</bdi> Doelen</figcaption></figure></div>
+</li>
+<li>
+<p><strong>⇧⌘A → Activiteitenfeed → 15 min → Pauzeer</strong>. Alleen het scherm pauzeert. De opname gaat door.</p>
+</li>
+<li>
+<p><strong>Alleen geïnformeerd items weergeven</strong> · Pad, agent of adres</p>
+<div class="screens"><figure data-steps="4–5"><a class="shot" href="../media/nl/activity.png" title="Afbeelding openen"><img alt="4–5 · Activiteitenfeed" decoding="async" height="1240" loading="lazy" src="../media/nl/activity.png" width="1900"/></a><figcaption><bdi dir="ltr">4–5</bdi> Activiteitenfeed</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Netwerk → Diagnoses voor deze run</strong> · Ontvangen / Verzonden / Verbindingen / Integratie aanvragen</p>
-<p><a class="shot" href="../media/nl/activity.png" title="Afbeelding openen"><img alt="Activiteitenfeed" decoding="async" loading="lazy" src="../media/nl/activity.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/nl/session.png" title="Afbeelding openen"><img alt="Netwerk → Diagnoses voor deze run" decoding="async" height="1584" loading="lazy" src="../media/nl/session.png" width="2688"/></a><figcaption>Netwerk → Diagnoses voor deze run</figcaption></figure></div>
 </div>
         <footer><a href="#g-run"><small>Vorige</small><span>Beveiligde uitvoering</span></a><a href="#pulse"><small>Volgende</small><span>Volg de werkzaamheden</span></a></footer></article><article id="pulse" data-nav="Volg de werkzaamheden" data-category="guides">
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Volg de werkzaamheden</h1>
-        <div class="text"><p><a class="shot" href="../media/nl/tree.png" title="Afbeelding openen"><img alt="Kiro, RTK, een anoniemiserer en vijf werkbranche in Agent Pulse" decoding="async" loading="lazy" src="../media/nl/tree.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/nl/tree.png" title="Afbeelding openen"><img alt="Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/nl/tree.png" width="2688"/></a><figcaption>Agent Pulse</figcaption></figure></div>
 <p>In <strong>Agent Pulse</strong>, open een node voor zijn ouder, geobserveerde activiteit, tijd en beschikbare bestands- of netwerkgegevens. In de herhaling stuurt Kiro via RTK en een anoniemiserer naar Codex, Antigravity, Claude Code en twee lokale werkers genaamd Qwen3 en Qwen4. De downloadbare oefening gebruikt een enkele lokale opdracht.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/processes.png" title="Afbeelding openen"><img alt="Agent Pulse · PID" decoding="async" height="1560" loading="lazy" src="../media/nl/processes.png" width="2280"/></a><figcaption>Agent Pulse · PID</figcaption></figure> <figure><a class="shot" href="../media/nl/board.png" title="Afbeelding openen"><img alt="Agent Pulse · Volg de werkzaamheden" decoding="async" height="1600" loading="lazy" src="../media/nl/board.png" width="2400"/></a><figcaption>Agent Pulse · Volg de werkzaamheden</figcaption></figure></div>
 <ul>
 <li>Vergelijk <a class="picture" href="../media/nl/resources.png">resource gebruik</a> per proces. Gebruik Timeline om te zien wanneer werk overliep, of Destinations om verbindingen te groeperen. Verberg ongebruikte weergaven in Instellingen.</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/nl/resources.png" title="Afbeelding openen"><img alt="Bronnen" decoding="async" height="1584" loading="lazy" src="../media/nl/resources.png" width="2688"/></a><figcaption>Bronnen</figcaption></figure> <figure><a class="shot" href="../media/nl/timeline.png" title="Afbeelding openen"><img alt="Agent Pulse · Activiteitenfeed" decoding="async" height="1560" loading="lazy" src="../media/nl/timeline.png" width="2360"/></a><figcaption>Agent Pulse · Activiteitenfeed</figcaption></figure> <figure><a class="shot" href="../media/nl/destinations.png" title="Afbeelding openen"><img alt="Doelen" decoding="async" height="1440" loading="lazy" src="../media/nl/destinations.png" width="2160"/></a><figcaption>Doelen</figcaption></figure> <figure><a class="shot" href="../media/nl/views.png" title="Afbeelding openen"><img alt="Sneltoetsen en voorkeuren" decoding="async" height="1220" loading="lazy" src="../media/nl/views.png" width="1544"/></a><figcaption>Sneltoetsen en voorkeuren</figcaption></figure></div>
+<ul>
 <li>In <a class="picture" href="../media/nl/statistics.png">Statistics</a>, filteren we de kalender per agent en model. De kleur identificeert de leider, de intensiteit toont de gecombineerde activiteit. Vergelijk invoer, gecacheerde tokens, uitvoer en gemelde quotum. RTK-voordelen zijn schattingen waarbij metingen beschikbaar zijn. Een ontbrekend waarde betekent dat Guard geen lezing heeft.</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/nl/statistics.png" title="Afbeelding openen"><img alt="Statistieken" decoding="async" height="1872" loading="lazy" src="../media/nl/statistics.png" width="2420"/></a><figcaption>Statistieken</figcaption></figure></div>
+<ul>
 <li>Beheer <a class="picture" href="../media/nl/suspicious.png">geflaggde activiteit</a> en <a class="picture" href="../media/nl/skills.png">vaardigheden</a>. Een download die direct naar een interpreter wordt gestuurd vereist onderzoek. Controleer de bron, bestanden en de oproep voordat een vaardigheid wordt verwijderd. Een waarschuwing alleen kan geen intentie bevestigen.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/nl/suspicious.png" title="Afbeelding openen"><img alt="Beveiliging → Activiteit" decoding="async" height="1220" loading="lazy" src="../media/nl/suspicious.png" width="1860"/></a><figcaption>Beveiliging → Activiteit</figcaption></figure> <figure><a class="shot" href="../media/nl/skills.png" title="Afbeelding openen"><img alt="Vaardigheden" decoding="async" height="1220" loading="lazy" src="../media/nl/skills.png" width="1860"/></a><figcaption>Vaardigheden</figcaption></figure></div>
 </div>
         <footer><a href="#g-activity"><small>Vorige</small><span>Activiteitenfeed</span></a><a href="#replay"><small>Volgende</small><span>Terugkijken</span></a></footer></article><article id="replay" data-nav="Terugkijken" data-category="guides">
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Terugkijken</h1>
         <div class="text"><p><strong>Alle groepen → Per app</strong> · Vergelijk alle groepen of groepeer processen per app. Twee PID’s kunnen bij één chat horen.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/board.png" title="Afbeelding openen"><img alt="Agent Pulse · Volg de werkzaamheden" decoding="async" height="1600" loading="lazy" src="../media/nl/board.png" width="2400"/></a><figcaption>Agent Pulse · Volg de werkzaamheden</figcaption></figure></div>
 <p><strong>⌥⌘L</strong> · <strong>Volg in schermvullende weergave</strong> · Verplaats het venster eerst naar het juiste scherm. Druk op Esc om terug te gaan.</p>
 <h3 id="replay--1">Agent Pulse → Kaart → Terugkijken</h3>
 <p>Kies de agent, het project en de kanalen. Klik in de tijdlijn of gebruik ← en → als de tijdlijn focus heeft. De spatiebalk start of pauzeert het afspelen. Je positie blijft behouden als je van weergave wisselt.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/replay.png" title="Afbeelding openen"><img alt="Terugkijken" decoding="async" height="1420" loading="lazy" src="../media/nl/replay.png" width="2360"/></a><figcaption>Terugkijken</figcaption></figure></div>
 <p><strong>Pauzeren bij risico's</strong> · Pauzeert bij een gemarkeerde gebeurtenis. De opname loopt door.</p>
 <p><strong>Bladwijzer toevoegen → Bladwijzers</strong> · Bewaar de huidige gebeurtenis en keer terug via het menu ernaast. Bij het wissen van de geschiedenis verdwijnen de bladwijzers.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/clock.png" title="Afbeelding openen"><img alt="Terugkijken" decoding="async" height="1264" loading="lazy" src="../media/nl/clock.png" width="2260"/></a><figcaption>Terugkijken</figcaption></figure></div>
 <h3 id="replay--2">Geselecteerd interval</h3>
 <p><strong>Vergelijken → Gebeurtenissen</strong> · Stel A en B in of sleep met Shift ingedrukt. Gebeurtenisfilters beperken de lijst. Vergelijk de eerste en laatste beschikbare momentopname in de periode. Het verschil bewijst niet wie het bestand heeft bewerkt of wanneer.</p>
 <p><strong>Vergelijken → Momentopnamen → Terugdraaien voorvertonen</strong> · Selecteer in het hoofdvenster volledige sessies met beide momentopnamen. Gebeurtenisfilters beperken de bestanden niet. Controleer de paden en deselecteer wijzigingen die je wilt behouden voordat je bevestigt. Guard slaat conflicten over.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/interval.png" title="Afbeelding openen"><img alt="Vergelijken → Gebeurtenissen" decoding="async" height="1020" loading="lazy" src="../media/nl/interval.png" width="1360"/></a><figcaption>Vergelijken → Gebeurtenissen</figcaption></figure></div>
 <p><strong>Rapport</strong> · Exporteer de geselecteerde of zichtbare periode als PDF of TXT.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/summary.png" title="Afbeelding openen"><img alt="Statistieken · PDF" decoding="async" height="1252" loading="lazy" src="../media/nl/summary.png" width="1840"/></a><figcaption>Statistieken · PDF</figcaption></figure></div>
 </div>
         <footer><a href="#pulse"><small>Vorige</small><span>Volg de werkzaamheden</span></a><a href="#g-history"><small>Volgende</small><span>Sessiegeschiedenis</span></a></footer></article><article id="g-history" data-nav="Sessiegeschiedenis" data-category="guides">
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Sessiegeschiedenis</h1>
         <div class="text"><p>Als twee agents <code>route.json</code> hebben gewijzigd, pauzeer ze dan allebei en bewaar je eigen wijzigingen apart.</p>
 <ol>
-<li><strong>⌘2 → ⌘F</strong> · Project, bestand, agent of PID. Sessies zonder momentopnamen staan in de log. Ze kunnen niet bevestigen dat bestanden onveranderd bleven.</li>
-<li><strong>Kaart wijzigen</strong> → <code>route.json</code></li>
-<li><strong>Bestanden → Vooraf / Na / Verschil</strong>. Kijk of de latere versie een wijziging bevat die je wilt behouden.</li>
-<li><strong>Sessies selecteren → Veranderingen weergeven → Terugdraaien voorvertonen</strong> (⇧⌘R). Selecteer beide uitvoeringen. Wis de filters en controleer alle geselecteerde paden, ook verwijderingen, voordat je bevestigt.</li>
+<li>
+<p><strong>⌘2 → ⌘F</strong> · Project, bestand, agent of PID. Sessies zonder momentopnamen staan in de log. Ze kunnen niet bevestigen dat bestanden onveranderd bleven.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/nl/history.png" title="Afbeelding openen"><img alt="1 · Sessiegeschiedenis" decoding="async" height="1470" loading="lazy" src="../media/nl/history.png" width="2300"/></a><figcaption><bdi dir="ltr">1</bdi> Sessiegeschiedenis</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Kaart wijzigen</strong> → <code>route.json</code></p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/nl/session.png" title="Afbeelding openen"><img alt="2 · Kaart wijzigen" decoding="async" height="1584" loading="lazy" src="../media/nl/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Kaart wijzigen</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Bestanden → Vooraf / Na / Verschil</strong>. Kijk of de latere versie een wijziging bevat die je wilt behouden.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/nl/files.png" title="Afbeelding openen"><img alt="3 · Bestanden → Vooraf / Na / Verschil" decoding="async" height="1584" loading="lazy" src="../media/nl/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Bestanden → Vooraf / Na / Verschil</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Sessies selecteren → Veranderingen weergeven → Terugdraaien voorvertonen</strong> (⇧⌘R). Selecteer beide uitvoeringen. Wis de filters en controleer alle geselecteerde paden, ook verwijderingen, voordat je bevestigt.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/nl/batch.png" title="Afbeelding openen"><img alt="4 · Sessies selecteren → Veranderingen weergeven → Terugdraaien voorvertonen" decoding="async" height="1044" loading="lazy" src="../media/nl/batch.png" width="1320"/></a><figcaption><bdi dir="ltr">4</bdi> Sessies selecteren → Veranderingen weergeven → Terugdraaien voorvertonen</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-history--1">Terugdraaien voorvertonen</h3>
 <ul>
@@ -175,18 +259,31 @@
 <li><strong>Samenvoegen bewerkingen</strong>. Behoudt compatibele tekstwijzigingen en slaat bestanden met openstaande conflicten over.</li>
 <li><strong>Volledig herstel</strong>. Herstelt de paden per project naar het begin van de eerste geselecteerde sessie. Je kunt hiermee nieuwer werk overschrijven.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/nl/rollback.png" title="Afbeelding openen"><img alt="Sessiegeschiedenis" decoding="async" height="1584" loading="lazy" src="../media/nl/rollback.png" width="2688"/></a><figcaption>Sessiegeschiedenis</figcaption></figure></div>
 <p><strong>Terugdraaien ongedaan maken</strong>. Open de nieuwe vermelding van de terugdraaiing, controleer het omgekeerde plan en bevestig. Controleer bij meerdere projecten elke vermelding apart.</p>
-<p><a class="shot" href="../media/nl/files.png" title="Afbeelding openen"><img alt="Sessiegeschiedenis" decoding="async" loading="lazy" src="../media/nl/files.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/nl/result.png" title="Afbeelding openen"><img alt="Sessiegeschiedenis · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/nl/result.png" width="2688"/></a><figcaption>Sessiegeschiedenis · Moonpost</figcaption></figure></div>
 </div>
         <footer><a href="#replay"><small>Vorige</small><span>Terugkijken</span></a><a href="#g-points"><small>Volgende</small><span>Herstelpunten</span></a></footer></article><article id="g-points" data-nav="Herstelpunten" data-category="guides">
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Herstelpunten</h1>
         <div class="text"><p>Leg vóór een migratie de beginsituatie vast. Zet de datum in de naam.</p>
 <ol>
-<li><strong>⇧⌘S → Naam van herstelpunt → Herstelpunt opslaan</strong>. Wacht tot alle schrijfbewerkingen klaar zijn. Controleer de map en overgeslagen onderdelen.</li>
-<li><strong>Herstelpunten → Vergelijk met Mac</strong>. Vergelijk na de migratie de versies en selecteer alleen de paden die je wilt herstellen.</li>
-<li><strong>Instellingen → Opslag → Planen tijdens het uitvoeren van Guard → Map kiezen voor planning</strong>. Kies een interval en laat Guard actief.</li>
-<li><strong>Kies externe opslag</strong>. Gebruik een ondersteunde schijf met minstens de capaciteit van de interne schijf. Laat de schijf aangesloten om versies te lezen.</li>
+<li>
+<p><strong>⇧⌘S → Naam van herstelpunt → Herstelpunt opslaan</strong>. Wacht tot alle schrijfbewerkingen klaar zijn. Controleer de map en overgeslagen onderdelen.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/nl/point.png" title="Afbeelding openen"><img alt="1 · Herstelpunten" decoding="async" height="680" loading="lazy" src="../media/nl/point.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Herstelpunten</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Herstelpunten → Vergelijk met Mac</strong>. Vergelijk na de migratie de versies en selecteer alleen de paden die je wilt herstellen.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/nl/files.png" title="Afbeelding openen"><img alt="2 · Bestanden → Vooraf / Na / Verschil" decoding="async" height="1584" loading="lazy" src="../media/nl/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Bestanden → Vooraf / Na / Verschil</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Instellingen → Opslag → Planen tijdens het uitvoeren van Guard → Map kiezen voor planning</strong>. Kies een interval en laat Guard actief.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/nl/storage.png" title="Afbeelding openen"><img alt="3 · Instellingen → Opslag → Data beheren" decoding="async" height="1220" loading="lazy" src="../media/nl/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> Instellingen → Opslag → Data beheren</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Kies externe opslag</strong>. Gebruik een ondersteunde schijf met minstens de capaciteit van de interne schijf. Laat de schijf aangesloten om versies te lezen.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/nl/drives.png" title="Afbeelding openen"><img alt="4 · Kies externe opslag" decoding="async" height="1220" loading="lazy" src="../media/nl/drives.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> Kies externe opslag</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Start backup van Time Machine</strong>. Stel eerst een Time Machine-disk in Systeeminstellingen in. Guard-herstelpunten werken onafhankelijk.</p>
 </div>
@@ -195,77 +292,138 @@
         <h1 tabindex="-1">Guard historie</h1>
         <div class="text"><p>Beëindig de opnamen en sluit de schijven met opgeslagen versies aan voordat je naar een andere Mac overstapt.</p>
 <ol>
-<li><strong>Instellingen → Opslag → Data beheren</strong> · Guard historie</li>
-<li><strong>Exporteer → Ik heb de sleutel opgeslagen → Kies map en exporteer</strong>. Bewaar het archief buiten het project.</li>
-<li><strong>Importeer → Archief kiezen → Archief sleutel → Archief verifiëren</strong>. Bewaar de sleutel apart. Controleer het archief voordat je de geschiedenis wist.</li>
-<li><strong>Importeren</strong>. Importeer alleen je eigen archief. Projecten blijven intact.</li>
+<li>
+<p><strong>Instellingen → Opslag → Data beheren</strong> · Guard historie</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/nl/storage.png" title="Afbeelding openen"><img alt="1 · Instellingen → Opslag → Data beheren" decoding="async" height="1220" loading="lazy" src="../media/nl/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">1</bdi> Instellingen → Opslag → Data beheren</figcaption></figure> <figure data-steps="1"><a class="shot" href="../media/nl/archive.png" title="Afbeelding openen"><img alt="1 · Guard historie" decoding="async" height="1096" loading="lazy" src="../media/nl/archive.png" width="1132"/></a><figcaption><bdi dir="ltr">1</bdi> Guard historie</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Exporteer → Ik heb de sleutel opgeslagen → Kies map en exporteer</strong>. Bewaar het archief buiten het project.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/nl/export.png" title="Afbeelding openen"><img alt="2 · Exporteer → Ik heb de sleutel opgeslagen → Kies map en exporteer" decoding="async" height="1096" loading="lazy" src="../media/nl/export.png" width="1132"/></a><figcaption><bdi dir="ltr">2</bdi> Exporteer → Ik heb de sleutel opgeslagen → Kies map en exporteer</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Importeer → Archief kiezen → Archief sleutel → Archief verifiëren</strong>. Bewaar de sleutel apart. Controleer het archief voordat je de geschiedenis wist.</p>
+</li>
+<li>
+<p><strong>Importeren</strong>. Importeer alleen je eigen archief. Projecten blijven intact.</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/nl/import.png" title="Afbeelding openen"><img alt="3–4 · Importeer → Archief kiezen → Archief sleutel → Archief verifiëren" decoding="async" height="1096" loading="lazy" src="../media/nl/import.png" width="1132"/></a><figcaption><bdi dir="ltr">3–4</bdi> Importeer → Archief kiezen → Archief sleutel → Archief verifiëren</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Alles wissen</strong>. Wissen verwijdert ook vastgezette herstelpunten en gekoppelde versies op aangesloten schijven.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/clear.png" title="Afbeelding openen"><img alt="Alles wissen" decoding="async" height="1096" loading="lazy" src="../media/nl/clear.png" width="1132"/></a><figcaption>Alles wissen</figcaption></figure></div>
 </div>
         <footer><a href="#g-points"><small>Vorige</small><span>Herstelpunten</span></a><a href="#g-rules"><small>Volgende</small><span>Firewall voor agents</span></a></footer></article><article id="g-rules" data-nav="Firewall voor agents" data-category="guides">
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Firewall voor agents</h1>
         <div class="text"><p>Gebruik een fictief domein om de regel te testen voordat je een echte dienst toegang geeft.</p>
 <ol>
-<li><strong>Beveiliging → Firewall voor agents → Slimme bescherming</strong>. Alleen ondersteunde toolaanroepen en de beheerde tunnel vallen onder de beveiliging.</li>
-<li><strong>Risicolijst → Vraag</strong>. Voeg <code>orbit.example</code> toe. De regel geldt ook voor <code>data.orbit.example</code>.</li>
-<li><strong>Sta één keer toe / Huidige sessie</strong>. Eén aanroep of verbinding, of tot het einde van de beurt of beveiligde uitvoering.</li>
-<li><strong>Uitzonderingen → Ondertekenen</strong>. Expliciete blokkades hebben voorrang.</li>
+<li>
+<p><strong>Beveiliging → Firewall voor agents → Slimme bescherming</strong>. Alleen ondersteunde toolaanroepen en de beheerde tunnel vallen onder de beveiliging.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/nl/firewall.png" title="Afbeelding openen"><img alt="1 · Firewall voor agents" decoding="async" height="1220" loading="lazy" src="../media/nl/firewall.png" width="1860"/></a><figcaption><bdi dir="ltr">1</bdi> Firewall voor agents</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Risicolijst → Vraag</strong>. Voeg <code>orbit.example</code> toe. De regel geldt ook voor <code>data.orbit.example</code>.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/nl/threats.png" title="Afbeelding openen"><img alt="2 · Risicolijst → Vraag" decoding="async" height="1220" loading="lazy" src="../media/nl/threats.png" width="1860"/></a><figcaption><bdi dir="ltr">2</bdi> Risicolijst → Vraag</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Sta één keer toe / Huidige sessie</strong>. Eén aanroep of verbinding, of tot het einde van de beurt of beveiligde uitvoering.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/nl/prompt.png" title="Afbeelding openen"><img alt="3 · Sta één keer toe / Huidige sessie" decoding="async" height="780" loading="lazy" src="../media/nl/prompt.png" width="1248"/></a><figcaption><bdi dir="ltr">3</bdi> Sta één keer toe / Huidige sessie</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Uitzonderingen → Ondertekenen</strong>. Expliciete blokkades hebben voorrang.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/nl/access.png" title="Afbeelding openen"><img alt="4 · Uitzonderingen → Ondertekenen" decoding="async" height="1030" loading="lazy" src="../media/nl/access.png" width="1170"/></a><figcaption><bdi dir="ltr">4</bdi> Uitzonderingen → Ondertekenen</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Regels toevoegen → Doel → Poort → Duur</strong> · 1 uur / 24 uur</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/firewall.png" title="Afbeelding openen"><img alt="Regels toevoegen → Doel → Poort → Duur" decoding="async" height="1220" loading="lazy" src="../media/nl/firewall.png" width="1860"/></a><figcaption>Regels toevoegen → Doel → Poort → Duur</figcaption></figure></div>
 <p><strong>Risicolijst → Bestand</strong> · Importeer / Persoonlijke lijst exporteren / Gehele lijst exporteren</p>
 <p><strong>HaGeZi TIF Mini</strong> · Downloaden → Pas toe → Elke 8 uur bijwerken</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/threats.png" title="Afbeelding openen"><img alt="HaGeZi TIF Mini" decoding="async" height="1220" loading="lazy" src="../media/nl/threats.png" width="1860"/></a><figcaption>HaGeZi TIF Mini</figcaption></figure></div>
 <p><strong>HTTPS beheren → Sluit verbinding</strong>. Gebruik voor een beveiligde opdracht een client die een CONNECT-proxy met authenticatie ondersteunt. Dit kan een overdracht onderbreken. De agent kan zich herstellen.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/connection.png" title="Afbeelding openen"><img alt="HTTPS beheren → Sluit verbinding" decoding="async" height="1030" loading="lazy" src="../media/nl/connection.png" width="800"/></a><figcaption>HTTPS beheren → Sluit verbinding</figcaption></figure></div>
 <p><strong>Blokkeerlijst voor agents → Blokkeer map</strong>. De map en de inhoud worden vanaf de volgende beveiligde uitvoering geblokkeerd. Regels gelden voor alle agenten in beveiligde launches. Permissies voor andere apps blijven hetzelfde.</p>
-<p><a class="shot" href="../media/nl/access.png" title="Afbeelding openen"><img alt="Firewall voor agents" decoding="async" loading="lazy" src="../media/nl/access.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/nl/blocks.png" title="Afbeelding openen"><img alt="Blokkeerlijst voor agents → Blokkeer map" decoding="async" height="1030" loading="lazy" src="../media/nl/blocks.png" width="1170"/></a><figcaption>Blokkeerlijst voor agents → Blokkeer map</figcaption></figure></div>
 </div>
         <footer><a href="#g-storage"><small>Vorige</small><span>Guard historie</span></a><a href="#firewall"><small>Volgende</small><span>Bepaal welke aanvragen verder kunnen gaan</span></a></footer></article><article id="firewall" data-nav="Bepaal welke aanvragen verder kunnen gaan" data-category="guides">
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Bepaal welke aanvragen verder kunnen gaan</h1>
-        <div class="text"><p><a class="shot" href="../media/nl/prompt.png" title="Afbeelding openen"><img alt="Een aanvraag voor een fictieve subdomein komt overeen met de parent domein" decoding="async" loading="lazy" src="../media/nl/prompt.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/nl/prompt.png" title="Afbeelding openen"><img alt="Een aanvraag voor een fictieve subdomein komt overeen met de parent domein" decoding="async" height="780" loading="lazy" src="../media/nl/prompt.png" width="1248"/></a><figcaption>Een aanvraag voor een fictieve subdomein komt overeen met de parent domein</figcaption></figure></div>
 <p>Onder <strong>Beveiliging → Agent Firewal</strong> kies je <strong>Smart Protection</strong>. In <strong>Beveiliging → Risicolijst</strong> kies je <strong>Vraag</strong>. Open de <a class="picture" href="../media/nl/threats.png">doellijst</a>, voeg <code>orbit.example</code> toe en kies de promptpolitiek voor ondersteunde tool calls. In dit voorbeeld komt <code>data.orbit.example</code> overeen met de regel. Blokkeer of stel de oproep in voor deze sessie, of via een opgeslagen regel. Verwijder een uitzondering wanneer deze niet meer nodig is.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/firewall.png" title="Afbeelding openen"><img alt="Firewall voor agents" decoding="async" height="1220" loading="lazy" src="../media/nl/firewall.png" width="1860"/></a><figcaption>Firewall voor agents</figcaption></figure> <figure><a class="shot" href="../media/nl/threats.png" title="Afbeelding openen"><img alt="Risicolijst → Vraag" decoding="async" height="1220" loading="lazy" src="../media/nl/threats.png" width="1860"/></a><figcaption>Risicolijst → Vraag</figcaption></figure></div>
 <ul>
 <li>Gebruik <strong>Monitoring</strong> om matches te observeren, <strong>Ask First</strong> om onbekende bestemmingen te controleren of <strong>Lockdown</strong> om gevoelige aanvragen te beperken tot expliciete toestemmingen. Stel de regel in op de bedoelde host, poort, agent en duur. Gebruik <strong>File</strong> om een lijst in te voeren of te exporteren. Een URL bijdraagt alleen zijn host. Controleer de optionele HaGeZi-lijst voordat deze wordt toegepast of automatisch wordt vernieuwd.</li>
 <li>Voor een compatibele beveiligde opdracht, schakel <strong>Beheer HTTPS</strong> in. De client heeft een geauthenticeerde CONNECT-proxy nodig. <a class="picture" href="../media/nl/connection.png">Verbinding afsluiten</a> beëindigt een beheerde stroom. Voeg een blokkeringregel toe om een nieuwe beveiligde verbinding te voorkomen. De afbeelding gebruikt een gesimuleerde stroom.</li>
 <li>Controleer de <a class="picture" href="../media/nl/access.png">regels voor bestanden en mappen</a> apart. Bekijk de <a class="picture" href="../media/nl/firewall.png">actieve beveiligingsmodus</a> voordat je een agent start.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/nl/connection.png" title="Afbeelding openen"><img alt="HTTPS beheren → Sluit verbinding" decoding="async" height="1030" loading="lazy" src="../media/nl/connection.png" width="800"/></a><figcaption>HTTPS beheren → Sluit verbinding</figcaption></figure> <figure><a class="shot" href="../media/nl/access.png" title="Afbeelding openen"><img alt="Uitzonderingen → Ondertekenen" decoding="async" height="1030" loading="lazy" src="../media/nl/access.png" width="1170"/></a><figcaption>Uitzonderingen → Ondertekenen</figcaption></figure></div>
 <p><strong>Deze versie bevat geen netwerkfilter op systeemniveau.</strong> De regels gelden voor ondersteunde hooks van de client en de beheerde tunnel. Ander verkeer kan doorgaan. Laat de beveiligingssoftware, VPN’s en het apparaatbeheer van je organisatie actief.</p>
 </div>
         <footer><a href="#g-rules"><small>Vorige</small><span>Firewall voor agents</span></a><a href="#g-skills"><small>Volgende</small><span>Vaardigheden</span></a></footer></article><article id="g-skills" data-nav="Vaardigheden" data-category="guides">
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Vaardigheden</h1>
         <div class="text"><p>Vergelijk bij een onbekend script het pad van de skill in de gebeurtenis met de geïnstalleerde kopieën.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/groups.png" title="Afbeelding openen"><img alt="Vaardigheden" decoding="async" height="1184" loading="lazy" src="../media/nl/groups.png" width="1340"/></a><figcaption>Vaardigheden</figcaption></figure></div>
 <ol>
-<li><strong>⇧⌘K → Vaardigheden → Bibliotheek</strong> · Vaardigheden zoeken</li>
-<li><strong>Beveiliging → Vaardigheden → Controleer nu</strong>. Guard controleert instructies en scripts lokaal zonder ze uit te voeren. Bekijk waarschuwingen in context. Een scan zonder overeenkomsten kan de veiligheid niet garanderen.</li>
-<li><strong>Scan op starten</strong>. Klap een waarschuwing open. Lees de regel in zijn context en controleer de overgeslagen bestanden.</li>
-<li><strong>Bibliotheek → Verplaatsen naar Prullenbak</strong>. Wacht tot de skill niet meer in gebruik is. Verwijderen heeft gevolgen voor de hele map en alle agents die deze delen. Zet de map zo nodig terug uit de prullenmand.</li>
+<li>
+<p><strong>⇧⌘K → Vaardigheden → Bibliotheek</strong> · Vaardigheden zoeken</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/nl/library.png" title="Afbeelding openen"><img alt="1 · ⇧⌘K → Vaardigheden → Bibliotheek" decoding="async" height="1530" loading="lazy" src="../media/nl/library.png" width="1724"/></a><figcaption><bdi dir="ltr">1</bdi> ⇧⌘K → Vaardigheden → Bibliotheek</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Beveiliging → Vaardigheden → Controleer nu</strong>. Guard controleert instructies en scripts lokaal zonder ze uit te voeren. Bekijk waarschuwingen in context. Een scan zonder overeenkomsten kan de veiligheid niet garanderen.</p>
+</li>
+<li>
+<p><strong>Scan op starten</strong>. Klap een waarschuwing open. Lees de regel in zijn context en controleer de overgeslagen bestanden.</p>
+<div class="screens"><figure data-steps="2–3"><a class="shot" href="../media/nl/skills.png" title="Afbeelding openen"><img alt="2–3 · Vaardigheden" decoding="async" height="1220" loading="lazy" src="../media/nl/skills.png" width="1860"/></a><figcaption><bdi dir="ltr">2–3</bdi> Vaardigheden</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Bibliotheek → Verplaatsen naar Prullenbak</strong>. Wacht tot de skill niet meer in gebruik is. Verwijderen heeft gevolgen voor de hele map en alle agents die deze delen. Zet de map zo nodig terug uit de prullenmand.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/nl/library.png" title="Afbeelding openen"><img alt="4 · ⇧⌘K → Vaardigheden → Bibliotheek" decoding="async" height="1530" loading="lazy" src="../media/nl/library.png" width="1724"/></a><figcaption><bdi dir="ltr">4</bdi> ⇧⌘K → Vaardigheden → Bibliotheek</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Beveiliging → Activiteit</strong> · Download geïnterpreteerd naar een interpreter / Opstart of hookwijzigingen / Adres op risicolijst</p>
-<p><a class="shot" href="../media/nl/skills.png" title="Afbeelding openen"><img alt="Vaardigheden" decoding="async" loading="lazy" src="../media/nl/skills.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/nl/suspicious.png" title="Afbeelding openen"><img alt="Beveiliging → Activiteit" decoding="async" height="1220" loading="lazy" src="../media/nl/suspicious.png" width="1860"/></a><figcaption>Beveiliging → Activiteit</figcaption></figure></div>
 </div>
         <footer><a href="#firewall"><small>Vorige</small><span>Bepaal welke aanvragen verder kunnen gaan</span></a><a href="#g-reports"><small>Volgende</small><span>Statistieken</span></a></footer></article><article id="g-reports" data-nav="Statistieken" data-category="guides">
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Statistieken</h1>
         <div class="text"><p>Vergelijk bij een verbruikspiek dezelfde dag met en zonder invoer uit de cache.</p>
 <ol>
-<li><strong>⇧⌘U → Agents en modellen → Cache uitgezonderd</strong>. Kies Sessies in de kalender voor bronnen zonder tokenaantal.</li>
-<li><strong>Activiteitskalender → Dagelijks / Wekelijks / Cumulatief</strong> · Ranking weergeven</li>
-<li><strong>Databronnen en quotum</strong>. De gekozen periode heeft geen invloed op de quota.</li>
-<li><strong>Rapport → Inhoud rapporteren → Charts weergeven → PDF / TXT</strong></li>
+<li>
+<p><strong>⇧⌘U → Agents en modellen → Cache uitgezonderd</strong>. Kies Sessies in de kalender voor bronnen zonder tokenaantal.</p>
+</li>
+<li>
+<p><strong>Activiteitskalender → Dagelijks / Wekelijks / Cumulatief</strong> · Ranking weergeven</p>
+</li>
+<li>
+<p><strong>Databronnen en quotum</strong>. De gekozen periode heeft geen invloed op de quota.</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/nl/statistics.png" title="Afbeelding openen"><img alt="1–3 · Statistieken" decoding="async" height="1872" loading="lazy" src="../media/nl/statistics.png" width="2420"/></a><figcaption><bdi dir="ltr">1–3</bdi> Statistieken</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Rapport → Inhoud rapporteren → Charts weergeven → PDF / TXT</strong></p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/nl/summary.png" title="Afbeelding openen"><img alt="4 · Statistieken · PDF" decoding="async" height="1252" loading="lazy" src="../media/nl/summary.png" width="1840"/></a><figcaption><bdi dir="ltr">4</bdi> Statistieken · PDF</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Overzicht → Rapport → Volledige rapportage</strong>. Kies de gewenste onderdelen of het volledige rapport. Controleer de voorvertoning voordat je het deelt.</p>
-<p><a class="shot" href="../media/nl/statistics.png" title="Afbeelding openen"><img alt="Statistieken" decoding="async" loading="lazy" src="../media/nl/statistics.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/nl/text.png" title="Afbeelding openen"><img alt="Statistieken · TXT" decoding="async" height="1140" loading="lazy" src="../media/nl/text.png" width="1320"/></a><figcaption>Statistieken · TXT</figcaption></figure></div>
 </div>
         <footer><a href="#g-skills"><small>Vorige</small><span>Vaardigheden</span></a><a href="#g-isolation"><small>Volgende</small><span>Isolatie</span></a></footer></article><article id="g-isolation" data-nav="Isolatie" data-category="guides">
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Isolatie</h1>
         <div class="text"><p>Houd ruimte vrij voor een virtuele schijf van 64 GiB en de werkkopie. Gebruik een testproject zonder geheimen.</p>
 <ol>
-<li><strong>Isolatie → Aanmaken uit IPSW → Lege map → Basisysteem instellen</strong>. Installeer je hulpmiddelen en sluit het gastsysteem af.</li>
-<li><strong>Project kiezen → Een aparte kopie uitvoeren</strong>. Controleer verborgen bestanden in <code>Input</code>. Start de agent in het gastsysteem. Bewaar de resultaten in <code>Export/Project</code> of <code>Export/Other</code> en sluit het gastsysteem af.</li>
-<li><strong>Selectie controleren → Alleen projectbestanden</strong>. Controleer relatieve paden en het importplan voordat je bevestigt.</li>
-<li><strong>Alle wijzigingen → Doelmap voor andere resultaten kiezen</strong>. Kies een aparte map voor extra resultaten.</li>
+<li>
+<p><strong>Isolatie → Aanmaken uit IPSW → Lege map → Basisysteem instellen</strong>. Installeer je hulpmiddelen en sluit het gastsysteem af.</p>
+</li>
+<li>
+<p><strong>Project kiezen → Een aparte kopie uitvoeren</strong>. Controleer verborgen bestanden in <code>Input</code>. Start de agent in het gastsysteem. Bewaar de resultaten in <code>Export/Project</code> of <code>Export/Other</code> en sluit het gastsysteem af.</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/nl/isolation.png" title="Afbeelding openen"><img alt="1–2 · Isolatie → Aanmaken uit IPSW → Lege map → Basisysteem instellen" decoding="async" height="1260" loading="lazy" src="../media/nl/isolation.png" width="1240"/></a><figcaption><bdi dir="ltr">1–2</bdi> Isolatie → Aanmaken uit IPSW → Lege map → Basisysteem instellen</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Selectie controleren → Alleen projectbestanden</strong>. Controleer relatieve paden en het importplan voordat je bevestigt.</p>
+</li>
+<li>
+<p><strong>Alle wijzigingen → Doelmap voor andere resultaten kiezen</strong>. Kies een aparte map voor extra resultaten.</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/nl/guest-import.png" title="Afbeelding openen"><img alt="3–4 · Selectie controleren → Alleen projectbestanden" decoding="async" height="1260" loading="lazy" src="../media/nl/guest-import.png" width="1240"/></a><figcaption><bdi dir="ltr">3–4</bdi> Selectie controleren → Alleen projectbestanden</figcaption></figure></div>
+</li>
 </ol>
 </div>
         <footer><a href="#g-reports"><small>Vorige</small><span>Statistieken</span></a><a href="#g-recovery"><small>Volgende</small><span>Statuscontrole</span></a></footer></article><article id="g-recovery" data-nav="Statuscontrole" data-category="guides">
@@ -273,10 +431,20 @@
         <h1 tabindex="-1">Statuscontrole</h1>
         <div class="text"><p>Verschijnt een agent zonder bruikbare momentopname, controleer dan de beveiliging vóór de volgende aanvraag.</p>
 <ol>
-<li><strong>Instellingen → Statuscontrole → Beveiligingscore · 24 uur</strong>. Aandeel van de afgeronde automatische opnamen met volledige momentopnamen.</li>
-<li><strong>Hersteltest</strong>. De test gebruikt een tijdelijk project. Een geslaagde test controleert eerdere momentopnamen niet.</li>
-<li><strong>Historie en Keychain</strong>. Toegang tot de sleutel en journal controleren.</li>
-<li><strong>Diagnostiek exporteren</strong>. Alleen resultaten en tellingen controleren. Geen paden, bestandsinhoud of sleutels.</li>
+<li>
+<p><strong>Instellingen → Statuscontrole → Beveiligingscore · 24 uur</strong>. Aandeel van de afgeronde automatische opnamen met volledige momentopnamen.</p>
+</li>
+<li>
+<p><strong>Hersteltest</strong>. De test gebruikt een tijdelijk project. Een geslaagde test controleert eerdere momentopnamen niet.</p>
+</li>
+<li>
+<p><strong>Historie en Keychain</strong>. Toegang tot de sleutel en journal controleren.</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/nl/health.png" title="Afbeelding openen"><img alt="1–3 · Statuscontrole" decoding="async" height="1220" loading="lazy" src="../media/nl/health.png" width="1544"/></a><figcaption><bdi dir="ltr">1–3</bdi> Statuscontrole</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Diagnostiek exporteren</strong>. Alleen resultaten en tellingen controleren. Geen paden, bestandsinhoud of sleutels.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/nl/diagnostics.png" title="Afbeelding openen"><img alt="4 · JSON · Statuscontrole" decoding="async" height="1220" loading="lazy" src="../media/nl/diagnostics.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> JSON · Statuscontrole</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Instellingen → Statuscontrole → Uitwerking exporteren / Uiterlijk importeren</strong></p>
 </div>
@@ -284,12 +452,15 @@
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Paar met Veil</h1>
         <div class="text"><p>Maak een gemaskerde kopie in Veil, activeer de bescherming met Guard en controleer de sessie in Agent Pulse. <a class="picture" href="../media/nl/handoff.png">Bekijk de handover</a> om opgevoerde opdrachten, pogingen om de oorsprong te bereiken en afwijzingen te controleren. De aparte voorbeeld van Codex registreert drie opdrachten, één poging om de bron te bereiken en één gemeld verzoek tot afwijzing. Het toegangstelling hangt af van de paden die de client rapporteert. Controleer de herstelde namen in Veil en sla de voorstel apart op. Bepaal zelf wat je in je eigen repository moet integreren.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/handoff.png" title="Afbeelding openen"><img alt="AI Integrity Guard · Agent Pulse" decoding="async" height="1360" loading="lazy" src="../media/nl/handoff.png" width="2280"/></a><figcaption>AI Integrity Guard · Agent Pulse</figcaption></figure></div>
 </div>
         <footer><a href="#g-recovery"><small>Vorige</small><span>Statuscontrole</span></a><a href="#recovery"><small>Volgende</small><span>Houd een hersteltraject vast</span></a></footer></article><article id="recovery" data-nav="Houd een hersteltraject vast" data-category="guides">
         <div class="crumb"><span>Instructies</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Houd een hersteltraject vast</h1>
         <div class="text"><p>In <strong>Herstelpunten</strong>, sla de werkende toestand van een map op voor een langdurige taak. In <strong>Instellingen → Opslag</strong>, controleer de opslagduur en vrije ruimte of kies externe opslag. Een geplande snapshot vereist dat Guard actief is. Een Time Machine-backup is een apart hersteloptie.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/point.png" title="Afbeelding openen"><img alt="Herstelpunten" decoding="async" height="680" loading="lazy" src="../media/nl/point.png" width="1120"/></a><figcaption>Herstelpunten</figcaption></figure> <figure><a class="shot" href="../media/nl/storage.png" title="Afbeelding openen"><img alt="Instellingen → Opslag → Data beheren" decoding="async" height="1220" loading="lazy" src="../media/nl/storage.png" width="1544"/></a><figcaption>Instellingen → Opslag → Data beheren</figcaption></figure></div>
 <p>Gebruik <strong>Beheer gegevens…</strong> om de versleutelde geschiedenis te exporteren. Sla de sleutel apart op en controleer de archief vooraf voordat je iets verwijdert. Importeer alleen archieven die je vertrouwt. Voor een rapport kies je de secties die je wilt delen, in plaats van de volledige geschiedenis te exporteren.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/archive.png" title="Afbeelding openen"><img alt="Guard historie" decoding="async" height="1096" loading="lazy" src="../media/nl/archive.png" width="1132"/></a><figcaption>Guard historie</figcaption></figure> <figure><a class="shot" href="../media/nl/export.png" title="Afbeelding openen"><img alt="Beheer gegevens…" decoding="async" height="1096" loading="lazy" src="../media/nl/export.png" width="1132"/></a><figcaption>Beheer gegevens…</figcaption></figure></div>
 </div>
         <footer><a href="#connected"><small>Vorige</small><span>Paar met Veil</span></a><a href="#shortcuts"><small>Volgende</small><span>Sneltoetsen en voorkeuren</span></a></footer></article><article id="shortcuts" data-nav="Sneltoetsen en voorkeuren" data-category="reference">
         <div class="crumb"><span>Naslagwerk</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -308,17 +479,22 @@
 <li><code>⇧⌘U</code> · Statistieken</li>
 <li><code>⇧⌘K</code> · Vaardigheden</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/nl/views.png" title="Afbeelding openen"><img alt="Sneltoetsen en voorkeuren" decoding="async" height="1220" loading="lazy" src="../media/nl/views.png" width="1544"/></a><figcaption>Sneltoetsen en voorkeuren</figcaption></figure></div>
 <h3 id="shortcuts--1">Instellingen → Weergave</h3>
 <p>Systeem · Licht · Donker · MIL</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/appearance.png" title="Afbeelding openen"><img alt="Instellingen → Weergave" decoding="async" height="1220" loading="lazy" src="../media/nl/appearance.png" width="1544"/></a><figcaption>Instellingen → Weergave</figcaption></figure></div>
 <h3 id="shortcuts--2">AI Integrity Guard → Controleer op updates…</h3>
 <p>Rond taken af en bewaar je werk voor de update. Open de app opnieuw vanuit Apps en controleer de versie.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/updates.png" title="Afbeelding openen"><img alt="AI Integrity Guard → Controleer op updates…" decoding="async" height="872" loading="lazy" src="../media/nl/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → Controleer op updates…</figcaption></figure></div>
 <h3 id="shortcuts--3">AI Integrity Guard → Feedback sturen…</h3>
 <p>Vermeld de versie, de stappen en het verwachte resultaat. Verwijder privépaden, sleutels en projecttekst voordat je het bericht verstuurt.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/feedback.png" title="Afbeelding openen"><img alt="AI Integrity Guard → Feedback sturen…" decoding="async" height="1208" loading="lazy" src="../media/nl/feedback.png" width="1084"/></a><figcaption>AI Integrity Guard → Feedback sturen…</figcaption></figure></div>
 </div>
         <footer><a href="#recovery"><small>Vorige</small><span>Houd een hersteltraject vast</span></a><a href="#accessibility"><small>Volgende</small><span>Toegankelijkheid</span></a></footer></article><article id="accessibility" data-nav="Toegankelijkheid" data-category="reference">
         <div class="crumb"><span>Naslagwerk</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Toegankelijkheid</h1>
         <div class="text"><p><strong>Instellingen → Weergave → Toegankelijkheid</strong> · Kies een kleurwaarnemingsprofiel of monochrome weergave. Schakel vormen in en verhoog het contrast. Elke app heeft eigen instellingen.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/appearance.png" title="Afbeelding openen"><img alt="Toegankelijkheid" decoding="async" height="1220" loading="lazy" src="../media/nl/appearance.png" width="1544"/></a><figcaption>Toegankelijkheid</figcaption></figure></div>
 <p><strong>Kleurenpalet</strong></p>
 <ul>
 <li>
@@ -351,7 +527,9 @@
 "$guard" --recovery-test
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="Afbeelding openen"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <p>Open <strong>Instellingen → Statuscontrole → MCP instellen</strong>, kies de client en controleer de configuratie. Start de client opnieuw en roep <code>guard_status</code> aan. Schakel voor <code>guard_preflight</code> de optie <strong>Beveiligde taken met goedkeuring</strong> in en herstart de client. Voor een beveiligde start zijn een volledige momentopname en je goedkeuring binnen 90 seconden vereist. Exporteer het rapport via de voorvertoning als PDF of TXT.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/health.png" title="Afbeelding openen"><img alt="Statuscontrole" decoding="async" height="1220" loading="lazy" src="../media/nl/health.png" width="1544"/></a><figcaption>Statuscontrole</figcaption></figure> <figure><a class="shot" href="../media/nl/mcp.png" title="Afbeelding openen"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/nl/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 </div>
         <footer><a href="#accessibility"><small>Vorige</small><span>Toegankelijkheid</span></a><a href="#cli-reference"><small>Volgende</small><span>CLI-naslaggids</span></a></footer></article><article id="cli-reference" data-nav="CLI-naslaggids" data-category="reference">
         <div class="crumb"><span>Naslagwerk</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -363,6 +541,7 @@
 "$guard" --activity "Claude Code"
 "$guard" --usage
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="Afbeelding openen"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -428,6 +607,7 @@
 <div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/nl/mcp.png" title="Afbeelding openen"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/nl/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 <h3 id="mcp-tools--1">Codex · TOML</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
 command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
@@ -476,6 +656,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/nl/text.png" title="Afbeelding openen"><img alt="Statistieken · TXT" decoding="async" height="1140" loading="lazy" src="../media/nl/text.png" width="1320"/></a><figcaption>Statistieken · TXT</figcaption></figure></div>
 <h3 id="mcp-tools--3">--workflow</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
 </code></pre></div>
@@ -501,6 +682,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/nl/session.png" title="Afbeelding openen"><img alt="Sessiegeschiedenis" decoding="async" height="1584" loading="lazy" src="../media/nl/session.png" width="2688"/></a><figcaption>Sessiegeschiedenis</figcaption></figure></div>
 <p>Controleer bij <code>"ready": false</code> de ondertekende Guard-app, de opslag en actieve opnamen en probeer het opnieuw. Controleer na een verbroken verbinding de eerste momentopname in Guard. Voor Veil volstaat <code>veil_start</code>.</p>
 <p>Clients kunnen resultaten doorsturen. Zet geen geheimen in argumenten.</p>
 <p>Deze instellingen gelden alleen voor deze server. Controleer de overige bestands- en shellrechten van de client afzonderlijk.</p>
@@ -511,6 +693,7 @@ args = ["--mcp"]
         <div class="crumb"><span>Naslagwerk</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Offline modus</h1>
         <div class="text"><p>Open <strong>Instellingen → Privacy</strong> om te zien wat op je Mac blijft, wanneer de app verbinding maakt en hoe je de geïnstalleerde versie kunt controleren. Schakel <strong>Offline modus</strong> in om controles op updates, downloads, afstandsbasede integriteitscontroles en feedback te pauzeren. Je kunt de lokale signature nog steeds controleren. Guard pauzeert ook het bijwerken van de bedreigingslijst, IP-lookups en nieuwe verbindingen via zijn beheerde tunnel.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/privacy.png" title="Afbeelding openen"><img alt="Offline modus" decoding="async" height="1220" loading="lazy" src="../media/nl/privacy.png" width="1544"/></a><figcaption>Offline modus</figcaption></figure></div>
 <p>Schakel het per app apart in. Het isolateert andere agents, browsers of systeemdiensten niet. Schakel het uit om updates te ontvangen.</p>
 </div>
         <footer><a href="#mcp-tools"><small>Vorige</small><span>MCP-hulpmiddelen</span></a><a href="#cancel"><small>Volgende</small><span>Een looptask beheren</span></a></footer></article><article id="cancel" data-nav="Een looptask beheren" data-category="reference">
@@ -521,6 +704,7 @@ args = ["--mcp"]
 <li>Een beveiligde CLI of MCP-start vereist een volledige basislijn en een lokale beslissing binnen 90 seconden. Een verbonden aanroep verliest de openstaande aanvraag.</li>
 <li>Het afbreken van een Time Machine-wacht geeft het bestuur terug aan Guard. De backup kan doorgaan in macOS. Andere agents behouden hun opnames.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/nl/cancel.png" title="Afbeelding openen"><img alt="Een looptask beheren" decoding="async" height="1096" loading="lazy" src="../media/nl/cancel.png" width="1132"/></a><figcaption>Een looptask beheren</figcaption></figure></div>
 <p>Controleer actieve taken voordat je stopt. Open Guard handmatig om de bescherming te hervatten. Sta in het hoofdvenster toegang tot de sleutelhanger toe voordat je logboekoverzichten opvraagt.</p>
 </div>
         <footer><a href="#offline"><small>Vorige</small><span>Offline modus</span></a><a href="#release"><small>Volgende</small><span>Versie-informatie</span></a></footer></article><article id="release" data-nav="Versie-informatie" data-category="reference">
@@ -528,13 +712,17 @@ args = ["--mcp"]
         <h1 tabindex="-1">Versie-informatie</h1>
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">Versie-informatie · v0.24.2.1</a></p>
 <p><a href="#g-connect">Automatische bescherming voor agents</a> · Standaard ingeschakeld voor verbonden agents. Haal het vinkje weg om automatische opnamen en adrescontroles te pauzeren. Je keuze blijft na opnieuw verbinden behouden.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/protection.png" title="Afbeelding openen"><img alt="Automatische bescherming voor agents" decoding="async" height="1220" loading="lazy" src="../media/nl/protection.png" width="1544"/></a><figcaption>Automatische bescherming voor agents</figcaption></figure></div>
 <p><a href="#replay">Terugkijken</a> · Vergelijk alle groepen of groepeer processen per app. Twee PID’s kunnen bij één chat horen.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/replay.png" title="Afbeelding openen"><img alt="Terugkijken" decoding="async" height="1420" loading="lazy" src="../media/nl/replay.png" width="2360"/></a><figcaption>Terugkijken</figcaption></figure></div>
 <p><a href="#accessibility">Toegankelijkheid</a> · Kies een kleurwaarnemingsprofiel of monochrome weergave. Schakel vormen in en verhoog het contrast. Elke app heeft eigen instellingen.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/appearance.png" title="Afbeelding openen"><img alt="Toegankelijkheid" decoding="async" height="1220" loading="lazy" src="../media/nl/appearance.png" width="1544"/></a><figcaption>Toegankelijkheid</figcaption></figure></div>
 <h3 id="release--1">Installeer</h3>
 <p>Gebruik de Developer ID DMG op Apple silicon met macOS 14 of nieuwer. Beëindig eerst de opnames. De app toont 0.24.2.1. De download gebruikt de vierdeelversie 0.24.2.1 voor automatische updates. Controleer het beeld in de downloadmap met de bijbehorende somherstelbestand.</p>
 <div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 </code></pre></div>
 <p>Controleer de vrije ruimte en de snapshot-afdekking na installatie. Een activiteitslog bestaat niet in staat om een bestand te herstellen.</p>
+<div class="screens"><figure><a class="shot" href="../media/nl/updates.png" title="Afbeelding openen"><img alt="AI Integrity Guard → Controleer op updates…" decoding="async" height="872" loading="lazy" src="../media/nl/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → Controleer op updates…</figcaption></figure></div>
 </div>
         <footer><a href="#cancel"><small>Vorige</small><span>Een looptask beheren</span></a><span></span></footer></article></main>
 <aside><section><h2 id="toc-title" data-here="Op deze pagina" data-tasks="Veelgebruikte taken">Veelgebruikte taken</h2><div id="toc"><a href="#install">Installeer en controleer de dekking</a><a href="#moonpost">Houd de route, herstel de brandstofwijziging</a><a href="#connected">Paar met Veil</a><a href="#terminal">Terminal en MCP</a><a href="#limits">Voor u op roll-back kunt vertrouwen</a></div></section>

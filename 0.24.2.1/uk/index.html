@@ -43,10 +43,20 @@
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">Завантажити для Mac · 0.24.2.1</a></p>
 <p>Повторний запуск повертає до активного вікна того самого облікового запису macOS. CLI та MCP можуть працювати паралельно.</p>
 <p>Щоб змінити мову, відкрий <strong>Налаштування</strong> й скористайся меню зі значком глобуса вгорі праворуч.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/appearance.png" title="Відкрити зображення"><img alt="Налаштування" decoding="async" height="1220" loading="lazy" src="../media/uk/appearance.png" width="1544"/></a><figcaption>Налаштування</figcaption></figure></div>
 <ol>
-<li>На Mac з Apple silicon і macOS 14 або новішою відкрий підписаний і нотаризований DMG. Перетягни <strong>AI Integrity Guard</strong> у «Програми» й запусти звідти. Залиш одну активну копію. Перед заміною застосунку заверши записи.</li>
-<li>У <strong>Налаштуваннях → Захист</strong> підключи клієнт. Codex Desktop і CLI, Antigravity, Gemini CLI та Claude Code підтримують обробники подій. Якщо клієнт попросить, підтвердь довіру й почни нову сесію. Для іншого інструмента вибери <strong>Захищений запуск</strong> і вкажи команду.</li>
-<li>У розділі <strong>Стан системи</strong> запусти <strong>Перевірку відновлення</strong> на тимчасових файлах. Переконайся, що вибрано потрібну папку, на диску вистачає місця й початковий знімок готовий. Самого підключення обробника недостатньо.</li>
+<li>
+<p>На Mac з Apple silicon і macOS 14 або новішою відкрий підписаний і нотаризований DMG. Перетягни <strong>AI Integrity Guard</strong> у «Програми» й запусти звідти. Залиш одну активну копію. Перед заміною застосунку заверши записи.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/uk/welcome.png" title="Відкрити зображення"><img alt="1 · AI Integrity Guard" decoding="async" height="1400" loading="lazy" src="../media/uk/welcome.png" width="2220"/></a><figcaption><bdi dir="ltr">1</bdi> AI Integrity Guard</figcaption></figure></div>
+</li>
+<li>
+<p>У <strong>Налаштуваннях → Захист</strong> підключи клієнт. Codex Desktop і CLI, Antigravity, Gemini CLI та Claude Code підтримують обробники подій. Якщо клієнт попросить, підтвердь довіру й почни нову сесію. Для іншого інструмента вибери <strong>Захищений запуск</strong> і вкажи команду.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/uk/protection.png" title="Відкрити зображення"><img alt="2 · Автозахист агентів" decoding="async" height="1220" loading="lazy" src="../media/uk/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">2</bdi> Автозахист агентів</figcaption></figure></div>
+</li>
+<li>
+<p>У розділі <strong>Стан системи</strong> запусти <strong>Перевірку відновлення</strong> на тимчасових файлах. Переконайся, що вибрано потрібну папку, на диску вистачає місця й початковий знімок готовий. Самого підключення обробника недостатньо.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/uk/health.png" title="Відкрити зображення"><img alt="3 · Стан системи" decoding="async" height="1220" loading="lazy" src="../media/uk/health.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> Стан системи</figcaption></figure></div>
+</li>
 </ol>
 <p><a class="picture" href="../media/uk/protection.png">Підключення агентів</a> · <a class="picture" href="../media/uk/history.png">Історія сесій</a> · <a class="picture" href="../media/uk/activity.png">Стрічка подій</a></p>
 </div>
@@ -54,9 +64,13 @@
         <div class="crumb"><span>Перші кроки</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Робота з агентами</h1>
         <div class="text"><p><strong>Бачу Codex на карті. Чи зможу відкотити наступну правку?</strong> Перевір <a class="picture" href="../media/uk/protection.png">підключення агента</a> та відкрий новий чат у папці проєкту. Знайди статус <strong>Знімок готовий</strong> саме для цієї папки. Якщо бракує місця, відклади завдання. Звільнення місця після правок не поверне початкових версій.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/protection.png" title="Відкрити зображення"><img alt="Автозахист агентів" decoding="async" height="1220" loading="lazy" src="../media/uk/protection.png" width="1544"/></a><figcaption>Автозахист агентів</figcaption></figure></div>
 <p><strong>Двоє агентів змінили проєкт, а я виправив конфігурацію.</strong> В <a class="picture" href="../media/uk/history.png">історії сесій</a> вибери обидва запуски. Залиш <code>config.json</code> без позначки, щоб зберегти свої правки. У попередньому перегляді відкату звір, що вибрано лише згенеровані файли.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/history.png" title="Відкрити зображення"><img alt="Історія сесій" decoding="async" height="1470" loading="lazy" src="../media/uk/history.png" width="2300"/></a><figcaption>Історія сесій</figcaption></figure></div>
 <p><strong>Нова навичка просить доступ до незнайомого домену.</strong> Якщо Guard запитує дозвіл, відхили поточний запит. Перевір, <a class="picture" href="../media/uk/skills.png">звідки взялася навичка та хто її викликав</a>. З’ясуй, чи належить домен потрібному сервісу. За спільною IP-адресою неможливо визначити ініціатора.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/skills.png" title="Відкрити зображення"><img alt="Скіли" decoding="async" height="1220" loading="lazy" src="../media/uk/skills.png" width="1860"/></a><figcaption>Скіли</figcaption></figure></div>
 <p><strong>За ніч різко зросло використання токенів.</strong> У <a class="picture" href="../media/uk/statistics.png">статистиці</a> вибери день і порівняй агентів та моделі. Якщо приріст припадає на кешовані вхідні токени, звір фактичну суму в рахунку провайдера.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/statistics.png" title="Відкрити зображення"><img alt="Статистика" decoding="async" height="1872" loading="lazy" src="../media/uk/statistics.png" width="2420"/></a><figcaption>Статистика</figcaption></figure></div>
 </div>
         <footer><a href="#install"><small>Назад</small><span>Встановлення й перевірка захисту</span></a><a href="#limits"><small>Далі</small><span>Межі відновлення</span></a></footer></article><article id="limits" data-nav="Межі відновлення" data-category="start">
         <div class="crumb"><span>Перші кроки</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -67,6 +81,7 @@
 <li>Правки іншого процесу в цій папці можуть потрапити до того ж списку змін. Відкат не поверне вже надіслані дані, не скасує дії віддалених API й не відновить весь Mac.</li>
 <li>Одне з’єднання може обслуговувати багато запитів. Видимість зашифрованого трафіку, дочірніх процесів та інструментів без обробників обмежена. Для ізоляції оригіналу працюй у гостьовій системі.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/uk/space.png" title="Відкрити зображення"><img alt="Лише журнал · без знімка" decoding="async" height="680" loading="lazy" src="../media/uk/space.png" width="1120"/></a><figcaption>Лише журнал · без знімка</figcaption></figure></div>
 </div>
         <footer><a href="#cases"><small>Назад</small><span>Робота з агентами</span></a><a href="#moonpost"><small>Далі</small><span>Збережи маршрут і поверни запас пального</span></a></footer></article><article id="moonpost" data-nav="Збережи маршрут і поверни запас пального" data-category="example">
         <div class="crumb"><span>Приклад проєкту</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -78,23 +93,42 @@
 </ol>
 <div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
 </code></pre></div>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/uk/launch.png" title="Відкрити зображення"><img alt="1 · Захищений запуск" decoding="async" height="1220" loading="lazy" src="../media/uk/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Захищений запуск</figcaption></figure></div>
 <ol start="2">
-<li>Натисни <strong>Підготувати запуск</strong>. Перевір шлях і початковий знімок, потім натисни <strong>Запустити</strong>. Відкрий <a class="picture" href="../media/uk/session.png">сесію</a> і <a class="picture" href="../media/uk/files.png">порівняй версії файла</a>. У маршруті 48 посилок і три зупинки, а запас пального впав до 5%.</li>
-<li>Познач лише <code>flight.json</code> і <code>debug.trace</code>. Натисни <strong>Переглянути відкат… → Безпечний</strong>. Переконайся, що бачиш одну заміну й одне видалення. Якщо є інші шляхи, скасуй дію.</li>
-<li>Натисни <strong>Відкотити · 2</strong>. Перевір <a class="picture" href="../media/uk/result.png">запис про відкат</a>. Запас знову становить 20%, файл налагодження зник. Маршрут, мапа й тест залишилися.</li>
+<li>
+<p>Натисни <strong>Підготувати запуск</strong>. Перевір шлях і початковий знімок, потім натисни <strong>Запустити</strong>. Відкрий <a class="picture" href="../media/uk/session.png">сесію</a> і <a class="picture" href="../media/uk/files.png">порівняй версії файла</a>. У маршруті 48 посилок і три зупинки, а запас пального впав до 5%.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/uk/session.png" title="Відкрити зображення"><img alt="2 · Історія сесій · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/uk/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Історія сесій · Moonpost</figcaption></figure> <figure data-steps="2"><a class="shot" href="../media/uk/files.png" title="Відкрити зображення"><img alt="2 · Файли → До / Після / Різниця" decoding="async" height="1584" loading="lazy" src="../media/uk/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Файли → До / Після / Різниця</figcaption></figure></div>
+</li>
+<li>
+<p>Познач лише <code>flight.json</code> і <code>debug.trace</code>. Натисни <strong>Переглянути відкат… → Безпечний</strong>. Переконайся, що бачиш одну заміну й одне видалення. Якщо є інші шляхи, скасуй дію.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/uk/rollback.png" title="Відкрити зображення"><img alt="3 · Безпечний відкат з однією заміною та одним видаленням" decoding="async" height="1584" loading="lazy" src="../media/uk/rollback.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Безпечний відкат з однією заміною та одним видаленням</figcaption></figure></div>
+</li>
+<li>
+<p>Натисни <strong>Відкотити · 2</strong>. Перевір <a class="picture" href="../media/uk/result.png">запис про відкат</a>. Запас знову становить 20%, файл налагодження зник. Маршрут, мапа й тест залишилися.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/uk/result.png" title="Відкрити зображення"><img alt="4 · Історія сесій · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/uk/result.png" width="2688"/></a><figcaption><bdi dir="ltr">4</bdi> Історія сесій · Moonpost</figcaption></figure></div>
+</li>
 </ol>
-<p><a class="shot" href="../media/uk/rollback.png" title="Відкрити зображення"><img alt="Безпечний відкат з однією заміною та одним видаленням" decoding="async" loading="lazy" src="../media/uk/rollback.png"/></a></p>
 <p>У Пульсі агентів також можна переглянути <a class="picture" href="../media/uk/batch.png">групу поточних змін</a>. Щоб скасувати кілька запусків, вибери їх в <strong>Історії сесій</strong> і переглянь спільний список змін. Безпечний режим пропускає конфлікти, прогалини в історії та правки з невідомим авторством. Перед зміною режиму перевір перетини. Якщо над проєктом працюватиме кілька агентів, заздалегідь створи точку відновлення.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/batch.png" title="Відкрити зображення"><img alt="Вибрати сесії → Переглянути зміни → Перегляд відкату" decoding="async" height="1044" loading="lazy" src="../media/uk/batch.png" width="1320"/></a><figcaption>Вибрати сесії → Переглянути зміни → Перегляд відкату</figcaption></figure></div>
 </div>
         <footer><a href="#limits"><small>Назад</small><span>Межі відновлення</span></a><a href="#g-connect"><small>Далі</small><span>Автозахист агентів</span></a></footer></article><article id="g-connect" data-nav="Автозахист агентів" data-category="guides">
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Автозахист агентів</h1>
         <div class="text"><p><strong>Налаштування → Захист → Автозахист агентів</strong> · Увімкнено за замовчуванням для підключених агентів. Зніми галочку, щоб призупинити автоматичний запис і перевірку адрес. Повторне підключення збереже вибір.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/paused.png" title="Відкрити зображення"><img alt="Налаштування → Захист → Автозахист агентів" decoding="async" height="1220" loading="lazy" src="../media/uk/paused.png" width="1544"/></a><figcaption>Налаштування → Захист → Автозахист агентів</figcaption></figure></div>
 <p>Спершу випробуй підключення на тимчасовому проєкті. Попроси агента створити лише один файл <code>check.txt</code> і відкрий відповідний запис у Guard.</p>
 <ol>
-<li><strong>Налаштування → Захист → Автозахист агентів → Підключити</strong> (⌘,). Підключи потрібні клієнти й почни нову сесію.</li>
-<li><strong>Перевірити канал</strong>. Успішна перевірка підтверджує лише зв’язок. Знімок не створюється.</li>
-<li>Перш ніж дати агенту справжній проєкт, перевір, чи є статус <strong>Знімок готовий</strong>.</li>
+<li>
+<p><strong>Налаштування → Захист → Автозахист агентів → Підключити</strong> (⌘,). Підключи потрібні клієнти й почни нову сесію.</p>
+</li>
+<li>
+<p><strong>Перевірити канал</strong>. Успішна перевірка підтверджує лише зв’язок. Знімок не створюється.</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/uk/protection.png" title="Відкрити зображення"><img alt="1–2 · Автозахист агентів" decoding="async" height="1220" loading="lazy" src="../media/uk/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">1–2</bdi> Автозахист агентів</figcaption></figure></div>
+</li>
+<li>
+<p>Перш ніж дати агенту справжній проєкт, перевір, чи є статус <strong>Знімок готовий</strong>.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/uk/session.png" title="Відкрити зображення"><img alt="3 · Знімок готовий" decoding="async" height="1584" loading="lazy" src="../media/uk/session.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Знімок готовий</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-connect--1">Клієнт</h3>
 <ul>
@@ -104,70 +138,120 @@
 <li><strong>Claude Code</strong> · Знайди запит і подію зупинки, помилки або завершення сесії.</li>
 </ul>
 <p><strong>Лише журнал · без знімка</strong>. Перевір резерв вільного місця або вибери меншу папку. Одного журналу недостатньо для відновлення файлів.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/space.png" title="Відкрити зображення"><img alt="Лише журнал · без знімка" decoding="async" height="680" loading="lazy" src="../media/uk/space.png" width="1120"/></a><figcaption>Лише журнал · без знімка</figcaption></figure></div>
 <p><strong>Від’єднати</strong>. Від’єднуй клієнт після завершення поточного завдання.</p>
-<p><a class="shot" href="../media/uk/protection.png" title="Відкрити зображення"><img alt="Автозахист агентів" decoding="async" loading="lazy" src="../media/uk/protection.png"/></a></p>
 </div>
         <footer><a href="#moonpost"><small>Назад</small><span>Збережи маршрут і поверни запас пального</span></a><a href="#g-run"><small>Далі</small><span>Захищений запуск</span></a></footer></article><article id="g-run" data-nav="Захищений запуск" data-category="guides">
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Захищений запуск</h1>
         <div class="text"><p>Для перевірки вибери порожню папку поза репозиторієм. Один раз виконай <code>touch check.txt</code>. Має з’явитися один новий файл.</p>
 <ol>
-<li><strong>⌘N → Вибрати папку → Власна команда</strong>. Вибери неінтерактивну команду без паролів і ключів.</li>
-<li><strong>Захистити додаткову папку</strong>. Перевір приховані файли й додаткові папки.</li>
-<li><strong>Підготувати запуск → Запустити</strong> → Файли → Різниця</li>
+<li>
+<p><strong>⌘N → Вибрати папку → Власна команда</strong>. Вибери неінтерактивну команду без паролів і ключів.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/uk/launch.png" title="Відкрити зображення"><img alt="1 · Захищений запуск" decoding="async" height="1220" loading="lazy" src="../media/uk/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Захищений запуск</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Захистити додаткову папку</strong>. Перевір приховані файли й додаткові папки.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/uk/folders.png" title="Відкрити зображення"><img alt="2 · Захистити додаткову папку" decoding="async" height="1220" loading="lazy" src="../media/uk/folders.png" width="1120"/></a><figcaption><bdi dir="ltr">2</bdi> Захистити додаткову папку</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Підготувати запуск → Запустити</strong> → Файли → Різниця</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/uk/files.png" title="Відкрити зображення"><img alt="3 · Файли → До / Після / Різниця" decoding="async" height="1584" loading="lazy" src="../media/uk/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Файли → До / Після / Різниця</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Налаштування → Інтеграції → Додати власного агента</strong>. Вибери виконуваний файл агента. За спільним інтерпретатором, наприклад Node.js, можна помилково врахувати сторонні процеси.</p>
 <p><strong>Cursor / GitHub Copilot</strong> · <strong>Інтеграції → Скопіювати налаштування подій</strong>. Перевір фрагмент і додай потрібні записи до налаштувань клієнта. Саме копіювання нічого не змінює. Події самі по собі не дають знімка.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/integrations.png" title="Відкрити зображення"><img alt="Налаштування → Інтеграції → Додати власного агента" decoding="async" height="1220" loading="lazy" src="../media/uk/integrations.png" width="1544"/></a><figcaption>Налаштування → Інтеграції → Додати власного агента</figcaption></figure></div>
 <p><strong>Налаштування → Спостереження → Розпізнавати процеси агентів у фоні</strong>. Події папки не визначають автора. Для відкату створи точку до внесення змін.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/monitoring.png" title="Відкрити зображення"><img alt="Налаштування → Спостереження → Розпізнавати процеси агентів у фоні" decoding="async" height="1220" loading="lazy" src="../media/uk/monitoring.png" width="1544"/></a><figcaption>Налаштування → Спостереження → Розпізнавати процеси агентів у фоні</figcaption></figure></div>
 </div>
         <footer><a href="#g-connect"><small>Назад</small><span>Автозахист агентів</span></a><a href="#g-activity"><small>Далі</small><span>Стрічка дій</span></a></footer></article><article id="g-activity" data-nav="Стрічка дій" data-category="guides">
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Стрічка дій</h1>
         <div class="text"><p>Один процес читає файл, а інший передає дані. Перш ніж пов’язувати ці події, з’ясуй, хто запустив кожен процес.</p>
 <ol>
-<li><strong>⇧⌘L → Пульс агентів → Дерево</strong>. Знайди дочірній процес за PID, відкрий його й перевір батьківський процес і тривалість роботи.</li>
-<li><strong>Ресурси</strong>. Рядок агента включає дочірні процеси. Довжина смуги показує частку від максимуму в стовпці.</li>
-<li><strong>Напрямки</strong>. Стрілки показують напрямок трафіку. Спільна адреса не підтверджує зв’язок між агентами.</li>
-<li><strong>⇧⌘A → Стрічка дій → 15 хв → Пауза</strong>. Пауза зупиняє лише оновлення екрана. Запис триває.</li>
-<li><strong>Показати тільки позначені записи</strong> · Шлях, агент або адреса</li>
+<li>
+<p><strong>⇧⌘L → Пульс агентів → Дерево</strong>. Знайди дочірній процес за PID, відкрий його й перевір батьківський процес і тривалість роботи.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/uk/tree.png" title="Відкрити зображення"><img alt="1 · Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/uk/tree.png" width="2688"/></a><figcaption><bdi dir="ltr">1</bdi> Agent Pulse</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Ресурси</strong>. Рядок агента включає дочірні процеси. Довжина смуги показує частку від максимуму в стовпці.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/uk/resources.png" title="Відкрити зображення"><img alt="2 · Ресурси" decoding="async" height="1584" loading="lazy" src="../media/uk/resources.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Ресурси</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Напрямки</strong>. Стрілки показують напрямок трафіку. Спільна адреса не підтверджує зв’язок між агентами.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/uk/destinations.png" title="Відкрити зображення"><img alt="3 · Напрямки" decoding="async" height="1440" loading="lazy" src="../media/uk/destinations.png" width="2160"/></a><figcaption><bdi dir="ltr">3</bdi> Напрямки</figcaption></figure></div>
+</li>
+<li>
+<p><strong>⇧⌘A → Стрічка дій → 15 хв → Пауза</strong>. Пауза зупиняє лише оновлення екрана. Запис триває.</p>
+</li>
+<li>
+<p><strong>Показати тільки позначені записи</strong> · Шлях, агент або адреса</p>
+<div class="screens"><figure data-steps="4–5"><a class="shot" href="../media/uk/activity.png" title="Відкрити зображення"><img alt="4–5 · Стрічка дій" decoding="async" height="1240" loading="lazy" src="../media/uk/activity.png" width="1900"/></a><figcaption><bdi dir="ltr">4–5</bdi> Стрічка дій</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Мережа → Діагностика для цього запуску</strong> · Отримано / Надіслано / З’єднання / Запити інтеграцій</p>
-<p><a class="shot" href="../media/uk/activity.png" title="Відкрити зображення"><img alt="Стрічка дій" decoding="async" loading="lazy" src="../media/uk/activity.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/uk/session.png" title="Відкрити зображення"><img alt="Мережа → Діагностика для цього запуску" decoding="async" height="1584" loading="lazy" src="../media/uk/session.png" width="2688"/></a><figcaption>Мережа → Діагностика для цього запуску</figcaption></figure></div>
 </div>
         <footer><a href="#g-run"><small>Назад</small><span>Захищений запуск</span></a><a href="#pulse"><small>Далі</small><span>Як простежити роботу агентів</span></a></footer></article><article id="pulse" data-nav="Як простежити роботу агентів" data-category="guides">
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Як простежити роботу агентів</h1>
-        <div class="text"><p><a class="shot" href="../media/uk/tree.png" title="Відкрити зображення"><img alt="Kiro, RTK, анонімайзер і п’ять гілок виконання в Пульсі агентів" decoding="async" loading="lazy" src="../media/uk/tree.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/uk/tree.png" title="Відкрити зображення"><img alt="Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/uk/tree.png" width="2688"/></a><figcaption>Agent Pulse</figcaption></figure></div>
 <p>У <strong>Пульсі агентів</strong> відкрий вузол, щоб побачити, хто запустив процес, що він робив, скільки часу працює та які файли й з’єднання вдалося визначити. У демонстрації Kiro через RTK й анонімайзер делегує роботу Codex, Antigravity, Claude Code і двом локальним виконавцям Qwen3 та Qwen4. У вправі з архіву працює одна локальна команда.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/processes.png" title="Відкрити зображення"><img alt="Agent Pulse · PID" decoding="async" height="1560" loading="lazy" src="../media/uk/processes.png" width="2280"/></a><figcaption>Agent Pulse · PID</figcaption></figure> <figure><a class="shot" href="../media/uk/board.png" title="Відкрити зображення"><img alt="Agent Pulse · Як простежити роботу агентів" decoding="async" height="1600" loading="lazy" src="../media/uk/board.png" width="2400"/></a><figcaption>Agent Pulse · Як простежити роботу агентів</figcaption></figure></div>
 <ul>
 <li>Порівняй <a class="picture" href="../media/uk/resources.png">ресурси процесів</a>. <strong>Шкала часу</strong> покаже одночасну роботу, а <strong>Напрямки</strong> згрупують з’єднання. Зайві представлення можна приховати в налаштуваннях.</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/uk/resources.png" title="Відкрити зображення"><img alt="Ресурси" decoding="async" height="1584" loading="lazy" src="../media/uk/resources.png" width="2688"/></a><figcaption>Ресурси</figcaption></figure> <figure><a class="shot" href="../media/uk/timeline.png" title="Відкрити зображення"><img alt="Agent Pulse · Стрічка дій" decoding="async" height="1560" loading="lazy" src="../media/uk/timeline.png" width="2360"/></a><figcaption>Agent Pulse · Стрічка дій</figcaption></figure> <figure><a class="shot" href="../media/uk/destinations.png" title="Відкрити зображення"><img alt="Напрямки" decoding="async" height="1440" loading="lazy" src="../media/uk/destinations.png" width="2160"/></a><figcaption>Напрямки</figcaption></figure> <figure><a class="shot" href="../media/uk/views.png" title="Відкрити зображення"><img alt="Клавіатурні скорочення та параметри" decoding="async" height="1220" loading="lazy" src="../media/uk/views.png" width="1544"/></a><figcaption>Клавіатурні скорочення та параметри</figcaption></figure></div>
+<ul>
 <li>У <a class="picture" href="../media/uk/statistics.png">Статистиці</a> відфільтруй календар за агентами й моделями. Колір позначає лідера, насиченість показує загальну активність. Порівняй вхідні, кешовані й вихідні токени та квоти, які повідомляє провайдер. Guard оцінює економію RTK за доступними вимірами. Прочерк означає, що даних немає.</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/uk/statistics.png" title="Відкрити зображення"><img alt="Статистика" decoding="async" height="1872" loading="lazy" src="../media/uk/statistics.png" width="2420"/></a><figcaption>Статистика</figcaption></figure></div>
+<ul>
 <li>Перевір <a class="picture" href="../media/uk/suspicious.png">підозрілі події</a> й <a class="picture" href="../media/uk/skills.png">навички</a>. Якщо завантажений файл одразу передали інтерпретатору, з’ясуй джерело, вміст і хто його запустив. Саме попередження ще не доводить злого наміру.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/uk/suspicious.png" title="Відкрити зображення"><img alt="Безпека → Активність" decoding="async" height="1220" loading="lazy" src="../media/uk/suspicious.png" width="1860"/></a><figcaption>Безпека → Активність</figcaption></figure> <figure><a class="shot" href="../media/uk/skills.png" title="Відкрити зображення"><img alt="Скіли" decoding="async" height="1220" loading="lazy" src="../media/uk/skills.png" width="1860"/></a><figcaption>Скіли</figcaption></figure></div>
 </div>
         <footer><a href="#g-activity"><small>Назад</small><span>Стрічка дій</span></a><a href="#replay"><small>Далі</small><span>Відтворення</span></a></footer></article><article id="replay" data-nav="Відтворення" data-category="guides">
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Відтворення</h1>
         <div class="text"><p><strong>Усі групи → За застосунком</strong> · Порівняй усі групи чи об’єднай процеси за застосунком. Два PID можуть стосуватися одного чату.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/board.png" title="Відкрити зображення"><img alt="Agent Pulse · Як простежити роботу агентів" decoding="async" height="1600" loading="lazy" src="../media/uk/board.png" width="2400"/></a><figcaption>Agent Pulse · Як простежити роботу агентів</figcaption></figure></div>
 <p><strong>⌥⌘L</strong> · <strong>Спостерігати на весь екран</strong> · Спершу перенеси вікно на потрібний монітор. Щоб повернутися, натисни Esc.</p>
 <h3 id="replay--1">Пульс агентів → Мапа → Відтворення</h3>
 <p>Вибери агента, проєкт і канали. Клацни на шкалі часу або переведи на неї фокус і натискай ← та →. Пробіл запускає чи зупиняє відтворення. Перемикання виглядів зберігає позицію.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/replay.png" title="Відкрити зображення"><img alt="Відтворення" decoding="async" height="1420" loading="lazy" src="../media/uk/replay.png" width="2360"/></a><figcaption>Відтворення</figcaption></figure></div>
 <p><strong>Пауза на ризиках</strong> · Зупиняє відтворення на позначеній події. Запис триває.</p>
 <p><strong>Додати закладку → Закладки</strong> · Збережи поточну подію й повернися до неї через сусіднє меню. Очищення історії видаляє закладки.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/clock.png" title="Відкрити зображення"><img alt="Відтворення" decoding="async" height="1264" loading="lazy" src="../media/uk/clock.png" width="2260"/></a><figcaption>Відтворення</figcaption></figure></div>
 <h3 id="replay--2">Вибраний інтервал</h3>
 <p><strong>Порівняти → Події</strong> · Задай A і B або протягни курсор із затиснутим Shift. Фільтри подій звужують список. Порівняй перший і останній доступні знімки в інтервалі. Різниця між ними не встановлює часу й автора зміни.</p>
 <p><strong>Порівняти → Знімки → Перегляд відкату</strong> · У головному вікні вибери повні сесії з обома знімками. Фільтри подій не обмежують перелік файлів. Звір шляхи й зніми зайві позначки перед підтвердженням. Guard пропустить конфлікти.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/interval.png" title="Відкрити зображення"><img alt="Порівняти → Події" decoding="async" height="1020" loading="lazy" src="../media/uk/interval.png" width="1360"/></a><figcaption>Порівняти → Події</figcaption></figure></div>
 <p><strong>Звіт</strong> · Експортуй вибраний або видимий інтервал у PDF чи TXT.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/summary.png" title="Відкрити зображення"><img alt="Статистика · PDF" decoding="async" height="1252" loading="lazy" src="../media/uk/summary.png" width="1840"/></a><figcaption>Статистика · PDF</figcaption></figure></div>
 </div>
         <footer><a href="#pulse"><small>Назад</small><span>Як простежити роботу агентів</span></a><a href="#g-history"><small>Далі</small><span>Історія сесій</span></a></footer></article><article id="g-history" data-nav="Історія сесій" data-category="guides">
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Історія сесій</h1>
         <div class="text"><p>Якщо два агенти редагували <code>route.json</code>, призупини запис у файл з обох боків і збережи власні правки окремо.</p>
 <ol>
-<li><strong>⌘2 → ⌘F</strong> · Проєкт, файл, агент або PID. Сесії без знімків доступні в журналі. Вони не підтверджують відсутність змін.</li>
-<li><strong>Карта змін</strong> → <code>route.json</code></li>
-<li><strong>Файли → До / Після / Різниця</strong>. Перевір, чи є в пізнішій версії зміна, яку потрібно зберегти.</li>
-<li><strong>Вибрати сесії → Переглянути зміни → Перегляд відкату</strong> (⇧⌘R). Вибери обидва запуски. Скинь фільтри та перевір усі вибрані шляхи, включно з видаленнями, перед підтвердженням.</li>
+<li>
+<p><strong>⌘2 → ⌘F</strong> · Проєкт, файл, агент або PID. Сесії без знімків доступні в журналі. Вони не підтверджують відсутність змін.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/uk/history.png" title="Відкрити зображення"><img alt="1 · Історія сесій" decoding="async" height="1470" loading="lazy" src="../media/uk/history.png" width="2300"/></a><figcaption><bdi dir="ltr">1</bdi> Історія сесій</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Карта змін</strong> → <code>route.json</code></p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/uk/session.png" title="Відкрити зображення"><img alt="2 · Карта змін" decoding="async" height="1584" loading="lazy" src="../media/uk/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Карта змін</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Файли → До / Після / Різниця</strong>. Перевір, чи є в пізнішій версії зміна, яку потрібно зберегти.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/uk/files.png" title="Відкрити зображення"><img alt="3 · Файли → До / Після / Різниця" decoding="async" height="1584" loading="lazy" src="../media/uk/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Файли → До / Після / Різниця</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Вибрати сесії → Переглянути зміни → Перегляд відкату</strong> (⇧⌘R). Вибери обидва запуски. Скинь фільтри та перевір усі вибрані шляхи, включно з видаленнями, перед підтвердженням.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/uk/batch.png" title="Відкрити зображення"><img alt="4 · Вибрати сесії → Переглянути зміни → Перегляд відкату" decoding="async" height="1044" loading="lazy" src="../media/uk/batch.png" width="1320"/></a><figcaption><bdi dir="ltr">4</bdi> Вибрати сесії → Переглянути зміни → Перегляд відкату</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-history--1">Перегляд відкату</h3>
 <ul>
@@ -175,18 +259,31 @@
 <li><strong>Об’єднати правки</strong>. Зберігає сумісні текстові зміни. Пропускає файли з нерозв’язаними конфліктами.</li>
 <li><strong>Повністю відновити</strong>. Повертає вибрані шляхи кожного проєкту до початку найранішої обраної сесії. Пізніші зміни можна втратити.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/uk/rollback.png" title="Відкрити зображення"><img alt="Історія сесій" decoding="async" height="1584" loading="lazy" src="../media/uk/rollback.png" width="2688"/></a><figcaption>Історія сесій</figcaption></figure></div>
 <p><strong>Скасувати відкат</strong>. Щоб скасувати відкат, відкрий його новий запис, перевір зворотний план і підтвердь. Для кількох проєктів переглянь кожен запис окремо.</p>
-<p><a class="shot" href="../media/uk/files.png" title="Відкрити зображення"><img alt="Історія сесій" decoding="async" loading="lazy" src="../media/uk/files.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/uk/result.png" title="Відкрити зображення"><img alt="Історія сесій · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/uk/result.png" width="2688"/></a><figcaption>Історія сесій · Moonpost</figcaption></figure></div>
 </div>
         <footer><a href="#replay"><small>Назад</small><span>Відтворення</span></a><a href="#g-points"><small>Далі</small><span>Точки відновлення</span></a></footer></article><article id="g-points" data-nav="Точки відновлення" data-category="guides">
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Точки відновлення</h1>
         <div class="text"><p>Зафіксуй стан папки перед міграцією. Додай дату до назви.</p>
 <ol>
-<li><strong>⇧⌘S → Назва точки → Зберегти точку</strong>. Дочекайся завершення запису у файли. Перевір папку та пропущені елементи.</li>
-<li><strong>Точки відновлення → Порівняти з Mac</strong>. Після міграції переглянь відмінності й вибери лише потрібні для відновлення шляхи.</li>
-<li><strong>Налаштування → Сховище → Розклад, поки Guard працює → Папка для розкладу</strong>. Вибери інтервал і залиш Guard запущеним.</li>
-<li><strong>Вибрати зовнішнє сховище</strong>. Вибери сумісний диск місткістю щонайменше як у внутрішнього. Для читання версій диск має бути підключений.</li>
+<li>
+<p><strong>⇧⌘S → Назва точки → Зберегти точку</strong>. Дочекайся завершення запису у файли. Перевір папку та пропущені елементи.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/uk/point.png" title="Відкрити зображення"><img alt="1 · Точки відновлення" decoding="async" height="680" loading="lazy" src="../media/uk/point.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Точки відновлення</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Точки відновлення → Порівняти з Mac</strong>. Після міграції переглянь відмінності й вибери лише потрібні для відновлення шляхи.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/uk/files.png" title="Відкрити зображення"><img alt="2 · Файли → До / Після / Різниця" decoding="async" height="1584" loading="lazy" src="../media/uk/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Файли → До / Після / Різниця</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Налаштування → Сховище → Розклад, поки Guard працює → Папка для розкладу</strong>. Вибери інтервал і залиш Guard запущеним.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/uk/storage.png" title="Відкрити зображення"><img alt="3 · Налаштування → Сховище → Керування даними" decoding="async" height="1220" loading="lazy" src="../media/uk/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> Налаштування → Сховище → Керування даними</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Вибрати зовнішнє сховище</strong>. Вибери сумісний диск місткістю щонайменше як у внутрішнього. Для читання версій диск має бути підключений.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/uk/drives.png" title="Відкрити зображення"><img alt="4 · Вибрати зовнішнє сховище" decoding="async" height="1220" loading="lazy" src="../media/uk/drives.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> Вибрати зовнішнє сховище</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Запустити резервування Time Machine</strong>. Спершу налаштуй диск Time Machine у Системних параметрах. Власні точки Guard доступні незалежно від цього.</p>
 </div>
@@ -195,77 +292,138 @@
         <h1 tabindex="-1">Історія Guard</h1>
         <div class="text"><p>Перед переходом на інший Mac заверши активні записи й підключи диски зі збереженими версіями.</p>
 <ol>
-<li><strong>Налаштування → Сховище → Керування даними</strong> · Історія Guard</li>
-<li><strong>Експортувати → Я зберіг ключ → Вибрати папку й експортувати</strong>. Збережи архів поза проєктом.</li>
-<li><strong>Імпортувати → Вибрати архів → Ключ архіву → Перевірити архів</strong>. Зберігай ключ окремо від архіву. Перевір архів перед очищенням історії.</li>
-<li><strong>Імпортувати</strong>. Імпортуй лише власний архів. Проєкти залишаються без змін.</li>
+<li>
+<p><strong>Налаштування → Сховище → Керування даними</strong> · Історія Guard</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/uk/storage.png" title="Відкрити зображення"><img alt="1 · Налаштування → Сховище → Керування даними" decoding="async" height="1220" loading="lazy" src="../media/uk/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">1</bdi> Налаштування → Сховище → Керування даними</figcaption></figure> <figure data-steps="1"><a class="shot" href="../media/uk/archive.png" title="Відкрити зображення"><img alt="1 · Історія Guard" decoding="async" height="1096" loading="lazy" src="../media/uk/archive.png" width="1132"/></a><figcaption><bdi dir="ltr">1</bdi> Історія Guard</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Експортувати → Я зберіг ключ → Вибрати папку й експортувати</strong>. Збережи архів поза проєктом.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/uk/export.png" title="Відкрити зображення"><img alt="2 · Експортувати → Я зберіг ключ → Вибрати папку й експортувати" decoding="async" height="1096" loading="lazy" src="../media/uk/export.png" width="1132"/></a><figcaption><bdi dir="ltr">2</bdi> Експортувати → Я зберіг ключ → Вибрати папку й експортувати</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Імпортувати → Вибрати архів → Ключ архіву → Перевірити архів</strong>. Зберігай ключ окремо від архіву. Перевір архів перед очищенням історії.</p>
+</li>
+<li>
+<p><strong>Імпортувати</strong>. Імпортуй лише власний архів. Проєкти залишаються без змін.</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/uk/import.png" title="Відкрити зображення"><img alt="3–4 · Імпортувати → Вибрати архів → Ключ архіву → Перевірити архів" decoding="async" height="1096" loading="lazy" src="../media/uk/import.png" width="1132"/></a><figcaption><bdi dir="ltr">3–4</bdi> Імпортувати → Вибрати архів → Ключ архіву → Перевірити архів</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Очистити все</strong>. Очищення видаляє також закріплені точки та пов’язані версії на підключених дисках.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/clear.png" title="Відкрити зображення"><img alt="Очистити все" decoding="async" height="1096" loading="lazy" src="../media/uk/clear.png" width="1132"/></a><figcaption>Очистити все</figcaption></figure></div>
 </div>
         <footer><a href="#g-points"><small>Назад</small><span>Точки відновлення</span></a><a href="#g-rules"><small>Далі</small><span>Фаєрвол агентів</span></a></footer></article><article id="g-rules" data-nav="Фаєрвол агентів" data-category="guides">
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Фаєрвол агентів</h1>
         <div class="text"><p>Перш ніж вибирати тривалість дозволу для реального сервісу, перевір правило на вигаданому домені.</p>
 <ol>
-<li><strong>Безпека → Фаєрвол агентів → Розумний захист</strong>. Захист охоплює лише підтримувані виклики інструментів і керований тунель.</li>
-<li><strong>Список ризику → Запитувати</strong>. Додай <code>orbit.example</code>. Правило також охоплює <code>data.orbit.example</code>.</li>
-<li><strong>Дозволити раз / Поточна сесія</strong>. Дозвіл на один виклик чи з’єднання або до кінця кроку агента чи захищеного запуску.</li>
-<li><strong>Винятки → Відкликати</strong>. Явні заборони мають пріоритет.</li>
+<li>
+<p><strong>Безпека → Фаєрвол агентів → Розумний захист</strong>. Захист охоплює лише підтримувані виклики інструментів і керований тунель.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/uk/firewall.png" title="Відкрити зображення"><img alt="1 · Фаєрвол агентів" decoding="async" height="1220" loading="lazy" src="../media/uk/firewall.png" width="1860"/></a><figcaption><bdi dir="ltr">1</bdi> Фаєрвол агентів</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Список ризику → Запитувати</strong>. Додай <code>orbit.example</code>. Правило також охоплює <code>data.orbit.example</code>.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/uk/threats.png" title="Відкрити зображення"><img alt="2 · Список ризику → Запитувати" decoding="async" height="1220" loading="lazy" src="../media/uk/threats.png" width="1860"/></a><figcaption><bdi dir="ltr">2</bdi> Список ризику → Запитувати</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Дозволити раз / Поточна сесія</strong>. Дозвіл на один виклик чи з’єднання або до кінця кроку агента чи захищеного запуску.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/uk/prompt.png" title="Відкрити зображення"><img alt="3 · Дозволити раз / Поточна сесія" decoding="async" height="780" loading="lazy" src="../media/uk/prompt.png" width="1248"/></a><figcaption><bdi dir="ltr">3</bdi> Дозволити раз / Поточна сесія</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Винятки → Відкликати</strong>. Явні заборони мають пріоритет.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/uk/access.png" title="Відкрити зображення"><img alt="4 · Винятки → Відкликати" decoding="async" height="1030" loading="lazy" src="../media/uk/access.png" width="1170"/></a><figcaption><bdi dir="ltr">4</bdi> Винятки → Відкликати</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Додати правило → Адреса → Порт → Строк дії</strong> · На 1 годину / На 24 години</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/firewall.png" title="Відкрити зображення"><img alt="Додати правило → Адреса → Порт → Строк дії" decoding="async" height="1220" loading="lazy" src="../media/uk/firewall.png" width="1860"/></a><figcaption>Додати правило → Адреса → Порт → Строк дії</figcaption></figure></div>
 <p><strong>Список ризику → Файл</strong> · Імпортувати / Експортувати власний список / Експортувати весь список</p>
 <p><strong>HaGeZi TIF Mini</strong> · Завантажити → Застосувати → Оновлювати кожні 8 годин</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/threats.png" title="Відкрити зображення"><img alt="HaGeZi TIF Mini" decoding="async" height="1220" loading="lazy" src="../media/uk/threats.png" width="1860"/></a><figcaption>HaGeZi TIF Mini</figcaption></figure></div>
 <p><strong>Керувати HTTPS → Закрити з’єднання</strong>. Для захищеної команди потрібен клієнт, що підтримує проксі CONNECT з автентифікацією. Поточна передача може перерватися. Агент зможе встановити нове з’єднання.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/connection.png" title="Відкрити зображення"><img alt="Керувати HTTPS → Закрити з’єднання" decoding="async" height="1030" loading="lazy" src="../media/uk/connection.png" width="800"/></a><figcaption>Керувати HTTPS → Закрити з’єднання</figcaption></figure></div>
 <p><strong>Заборони для агентів → Заблокувати папку</strong>. Папка й увесь її вміст блокуються від наступного захищеного запуску. Правила поширюються на всіх агентів у захищених запусках. Права інших програм не змінюються.</p>
-<p><a class="shot" href="../media/uk/access.png" title="Відкрити зображення"><img alt="Фаєрвол агентів" decoding="async" loading="lazy" src="../media/uk/access.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/uk/blocks.png" title="Відкрити зображення"><img alt="Заборони для агентів → Заблокувати папку" decoding="async" height="1030" loading="lazy" src="../media/uk/blocks.png" width="1170"/></a><figcaption>Заборони для агентів → Заблокувати папку</figcaption></figure></div>
 </div>
         <footer><a href="#g-storage"><small>Назад</small><span>Історія Guard</span></a><a href="#firewall"><small>Далі</small><span>Як вирішити, чи дозволяти запит</span></a></footer></article><article id="firewall" data-nav="Як вирішити, чи дозволяти запит" data-category="guides">
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Як вирішити, чи дозволяти запит</h1>
-        <div class="text"><p><a class="shot" href="../media/uk/prompt.png" title="Відкрити зображення"><img alt="Запит до вигаданого піддомену збігся з правилом для основного домену" decoding="async" loading="lazy" src="../media/uk/prompt.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/uk/prompt.png" title="Відкрити зображення"><img alt="Запит до вигаданого піддомену збігся з правилом для основного домену" decoding="async" height="780" loading="lazy" src="../media/uk/prompt.png" width="1248"/></a><figcaption>Запит до вигаданого піддомену збігся з правилом для основного домену</figcaption></figure></div>
 <p>У розділі <strong>Безпека → Фаєрвол агентів</strong> вибери <strong>Розумний захист</strong>. У розділі <strong>Безпека → Список ризику</strong> вибери <strong>Запитувати</strong>. Відкрий <a class="picture" href="../media/uk/threats.png">список адрес</a>, додай <code>orbit.example</code> й увімкни запит дозволу для підтримуваних інструментів. У прикладі правило охоплює <code>data.orbit.example</code>. Заблокуй виклик або дозволь його разово, на сесію чи за постійним правилом. Видали виняток, коли він стане непотрібним.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/firewall.png" title="Відкрити зображення"><img alt="Фаєрвол агентів" decoding="async" height="1220" loading="lazy" src="../media/uk/firewall.png" width="1860"/></a><figcaption>Фаєрвол агентів</figcaption></figure> <figure><a class="shot" href="../media/uk/threats.png" title="Відкрити зображення"><img alt="Список ризику → Запитувати" decoding="async" height="1220" loading="lazy" src="../media/uk/threats.png" width="1860"/></a><figcaption>Список ризику → Запитувати</figcaption></figure></div>
 <ul>
 <li><strong>Спостереження</strong> показує збіги. Режим <strong>Спочатку питати</strong> запитує про незнайомі адреси, а <strong>Лише дозволені</strong> пропускає охоплені запити за явним дозволом. Обмеж правило адресою, портом, агентом і терміном дії. Меню <strong>Файл</strong> дозволяє імпортувати й експортувати список. З URL залишається лише назва хоста. За потреби завантаж список HaGeZi й переглянь його перед застосуванням чи ввімкненням автооновлень.</li>
 <li>Для сумісної команди в захищеному запуску ввімкни <strong>Керувати HTTPS</strong>. Клієнт має підтримувати проксі CONNECT з автентифікацією. Дія <a class="picture" href="../media/uk/connection.png">Закрити з’єднання</a> завершує кероване з’єднання. Щоб завадити повторному підключенню через цей канал, додай правило блокування. На знімку показано змодельоване з’єднання.</li>
 <li>Окремо перевір <a class="picture" href="../media/uk/access.png">правила доступу до файлів і папок</a>. Перед запуском агента звір <a class="picture" href="../media/uk/firewall.png">активний режим захисту</a>.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/uk/connection.png" title="Відкрити зображення"><img alt="Керувати HTTPS → Закрити з’єднання" decoding="async" height="1030" loading="lazy" src="../media/uk/connection.png" width="800"/></a><figcaption>Керувати HTTPS → Закрити з’єднання</figcaption></figure> <figure><a class="shot" href="../media/uk/access.png" title="Відкрити зображення"><img alt="Винятки → Відкликати" decoding="async" height="1030" loading="lazy" src="../media/uk/access.png" width="1170"/></a><figcaption>Винятки → Відкликати</figcaption></figure></div>
 <p><strong>Ця збірка не містить системного мережевого фільтра.</strong> Правила охоплюють підтримувані обробники клієнта й керований тунель. Інший трафік може проходити. Залиш корпоративний захист, VPN і керування пристроєм увімкненими.</p>
 </div>
         <footer><a href="#g-rules"><small>Назад</small><span>Фаєрвол агентів</span></a><a href="#g-skills"><small>Далі</small><span>Скіли</span></a></footer></article><article id="g-skills" data-nav="Скіли" data-category="guides">
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Скіли</h1>
         <div class="text"><p>Якщо запустився незнайомий скрипт, зістав шлях навички в події зі встановленими копіями.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/groups.png" title="Відкрити зображення"><img alt="Скіли" decoding="async" height="1184" loading="lazy" src="../media/uk/groups.png" width="1340"/></a><figcaption>Скіли</figcaption></figure></div>
 <ol>
-<li><strong>⇧⌘K → Скіли → Бібліотека</strong> · Пошук скілів</li>
-<li><strong>Безпека → Скіли → Перевірити зараз</strong>. Локальний аналіз інструкцій і скриптів без виконання. Позначки потребують перевірки в контексті. Відсутність збігів не гарантує безпеки.</li>
-<li><strong>Перевіряти під час запуску</strong>. Розгорни попередження. Прочитай відповідний рядок у контексті файлу й перевір пропущені файли.</li>
-<li><strong>Бібліотека → У Кошик</strong>. Дочекайся завершення роботи навички. Видалення копії зачіпає всю папку й усіх агентів, що спільно її використовують. За потреби віднови її з Кошика.</li>
+<li>
+<p><strong>⇧⌘K → Скіли → Бібліотека</strong> · Пошук скілів</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/uk/library.png" title="Відкрити зображення"><img alt="1 · ⇧⌘K → Скіли → Бібліотека" decoding="async" height="1530" loading="lazy" src="../media/uk/library.png" width="1724"/></a><figcaption><bdi dir="ltr">1</bdi> ⇧⌘K → Скіли → Бібліотека</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Безпека → Скіли → Перевірити зараз</strong>. Локальний аналіз інструкцій і скриптів без виконання. Позначки потребують перевірки в контексті. Відсутність збігів не гарантує безпеки.</p>
+</li>
+<li>
+<p><strong>Перевіряти під час запуску</strong>. Розгорни попередження. Прочитай відповідний рядок у контексті файлу й перевір пропущені файли.</p>
+<div class="screens"><figure data-steps="2–3"><a class="shot" href="../media/uk/skills.png" title="Відкрити зображення"><img alt="2–3 · Скіли" decoding="async" height="1220" loading="lazy" src="../media/uk/skills.png" width="1860"/></a><figcaption><bdi dir="ltr">2–3</bdi> Скіли</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Бібліотека → У Кошик</strong>. Дочекайся завершення роботи навички. Видалення копії зачіпає всю папку й усіх агентів, що спільно її використовують. За потреби віднови її з Кошика.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/uk/library.png" title="Відкрити зображення"><img alt="4 · ⇧⌘K → Скіли → Бібліотека" decoding="async" height="1530" loading="lazy" src="../media/uk/library.png" width="1724"/></a><figcaption><bdi dir="ltr">4</bdi> ⇧⌘K → Скіли → Бібліотека</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Безпека → Активність</strong> · Завантаження одразу в інтерпретатор / Зміна автозапуску або обробників / Адреса зі списку ризику</p>
-<p><a class="shot" href="../media/uk/skills.png" title="Відкрити зображення"><img alt="Скіли" decoding="async" loading="lazy" src="../media/uk/skills.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/uk/suspicious.png" title="Відкрити зображення"><img alt="Безпека → Активність" decoding="async" height="1220" loading="lazy" src="../media/uk/suspicious.png" width="1860"/></a><figcaption>Безпека → Активність</figcaption></figure></div>
 </div>
         <footer><a href="#firewall"><small>Назад</small><span>Як вирішити, чи дозволяти запит</span></a><a href="#g-reports"><small>Далі</small><span>Статистика</span></a></footer></article><article id="g-reports" data-nav="Статистика" data-category="guides">
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Статистика</h1>
         <div class="text"><p>Якщо споживання різко зросло, порівняй один день з урахуванням кешованих вхідних токенів і без них.</p>
 <ol>
-<li><strong>⇧⌘U → Агенти й моделі → Без кешу</strong>. Для джерел без токенів вибери «Сесії» у календарі.</li>
-<li><strong>Календар активності → Дні / Тижні / Накопичено</strong> · Показати рейтинг</li>
-<li><strong>Джерела даних і квоти</strong>. Квоти не залежать від вибраного періоду.</li>
-<li><strong>Звіт → Вміст звіту → Показати графіки → PDF / TXT</strong></li>
+<li>
+<p><strong>⇧⌘U → Агенти й моделі → Без кешу</strong>. Для джерел без токенів вибери «Сесії» у календарі.</p>
+</li>
+<li>
+<p><strong>Календар активності → Дні / Тижні / Накопичено</strong> · Показати рейтинг</p>
+</li>
+<li>
+<p><strong>Джерела даних і квоти</strong>. Квоти не залежать від вибраного періоду.</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/uk/statistics.png" title="Відкрити зображення"><img alt="1–3 · Статистика" decoding="async" height="1872" loading="lazy" src="../media/uk/statistics.png" width="2420"/></a><figcaption><bdi dir="ltr">1–3</bdi> Статистика</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Звіт → Вміст звіту → Показати графіки → PDF / TXT</strong></p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/uk/summary.png" title="Відкрити зображення"><img alt="4 · Статистика · PDF" decoding="async" height="1252" loading="lazy" src="../media/uk/summary.png" width="1840"/></a><figcaption><bdi dir="ltr">4</bdi> Статистика · PDF</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Огляд → Звіт → Повний звіт</strong>. Вибери потрібні розділи або повний звіт. Переглянь його перед передаванням.</p>
-<p><a class="shot" href="../media/uk/statistics.png" title="Відкрити зображення"><img alt="Статистика" decoding="async" loading="lazy" src="../media/uk/statistics.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/uk/text.png" title="Відкрити зображення"><img alt="Статистика · TXT" decoding="async" height="1140" loading="lazy" src="../media/uk/text.png" width="1320"/></a><figcaption>Статистика · TXT</figcaption></figure></div>
 </div>
         <footer><a href="#g-skills"><small>Назад</small><span>Скіли</span></a><a href="#g-isolation"><small>Далі</small><span>Ізоляція</span></a></footer></article><article id="g-isolation" data-nav="Ізоляція" data-category="guides">
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Ізоляція</h1>
         <div class="text"><p>Залиши місце для диска гостьової системи на 64 ГіБ і його робочої копії. Вибери тестовий проєкт без секретів.</p>
 <ol>
-<li><strong>Ізоляція → Створити з IPSW → Порожня папка → Налаштувати базу</strong>. Встанови інструменти й вимкни гостьову систему.</li>
-<li><strong>Вибрати проєкт → Запустити окрему копію</strong>. Перевір приховані файли в <code>Input</code>. Запусти агента в гостьовій системі. Збережи результати в <code>Export/Project</code> або <code>Export/Other</code> і вимкни гостьову систему.</li>
-<li><strong>Переглянути вибір → Лише файли проєкту</strong>. Перевір відносні шляхи й план імпорту перед підтвердженням.</li>
-<li><strong>Усі зміни → Куди зберегти інші результати</strong>. Для додаткових результатів вибери окрему папку.</li>
+<li>
+<p><strong>Ізоляція → Створити з IPSW → Порожня папка → Налаштувати базу</strong>. Встанови інструменти й вимкни гостьову систему.</p>
+</li>
+<li>
+<p><strong>Вибрати проєкт → Запустити окрему копію</strong>. Перевір приховані файли в <code>Input</code>. Запусти агента в гостьовій системі. Збережи результати в <code>Export/Project</code> або <code>Export/Other</code> і вимкни гостьову систему.</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/uk/isolation.png" title="Відкрити зображення"><img alt="1–2 · Ізоляція → Створити з IPSW → Порожня папка → Налаштувати базу" decoding="async" height="1260" loading="lazy" src="../media/uk/isolation.png" width="1240"/></a><figcaption><bdi dir="ltr">1–2</bdi> Ізоляція → Створити з IPSW → Порожня папка → Налаштувати базу</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Переглянути вибір → Лише файли проєкту</strong>. Перевір відносні шляхи й план імпорту перед підтвердженням.</p>
+</li>
+<li>
+<p><strong>Усі зміни → Куди зберегти інші результати</strong>. Для додаткових результатів вибери окрему папку.</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/uk/guest-import.png" title="Відкрити зображення"><img alt="3–4 · Переглянути вибір → Лише файли проєкту" decoding="async" height="1260" loading="lazy" src="../media/uk/guest-import.png" width="1240"/></a><figcaption><bdi dir="ltr">3–4</bdi> Переглянути вибір → Лише файли проєкту</figcaption></figure></div>
+</li>
 </ol>
 </div>
         <footer><a href="#g-reports"><small>Назад</small><span>Статистика</span></a><a href="#g-recovery"><small>Далі</small><span>Стан системи</span></a></footer></article><article id="g-recovery" data-nav="Стан системи" data-category="guides">
@@ -273,10 +431,20 @@
         <h1 tabindex="-1">Стан системи</h1>
         <div class="text"><p>Якщо агент з’явився без придатного знімка, перевір захист до наступного запиту.</p>
 <ol>
-<li><strong>Налаштування → Стан системи → Покриття захистом · 24 год</strong>. Частка завершених автоматичних записів із повними знімками.</li>
-<li><strong>Перевірка відновлення</strong>. Тест використовує тимчасовий проєкт. Успішний тест не перевіряє попередні знімки.</li>
-<li><strong>Журнал і В’язка ключів</strong>. Перевір доступ до ключа й журналу.</li>
-<li><strong>Експортувати діагностику</strong>. Лише результати перевірок і лічильники. Без шляхів, вмісту файлів і ключів.</li>
+<li>
+<p><strong>Налаштування → Стан системи → Покриття захистом · 24 год</strong>. Частка завершених автоматичних записів із повними знімками.</p>
+</li>
+<li>
+<p><strong>Перевірка відновлення</strong>. Тест використовує тимчасовий проєкт. Успішний тест не перевіряє попередні знімки.</p>
+</li>
+<li>
+<p><strong>Журнал і В’язка ключів</strong>. Перевір доступ до ключа й журналу.</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/uk/health.png" title="Відкрити зображення"><img alt="1–3 · Стан системи" decoding="async" height="1220" loading="lazy" src="../media/uk/health.png" width="1544"/></a><figcaption><bdi dir="ltr">1–3</bdi> Стан системи</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Експортувати діагностику</strong>. Лише результати перевірок і лічильники. Без шляхів, вмісту файлів і ключів.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/uk/diagnostics.png" title="Відкрити зображення"><img alt="4 · JSON · Стан системи" decoding="async" height="1220" loading="lazy" src="../media/uk/diagnostics.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> JSON · Стан системи</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Налаштування → Стан системи → Експорт вигляду / Імпорт вигляду</strong></p>
 </div>
@@ -284,12 +452,15 @@
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Робота з Veil</h1>
         <div class="text"><p>Підготуй масковану копію у Veil, увімкни захист Guard і перевір сесію в Пульсі агентів. У <a class="picture" href="../media/uk/handoff.png">деталях передачі</a> видно зафіксовані команди, спроби звернення до оригіналу й відмови. В окремому прикладі Codex видно три команди, одну спробу доступу до оригіналу й одну повідомлену відмову. Лічильник залежить від шляхів, які передає клієнт. Переглянь відновлені назви у Veil та збережи пропозицію окремо. Самостійно виріши, що додати до коміту.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/handoff.png" title="Відкрити зображення"><img alt="AI Integrity Guard · Agent Pulse" decoding="async" height="1360" loading="lazy" src="../media/uk/handoff.png" width="2280"/></a><figcaption>AI Integrity Guard · Agent Pulse</figcaption></figure></div>
 </div>
         <footer><a href="#g-recovery"><small>Назад</small><span>Стан системи</span></a><a href="#recovery"><small>Далі</small><span>Як зберегти можливість відновлення</span></a></footer></article><article id="recovery" data-nav="Як зберегти можливість відновлення" data-category="guides">
         <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Як зберегти можливість відновлення</h1>
         <div class="text"><p>Перед тривалим завданням збережи робочий стан папки в розділі <strong>Точки відновлення</strong>. У <strong>Налаштуваннях → Сховище</strong> перевір термін зберігання й вільне місце або вибери зовнішній носій. Для знімків за розкладом Guard має працювати. Окремо можна скористатися резервною копією Time Machine.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/point.png" title="Відкрити зображення"><img alt="Точки відновлення" decoding="async" height="680" loading="lazy" src="../media/uk/point.png" width="1120"/></a><figcaption>Точки відновлення</figcaption></figure> <figure><a class="shot" href="../media/uk/storage.png" title="Відкрити зображення"><img alt="Налаштування → Сховище → Керування даними" decoding="async" height="1220" loading="lazy" src="../media/uk/storage.png" width="1544"/></a><figcaption>Налаштування → Сховище → Керування даними</figcaption></figure></div>
 <p>Через <strong>Керування даними…</strong> експортуй зашифровану історію. Збережи ключ окремо й перевір архів перед очищенням. Імпортуй архіви лише з надійних джерел. Щоб поділитися звітом, вибери потрібні розділи без експорту повної історії.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/archive.png" title="Відкрити зображення"><img alt="Історія Guard" decoding="async" height="1096" loading="lazy" src="../media/uk/archive.png" width="1132"/></a><figcaption>Історія Guard</figcaption></figure> <figure><a class="shot" href="../media/uk/export.png" title="Відкрити зображення"><img alt="Керування даними…" decoding="async" height="1096" loading="lazy" src="../media/uk/export.png" width="1132"/></a><figcaption>Керування даними…</figcaption></figure></div>
 </div>
         <footer><a href="#connected"><small>Назад</small><span>Робота з Veil</span></a><a href="#shortcuts"><small>Далі</small><span>Клавіатурні скорочення та параметри</span></a></footer></article><article id="shortcuts" data-nav="Клавіатурні скорочення та параметри" data-category="reference">
         <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -308,17 +479,22 @@
 <li><code>⇧⌘U</code> · Статистика</li>
 <li><code>⇧⌘K</code> · Скіли</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/uk/views.png" title="Відкрити зображення"><img alt="Клавіатурні скорочення та параметри" decoding="async" height="1220" loading="lazy" src="../media/uk/views.png" width="1544"/></a><figcaption>Клавіатурні скорочення та параметри</figcaption></figure></div>
 <h3 id="shortcuts--1">Налаштування → Оформлення</h3>
 <p>Системна · Світла · Темна · MIL</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/appearance.png" title="Відкрити зображення"><img alt="Налаштування → Оформлення" decoding="async" height="1220" loading="lazy" src="../media/uk/appearance.png" width="1544"/></a><figcaption>Налаштування → Оформлення</figcaption></figure></div>
 <h3 id="shortcuts--2">AI Integrity Guard → Перевірити оновлення…</h3>
 <p>Заверши активні завдання та збережи роботу перед оновленням. Відкрий застосунок з папки «Програми» та перевір версію.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/updates.png" title="Відкрити зображення"><img alt="AI Integrity Guard → Перевірити оновлення…" decoding="async" height="872" loading="lazy" src="../media/uk/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → Перевірити оновлення…</figcaption></figure></div>
 <h3 id="shortcuts--3">AI Integrity Guard → Надіслати відгук…</h3>
 <p>Вкажи версію, послідовність дій та очікуваний результат. Прибери приватні шляхи, ключі й текст проєкту перед надсиланням.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/feedback.png" title="Відкрити зображення"><img alt="AI Integrity Guard → Надіслати відгук…" decoding="async" height="1208" loading="lazy" src="../media/uk/feedback.png" width="1084"/></a><figcaption>AI Integrity Guard → Надіслати відгук…</figcaption></figure></div>
 </div>
         <footer><a href="#recovery"><small>Назад</small><span>Як зберегти можливість відновлення</span></a><a href="#accessibility"><small>Далі</small><span>Доступність</span></a></footer></article><article id="accessibility" data-nav="Доступність" data-category="reference">
         <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Доступність</h1>
         <div class="text"><p><strong>Налаштування → Оформлення → Доступність</strong> · Вибери профіль сприйняття кольорів чи монохромний режим. Увімкни візерунки й підвищ контрастність. Кожен застосунок має свої налаштування.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/appearance.png" title="Відкрити зображення"><img alt="Доступність" decoding="async" height="1220" loading="lazy" src="../media/uk/appearance.png" width="1544"/></a><figcaption>Доступність</figcaption></figure></div>
 <p><strong>Колірна палітра</strong></p>
 <ul>
 <li>
@@ -351,7 +527,9 @@
 "$guard" --recovery-test
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="Відкрити зображення"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <p>Відкрий <strong>Налаштування → Стан системи → Налаштувати MCP</strong>, вибери клієнт і перевір конфігурацію. Перезапусти клієнт і виклич <code>guard_status</code>. Для <code>guard_preflight</code> увімкни <strong>Захищені завдання з підтвердженням</strong> і перезапусти клієнт. Для захищеного запуску потрібні повний знімок і твоя згода протягом 90 секунд. У вікні звіту вибери розділи та експортуй PDF або TXT.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/health.png" title="Відкрити зображення"><img alt="Стан системи" decoding="async" height="1220" loading="lazy" src="../media/uk/health.png" width="1544"/></a><figcaption>Стан системи</figcaption></figure> <figure><a class="shot" href="../media/uk/mcp.png" title="Відкрити зображення"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/uk/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 </div>
         <footer><a href="#accessibility"><small>Назад</small><span>Доступність</span></a><a href="#cli-reference"><small>Далі</small><span>Довідник CLI</span></a></footer></article><article id="cli-reference" data-nav="Довідник CLI" data-category="reference">
         <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -363,6 +541,7 @@
 "$guard" --activity "Claude Code"
 "$guard" --usage
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="Відкрити зображення"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -428,6 +607,7 @@
 <div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/uk/mcp.png" title="Відкрити зображення"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/uk/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 <h3 id="mcp-tools--1">Codex · TOML</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
 command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
@@ -476,6 +656,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/uk/text.png" title="Відкрити зображення"><img alt="Статистика · TXT" decoding="async" height="1140" loading="lazy" src="../media/uk/text.png" width="1320"/></a><figcaption>Статистика · TXT</figcaption></figure></div>
 <h3 id="mcp-tools--3">--workflow</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
 </code></pre></div>
@@ -501,6 +682,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/uk/session.png" title="Відкрити зображення"><img alt="Історія сесій" decoding="async" height="1584" loading="lazy" src="../media/uk/session.png" width="2688"/></a><figcaption>Історія сесій</figcaption></figure></div>
 <p>Якщо бачиш <code>"ready": false</code>, перевір підписану програму Guard, сховище й активні записи перед повторною спробою. Після розриву зв’язку перевір початковий знімок у Guard. Для завдання у Veil достатньо <code>veil_start</code>.</p>
 <p>Клієнти можуть пересилати результати. Не вводь секрети в аргументах.</p>
 <p>Ці параметри діють лише для цього сервера. Окремо перевір інші дозволи клієнта на файли й командну оболонку.</p>
@@ -511,6 +693,7 @@ args = ["--mcp"]
         <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Автономний режим</h1>
         <div class="text"><p>Відкрий <strong>Налаштування → Приватність</strong>, щоб переглянути локальні дані, мережеві запити та стан установленої копії. Увімкни <strong>Автономний режим</strong>, щоб призупинити пошук і завантаження оновлень, віддалену перевірку цілісності та надсилання відгуків. Локальна перевірка підпису залишається доступною. Guard також призупиняє оновлення списку загроз, перевірки IP й нові з’єднання через керований тунель.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/privacy.png" title="Відкрити зображення"><img alt="Автономний режим" decoding="async" height="1220" loading="lazy" src="../media/uk/privacy.png" width="1544"/></a><figcaption>Автономний режим</figcaption></figure></div>
 <p>Увімкни цей режим окремо в кожній програмі. Він не ізолює інших агентів, браузери чи системні служби. Вимкни його для отримання оновлень.</p>
 </div>
         <footer><a href="#mcp-tools"><small>Назад</small><span>Інструменти MCP</span></a><a href="#cancel"><small>Далі</small><span>Керування завданням</span></a></footer></article><article id="cancel" data-nav="Керування завданням" data-category="reference">
@@ -521,6 +704,7 @@ args = ["--mcp"]
 <li>Для захищеного запуску через CLI чи MCP потрібен повний знімок та локальне рішення протягом 90 секунд. Якщо зв’язок із клієнтом обірветься, запит втратить чинність.</li>
 <li>Скасування очікування Time Machine повертає керування в Guard. macOS може продовжити резервне копіювання. Записи інших агентів тривають.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/uk/cancel.png" title="Відкрити зображення"><img alt="Керування завданням" decoding="async" height="1096" loading="lazy" src="../media/uk/cancel.png" width="1132"/></a><figcaption>Керування завданням</figcaption></figure></div>
 <p>Перед виходом переглянь активні завдання. Відкрий Guard вручну, щоб відновити захист. Перед запитом зведень із журналу надай доступ до В’язки ключів у головному вікні.</p>
 </div>
         <footer><a href="#offline"><small>Назад</small><span>Автономний режим</span></a><a href="#release"><small>Далі</small><span>Зміни у версії</span></a></footer></article><article id="release" data-nav="Зміни у версії" data-category="reference">
@@ -528,13 +712,17 @@ args = ["--mcp"]
         <h1 tabindex="-1">Зміни у версії</h1>
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">Зміни у версії · v0.24.2.1</a></p>
 <p><a href="#g-connect">Автозахист агентів</a> · Увімкнено за замовчуванням для підключених агентів. Зніми галочку, щоб призупинити автоматичний запис і перевірку адрес. Повторне підключення збереже вибір.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/protection.png" title="Відкрити зображення"><img alt="Автозахист агентів" decoding="async" height="1220" loading="lazy" src="../media/uk/protection.png" width="1544"/></a><figcaption>Автозахист агентів</figcaption></figure></div>
 <p><a href="#replay">Відтворення</a> · Порівняй усі групи чи об’єднай процеси за застосунком. Два PID можуть стосуватися одного чату.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/replay.png" title="Відкрити зображення"><img alt="Відтворення" decoding="async" height="1420" loading="lazy" src="../media/uk/replay.png" width="2360"/></a><figcaption>Відтворення</figcaption></figure></div>
 <p><a href="#accessibility">Доступність</a> · Вибери профіль сприйняття кольорів чи монохромний режим. Увімкни візерунки й підвищ контрастність. Кожен застосунок має свої налаштування.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/appearance.png" title="Відкрити зображення"><img alt="Доступність" decoding="async" height="1220" loading="lazy" src="../media/uk/appearance.png" width="1544"/></a><figcaption>Доступність</figcaption></figure></div>
 <h3 id="release--1">Встановлення</h3>
 <p>Для Mac з Apple silicon та macOS 14 або новішою завантаж DMG з підписом Developer ID. Спочатку заверши записи. У програмі вказано версію 0.24.2.1. Для автоматичних оновлень у назві файла використано чотири числа, 0.24.2.1. Завантаж файл контрольної суми поруч із образом і перевір його в цій папці.</p>
 <div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 </code></pre></div>
 <p>Після встановлення перевір вільне місце й наявність знімків. Самого журналу активності недостатньо для відновлення файлів.</p>
+<div class="screens"><figure><a class="shot" href="../media/uk/updates.png" title="Відкрити зображення"><img alt="AI Integrity Guard → Перевірити оновлення…" decoding="async" height="872" loading="lazy" src="../media/uk/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → Перевірити оновлення…</figcaption></figure></div>
 </div>
         <footer><a href="#cancel"><small>Назад</small><span>Керування завданням</span></a><span></span></footer></article></main>
 <aside><section><h2 id="toc-title" data-here="На цій сторінці" data-tasks="Типові завдання">Типові завдання</h2><div id="toc"><a href="#install">Встановлення й перевірка захисту</a><a href="#moonpost">Збережи маршрут і поверни запас пального</a><a href="#connected">Робота з Veil</a><a href="#terminal">Термінал і MCP</a><a href="#limits">Межі відновлення</a></div></section>

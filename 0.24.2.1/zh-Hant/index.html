@@ -43,10 +43,20 @@
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">下載 Mac 版 · 0.24.2.1</a></p>
 <p>再次開啟 App 會返回同一 macOS 帳號的使用中視窗。CLI 和 MCP 可同時執行。</p>
 <p>要更換語言，請開啟 <strong>設定</strong>，並在右上角使用地球圖標選項。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/appearance.png" title="開啟圖片"><img alt="設定" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/appearance.png" width="1544"/></a><figcaption>設定</figcaption></figure></div>
 <ol>
-<li>開啟已簽署且經公證的 DMG 檔案（適用於 Apple Silicon），並在 macOS 14 或更新版本上執行。將 <strong>AI Integrity Guard</strong> 拖放到「應用程式」資料夾中並啟動。請保留一個正在運行的實例。在更換應用程式之前，請完成所有錄製作業。</li>
-<li>在 <strong>設定 → 保護</strong> 中，連接您的客戶端。Codex Desktop 與 CLI、Antigravity、Gemini CLI 與 Claude Code 可傳送 Hook。若出現提示，請確認客戶端的信任，然後啟動新的會話。對於其他工具，請使用 <strong>受保護執行</strong>，並選擇其命令。</li>
-<li>開啟 <strong>Health Check</strong> 並在暫存檔上執行 <strong>Recovery Test</strong>。在仰賴回滾前，請檢查專案資料夾、儲存空間備援以及擷取狀態。僅有連接的 hook 並不足以證明快照存在。</li>
+<li>
+<p>開啟已簽署且經公證的 DMG 檔案（適用於 Apple Silicon），並在 macOS 14 或更新版本上執行。將 <strong>AI Integrity Guard</strong> 拖放到「應用程式」資料夾中並啟動。請保留一個正在運行的實例。在更換應用程式之前，請完成所有錄製作業。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hant/welcome.png" title="開啟圖片"><img alt="1 · AI Integrity Guard" decoding="async" height="1400" loading="lazy" src="../media/zh-Hant/welcome.png" width="2220"/></a><figcaption><bdi dir="ltr">1</bdi> AI Integrity Guard</figcaption></figure></div>
+</li>
+<li>
+<p>在 <strong>設定 → 保護</strong> 中，連接您的客戶端。Codex Desktop 與 CLI、Antigravity、Gemini CLI 與 Claude Code 可傳送 Hook。若出現提示，請確認客戶端的信任，然後啟動新的會話。對於其他工具，請使用 <strong>受保護執行</strong>，並選擇其命令。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hant/protection.png" title="開啟圖片"><img alt="2 · 代理程式自動保護" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">2</bdi> 代理程式自動保護</figcaption></figure></div>
+</li>
+<li>
+<p>開啟 <strong>Health Check</strong> 並在暫存檔上執行 <strong>Recovery Test</strong>。在仰賴回滾前，請檢查專案資料夾、儲存空間備援以及擷取狀態。僅有連接的 hook 並不足以證明快照存在。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hant/health.png" title="開啟圖片"><img alt="3 · 健康檢查" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/health.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> 健康檢查</figcaption></figure></div>
+</li>
 </ol>
 <p><a class="picture" href="../media/zh-Hant/protection.png">代理程式連線</a> · <a class="picture" href="../media/zh-Hant/history.png">工作階段記錄</a> · <a class="picture" href="../media/zh-Hant/activity.png">即時活動</a></p>
 </div>
@@ -54,9 +64,13 @@
         <div class="crumb"><span>快速入門</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">使用程式設計代理程式</h1>
         <div class="text"><p><strong>地圖上看得到 Codex。下一次修改可以復原嗎？</strong> 檢查<a class="picture" href="../media/zh-Hant/protection.png">代理程式連線</a>，在專案資料夾中開啟新對話。等該資料夾的快照建立完成後再開始。若空間不足，請先暫停工作。事後騰出空間無法還原修改前的檔案。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/protection.png" title="開啟圖片"><img alt="代理程式自動保護" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/protection.png" width="1544"/></a><figcaption>代理程式自動保護</figcaption></figure></div>
 <p><strong>我和兩個代理程式修改了同一個專案。</strong> 在<a class="picture" href="../media/zh-Hant/history.png">工作階段記錄</a>中選取兩次執行。若要保留自己對 <code>config.json</code> 的修改，請勿勾選該檔案。在復原預覽中確認只列出產生的檔案。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/history.png" title="開啟圖片"><img alt="工作階段記錄" decoding="async" height="1470" loading="lazy" src="../media/zh-Hant/history.png" width="2300"/></a><figcaption>工作階段記錄</figcaption></figure></div>
 <p><strong>新技能要求連線至陌生網域。</strong> 若 Guard 詢問是否允許，請拒絕目前的要求。查看<a class="picture" href="../media/zh-Hant/skills.png">技能來源及呼叫端</a>，核對網域是否符合預期的服務。單憑共用 IP 位址無法辨識呼叫端。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/skills.png" title="開啟圖片"><img alt="技能" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/skills.png" width="1860"/></a><figcaption>技能</figcaption></figure></div>
 <p><strong>夜間的權杖用量突然增加。</strong> 在<a class="picture" href="../media/zh-Hant/statistics.png">統計資料</a>中選擇日期，比較不同代理程式和模型。若增加的用量主要來自快取輸入，請查看服務供應商的實際帳單。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/statistics.png" title="開啟圖片"><img alt="統計資料" decoding="async" height="1872" loading="lazy" src="../media/zh-Hant/statistics.png" width="2420"/></a><figcaption>統計資料</figcaption></figure></div>
 </div>
         <footer><a href="#install"><small>上一頁</small><span>安裝並檢查覆蓋範圍</span></a><a href="#limits"><small>下一頁</small><span>在您依賴回滾之前</span></a></footer></article><article id="limits" data-nav="在您依賴回滾之前" data-category="start">
         <div class="crumb"><span>快速入門</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -67,6 +81,7 @@
 <li>同一資料夾中其他程序所做的變更可能會出現在相同的差異中。回滾無法召回已上傳的資料、撤銷遠端 API 呼叫，或恢復整個 Mac。</li>
 <li>一個連接可以傳輸多個請求。加密流量、子過程以及外部工具可能僅部分可見。對於必須與原始環境隔離的工作，請使用獨立的客製化系統。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/space.png" title="開啟圖片"><img alt="僅記錄記錄 · 無快照" decoding="async" height="680" loading="lazy" src="../media/zh-Hant/space.png" width="1120"/></a><figcaption>僅記錄記錄 · 無快照</figcaption></figure></div>
 </div>
         <footer><a href="#cases"><small>上一頁</small><span>使用程式設計代理程式</span></a><a href="#moonpost"><small>下一頁</small><span>保留路線，復原燃料儲備的變更</span></a></footer></article><article id="moonpost" data-nav="保留路線，復原燃料儲備的變更" data-category="example">
         <div class="crumb"><span>範例專案</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -78,23 +93,42 @@
 </ol>
 <div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
 </code></pre></div>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hant/launch.png" title="開啟圖片"><img alt="1 · 受保護的執行" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> 受保護的執行</figcaption></figure></div>
 <ol start="2">
-<li>選擇 <strong>準備執行</strong>。確認路徑與初始快照，然後選擇 <strong>執行</strong>。開啟 <a class="picture" href="../media/zh-Hant/session.png">會話</a> 並檢視 <a class="picture" href="../media/zh-Hant/files.png">檔案差異</a>。共有 48 個地塊與 3 個中轉點，但僅剩 5% 的燃油備用。</li>
-<li>選取僅 <code>flight.json</code> 與 <code>debug.trace</code>。選擇 <strong>預覽回滾… → 安全</strong>。預期會有一項取代與一項刪除。若看到其他路徑，請取消操作。</li>
-<li>選擇 <strong>Roll Back · 2</strong>。檢視 <a class="picture" href="../media/zh-Hant/result.png">回滾紀錄</a>。備援已恢復至 20%。追蹤資料已消失。路徑、地圖與測試仍維持不變。</li>
+<li>
+<p>選擇 <strong>準備執行</strong>。確認路徑與初始快照，然後選擇 <strong>執行</strong>。開啟 <a class="picture" href="../media/zh-Hant/session.png">會話</a> 並檢視 <a class="picture" href="../media/zh-Hant/files.png">檔案差異</a>。共有 48 個地塊與 3 個中轉點，但僅剩 5% 的燃油備用。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hant/session.png" title="開啟圖片"><img alt="2 · 工作階段記錄 · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> 工作階段記錄 · Moonpost</figcaption></figure> <figure data-steps="2"><a class="shot" href="../media/zh-Hant/files.png" title="開啟圖片"><img alt="2 · 檔案 → 之前 / 之後 / 差異" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> 檔案 → 之前 / 之後 / 差異</figcaption></figure></div>
+</li>
+<li>
+<p>選取僅 <code>flight.json</code> 與 <code>debug.trace</code>。選擇 <strong>預覽回滾… → 安全</strong>。預期會有一項取代與一項刪除。若看到其他路徑，請取消操作。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hant/rollback.png" title="開啟圖片"><img alt="3 · 安全預覽，含一個取代與一個刪除" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/rollback.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> 安全預覽，含一個取代與一個刪除</figcaption></figure></div>
+</li>
+<li>
+<p>選擇 <strong>Roll Back · 2</strong>。檢視 <a class="picture" href="../media/zh-Hant/result.png">回滾紀錄</a>。備援已恢復至 20%。追蹤資料已消失。路徑、地圖與測試仍維持不變。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hant/result.png" title="開啟圖片"><img alt="4 · 工作階段記錄 · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/result.png" width="2688"/></a><figcaption><bdi dir="ltr">4</bdi> 工作階段記錄 · Moonpost</figcaption></figure></div>
+</li>
 </ol>
-<p><a class="shot" href="../media/zh-Hant/rollback.png" title="開啟圖片"><img alt="安全預覽，含一個取代與一個刪除" decoding="async" loading="lazy" src="../media/zh-Hant/rollback.png"/></a></p>
 <p>你也可以<a class="picture" href="../media/zh-Hant/batch.png">在 Agent Pulse 檢查進行中的整批變更</a>。在 <strong>工作階段記錄</strong> 中選取多次執行，檢視合併預覽。安全模式會略過有衝突、記錄缺漏或來源不明的變更。改用其他原則前，請先檢查重疊的編輯。開始多個代理程式共同參與的工作前，請先建立還原點。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/batch.png" title="開啟圖片"><img alt="選擇會話 → 查看變更 → 預覽還原內容" decoding="async" height="1044" loading="lazy" src="../media/zh-Hant/batch.png" width="1320"/></a><figcaption>選擇會話 → 查看變更 → 預覽還原內容</figcaption></figure></div>
 </div>
         <footer><a href="#limits"><small>上一頁</small><span>在您依賴回滾之前</span></a><a href="#g-connect"><small>下一頁</small><span>代理程式自動保護</span></a></footer></article><article id="g-connect" data-nav="代理程式自動保護" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">代理程式自動保護</h1>
         <div class="text"><p><strong>設定 → 保護 → 代理程式自動保護</strong> · 已連接的代理程式預設啟用此選項。取消勾選會暫停自動記錄和位址檢查。重新連接後仍保留設定。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/paused.png" title="開啟圖片"><img alt="設定 → 保護 → 代理程式自動保護" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/paused.png" width="1544"/></a><figcaption>設定 → 保護 → 代理程式自動保護</figcaption></figure></div>
 <p>先在暫時的專案中測試整合。請代理程式只建立一個 <code>check.txt</code> 檔案，再到 Guard 開啟對應的記錄。</p>
 <ol>
-<li><strong>設定 → 保護 → 代理程式自動保護 → 連線</strong> (⌘,). 連接所需的用戶端，再開始新的工作階段。</li>
-<li><strong>檢查頻道</strong>。此測試只會驗證連線，不會建立快照。</li>
-<li>交付實際專案前，請確認以下狀態。<strong>快照已就緒</strong>.</li>
+<li>
+<p><strong>設定 → 保護 → 代理程式自動保護 → 連線</strong> (⌘,). 連接所需的用戶端，再開始新的工作階段。</p>
+</li>
+<li>
+<p><strong>檢查頻道</strong>。此測試只會驗證連線，不會建立快照。</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/zh-Hant/protection.png" title="開啟圖片"><img alt="1–2 · 代理程式自動保護" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">1–2</bdi> 代理程式自動保護</figcaption></figure></div>
+</li>
+<li>
+<p>交付實際專案前，請確認以下狀態。<strong>快照已就緒</strong>.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hant/session.png" title="開啟圖片"><img alt="3 · 快照已就緒" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/session.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> 快照已就緒</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-connect--1">客戶端</h3>
 <ul>
@@ -104,70 +138,120 @@
 <li><strong>Claude Code</strong> · 檢查要求，以及停止、失敗或工作階段結束事件。</li>
 </ul>
 <p><strong>僅記錄記錄 · 無快照</strong>。檢查保留空間或改用較小的檔案夾。單靠日誌無法還原檔案。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/space.png" title="開啟圖片"><img alt="僅記錄記錄 · 無快照" decoding="async" height="680" loading="lazy" src="../media/zh-Hant/space.png" width="1120"/></a><figcaption>僅記錄記錄 · 無快照</figcaption></figure></div>
 <p><strong>中斷連線</strong>。等目前的任務結束後再中斷用戶端連線。</p>
-<p><a class="shot" href="../media/zh-Hant/protection.png" title="開啟圖片"><img alt="代理程式自動保護" decoding="async" loading="lazy" src="../media/zh-Hant/protection.png"/></a></p>
 </div>
         <footer><a href="#moonpost"><small>上一頁</small><span>保留路線，復原燃料儲備的變更</span></a><a href="#g-run"><small>下一頁</small><span>受保護的執行</span></a></footer></article><article id="g-run" data-nav="受保護的執行" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">受保護的執行</h1>
         <div class="text"><p>選取儲存庫以外的空白檔案夾，執行一次 <code>touch check.txt</code>。應該只會出現一個新檔案。</p>
 <ol>
-<li><strong>⌘N → 選擇資料夾 → 自訂命令</strong>。使用不含密碼和密鑰的非互動式指令。</li>
-<li><strong>保護另一個資料夾</strong>。檢查隱藏檔案和其他檔案夾。</li>
-<li><strong>準備執行 → 執行</strong> → 檔案 → 差異</li>
+<li>
+<p><strong>⌘N → 選擇資料夾 → 自訂命令</strong>。使用不含密碼和密鑰的非互動式指令。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hant/launch.png" title="開啟圖片"><img alt="1 · 受保護的執行" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> 受保護的執行</figcaption></figure></div>
+</li>
+<li>
+<p><strong>保護另一個資料夾</strong>。檢查隱藏檔案和其他檔案夾。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hant/folders.png" title="開啟圖片"><img alt="2 · 保護另一個資料夾" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/folders.png" width="1120"/></a><figcaption><bdi dir="ltr">2</bdi> 保護另一個資料夾</figcaption></figure></div>
+</li>
+<li>
+<p><strong>準備執行 → 執行</strong> → 檔案 → 差異</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hant/files.png" title="開啟圖片"><img alt="3 · 檔案 → 之前 / 之後 / 差異" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> 檔案 → 之前 / 之後 / 差異</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>設定 → 整合 → 新增自訂代理</strong>。選取代理程式的執行檔。選取 Node.js 等共用直譯器時，也可能納入無關的程序。</p>
 <p><strong>Cursor / GitHub Copilot</strong> · <strong>整合 → 複製事件設定</strong>。檢查設定片段，將所需項目整合至用戶端設定。僅複製不會變更設定。單靠事件也不會產生快照。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/integrations.png" title="開啟圖片"><img alt="設定 → 整合 → 新增自訂代理" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/integrations.png" width="1544"/></a><figcaption>設定 → 整合 → 新增自訂代理</figcaption></figure></div>
 <p><strong>設定 → 監控 → 檢測背景中的代理程式</strong>。資料夾事件無法判斷誰修改了檔案。變更前請先建立還原點。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/monitoring.png" title="開啟圖片"><img alt="設定 → 監控 → 檢測背景中的代理程式" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/monitoring.png" width="1544"/></a><figcaption>設定 → 監控 → 檢測背景中的代理程式</figcaption></figure></div>
 </div>
         <footer><a href="#g-connect"><small>上一頁</small><span>代理程式自動保護</span></a><a href="#g-activity"><small>下一頁</small><span>活動動態</span></a></footer></article><article id="g-activity" data-nav="活動動態" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">活動動態</h1>
         <div class="text"><p>如果一個程序讀取檔案的同時，另一個程序正在傳送資料，請先確認各程序由誰啟動，再判斷兩者是否有關。</p>
 <ol>
-<li><strong>⇧⌘L → Agent Pulse → 樹</strong>。依 PID 搜尋並開啟子節點。檢查父程序和已執行的時間。</li>
-<li><strong>資源</strong>。代理總數包含子流程。條形圖為各欄位最大值的相對值。</li>
-<li><strong>傳送目的地</strong>。按鍵顯示通訊流向。共享地址不會建立代理之間的通訊。</li>
-<li><strong>⇧⌘A → 活動動態 → 15 分鐘 → 暫停</strong>。只暫停顯示，記錄仍會繼續。</li>
-<li><strong>僅顯示標記項目</strong> · 路徑、代理或位址</li>
+<li>
+<p><strong>⇧⌘L → Agent Pulse → 樹</strong>。依 PID 搜尋並開啟子節點。檢查父程序和已執行的時間。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hant/tree.png" title="開啟圖片"><img alt="1 · Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/tree.png" width="2688"/></a><figcaption><bdi dir="ltr">1</bdi> Agent Pulse</figcaption></figure></div>
+</li>
+<li>
+<p><strong>資源</strong>。代理總數包含子流程。條形圖為各欄位最大值的相對值。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hant/resources.png" title="開啟圖片"><img alt="2 · 資源" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/resources.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> 資源</figcaption></figure></div>
+</li>
+<li>
+<p><strong>傳送目的地</strong>。按鍵顯示通訊流向。共享地址不會建立代理之間的通訊。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hant/destinations.png" title="開啟圖片"><img alt="3 · 傳送目的地" decoding="async" height="1440" loading="lazy" src="../media/zh-Hant/destinations.png" width="2160"/></a><figcaption><bdi dir="ltr">3</bdi> 傳送目的地</figcaption></figure></div>
+</li>
+<li>
+<p><strong>⇧⌘A → 活動動態 → 15 分鐘 → 暫停</strong>。只暫停顯示，記錄仍會繼續。</p>
+</li>
+<li>
+<p><strong>僅顯示標記項目</strong> · 路徑、代理或位址</p>
+<div class="screens"><figure data-steps="4–5"><a class="shot" href="../media/zh-Hant/activity.png" title="開啟圖片"><img alt="4–5 · 活動動態" decoding="async" height="1240" loading="lazy" src="../media/zh-Hant/activity.png" width="1900"/></a><figcaption><bdi dir="ltr">4–5</bdi> 活動動態</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>網路 → 本次執行的診斷</strong> · 已接收 / 已傳送 / 連接狀態 / 整合請求</p>
-<p><a class="shot" href="../media/zh-Hant/activity.png" title="開啟圖片"><img alt="活動動態" decoding="async" loading="lazy" src="../media/zh-Hant/activity.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/session.png" title="開啟圖片"><img alt="網路 → 本次執行的診斷" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/session.png" width="2688"/></a><figcaption>網路 → 本次執行的診斷</figcaption></figure></div>
 </div>
         <footer><a href="#g-run"><small>上一頁</small><span>受保護的執行</span></a><a href="#pulse"><small>下一頁</small><span>繼續工作</span></a></footer></article><article id="pulse" data-nav="繼續工作" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">繼續工作</h1>
-        <div class="text"><p><a class="shot" href="../media/zh-Hant/tree.png" title="開啟圖片"><img alt="Kiro, RTK, 一個匿名化工具以及 Agent Pulse 中的五個工作分支" decoding="async" loading="lazy" src="../media/zh-Hant/tree.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/zh-Hant/tree.png" title="開啟圖片"><img alt="Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/tree.png" width="2688"/></a><figcaption>Agent Pulse</figcaption></figure></div>
 <p>在 <strong>Agent Pulse</strong> 中，開啟節點以查看其父節點、觀察活動、時間以及可用的檔案或網路細節。在回放模式中，Kiro 透過 RTK 和匿名化工具轉交至 Codex、Antigravity、Claude Code，以及兩名本地工作人員 Qwen3 與 Qwen4。下載的練習僅需一個本地指令即可完成。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/processes.png" title="開啟圖片"><img alt="Agent Pulse · PID" decoding="async" height="1560" loading="lazy" src="../media/zh-Hant/processes.png" width="2280"/></a><figcaption>Agent Pulse · PID</figcaption></figure> <figure><a class="shot" href="../media/zh-Hant/board.png" title="開啟圖片"><img alt="Agent Pulse · 繼續工作" decoding="async" height="1600" loading="lazy" src="../media/zh-Hant/board.png" width="2400"/></a><figcaption>Agent Pulse · 繼續工作</figcaption></figure></div>
 <ul>
 <li>比較 <a class="picture" href="../media/zh-Hant/resources.png">資源使用情形</a> 由各流程來看。使用時間軸來觀察工作重疊的時間，或使用目的地來分組連接。在設定中隱藏未使用的視圖。</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/resources.png" title="開啟圖片"><img alt="資源" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/resources.png" width="2688"/></a><figcaption>資源</figcaption></figure> <figure><a class="shot" href="../media/zh-Hant/timeline.png" title="開啟圖片"><img alt="Agent Pulse · 活動動態" decoding="async" height="1560" loading="lazy" src="../media/zh-Hant/timeline.png" width="2360"/></a><figcaption>Agent Pulse · 活動動態</figcaption></figure> <figure><a class="shot" href="../media/zh-Hant/destinations.png" title="開啟圖片"><img alt="傳送目的地" decoding="async" height="1440" loading="lazy" src="../media/zh-Hant/destinations.png" width="2160"/></a><figcaption>傳送目的地</figcaption></figure> <figure><a class="shot" href="../media/zh-Hant/views.png" title="開啟圖片"><img alt="快速鍵與偏好設定" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/views.png" width="1544"/></a><figcaption>快速鍵與偏好設定</figcaption></figure></div>
+<ul>
 <li>在 <a class="picture" href="../media/zh-Hant/statistics.png">Statistics</a> 中，依照代理與模型過濾日曆。顏色代表領袖，活動強度顯示總體活動量。比較輸入、緩存標記、輸出及報告之配額。RTK 儲存為估算值，僅在有測量資料時提供，若無值則表示 Guard 未取得讀取資料。</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/statistics.png" title="開啟圖片"><img alt="統計資料" decoding="async" height="1872" loading="lazy" src="../media/zh-Hant/statistics.png" width="2420"/></a><figcaption>統計資料</figcaption></figure></div>
+<ul>
 <li>檢視 <a class="picture" href="../media/zh-Hant/suspicious.png">標記活動</a> 與 <a class="picture" href="../media/zh-Hant/skills.png">技能</a>。 任何直接傳遞至解釋器的下載行為均值得調查。 在移除任何技能之前，請檢查來源、檔案及呼叫者。 僅發出警告並不足以證明意圖。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/suspicious.png" title="開啟圖片"><img alt="安全性 → 活動" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/suspicious.png" width="1860"/></a><figcaption>安全性 → 活動</figcaption></figure> <figure><a class="shot" href="../media/zh-Hant/skills.png" title="開啟圖片"><img alt="技能" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/skills.png" width="1860"/></a><figcaption>技能</figcaption></figure></div>
 </div>
         <footer><a href="#g-activity"><small>上一頁</small><span>活動動態</span></a><a href="#replay"><small>下一頁</small><span>重播</span></a></footer></article><article id="replay" data-nav="重播" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">重播</h1>
         <div class="text"><p><strong>所有群組 → 依 App 分組</strong> · 比較所有群組或依 App 合併程序。兩個 PID 可能屬於同一對話。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/board.png" title="開啟圖片"><img alt="Agent Pulse · 繼續工作" decoding="async" height="1600" loading="lazy" src="../media/zh-Hant/board.png" width="2400"/></a><figcaption>Agent Pulse · 繼續工作</figcaption></figure></div>
 <p><strong>⌥⌘L</strong> · <strong>全螢幕觀察</strong> · 先將視窗移至所需的顯示器。按 Esc 返回。</p>
 <h3 id="replay--1">Agent Pulse → 地圖 → 重播</h3>
 <p>選取代理程式、專案和通道。按一下時間軸，或在時間軸取得焦點後按 ← 和 →。空白鍵可切換播放與暫停。切換檢視會保留目前位置。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/replay.png" title="開啟圖片"><img alt="重播" decoding="async" height="1420" loading="lazy" src="../media/zh-Hant/replay.png" width="2360"/></a><figcaption>重播</figcaption></figure></div>
 <p><strong>遇風險時暫停</strong> · 在標記的事件處暫停播放。記錄仍會繼續。</p>
 <p><strong>加入書籤 → 書籤</strong> · 儲存目前事件，再從旁邊的選單返回該事件。清除瀏覽記錄時也會移除書籤。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/clock.png" title="開啟圖片"><img alt="重播" decoding="async" height="1264" loading="lazy" src="../media/zh-Hant/clock.png" width="2260"/></a><figcaption>重播</figcaption></figure></div>
 <h3 id="replay--2">所選區間</h3>
 <p><strong>對比 → 事件</strong> · 設定 A 和 B，或按住 Shift 拖移。事件過濾條件會縮小列表範圍。比較區間內最早和最晚的可用快照。差異無法證明誰在何時編輯了檔案。</p>
 <p><strong>對比 → 快照 → 預覽還原內容</strong> · 在主視窗選取有兩份快照的完整工作階段。事件過濾條件不會限制檔案列表。確認前請核對路徑並取消勾選要保留的更動。Guard 會略過衝突。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/interval.png" title="開啟圖片"><img alt="對比 → 事件" decoding="async" height="1020" loading="lazy" src="../media/zh-Hant/interval.png" width="1360"/></a><figcaption>對比 → 事件</figcaption></figure></div>
 <p><strong>報告</strong> · 將選定區間或可見時間範圍輸出為 PDF 或 TXT。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/summary.png" title="開啟圖片"><img alt="統計資料 · PDF" decoding="async" height="1252" loading="lazy" src="../media/zh-Hant/summary.png" width="1840"/></a><figcaption>統計資料 · PDF</figcaption></figure></div>
 </div>
         <footer><a href="#pulse"><small>上一頁</small><span>繼續工作</span></a><a href="#g-history"><small>下一頁</small><span>工作階段記錄</span></a></footer></article><article id="g-history" data-nav="工作階段記錄" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">工作階段記錄</h1>
         <div class="text"><p>如果兩個代理程式都修改了 <code>route.json</code>，請暫停兩者，將自己的修改另存至其他位置。</p>
 <ol>
-<li><strong>⌘2 → ⌘F</strong> · 專案、檔案、代理或 PID. 未有快照的會話記錄在記錄中。無法確認檔案內容未變。</li>
-<li><strong>切換地圖</strong> → <code>route.json</code></li>
-<li><strong>檔案 → 之前 / 之後 / 差異</strong>。檢查後續編輯中是否有想保留的修改。</li>
-<li><strong>選擇會話 → 查看變更 → 預覽還原內容</strong> (⇧⌘R). 選取兩次執行。清除篩選條件，核對所有選取的路徑，包括將刪除的檔案，再進行確認。</li>
+<li>
+<p><strong>⌘2 → ⌘F</strong> · 專案、檔案、代理或 PID. 未有快照的會話記錄在記錄中。無法確認檔案內容未變。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hant/history.png" title="開啟圖片"><img alt="1 · 工作階段記錄" decoding="async" height="1470" loading="lazy" src="../media/zh-Hant/history.png" width="2300"/></a><figcaption><bdi dir="ltr">1</bdi> 工作階段記錄</figcaption></figure></div>
+</li>
+<li>
+<p><strong>切換地圖</strong> → <code>route.json</code></p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hant/session.png" title="開啟圖片"><img alt="2 · 切換地圖" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> 切換地圖</figcaption></figure></div>
+</li>
+<li>
+<p><strong>檔案 → 之前 / 之後 / 差異</strong>。檢查後續編輯中是否有想保留的修改。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hant/files.png" title="開啟圖片"><img alt="3 · 檔案 → 之前 / 之後 / 差異" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> 檔案 → 之前 / 之後 / 差異</figcaption></figure></div>
+</li>
+<li>
+<p><strong>選擇會話 → 查看變更 → 預覽還原內容</strong> (⇧⌘R). 選取兩次執行。清除篩選條件，核對所有選取的路徑，包括將刪除的檔案，再進行確認。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hant/batch.png" title="開啟圖片"><img alt="4 · 選擇會話 → 查看變更 → 預覽還原內容" decoding="async" height="1044" loading="lazy" src="../media/zh-Hant/batch.png" width="1320"/></a><figcaption><bdi dir="ltr">4</bdi> 選擇會話 → 查看變更 → 預覽還原內容</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-history--1">預覽還原內容</h3>
 <ul>
@@ -175,18 +259,31 @@
 <li><strong>合併編輯</strong>。保留相容的文字編輯。略過未解決衝突的檔案。</li>
 <li><strong>完整還原</strong>。將每個專案選取的路徑還原至所選最早工作階段的初始狀態。這可能會覆寫較新的修改。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/rollback.png" title="開啟圖片"><img alt="工作階段記錄" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/rollback.png" width="2688"/></a><figcaption>工作階段記錄</figcaption></figure></div>
 <p><strong>取消還原</strong>。若要復原回復操作，請開啟新產生的記錄，檢閱反向操作計畫並確認。涉及多個專案時，請逐筆檢閱記錄。</p>
-<p><a class="shot" href="../media/zh-Hant/files.png" title="開啟圖片"><img alt="工作階段記錄" decoding="async" loading="lazy" src="../media/zh-Hant/files.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/result.png" title="開啟圖片"><img alt="工作階段記錄 · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/result.png" width="2688"/></a><figcaption>工作階段記錄 · Moonpost</figcaption></figure></div>
 </div>
         <footer><a href="#replay"><small>上一頁</small><span>重播</span></a><a href="#g-points"><small>下一頁</small><span>還原點</span></a></footer></article><article id="g-points" data-nav="還原點" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">還原點</h1>
         <div class="text"><p>移轉前儲存初始狀態，在名稱中加入日期。</p>
 <ol>
-<li><strong>⇧⌘S → 還原點名稱 → 儲存還原點</strong>。等所有寫入作業結束。檢查檔案夾和略過的項目。</li>
-<li><strong>還原點 → 與 Mac 比對</strong>。移轉後比較差異，只選取想還原的路徑。</li>
-<li><strong>設定 → 儲存空間 → 在 Guard 執行中安排 → 選擇目錄以安排</strong>。設定間隔並讓 Guard 持續執行。</li>
-<li><strong>選擇外部儲存</strong>。使用容量至少與內建磁碟相同且受支援的磁碟機。讀取版本時請保持連接。</li>
+<li>
+<p><strong>⇧⌘S → 還原點名稱 → 儲存還原點</strong>。等所有寫入作業結束。檢查檔案夾和略過的項目。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hant/point.png" title="開啟圖片"><img alt="1 · 還原點" decoding="async" height="680" loading="lazy" src="../media/zh-Hant/point.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> 還原點</figcaption></figure></div>
+</li>
+<li>
+<p><strong>還原點 → 與 Mac 比對</strong>。移轉後比較差異，只選取想還原的路徑。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hant/files.png" title="開啟圖片"><img alt="2 · 檔案 → 之前 / 之後 / 差異" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> 檔案 → 之前 / 之後 / 差異</figcaption></figure></div>
+</li>
+<li>
+<p><strong>設定 → 儲存空間 → 在 Guard 執行中安排 → 選擇目錄以安排</strong>。設定間隔並讓 Guard 持續執行。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hant/storage.png" title="開啟圖片"><img alt="3 · 設定 → 儲存空間 → 管理資料" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> 設定 → 儲存空間 → 管理資料</figcaption></figure></div>
+</li>
+<li>
+<p><strong>選擇外部儲存</strong>。使用容量至少與內建磁碟相同且受支援的磁碟機。讀取版本時請保持連接。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hant/drives.png" title="開啟圖片"><img alt="4 · 選擇外部儲存" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/drives.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> 選擇外部儲存</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>開始 Time Machine 備份</strong>。先在系統設定中設定 Time Machine 資料片。Guard 的還原點獨立運作。</p>
 </div>
@@ -195,77 +292,138 @@
         <h1 tabindex="-1">Guard 歷史紀錄</h1>
         <div class="text"><p>更換 Mac 前，請結束進行中的記錄，並連接所有存有版本的磁碟機。</p>
 <ol>
-<li><strong>設定 → 儲存空間 → 管理資料</strong> · Guard 歷史紀錄</li>
-<li><strong>輸出 → 我已儲存金鑰 → 選擇資料夾並匯出</strong>。將封存檔儲存在專案之外。</li>
-<li><strong>輸入 → 選擇歸檔 → 歸檔密鑰 → 驗證歸檔</strong>。將密鑰與封存檔分開保管。清除記錄前先驗證封存檔。</li>
-<li><strong>迴歸</strong>。只輸入自己的封存檔。專案維持不變。</li>
+<li>
+<p><strong>設定 → 儲存空間 → 管理資料</strong> · Guard 歷史紀錄</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hant/storage.png" title="開啟圖片"><img alt="1 · 設定 → 儲存空間 → 管理資料" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">1</bdi> 設定 → 儲存空間 → 管理資料</figcaption></figure> <figure data-steps="1"><a class="shot" href="../media/zh-Hant/archive.png" title="開啟圖片"><img alt="1 · Guard 歷史紀錄" decoding="async" height="1096" loading="lazy" src="../media/zh-Hant/archive.png" width="1132"/></a><figcaption><bdi dir="ltr">1</bdi> Guard 歷史紀錄</figcaption></figure></div>
+</li>
+<li>
+<p><strong>輸出 → 我已儲存金鑰 → 選擇資料夾並匯出</strong>。將封存檔儲存在專案之外。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hant/export.png" title="開啟圖片"><img alt="2 · 輸出 → 我已儲存金鑰 → 選擇資料夾並匯出" decoding="async" height="1096" loading="lazy" src="../media/zh-Hant/export.png" width="1132"/></a><figcaption><bdi dir="ltr">2</bdi> 輸出 → 我已儲存金鑰 → 選擇資料夾並匯出</figcaption></figure></div>
+</li>
+<li>
+<p><strong>輸入 → 選擇歸檔 → 歸檔密鑰 → 驗證歸檔</strong>。將密鑰與封存檔分開保管。清除記錄前先驗證封存檔。</p>
+</li>
+<li>
+<p><strong>迴歸</strong>。只輸入自己的封存檔。專案維持不變。</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/zh-Hant/import.png" title="開啟圖片"><img alt="3–4 · 輸入 → 選擇歸檔 → 歸檔密鑰 → 驗證歸檔" decoding="async" height="1096" loading="lazy" src="../media/zh-Hant/import.png" width="1132"/></a><figcaption><bdi dir="ltr">3–4</bdi> 輸入 → 選擇歸檔 → 歸檔密鑰 → 驗證歸檔</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>清除全部</strong>。清除時也會刪除固定的還原點和已連接磁碟上的相關版本。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/clear.png" title="開啟圖片"><img alt="清除全部" decoding="async" height="1096" loading="lazy" src="../media/zh-Hant/clear.png" width="1132"/></a><figcaption>清除全部</figcaption></figure></div>
 </div>
         <footer><a href="#g-points"><small>上一頁</small><span>還原點</span></a><a href="#g-rules"><small>下一頁</small><span>代理程式防火牆</span></a></footer></article><article id="g-rules" data-nav="代理程式防火牆" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">代理程式防火牆</h1>
         <div class="text"><p>設定實際服務的授權期限前，先用虛構的網域測試。</p>
 <ol>
-<li><strong>安全性 → 代理程式防火牆 → 智慧保護</strong>。僅保護支援的工具呼叫和受管理的通道。</li>
-<li><strong>風險清單 → 詢問</strong>。加入 <code>orbit.example</code>。這項規則也適用於 <code>data.orbit.example</code>。</li>
-<li><strong>允許一次 / 目前的工作階段</strong>。允許一次呼叫或連線，或允許至本回合或受保護的執行結束。</li>
-<li><strong>異常 → 撤銷</strong>。明確的封鎖規則優先。</li>
+<li>
+<p><strong>安全性 → 代理程式防火牆 → 智慧保護</strong>。僅保護支援的工具呼叫和受管理的通道。</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hant/firewall.png" title="開啟圖片"><img alt="1 · 代理程式防火牆" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/firewall.png" width="1860"/></a><figcaption><bdi dir="ltr">1</bdi> 代理程式防火牆</figcaption></figure></div>
+</li>
+<li>
+<p><strong>風險清單 → 詢問</strong>。加入 <code>orbit.example</code>。這項規則也適用於 <code>data.orbit.example</code>。</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/zh-Hant/threats.png" title="開啟圖片"><img alt="2 · 風險清單 → 詢問" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/threats.png" width="1860"/></a><figcaption><bdi dir="ltr">2</bdi> 風險清單 → 詢問</figcaption></figure></div>
+</li>
+<li>
+<p><strong>允許一次 / 目前的工作階段</strong>。允許一次呼叫或連線，或允許至本回合或受保護的執行結束。</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/zh-Hant/prompt.png" title="開啟圖片"><img alt="3 · 允許一次 / 目前的工作階段" decoding="async" height="780" loading="lazy" src="../media/zh-Hant/prompt.png" width="1248"/></a><figcaption><bdi dir="ltr">3</bdi> 允許一次 / 目前的工作階段</figcaption></figure></div>
+</li>
+<li>
+<p><strong>異常 → 撤銷</strong>。明確的封鎖規則優先。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hant/access.png" title="開啟圖片"><img alt="4 · 異常 → 撤銷" decoding="async" height="1030" loading="lazy" src="../media/zh-Hant/access.png" width="1170"/></a><figcaption><bdi dir="ltr">4</bdi> 異常 → 撤銷</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>新增規則 → 目標位置 → 通訊端口 → 持續時間</strong> · 1 小時 / 24 小時</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/firewall.png" title="開啟圖片"><img alt="新增規則 → 目標位置 → 通訊端口 → 持續時間" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/firewall.png" width="1860"/></a><figcaption>新增規則 → 目標位置 → 通訊端口 → 持續時間</figcaption></figure></div>
 <p><strong>風險清單 → 檔案</strong> · 輸入 / 導出個人清單 / 導出完整清單</p>
 <p><strong>HaGeZi TIF Mini</strong> · 下載 → 套用 → 每 8 小時更新一次</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/threats.png" title="開啟圖片"><img alt="HaGeZi TIF Mini" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/threats.png" width="1860"/></a><figcaption>HaGeZi TIF Mini</figcaption></figure></div>
 <p><strong>管理 HTTPS → 關閉連線</strong>。執行受保護的指令時，選用支援經過驗證的 CONNECT 代理伺服器的用戶端。此操作可能中斷傳輸，代理可重新連線</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/connection.png" title="開啟圖片"><img alt="管理 HTTPS → 關閉連線" decoding="async" height="1030" loading="lazy" src="../media/zh-Hant/connection.png" width="800"/></a><figcaption>管理 HTTPS → 關閉連線</figcaption></figure></div>
 <p><strong>代理程式封鎖清單 → 封鎖檔案夾存取</strong>。從下一次受保護的執行開始，將封鎖檔案夾及其所有內容。此規則適用於所有受保護啟動中的代理。其他應用的權限維持不變。</p>
-<p><a class="shot" href="../media/zh-Hant/access.png" title="開啟圖片"><img alt="代理程式防火牆" decoding="async" loading="lazy" src="../media/zh-Hant/access.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/blocks.png" title="開啟圖片"><img alt="代理程式封鎖清單 → 封鎖檔案夾存取" decoding="async" height="1030" loading="lazy" src="../media/zh-Hant/blocks.png" width="1170"/></a><figcaption>代理程式封鎖清單 → 封鎖檔案夾存取</figcaption></figure></div>
 </div>
         <footer><a href="#g-storage"><small>上一頁</small><span>Guard 歷史紀錄</span></a><a href="#firewall"><small>下一頁</small><span>決定哪些請求可以繼續進行</span></a></footer></article><article id="firewall" data-nav="決定哪些請求可以繼續進行" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">決定哪些請求可以繼續進行</h1>
-        <div class="text"><p><a class="shot" href="../media/zh-Hant/prompt.png" title="開啟圖片"><img alt="一個虛構的子域請求與父域相符" decoding="async" loading="lazy" src="../media/zh-Hant/prompt.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/zh-Hant/prompt.png" title="開啟圖片"><img alt="一個虛構的子域請求與父域相符" decoding="async" height="780" loading="lazy" src="../media/zh-Hant/prompt.png" width="1248"/></a><figcaption>一個虛構的子域請求與父域相符</figcaption></figure></div>
 <p>在 <strong>安全 → 代理防火牆</strong> 中選擇 <strong>智慧保護</strong>。在 <strong>安全 → 風險清單</strong> 中選擇 <strong>詢問</strong>。開啟 <a class="picture" href="../media/zh-Hant/threats.png">目的地清單</a>，新增 <code>orbit.example</code>，並為支援的工具呼叫設定提示策略。在本範例中，<code>data.orbit.example</code> 符合該規則。可針對本次會話暫時阻止或允許該呼叫，或透過已儲存的規則處理。當不再需要例外情況時，請移除該例外。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/firewall.png" title="開啟圖片"><img alt="代理程式防火牆" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/firewall.png" width="1860"/></a><figcaption>代理程式防火牆</figcaption></figure> <figure><a class="shot" href="../media/zh-Hant/threats.png" title="開啟圖片"><img alt="風險清單 → 詢問" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/threats.png" width="1860"/></a><figcaption>風險清單 → 詢問</figcaption></figure></div>
 <ul>
 <li>使用 <strong>監控</strong> 來觀察連接，使用 <strong>問第一</strong> 來審查未知目的地，或使用 <strong>封鎖</strong> 來限制僅有明確許可的請求。針對欲規則的主機、端口、代理與時間範圍進行範圍設定。使用 <strong>檔案</strong> 來匯入或匯出清單。一個 URL 只貢獻其主機名稱。在套用或啟用自動更新前，請先檢視可選的 HaGeZi 清單。</li>
 <li>對於相容的保護命令，請啟用 <strong>管理 HTTPS</strong>。客戶端需要已驗證的 CONNECT 代理。<a class="picture" href="../media/zh-Hant/connection.png">結束連接</a> 會終止 managed 流程。新增封鎖規則以防止新的受保護連接。圖片為模擬流程。</li>
 <li>請另外檢查<a class="picture" href="../media/zh-Hant/access.png">檔案與檔案夾規則</a>。執行代理程式前，請先確認<a class="picture" href="../media/zh-Hant/firewall.png">目前的保護模式</a>。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/connection.png" title="開啟圖片"><img alt="管理 HTTPS → 關閉連線" decoding="async" height="1030" loading="lazy" src="../media/zh-Hant/connection.png" width="800"/></a><figcaption>管理 HTTPS → 關閉連線</figcaption></figure> <figure><a class="shot" href="../media/zh-Hant/access.png" title="開啟圖片"><img alt="異常 → 撤銷" decoding="async" height="1030" loading="lazy" src="../media/zh-Hant/access.png" width="1170"/></a><figcaption>異常 → 撤銷</figcaption></figure></div>
 <p><strong>此版本未包含系統層級的網路過濾器。</strong> 規則僅適用於用戶端支援的掛鉤及受管理的通道。其他流量仍可能通過。請保留企業安全工具、VPN 和裝置管理設定。</p>
 </div>
         <footer><a href="#g-rules"><small>上一頁</small><span>代理程式防火牆</span></a><a href="#g-skills"><small>下一頁</small><span>技能</span></a></footer></article><article id="g-skills" data-nav="技能" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">技能</h1>
         <div class="text"><p>若有陌生的指令稿執行，請比對事件中的技能路徑與已安裝的副本。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/groups.png" title="開啟圖片"><img alt="技能" decoding="async" height="1184" loading="lazy" src="../media/zh-Hant/groups.png" width="1340"/></a><figcaption>技能</figcaption></figure></div>
 <ol>
-<li><strong>⇧⌘K → 技能 → 應用庫</strong> · 搜尋技能</li>
-<li><strong>安全性 → 技能 → 立即檢查</strong>。Guard 會在本地檢查指令與腳本，但不會執行。請於情境中檢視警示標記。無匹配的掃描無法保證安全。</li>
-<li><strong>啟動時掃描</strong>。展開警告，閱讀該行前後的內容，並檢查略過的檔案。</li>
-<li><strong>應用庫 → 移至廢紙桶</strong>。等技能停止使用後再移除。移除副本會影響整個檔案夾與所有共用該副本的代理程式。必要時可從垃圾桶復原。</li>
+<li>
+<p><strong>⇧⌘K → 技能 → 應用庫</strong> · 搜尋技能</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/zh-Hant/library.png" title="開啟圖片"><img alt="1 · ⇧⌘K → 技能 → 應用庫" decoding="async" height="1530" loading="lazy" src="../media/zh-Hant/library.png" width="1724"/></a><figcaption><bdi dir="ltr">1</bdi> ⇧⌘K → 技能 → 應用庫</figcaption></figure></div>
+</li>
+<li>
+<p><strong>安全性 → 技能 → 立即檢查</strong>。Guard 會在本地檢查指令與腳本，但不會執行。請於情境中檢視警示標記。無匹配的掃描無法保證安全。</p>
+</li>
+<li>
+<p><strong>啟動時掃描</strong>。展開警告，閱讀該行前後的內容，並檢查略過的檔案。</p>
+<div class="screens"><figure data-steps="2–3"><a class="shot" href="../media/zh-Hant/skills.png" title="開啟圖片"><img alt="2–3 · 技能" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/skills.png" width="1860"/></a><figcaption><bdi dir="ltr">2–3</bdi> 技能</figcaption></figure></div>
+</li>
+<li>
+<p><strong>應用庫 → 移至廢紙桶</strong>。等技能停止使用後再移除。移除副本會影響整個檔案夾與所有共用該副本的代理程式。必要時可從垃圾桶復原。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hant/library.png" title="開啟圖片"><img alt="4 · ⇧⌘K → 技能 → 應用庫" decoding="async" height="1530" loading="lazy" src="../media/zh-Hant/library.png" width="1724"/></a><figcaption><bdi dir="ltr">4</bdi> ⇧⌘K → 技能 → 應用庫</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>安全性 → 活動</strong> · 下載並傳輸至解釋器 / 啟動或追加函數變更 / 位址已列入風險清單</p>
-<p><a class="shot" href="../media/zh-Hant/skills.png" title="開啟圖片"><img alt="技能" decoding="async" loading="lazy" src="../media/zh-Hant/skills.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/suspicious.png" title="開啟圖片"><img alt="安全性 → 活動" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/suspicious.png" width="1860"/></a><figcaption>安全性 → 活動</figcaption></figure></div>
 </div>
         <footer><a href="#firewall"><small>上一頁</small><span>決定哪些請求可以繼續進行</span></a><a href="#g-reports"><small>下一頁</small><span>統計資料</span></a></footer></article><article id="g-reports" data-nav="統計資料" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">統計資料</h1>
         <div class="text"><p>用量突然增加時，請比較同一天計入與排除快取輸入後的結果。</p>
 <ol>
-<li><strong>⇧⌘U → 代理與模型 → 排除快取</strong>。針對無權杖計數的來源，請在日曆中選擇會話。</li>
-<li><strong>活動日曆 → 每日 / 每週 / 累計</strong> · 顯示排名</li>
-<li><strong>資料來源與配額</strong>。配額與所選期間無關。</li>
-<li><strong>報告 → 報告內容 → 顯示圖表 → PDF / TXT</strong></li>
+<li>
+<p><strong>⇧⌘U → 代理與模型 → 排除快取</strong>。針對無權杖計數的來源，請在日曆中選擇會話。</p>
+</li>
+<li>
+<p><strong>活動日曆 → 每日 / 每週 / 累計</strong> · 顯示排名</p>
+</li>
+<li>
+<p><strong>資料來源與配額</strong>。配額與所選期間無關。</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/zh-Hant/statistics.png" title="開啟圖片"><img alt="1–3 · 統計資料" decoding="async" height="1872" loading="lazy" src="../media/zh-Hant/statistics.png" width="2420"/></a><figcaption><bdi dir="ltr">1–3</bdi> 統計資料</figcaption></figure></div>
+</li>
+<li>
+<p><strong>報告 → 報告內容 → 顯示圖表 → PDF / TXT</strong></p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hant/summary.png" title="開啟圖片"><img alt="4 · 統計資料 · PDF" decoding="async" height="1252" loading="lazy" src="../media/zh-Hant/summary.png" width="1840"/></a><figcaption><bdi dir="ltr">4</bdi> 統計資料 · PDF</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>概覽 → 報告 → 完整報告</strong>。選取所需章節或完整報告，分享前先查看預覽。</p>
-<p><a class="shot" href="../media/zh-Hant/statistics.png" title="開啟圖片"><img alt="統計資料" decoding="async" loading="lazy" src="../media/zh-Hant/statistics.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/text.png" title="開啟圖片"><img alt="統計資料 · TXT" decoding="async" height="1140" loading="lazy" src="../media/zh-Hant/text.png" width="1320"/></a><figcaption>統計資料 · TXT</figcaption></figure></div>
 </div>
         <footer><a href="#g-skills"><small>上一頁</small><span>技能</span></a><a href="#g-isolation"><small>下一頁</small><span>隔離</span></a></footer></article><article id="g-isolation" data-nav="隔離" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">隔離</h1>
         <div class="text"><p>為 64 GiB 的虛擬磁碟及工作副本保留空間。使用不含敏感資料的測試專案。</p>
 <ol>
-<li><strong>隔離 → 從 IPSW 創建 → 空資料夾 → 設定基礎系統</strong>。安裝工具並關閉虛擬機器。</li>
-<li><strong>選擇專案 → 執行獨立複本</strong>。檢查 <code>Input</code> 中的隱藏檔案。在虛擬機器中執行代理程式。將結果儲存至 <code>Export/Project</code> 或 <code>Export/Other</code>，再關閉虛擬機器。</li>
-<li><strong>檢查所選項目 → 僅限專案檔案</strong>。確認前檢查相對路徑和輸入計畫。</li>
-<li><strong>所有變更 → 選擇其他結果的儲存位置</strong>。為其他結果另外選取一個檔案夾。</li>
+<li>
+<p><strong>隔離 → 從 IPSW 創建 → 空資料夾 → 設定基礎系統</strong>。安裝工具並關閉虛擬機器。</p>
+</li>
+<li>
+<p><strong>選擇專案 → 執行獨立複本</strong>。檢查 <code>Input</code> 中的隱藏檔案。在虛擬機器中執行代理程式。將結果儲存至 <code>Export/Project</code> 或 <code>Export/Other</code>，再關閉虛擬機器。</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/zh-Hant/isolation.png" title="開啟圖片"><img alt="1–2 · 隔離 → 從 IPSW 創建 → 空資料夾 → 設定基礎系統" decoding="async" height="1260" loading="lazy" src="../media/zh-Hant/isolation.png" width="1240"/></a><figcaption><bdi dir="ltr">1–2</bdi> 隔離 → 從 IPSW 創建 → 空資料夾 → 設定基礎系統</figcaption></figure></div>
+</li>
+<li>
+<p><strong>檢查所選項目 → 僅限專案檔案</strong>。確認前檢查相對路徑和輸入計畫。</p>
+</li>
+<li>
+<p><strong>所有變更 → 選擇其他結果的儲存位置</strong>。為其他結果另外選取一個檔案夾。</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/zh-Hant/guest-import.png" title="開啟圖片"><img alt="3–4 · 檢查所選項目 → 僅限專案檔案" decoding="async" height="1260" loading="lazy" src="../media/zh-Hant/guest-import.png" width="1240"/></a><figcaption><bdi dir="ltr">3–4</bdi> 檢查所選項目 → 僅限專案檔案</figcaption></figure></div>
+</li>
 </ol>
 </div>
         <footer><a href="#g-reports"><small>上一頁</small><span>統計資料</span></a><a href="#g-recovery"><small>下一頁</small><span>健康檢查</span></a></footer></article><article id="g-recovery" data-nav="健康檢查" data-category="guides">
@@ -273,10 +431,20 @@
         <h1 tabindex="-1">健康檢查</h1>
         <div class="text"><p>如果看得到代理程式卻沒有可用的快照，請在下次要求前檢查保護狀態。</p>
 <ol>
-<li><strong>設定 → 健康檢查 → 保護分數 · 24 小時</strong>。已完成的自動記錄中有完整快照的比例。</li>
-<li><strong>復原測試</strong>。測試使用暫時專案。測試通過不代表先前的快照均已通過驗證。</li>
-<li><strong>歷史記錄與鍵串</strong>。檢查金鑰與記錄的存取權限。</li>
-<li><strong>正在匯出診斷資料</strong>。僅檢視結果與數量。不包含路徑、檔案內容或金鑰。</li>
+<li>
+<p><strong>設定 → 健康檢查 → 保護分數 · 24 小時</strong>。已完成的自動記錄中有完整快照的比例。</p>
+</li>
+<li>
+<p><strong>復原測試</strong>。測試使用暫時專案。測試通過不代表先前的快照均已通過驗證。</p>
+</li>
+<li>
+<p><strong>歷史記錄與鍵串</strong>。檢查金鑰與記錄的存取權限。</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/zh-Hant/health.png" title="開啟圖片"><img alt="1–3 · 健康檢查" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/health.png" width="1544"/></a><figcaption><bdi dir="ltr">1–3</bdi> 健康檢查</figcaption></figure></div>
+</li>
+<li>
+<p><strong>正在匯出診斷資料</strong>。僅檢視結果與數量。不包含路徑、檔案內容或金鑰。</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/zh-Hant/diagnostics.png" title="開啟圖片"><img alt="4 · JSON · 健康檢查" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/diagnostics.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> JSON · 健康檢查</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>設定 → 健康檢查 → 導出外觀 / 實際外觀導入</strong></p>
 </div>
@@ -284,12 +452,15 @@
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">與 Veil 連接</h1>
         <div class="text"><p>在 Veil 中建立掩蔽複製，啟用 Guard 保護，並於 Agent Pulse 中驗證會話。<a class="picture" href="../media/zh-Hant/handoff.png">檢視交遞流程</a> 以查看報告之指令、嘗試觸及原始來源以及被拒絕的紀錄。獨立的 Codex 範例記錄了三項指令，其中一項為嘗試觸及來源，另有一項為被拒絕。存取次數取決於客戶端所報告的路徑。檢視 Veil 中恢復的名稱，並另存提案。最終決定在您自己的倉庫中提交何項內容。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/handoff.png" title="開啟圖片"><img alt="AI Integrity Guard · Agent Pulse" decoding="async" height="1360" loading="lazy" src="../media/zh-Hant/handoff.png" width="2280"/></a><figcaption>AI Integrity Guard · Agent Pulse</figcaption></figure></div>
 </div>
         <footer><a href="#g-recovery"><small>上一頁</small><span>健康檢查</span></a><a href="#recovery"><small>下一頁</small><span>保留復原路徑</span></a></footer></article><article id="recovery" data-nav="保留復原路徑" data-category="guides">
         <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">保留復原路徑</h1>
         <div class="text"><p>在 <strong>還原點</strong> 中，長時間任務前保存資料夾的當前工作狀態。在 <strong>設定 → 儲存</strong> 中，檢查保留期限與可用空間，或選擇外部儲存。定期快照必須有 Guard 正在運行。Time Machine 備份是另一種獨立的恢復選項。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/point.png" title="開啟圖片"><img alt="還原點" decoding="async" height="680" loading="lazy" src="../media/zh-Hant/point.png" width="1120"/></a><figcaption>還原點</figcaption></figure> <figure><a class="shot" href="../media/zh-Hant/storage.png" title="開啟圖片"><img alt="設定 → 儲存空間 → 管理資料" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/storage.png" width="1544"/></a><figcaption>設定 → 儲存空間 → 管理資料</figcaption></figure></div>
 <p>使用 <strong>管理資料…</strong> 來導出加密的瀏覽歷史。請將金鑰另行儲存，並在清除任何資料前確認歸檔內容正確。僅導入你信任的歸檔檔。若需報告，請選擇要分享的項目區段，而不是導出完整瀏覽歷史。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/archive.png" title="開啟圖片"><img alt="Guard 歷史紀錄" decoding="async" height="1096" loading="lazy" src="../media/zh-Hant/archive.png" width="1132"/></a><figcaption>Guard 歷史紀錄</figcaption></figure> <figure><a class="shot" href="../media/zh-Hant/export.png" title="開啟圖片"><img alt="管理資料…" decoding="async" height="1096" loading="lazy" src="../media/zh-Hant/export.png" width="1132"/></a><figcaption>管理資料…</figcaption></figure></div>
 </div>
         <footer><a href="#connected"><small>上一頁</small><span>與 Veil 連接</span></a><a href="#shortcuts"><small>下一頁</small><span>快速鍵與偏好設定</span></a></footer></article><article id="shortcuts" data-nav="快速鍵與偏好設定" data-category="reference">
         <div class="crumb"><span>參考資料</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -308,17 +479,22 @@
 <li><code>⇧⌘U</code> · 統計資料</li>
 <li><code>⇧⌘K</code> · 技能</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/views.png" title="開啟圖片"><img alt="快速鍵與偏好設定" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/views.png" width="1544"/></a><figcaption>快速鍵與偏好設定</figcaption></figure></div>
 <h3 id="shortcuts--1">設定 → 外觀</h3>
 <p>系統 · 淺色 · 深色 · MIL</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/appearance.png" title="開啟圖片"><img alt="設定 → 外觀" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/appearance.png" width="1544"/></a><figcaption>設定 → 外觀</figcaption></figure></div>
 <h3 id="shortcuts--2">AI Integrity Guard → 檢查更新…</h3>
 <p>更新前請完成執行中的工作並儲存進度。從「應用程式」重新開啟 App 並檢查版本。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/updates.png" title="開啟圖片"><img alt="AI Integrity Guard → 檢查更新…" decoding="async" height="872" loading="lazy" src="../media/zh-Hant/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → 檢查更新…</figcaption></figure></div>
 <h3 id="shortcuts--3">AI Integrity Guard → 提供意見回饋…</h3>
 <p>請提供版本、操作步驟與預期結果。傳送前移除私人路徑、金鑰與專案內容。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/feedback.png" title="開啟圖片"><img alt="AI Integrity Guard → 提供意見回饋…" decoding="async" height="1208" loading="lazy" src="../media/zh-Hant/feedback.png" width="1084"/></a><figcaption>AI Integrity Guard → 提供意見回饋…</figcaption></figure></div>
 </div>
         <footer><a href="#recovery"><small>上一頁</small><span>保留復原路徑</span></a><a href="#accessibility"><small>下一頁</small><span>輔助使用</span></a></footer></article><article id="accessibility" data-nav="輔助使用" data-category="reference">
         <div class="crumb"><span>參考資料</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">輔助使用</h1>
         <div class="text"><p><strong>設定 → 外觀 → 輔助使用</strong> · 選取色覺設定或單色模式。開啟形狀並提高對比。每個 App 可獨立設定。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/appearance.png" title="開啟圖片"><img alt="輔助使用" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/appearance.png" width="1544"/></a><figcaption>輔助使用</figcaption></figure></div>
 <p><strong>調色盤</strong></p>
 <ul>
 <li>
@@ -351,7 +527,9 @@
 "$guard" --recovery-test
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="開啟圖片"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <p>開啟 <strong>設定 → 健康檢查 → 設定 MCP</strong>，選擇用戶端並檢查設定。重新啟動用戶端並呼叫 <code>guard_status</code>。若要使用 <code>guard_preflight</code>，請啟用 <strong>有批准的保護任務</strong> 並重新啟動用戶端。受保護的啟動需要完整快照，並須在 90 秒內確認。可從報告預覽匯出 PDF 或 TXT。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/health.png" title="開啟圖片"><img alt="健康檢查" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/health.png" width="1544"/></a><figcaption>健康檢查</figcaption></figure> <figure><a class="shot" href="../media/zh-Hant/mcp.png" title="開啟圖片"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/zh-Hant/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 </div>
         <footer><a href="#accessibility"><small>上一頁</small><span>輔助使用</span></a><a href="#cli-reference"><small>下一頁</small><span>CLI 參考</span></a></footer></article><article id="cli-reference" data-nav="CLI 參考" data-category="reference">
         <div class="crumb"><span>參考資料</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -363,6 +541,7 @@
 "$guard" --activity "Claude Code"
 "$guard" --usage
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="開啟圖片"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -428,6 +607,7 @@
 <div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/mcp.png" title="開啟圖片"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/zh-Hant/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 <h3 id="mcp-tools--1">Codex · TOML</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
 command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
@@ -476,6 +656,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/text.png" title="開啟圖片"><img alt="統計資料 · TXT" decoding="async" height="1140" loading="lazy" src="../media/zh-Hant/text.png" width="1320"/></a><figcaption>統計資料 · TXT</figcaption></figure></div>
 <h3 id="mcp-tools--3">--workflow</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
 </code></pre></div>
@@ -501,6 +682,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/session.png" title="開啟圖片"><img alt="工作階段記錄" decoding="async" height="1584" loading="lazy" src="../media/zh-Hant/session.png" width="2688"/></a><figcaption>工作階段記錄</figcaption></figure></div>
 <p>如果出現 <code>"ready": false</code>，請先檢查已簽署的 Guard 應用程式、儲存空間和進行中的記錄，再重試。中斷連線後，請在 Guard 中檢查初始快照。使用 Veil 時只需 <code>veil_start</code>。</p>
 <p>用戶端可能轉送結果。請勿在引數中填入機密資訊。</p>
 <p>這些設定只適用於此伺服器。請另外檢查用戶端的其他檔案和 Shell 權限。</p>
@@ -511,6 +693,7 @@ args = ["--mcp"]
         <div class="crumb"><span>參考資料</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">離線模式</h1>
         <div class="text"><p>開啟 <strong>設定 → 隱私</strong> 以查看 Mac 上有哪些資料會被儲存、應用程式連線時的時間點，以及如何檢視已安裝的版本。啟用 <strong>離線模式</strong> 可暫停更新檢查、下載、遠端完整性驗證及意見回饋。您仍可驗證當地簽署。Guard 也會暫停威脅清單的更新、IP 查詢以及透過其管理隧道的新增連線。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/privacy.png" title="開啟圖片"><img alt="離線模式" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/privacy.png" width="1544"/></a><figcaption>離線模式</figcaption></figure></div>
 <p>分別在每個應用程式中啟用。它不會隔離其他代理、瀏覽器或系統服務。若要接收更新，請關閉此功能。</p>
 </div>
         <footer><a href="#mcp-tools"><small>上一頁</small><span>MCP 工具</span></a><a href="#cancel"><small>下一頁</small><span>控制正在執行的任務</span></a></footer></article><article id="cancel" data-nav="控制正在執行的任務" data-category="reference">
@@ -521,6 +704,7 @@ args = ["--mcp"]
 <li>一個受保護的 CLI 或 MCP 啟動需要完整基線以及當地決策，時間需在 90 秒內完成。若通話者斷線，將會失去待處理請求。</li>
 <li>中止 Time Machine 的等待會將控制權交還給 Guard。備份可在 macOS 中繼續進行。其他代理會保留其錄製內容。</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/cancel.png" title="開啟圖片"><img alt="控制正在執行的任務" decoding="async" height="1096" loading="lazy" src="../media/zh-Hant/cancel.png" width="1132"/></a><figcaption>控制正在執行的任務</figcaption></figure></div>
 <p>結束前檢查進行中的任務。手動開啟 Guard 即可恢復保護。要求日誌摘要前，請在主視窗授權存取鑰匙圈。</p>
 </div>
         <footer><a href="#offline"><small>上一頁</small><span>離線模式</span></a><a href="#release"><small>下一頁</small><span>版本說明</span></a></footer></article><article id="release" data-nav="版本說明" data-category="reference">
@@ -528,13 +712,17 @@ args = ["--mcp"]
         <h1 tabindex="-1">版本說明</h1>
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">版本說明 · v0.24.2.1</a></p>
 <p><a href="#g-connect">代理程式自動保護</a> · 已連接的代理程式預設啟用此選項。取消勾選會暫停自動記錄和位址檢查。重新連接後仍保留設定。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/protection.png" title="開啟圖片"><img alt="代理程式自動保護" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/protection.png" width="1544"/></a><figcaption>代理程式自動保護</figcaption></figure></div>
 <p><a href="#replay">重播</a> · 比較所有群組或依 App 合併程序。兩個 PID 可能屬於同一對話。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/replay.png" title="開啟圖片"><img alt="重播" decoding="async" height="1420" loading="lazy" src="../media/zh-Hant/replay.png" width="2360"/></a><figcaption>重播</figcaption></figure></div>
 <p><a href="#accessibility">輔助使用</a> · 選取色覺設定或單色模式。開啟形狀並提高對比。每個 App 可獨立設定。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/appearance.png" title="開啟圖片"><img alt="輔助使用" decoding="async" height="1220" loading="lazy" src="../media/zh-Hant/appearance.png" width="1544"/></a><figcaption>輔助使用</figcaption></figure></div>
 <h3 id="release--1">安裝</h3>
 <p>使用開發者 ID DMG 檔案於 Apple Silicon 與 macOS 14 或更新版本。先完成錄製。該應用程式顯示 0.24.2.1。其下載使用四段式版本 0.24.2.1 以實現自動更新。請使用下載資料夾中的影像與相鄰的校驗和檔進行驗證。</p>
 <div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 </code></pre></div>
 <p>安裝後請檢查可用空間及快照覆蓋範圍。僅靠活動日誌無法還原檔案。</p>
+<div class="screens"><figure><a class="shot" href="../media/zh-Hant/updates.png" title="開啟圖片"><img alt="AI Integrity Guard → 檢查更新…" decoding="async" height="872" loading="lazy" src="../media/zh-Hant/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → 檢查更新…</figcaption></figure></div>
 </div>
         <footer><a href="#cancel"><small>上一頁</small><span>控制正在執行的任務</span></a><span></span></footer></article></main>
 <aside><section><h2 id="toc-title" data-here="本頁內容" data-tasks="常用操作">常用操作</h2><div id="toc"><a href="#install">安裝並檢查覆蓋範圍</a><a href="#moonpost">保留路線，復原燃料儲備的變更</a><a href="#connected">與 Veil 連接</a><a href="#terminal">Terminal 與 MCP</a><a href="#limits">在您依賴回滾之前</a></div></section>

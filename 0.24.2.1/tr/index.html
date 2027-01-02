@@ -43,10 +43,20 @@
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">Mac için indir · 0.24.2.1</a></p>
 <p>Uygulamayı yeniden açtığınızda aynı macOS hesabının etkin penceresine dönersiniz. CLI ve MCP aynı anda çalışabilir.</p>
 <p>Dil değiştirme için <strong>Ayarlar</strong>'ı açın ve sağ üstteki Dünya simgesi menüsünü kullanın.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/appearance.png" title="Görseli aç"><img alt="Ayarlar" decoding="async" height="1220" loading="lazy" src="../media/tr/appearance.png" width="1544"/></a><figcaption>Ayarlar</figcaption></figure></div>
 <ol>
-<li>macOS 14 veya sonraki sürümlerde Apple silikon cihazlarında, imzalı ve onaylı DMG dosyasını açın. Uygulamalar bölümüne <strong>AI Integrity Guard</strong>'u sürükleyip orada başlatın. Aynı anda bir örneğini aktif tutun. Uygulamayı yeniden yüklemekten önce kayıtları tamamlayın.</li>
-<li><strong>Ayarlar → Koruma</strong> bölümünde istemcinizi bağlayın. Codex Desktop ve CLI, Antigravity, Gemini CLI ve Claude Code kanca olayları gönderebilir. İstenirse istemcide güveni onaylayın ve yeni bir oturum başlatın. Başka bir araç için <strong>Korumalı çalıştırma</strong> seçeneğini ve çalıştırılacak komutu seçin.</li>
-<li><strong>Sağlık Kontrolü</strong>'nü açın ve <strong>Yeniden Kurulum Testi</strong>'ni kullanılamayan dosyalar üzerinde çalıştırın. Geri alım yapmadan önce proje klasörünü, depolama rezervini ve alım durumunu kontrol edin. Sadece bir bağlantılı hook'un var olması, bir kesit dosyasının mevcut olduğunu göstermez.</li>
+<li>
+<p>macOS 14 veya sonraki sürümlerde Apple silikon cihazlarında, imzalı ve onaylı DMG dosyasını açın. Uygulamalar bölümüne <strong>AI Integrity Guard</strong>'u sürükleyip orada başlatın. Aynı anda bir örneğini aktif tutun. Uygulamayı yeniden yüklemekten önce kayıtları tamamlayın.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/tr/welcome.png" title="Görseli aç"><img alt="1 · AI Integrity Guard" decoding="async" height="1400" loading="lazy" src="../media/tr/welcome.png" width="2220"/></a><figcaption><bdi dir="ltr">1</bdi> AI Integrity Guard</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Ayarlar → Koruma</strong> bölümünde istemcinizi bağlayın. Codex Desktop ve CLI, Antigravity, Gemini CLI ve Claude Code kanca olayları gönderebilir. İstenirse istemcide güveni onaylayın ve yeni bir oturum başlatın. Başka bir araç için <strong>Korumalı çalıştırma</strong> seçeneğini ve çalıştırılacak komutu seçin.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/tr/protection.png" title="Görseli aç"><img alt="2 · Otomatik aracı koruması" decoding="async" height="1220" loading="lazy" src="../media/tr/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">2</bdi> Otomatik aracı koruması</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Sağlık Kontrolü</strong>'nü açın ve <strong>Yeniden Kurulum Testi</strong>'ni kullanılamayan dosyalar üzerinde çalıştırın. Geri alım yapmadan önce proje klasörünü, depolama rezervini ve alım durumunu kontrol edin. Sadece bir bağlantılı hook'un var olması, bir kesit dosyasının mevcut olduğunu göstermez.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/tr/health.png" title="Görseli aç"><img alt="3 · Durum denetimi" decoding="async" height="1220" loading="lazy" src="../media/tr/health.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> Durum denetimi</figcaption></figure></div>
+</li>
 </ol>
 <p><a class="picture" href="../media/tr/protection.png">Aracı bağlantıları</a> · <a class="picture" href="../media/tr/history.png">Oturum geçmişi</a> · <a class="picture" href="../media/tr/activity.png">Canlı etkinlik</a></p>
 </div>
@@ -54,9 +64,13 @@
         <div class="crumb"><span>İlk adımlar</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Kod ajanlarıyla çalışma</h1>
         <div class="text"><p><strong>Haritada Codex görünüyor. Sonraki değişikliği geri alabilir miyim?</strong> <a class="picture" href="../media/tr/protection.png">Ajan bağlantısını</a> kontrol et ve proje klasöründe yeni bir sohbet aç. O klasörün anlık görüntüsünün hazır olmasını bekle. Yer yoksa görevi ertele. Sonradan yer açmak eski dosyaları geri getirmez.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/protection.png" title="Görseli aç"><img alt="Otomatik aracı koruması" decoding="async" height="1220" loading="lazy" src="../media/tr/protection.png" width="1544"/></a><figcaption>Otomatik aracı koruması</figcaption></figure></div>
 <p><strong>Aynı projeyi iki ajan ve ben düzenledik.</strong> <a class="picture" href="../media/tr/history.png">Oturum geçmişinde</a> iki çalıştırmayı da seç. Kendi değişikliğini korumak için <code>config.json</code> dosyasını seçme. Geri alma önizlemesinde yalnızca oluşturulan dosyaların bulunduğunu doğrula.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/history.png" title="Görseli aç"><img alt="Oturum geçmişi" decoding="async" height="1470" loading="lazy" src="../media/tr/history.png" width="2300"/></a><figcaption>Oturum geçmişi</figcaption></figure></div>
 <p><strong>Yeni bir beceri tanımadığım bir alan adına erişmek istiyor.</strong> Guard izin isterse bekleyen isteği reddet. <a class="picture" href="../media/tr/skills.png">Becerinin kaynağına ve onu kimin çağırdığına</a> bak. Alan adını beklediğin hizmetle karşılaştır. Paylaşılan IP adresi tek başına isteği kimin gönderdiğini göstermez.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/skills.png" title="Görseli aç"><img alt="Beceriler" decoding="async" height="1220" loading="lazy" src="../media/tr/skills.png" width="1860"/></a><figcaption>Beceriler</figcaption></figure></div>
 <p><strong>Gece token kullanımı arttı.</strong> <a class="picture" href="../media/tr/statistics.png">İstatistiklerde</a> günü seçip ajanları ve modelleri karşılaştır. Artış önbellekteki girdilerden kaynaklanıyorsa sağlayıcının faturasındaki gerçek tutarı kontrol et.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/statistics.png" title="Görseli aç"><img alt="İstatistikler" decoding="async" height="1872" loading="lazy" src="../media/tr/statistics.png" width="2420"/></a><figcaption>İstatistikler</figcaption></figure></div>
 </div>
         <footer><a href="#install"><small>Önceki</small><span>Yükle ve kapsamı kontrol et</span></a><a href="#limits"><small>Sonraki</small><span>Yüksek güvenliğe sahip bir sistemde geri alma işlemi yapmadan önce dikkatli olunması gerekir</span></a></footer></article><article id="limits" data-nav="Yüksek güvenliğe sahip bir sistemde geri alma işlemi yapmadan önce dikkatli olunması gerekir" data-category="start">
         <div class="crumb"><span>İlk adımlar</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -67,6 +81,7 @@
 <li>Aynı klasördeki başka bir işlemin yaptığı değişiklikler aynı farkta görülebilir. Geri alma, yüklenen verileri hatırlamaz, uzak API çağrılarını geri alır veya Mac'in tamamını geri yüklemeyi sağlar.</li>
 <li>Bir bağlantı, birçok istek taşımak üzere olabilir. Şifreli trafiğin, çocuk süreçlerin ve desteklenmeyen dış araçların sadece kısmını görebilmesi mümkündür. İlgili verilerin orijinal sistemle ulaşmaması gereken işlerde, bir ayrılan guest kullanın.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/tr/space.png" title="Görseli aç"><img alt="Sadece log · Kesit yok" decoding="async" height="680" loading="lazy" src="../media/tr/space.png" width="1120"/></a><figcaption>Sadece log · Kesit yok</figcaption></figure></div>
 </div>
         <footer><a href="#cases"><small>Önceki</small><span>Kod ajanlarıyla çalışma</span></a><a href="#moonpost"><small>Sonraki</small><span>Yolunu koru, yakıt değişikliğini geri al</span></a></footer></article><article id="moonpost" data-nav="Yolunu koru, yakıt değişikliğini geri al" data-category="example">
         <div class="crumb"><span>Örnek proje</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -78,23 +93,42 @@
 </ol>
 <div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
 </code></pre></div>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/tr/launch.png" title="Görseli aç"><img alt="1 · Korumalı çalıştırma" decoding="async" height="1220" loading="lazy" src="../media/tr/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Korumalı çalıştırma</figcaption></figure></div>
 <ol start="2">
-<li><strong>Hazırla Çalıştır</strong> seçin. Yol ve başlangıç snapshot'ı kontrol edildikten sonra <strong>Çalıştır</strong> seçin. <a class="picture" href="../media/tr/session.png">Oturum</a>’u açın ve <a class="picture" href="../media/tr/files.png">dosya farkını</a> inceleyin. 48 parsel ve üç durak var, ancak rezervde sadece 5% yakıt vardır.</li>
-<li>Sadece <code>flight.json</code> ve <code>debug.trace</code>'i seçin. <strong>Önizleme Geri Al… → Güvenli</strong>'yi seçin. Bir değiştirme ve bir silme beklenir. Diğer yollar görünüyorsa iptal edin.</li>
-<li><strong>Geri Al · 2</strong> seçin. <a class="picture" href="../media/tr/result.png">Geriyi alma kaydı</a>’nı kontrol edin. Reserv, 20%’e döndü. İz, kayboldu. Yol, harita ve test hâlâ var.</li>
+<li>
+<p><strong>Hazırla Çalıştır</strong> seçin. Yol ve başlangıç snapshot'ı kontrol edildikten sonra <strong>Çalıştır</strong> seçin. <a class="picture" href="../media/tr/session.png">Oturum</a>’u açın ve <a class="picture" href="../media/tr/files.png">dosya farkını</a> inceleyin. 48 parsel ve üç durak var, ancak rezervde sadece 5% yakıt vardır.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/tr/session.png" title="Görseli aç"><img alt="2 · Oturum geçmişi · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/tr/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Oturum geçmişi · Moonpost</figcaption></figure> <figure data-steps="2"><a class="shot" href="../media/tr/files.png" title="Görseli aç"><img alt="2 · Dosyalar → Önceden / Sonra / Fark" decoding="async" height="1584" loading="lazy" src="../media/tr/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Dosyalar → Önceden / Sonra / Fark</figcaption></figure></div>
+</li>
+<li>
+<p>Sadece <code>flight.json</code> ve <code>debug.trace</code>'i seçin. <strong>Önizleme Geri Al… → Güvenli</strong>'yi seçin. Bir değiştirme ve bir silme beklenir. Diğer yollar görünüyorsa iptal edin.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/tr/rollback.png" title="Görseli aç"><img alt="3 · Bir değiştirme ve bir silme işlemi içeren güvenli önizleme" decoding="async" height="1584" loading="lazy" src="../media/tr/rollback.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Bir değiştirme ve bir silme işlemi içeren güvenli önizleme</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Geri Al · 2</strong> seçin. <a class="picture" href="../media/tr/result.png">Geriyi alma kaydı</a>’nı kontrol edin. Reserv, 20%’e döndü. İz, kayboldu. Yol, harita ve test hâlâ var.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/tr/result.png" title="Görseli aç"><img alt="4 · Oturum geçmişi · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/tr/result.png" width="2688"/></a><figcaption><bdi dir="ltr">4</bdi> Oturum geçmişi · Moonpost</figcaption></figure></div>
+</li>
 </ol>
-<p><a class="shot" href="../media/tr/rollback.png" title="Görseli aç"><img alt="Bir değiştirme ve bir silme işlemi içeren güvenli önizleme" decoding="async" loading="lazy" src="../media/tr/rollback.png"/></a></p>
 <p>Bir live batch'ı da <a class="picture" href="../media/tr/batch.png">Agent Pulse'da</a> inceleyebilirsiniz. Birden fazla çalışmayı seçmek için <strong>Session History</strong>'de onları seçip birleştirilmiş önizleme ile inceleyin. Güvenli mod, çakışmaları, boşlukları ve belirsiz sahiplikleri atlar. Farklı bir politika seçmeden önce, ayni anda yapılan düzenlemeleri kontrol edin. Birden fazla agent arasında uzanan çalışmayı başlatmadan önce, bir restore point oluşturun.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/batch.png" title="Görseli aç"><img alt="Oturumları seç → Değişiklikleri Görüntüle → Geri almayı önizle" decoding="async" height="1044" loading="lazy" src="../media/tr/batch.png" width="1320"/></a><figcaption>Oturumları seç → Değişiklikleri Görüntüle → Geri almayı önizle</figcaption></figure></div>
 </div>
         <footer><a href="#limits"><small>Önceki</small><span>Yüksek güvenliğe sahip bir sistemde geri alma işlemi yapmadan önce dikkatli olunması gerekir</span></a><a href="#g-connect"><small>Sonraki</small><span>Otomatik aracı koruması</span></a></footer></article><article id="g-connect" data-nav="Otomatik aracı koruması" data-category="guides">
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Otomatik aracı koruması</h1>
         <div class="text"><p><strong>Ayarlar → Koruma → Otomatik aracı koruması</strong> · Bağlı ajanlar için varsayılan olarak açıktır. İşareti kaldırmak otomatik kaydı ve adres kontrollerini duraklatır. Yeniden bağlanınca seçiminiz korunur.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/paused.png" title="Görseli aç"><img alt="Ayarlar → Koruma → Otomatik aracı koruması" decoding="async" height="1220" loading="lazy" src="../media/tr/paused.png" width="1544"/></a><figcaption>Ayarlar → Koruma → Otomatik aracı koruması</figcaption></figure></div>
 <p>Önce geçici bir projede bağlantıyı deneyin. Ajandan yalnızca <code>check.txt</code> dosyasını oluşturmasını isteyin ve Guard’da ilgili kaydı açın.</p>
 <ol>
-<li><strong>Ayarlar → Koruma → Otomatik aracı koruması → Bağlan</strong> (⌘,). Kullandığınız istemcileri bağlayıp yeni bir oturum başlatın.</li>
-<li><strong>Kanalı kontrol et</strong>. Test yalnızca bağlantıyı doğrular. Anlık görüntü oluşturmaz.</li>
-<li>Gerçek projede çalışmaya başlamadan önce şu durumu arayın <strong>Anlık görüntü hazır</strong>.</li>
+<li>
+<p><strong>Ayarlar → Koruma → Otomatik aracı koruması → Bağlan</strong> (⌘,). Kullandığınız istemcileri bağlayıp yeni bir oturum başlatın.</p>
+</li>
+<li>
+<p><strong>Kanalı kontrol et</strong>. Test yalnızca bağlantıyı doğrular. Anlık görüntü oluşturmaz.</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/tr/protection.png" title="Görseli aç"><img alt="1–2 · Otomatik aracı koruması" decoding="async" height="1220" loading="lazy" src="../media/tr/protection.png" width="1544"/></a><figcaption><bdi dir="ltr">1–2</bdi> Otomatik aracı koruması</figcaption></figure></div>
+</li>
+<li>
+<p>Gerçek projede çalışmaya başlamadan önce şu durumu arayın <strong>Anlık görüntü hazır</strong>.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/tr/session.png" title="Görseli aç"><img alt="3 · Anlık görüntü hazır" decoding="async" height="1584" loading="lazy" src="../media/tr/session.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Anlık görüntü hazır</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-connect--1">Müşteri</h3>
 <ul>
@@ -104,70 +138,120 @@
 <li><strong>Claude Code</strong> · İsteği ve durma, hata veya oturum sonu olayını bulun.</li>
 </ul>
 <p><strong>Sadece log · Kesit yok</strong>. Ayrılmış boş alanı kontrol edin veya daha küçük bir klasör seçin. Günlük tek başına dosya kurtaramaz.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/space.png" title="Görseli aç"><img alt="Sadece log · Kesit yok" decoding="async" height="680" loading="lazy" src="../media/tr/space.png" width="1120"/></a><figcaption>Sadece log · Kesit yok</figcaption></figure></div>
 <p><strong>Bağlantıyı kes</strong>. İstemcinin bağlantısını kesmeden önce geçerli görevin bitmesini bekleyin.</p>
-<p><a class="shot" href="../media/tr/protection.png" title="Görseli aç"><img alt="Otomatik aracı koruması" decoding="async" loading="lazy" src="../media/tr/protection.png"/></a></p>
 </div>
         <footer><a href="#moonpost"><small>Önceki</small><span>Yolunu koru, yakıt değişikliğini geri al</span></a><a href="#g-run"><small>Sonraki</small><span>Korumalı çalıştırma</span></a></footer></article><article id="g-run" data-nav="Korumalı çalıştırma" data-category="guides">
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Korumalı çalıştırma</h1>
         <div class="text"><p>Depo dışında boş bir klasör seçin. <code>touch check.txt</code> komutunu bir kez çalıştırın. Yalnızca bir yeni dosya görmelisiniz.</p>
 <ol>
-<li><strong>⌘N → Klasör seçin → Özel komut</strong>. Parola veya anahtar içermeyen, etkileşimsiz bir komut seçin.</li>
-<li><strong>Başka bir klasörün korunması</strong>. Gizli dosyaları ve ek klasörleri kontrol edin.</li>
-<li><strong>Çalıştır hazırla → Çalıştır</strong> → Dosyalar → Fark</li>
+<li>
+<p><strong>⌘N → Klasör seçin → Özel komut</strong>. Parola veya anahtar içermeyen, etkileşimsiz bir komut seçin.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/tr/launch.png" title="Görseli aç"><img alt="1 · Korumalı çalıştırma" decoding="async" height="1220" loading="lazy" src="../media/tr/launch.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Korumalı çalıştırma</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Başka bir klasörün korunması</strong>. Gizli dosyaları ve ek klasörleri kontrol edin.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/tr/folders.png" title="Görseli aç"><img alt="2 · Başka bir klasörün korunması" decoding="async" height="1220" loading="lazy" src="../media/tr/folders.png" width="1120"/></a><figcaption><bdi dir="ltr">2</bdi> Başka bir klasörün korunması</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Çalıştır hazırla → Çalıştır</strong> → Dosyalar → Fark</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/tr/files.png" title="Görseli aç"><img alt="3 · Dosyalar → Önceden / Sonra / Fark" decoding="async" height="1584" loading="lazy" src="../media/tr/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Dosyalar → Önceden / Sonra / Fark</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Ayarlar → Entegrasyonlar → Özel Agent ekle</strong>. Ajanın çalıştırılabilir dosyasını seçin. Node.js gibi ortak bir yorumlayıcı ilgisiz işlemleri de kapsayabilir.</p>
 <p><strong>Cursor / GitHub Copilot</strong> · <strong>Entegrasyonlar → Olay Ayarlarını Kopyala</strong>. Kod parçasını inceleyip gerekli girdileri istemci ayarlarına ekleyin. Yalnızca kopyalamak hiçbir şeyi değiştirmez. Tek başına olaylar anlık görüntü sağlamaz.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/integrations.png" title="Görseli aç"><img alt="Ayarlar → Entegrasyonlar → Özel Agent ekle" decoding="async" height="1220" loading="lazy" src="../media/tr/integrations.png" width="1544"/></a><figcaption>Ayarlar → Entegrasyonlar → Özel Agent ekle</figcaption></figure></div>
 <p><strong>Ayarlar → İzleme → Arka planda agent süreçlerini tespit et</strong>. Klasör olayları, bir dosyayı kimin değiştirdiğini belirleyemez. Değişiklik yapmadan önce bir restore noktası oluşturun.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/monitoring.png" title="Görseli aç"><img alt="Ayarlar → İzleme → Arka planda agent süreçlerini tespit et" decoding="async" height="1220" loading="lazy" src="../media/tr/monitoring.png" width="1544"/></a><figcaption>Ayarlar → İzleme → Arka planda agent süreçlerini tespit et</figcaption></figure></div>
 </div>
         <footer><a href="#g-connect"><small>Önceki</small><span>Otomatik aracı koruması</span></a><a href="#g-activity"><small>Sonraki</small><span>Etkinlik akışı</span></a></footer></article><article id="g-activity" data-nav="Etkinlik akışı" data-category="guides">
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Etkinlik akışı</h1>
         <div class="text"><p>Bir işlem dosya okurken başka bir işlem veri gönderiyorsa olayları ilişkilendirmeden önce her işlemi kimin başlattığını belirleyin.</p>
 <ol>
-<li><strong>⇧⌘L → Agent Pulse → Ağaç</strong>. PID ile arayıp alt düğümü açın. Üst işlemi ve geçen süreyi kontrol edin.</li>
-<li><strong>Kaynaklar</strong>. Agent toplamları çocuk süreçleriyle birlikte içerir. Çubuklar her sütundaki en büyük değerle karşılaştırılmıştır.</li>
-<li><strong>Hedefler</strong>. Oklar trafiğin yönünü gösterir. Ortak bir adres, agent'ler arasında iletişim kurmaz.</li>
-<li><strong>⇧⌘A → Etkinlik akışı → 15 dakika → Duraklat</strong>. Yalnızca görünüm duraklatılır. Kayıt devam eder.</li>
-<li><strong>Sadece belirtilmiş girişleri göster</strong> · Yol, agent ya da adres</li>
+<li>
+<p><strong>⇧⌘L → Agent Pulse → Ağaç</strong>. PID ile arayıp alt düğümü açın. Üst işlemi ve geçen süreyi kontrol edin.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/tr/tree.png" title="Görseli aç"><img alt="1 · Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/tr/tree.png" width="2688"/></a><figcaption><bdi dir="ltr">1</bdi> Agent Pulse</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Kaynaklar</strong>. Agent toplamları çocuk süreçleriyle birlikte içerir. Çubuklar her sütundaki en büyük değerle karşılaştırılmıştır.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/tr/resources.png" title="Görseli aç"><img alt="2 · Kaynaklar" decoding="async" height="1584" loading="lazy" src="../media/tr/resources.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Kaynaklar</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Hedefler</strong>. Oklar trafiğin yönünü gösterir. Ortak bir adres, agent'ler arasında iletişim kurmaz.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/tr/destinations.png" title="Görseli aç"><img alt="3 · Hedefler" decoding="async" height="1440" loading="lazy" src="../media/tr/destinations.png" width="2160"/></a><figcaption><bdi dir="ltr">3</bdi> Hedefler</figcaption></figure></div>
+</li>
+<li>
+<p><strong>⇧⌘A → Etkinlik akışı → 15 dakika → Duraklat</strong>. Yalnızca görünüm duraklatılır. Kayıt devam eder.</p>
+</li>
+<li>
+<p><strong>Sadece belirtilmiş girişleri göster</strong> · Yol, agent ya da adres</p>
+<div class="screens"><figure data-steps="4–5"><a class="shot" href="../media/tr/activity.png" title="Görseli aç"><img alt="4–5 · Etkinlik akışı" decoding="async" height="1240" loading="lazy" src="../media/tr/activity.png" width="1900"/></a><figcaption><bdi dir="ltr">4–5</bdi> Etkinlik akışı</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Ağ → Bu çalışmanın tanımları</strong> · Alındı / Gönderildi / Bağlantılar / Entegrasyon istekleri</p>
-<p><a class="shot" href="../media/tr/activity.png" title="Görseli aç"><img alt="Etkinlik akışı" decoding="async" loading="lazy" src="../media/tr/activity.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/tr/session.png" title="Görseli aç"><img alt="Ağ → Bu çalışmanın tanımları" decoding="async" height="1584" loading="lazy" src="../media/tr/session.png" width="2688"/></a><figcaption>Ağ → Bu çalışmanın tanımları</figcaption></figure></div>
 </div>
         <footer><a href="#g-run"><small>Önceki</small><span>Korumalı çalıştırma</span></a><a href="#pulse"><small>Sonraki</small><span>İşleri takip edin</span></a></footer></article><article id="pulse" data-nav="İşleri takip edin" data-category="guides">
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">İşleri takip edin</h1>
-        <div class="text"><p><a class="shot" href="../media/tr/tree.png" title="Görseli aç"><img alt="Kiro, RTK, bir anonimizator ve beş işçi dalı Agent Pulse'da" decoding="async" loading="lazy" src="../media/tr/tree.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/tr/tree.png" title="Görseli aç"><img alt="Agent Pulse" decoding="async" height="1584" loading="lazy" src="../media/tr/tree.png" width="2688"/></a><figcaption>Agent Pulse</figcaption></figure></div>
 <p><strong>Agent Pulse</strong>’da bir düğümü, atasına, gözlenen aktiviteye, zaman ve mevcut dosya ya da ağ bilgilerine göre açın. Yeniden oynatma sırasında Kiro, RTK ve bir anonimizatöre üzerinden Codex, Antigravity, Claude Code ve iki yerel işleyici olan Qwen3 ve Qwen4’lere vekil eder. İndirilebilecek alıştırmada tek yerel komut kullanılır.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/processes.png" title="Görseli aç"><img alt="Agent Pulse · PID" decoding="async" height="1560" loading="lazy" src="../media/tr/processes.png" width="2280"/></a><figcaption>Agent Pulse · PID</figcaption></figure> <figure><a class="shot" href="../media/tr/board.png" title="Görseli aç"><img alt="Agent Pulse · İşleri takip edin" decoding="async" height="1600" loading="lazy" src="../media/tr/board.png" width="2400"/></a><figcaption>Agent Pulse · İşleri takip edin</figcaption></figure></div>
 <ul>
 <li>İşlemi karşılaştırmak için <a class="picture" href="../media/tr/resources.png">resource use</a>’u kullanın. Çalışmanın hangi zamanlarda çakıştığını görmek için Timeline’i, bağlantıları gruplamak için ise Destinations’ı kullanın. Kullanılmayan görünümü Ayarlar'da gizleyin.</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/tr/resources.png" title="Görseli aç"><img alt="Kaynaklar" decoding="async" height="1584" loading="lazy" src="../media/tr/resources.png" width="2688"/></a><figcaption>Kaynaklar</figcaption></figure> <figure><a class="shot" href="../media/tr/timeline.png" title="Görseli aç"><img alt="Agent Pulse · Etkinlik akışı" decoding="async" height="1560" loading="lazy" src="../media/tr/timeline.png" width="2360"/></a><figcaption>Agent Pulse · Etkinlik akışı</figcaption></figure> <figure><a class="shot" href="../media/tr/destinations.png" title="Görseli aç"><img alt="Hedefler" decoding="async" height="1440" loading="lazy" src="../media/tr/destinations.png" width="2160"/></a><figcaption>Hedefler</figcaption></figure> <figure><a class="shot" href="../media/tr/views.png" title="Görseli aç"><img alt="Kestirmeler ve tercihler" decoding="async" height="1220" loading="lazy" src="../media/tr/views.png" width="1544"/></a><figcaption>Kestirmeler ve tercihler</figcaption></figure></div>
+<ul>
 <li><a class="picture" href="../media/tr/statistics.png">İstatistikler</a> bölümünde takvimi aracıya ve modele göre filtreleyin. Renk en çok kullanılan aracıyı, yoğunluk ise toplam etkinliği gösterir. Girdileri, önbellekteki belirteçleri, çıktıları ve bildirilen kotaları karşılaştırın. RTK tasarrufu yalnızca ölçüm varsa tahmin edilir. Boş değer Guard’ın ölçüm alamadığını gösterir.</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/tr/statistics.png" title="Görseli aç"><img alt="İstatistikler" decoding="async" height="1872" loading="lazy" src="../media/tr/statistics.png" width="2420"/></a><figcaption>İstatistikler</figcaption></figure></div>
+<ul>
 <li><a class="picture" href="../media/tr/suspicious.png">flagged activity</a> ve <a class="picture" href="../media/tr/skills.png">skills</a>’ı inceleyin. Bir indirme, doğrudan bir yorumlayıcıya gönderildiğinde incelemeye değerdir. Bir beceriyi kaldırmadan önce kaynak, dosyalar ve çağrıcıyı inceleyin. Sadece bir uyarı, niyeti doğrulayamaz.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/tr/suspicious.png" title="Görseli aç"><img alt="Güvenlik → Etkinlik" decoding="async" height="1220" loading="lazy" src="../media/tr/suspicious.png" width="1860"/></a><figcaption>Güvenlik → Etkinlik</figcaption></figure> <figure><a class="shot" href="../media/tr/skills.png" title="Görseli aç"><img alt="Beceriler" decoding="async" height="1220" loading="lazy" src="../media/tr/skills.png" width="1860"/></a><figcaption>Beceriler</figcaption></figure></div>
 </div>
         <footer><a href="#g-activity"><small>Önceki</small><span>Etkinlik akışı</span></a><a href="#replay"><small>Sonraki</small><span>Yeniden oynat</span></a></footer></article><article id="replay" data-nav="Yeniden oynat" data-category="guides">
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Yeniden oynat</h1>
         <div class="text"><p><strong>Tüm gruplar → Uygulamaya göre</strong> · Tüm grupları karşılaştırın veya süreçleri uygulamaya göre gruplandırın. İki PID tek sohbete ait olabilir.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/board.png" title="Görseli aç"><img alt="Agent Pulse · İşleri takip edin" decoding="async" height="1600" loading="lazy" src="../media/tr/board.png" width="2400"/></a><figcaption>Agent Pulse · İşleri takip edin</figcaption></figure></div>
 <p><strong>⌥⌘L</strong> · <strong>Tam ekranda izle</strong> · Önce pencereyi istediğiniz ekrana taşıyın. Dönmek için Esc tuşuna basın.</p>
 <h3 id="replay--1">Agent Pulse → Harita → Yeniden oynat</h3>
 <p>Ajan, proje ve kanalları seçin. Zaman çizelgesine tıklayın veya çizelge odaktayken ← ve → tuşlarını kullanın. Boşluk tuşu oynatmayı başlatır ya da duraklatır. Görünümü değiştirdiğinizde konum korunur.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/replay.png" title="Görseli aç"><img alt="Yeniden oynat" decoding="async" height="1420" loading="lazy" src="../media/tr/replay.png" width="2360"/></a><figcaption>Yeniden oynat</figcaption></figure></div>
 <p><strong>Risklerde duraklat</strong> · İşaretli olayda oynatmayı duraklatır. Kayıt sürer.</p>
 <p><strong>Yer imi ekle → Yer imleri</strong> · Geçerli olayı kaydedin ve yan menüden olaya geri dönün. Geçmişi temizlemek yer imlerini siler.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/clock.png" title="Görseli aç"><img alt="Yeniden oynat" decoding="async" height="1264" loading="lazy" src="../media/tr/clock.png" width="2260"/></a><figcaption>Yeniden oynat</figcaption></figure></div>
 <h3 id="replay--2">Seçili aralık</h3>
 <p><strong>Karşılaştır → Olaylar</strong> · A ve B noktalarını ayarlayın veya Shift ile sürükleyin. Olay filtreleri listeyi daraltır. Aralıktaki ilk ve son anlık görüntüyü karşılaştırın. Fark, dosyayı kimin ne zaman düzenlediğini kanıtlamaz.</p>
 <p><strong>Karşılaştır → Anlık görüntüler → Geri almayı önizle</strong> · Ana pencerede her iki anlık görüntüye sahip tam oturumları seçin. Olay filtreleri dosyaları sınırlamaz. Onaylamadan önce yolları kontrol edin ve korumak istediğiniz değişikliklerin işaretini kaldırın. Guard çakışmaları atlar.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/interval.png" title="Görseli aç"><img alt="Karşılaştır → Olaylar" decoding="async" height="1020" loading="lazy" src="../media/tr/interval.png" width="1360"/></a><figcaption>Karşılaştır → Olaylar</figcaption></figure></div>
 <p><strong>Rapor</strong> · Seçili veya görünür aralığı PDF ya da TXT olarak dışa aktarın.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/summary.png" title="Görseli aç"><img alt="İstatistikler · PDF" decoding="async" height="1252" loading="lazy" src="../media/tr/summary.png" width="1840"/></a><figcaption>İstatistikler · PDF</figcaption></figure></div>
 </div>
         <footer><a href="#pulse"><small>Önceki</small><span>İşleri takip edin</span></a><a href="#g-history"><small>Sonraki</small><span>Oturum geçmişi</span></a></footer></article><article id="g-history" data-nav="Oturum geçmişi" data-category="guides">
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Oturum geçmişi</h1>
         <div class="text"><p>İki ajan <code>route.json</code> dosyasını değiştirdiyse ikisini de duraklatıp kendi değişikliklerinizi ayrı bir yere kaydedin.</p>
 <ol>
-<li><strong>⌘2 → ⌘F</strong> · Proje, dosya, agent ya da PID. Anlık görüntü olmayan oturumlar logda yer alır. Dosyaların değişmediğini doğrulayamaz.</li>
-<li><strong>Harita Değiştir</strong> → <code>route.json</code></li>
-<li><strong>Dosyalar → Önceden / Sonra / Fark</strong>. Daha yeni sürümde korumak istediğiniz değişiklikler olup olmadığına bakın.</li>
-<li><strong>Oturumları seç → Değişiklikleri Görüntüle → Geri almayı önizle</strong> (⇧⌘R). İki çalıştırmayı da seçin. Filtreleri temizleyin ve onaylamadan önce silinecekler dahil tüm seçili yolları kontrol edin.</li>
+<li>
+<p><strong>⌘2 → ⌘F</strong> · Proje, dosya, agent ya da PID. Anlık görüntü olmayan oturumlar logda yer alır. Dosyaların değişmediğini doğrulayamaz.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/tr/history.png" title="Görseli aç"><img alt="1 · Oturum geçmişi" decoding="async" height="1470" loading="lazy" src="../media/tr/history.png" width="2300"/></a><figcaption><bdi dir="ltr">1</bdi> Oturum geçmişi</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Harita Değiştir</strong> → <code>route.json</code></p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/tr/session.png" title="Görseli aç"><img alt="2 · Harita Değiştir" decoding="async" height="1584" loading="lazy" src="../media/tr/session.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Harita Değiştir</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Dosyalar → Önceden / Sonra / Fark</strong>. Daha yeni sürümde korumak istediğiniz değişiklikler olup olmadığına bakın.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/tr/files.png" title="Görseli aç"><img alt="3 · Dosyalar → Önceden / Sonra / Fark" decoding="async" height="1584" loading="lazy" src="../media/tr/files.png" width="2688"/></a><figcaption><bdi dir="ltr">3</bdi> Dosyalar → Önceden / Sonra / Fark</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Oturumları seç → Değişiklikleri Görüntüle → Geri almayı önizle</strong> (⇧⌘R). İki çalıştırmayı da seçin. Filtreleri temizleyin ve onaylamadan önce silinecekler dahil tüm seçili yolları kontrol edin.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/tr/batch.png" title="Görseli aç"><img alt="4 · Oturumları seç → Değişiklikleri Görüntüle → Geri almayı önizle" decoding="async" height="1044" loading="lazy" src="../media/tr/batch.png" width="1320"/></a><figcaption><bdi dir="ltr">4</bdi> Oturumları seç → Değişiklikleri Görüntüle → Geri almayı önizle</figcaption></figure></div>
+</li>
 </ol>
 <h3 id="g-history--1">Geri almayı önizle</h3>
 <ul>
@@ -175,18 +259,31 @@
 <li><strong>Düzeltmeleri birleştir</strong>. Uyumlu metin düzenlemelerini korur. Çakışmaları çözülemeyen dosyaları atlar.</li>
 <li><strong>Tam geri yükleme</strong>. Her projenin seçili yollarını, seçili en eski oturumun başındaki durumuna getirir. Bu işlem daha yeni değişikliklerin üzerine yazabilir.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/tr/rollback.png" title="Görseli aç"><img alt="Oturum geçmişi" decoding="async" height="1584" loading="lazy" src="../media/tr/rollback.png" width="2688"/></a><figcaption>Oturum geçmişi</figcaption></figure></div>
 <p><strong>Geri alınanları yinele</strong>. Geri alma işlemini tersine çevirmek için yeni kaydı açıp ters planı inceleyin ve onaylayın. Birden fazla proje varsa her kaydı ayrı inceleyin.</p>
-<p><a class="shot" href="../media/tr/files.png" title="Görseli aç"><img alt="Oturum geçmişi" decoding="async" loading="lazy" src="../media/tr/files.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/tr/result.png" title="Görseli aç"><img alt="Oturum geçmişi · Moonpost" decoding="async" height="1584" loading="lazy" src="../media/tr/result.png" width="2688"/></a><figcaption>Oturum geçmişi · Moonpost</figcaption></figure></div>
 </div>
         <footer><a href="#replay"><small>Önceki</small><span>Yeniden oynat</span></a><a href="#g-points"><small>Sonraki</small><span>Geri yükleme noktaları</span></a></footer></article><article id="g-points" data-nav="Geri yükleme noktaları" data-category="guides">
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Geri yükleme noktaları</h1>
         <div class="text"><p>Taşıma öncesinde başlangıç durumunu kaydedin. Ada tarih ekleyin.</p>
 <ol>
-<li><strong>⇧⌘S → Yedek noktası adı → Yedek Noktası Kaydet</strong>. Yazma işlemlerinin bitmesini bekleyin. Klasörü ve atlanan öğeleri kontrol edin.</li>
-<li><strong>Geri yükleme noktaları → Mac ile karşılaştır</strong>. Taşıma sonrası farkları inceleyin ve yalnızca geri yüklemek istediğiniz yolları seçin.</li>
-<li><strong>Ayarlar → Depolama → Guard çalışırken planla → Planlama için Klasör Seç</strong>. Aralık seçin ve Guard’ı açık bırakın.</li>
-<li><strong>Dış depolama seçin</strong>. En az dahili disk kapasitesinde, desteklenen bir sürücü kullanın. Sürümleri okuyabilmek için bağlı tutun.</li>
+<li>
+<p><strong>⇧⌘S → Yedek noktası adı → Yedek Noktası Kaydet</strong>. Yazma işlemlerinin bitmesini bekleyin. Klasörü ve atlanan öğeleri kontrol edin.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/tr/point.png" title="Görseli aç"><img alt="1 · Geri yükleme noktaları" decoding="async" height="680" loading="lazy" src="../media/tr/point.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Geri yükleme noktaları</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Geri yükleme noktaları → Mac ile karşılaştır</strong>. Taşıma sonrası farkları inceleyin ve yalnızca geri yüklemek istediğiniz yolları seçin.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/tr/files.png" title="Görseli aç"><img alt="2 · Dosyalar → Önceden / Sonra / Fark" decoding="async" height="1584" loading="lazy" src="../media/tr/files.png" width="2688"/></a><figcaption><bdi dir="ltr">2</bdi> Dosyalar → Önceden / Sonra / Fark</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Ayarlar → Depolama → Guard çalışırken planla → Planlama için Klasör Seç</strong>. Aralık seçin ve Guard’ı açık bırakın.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/tr/storage.png" title="Görseli aç"><img alt="3 · Ayarlar → Depolama → Veri yönet" decoding="async" height="1220" loading="lazy" src="../media/tr/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">3</bdi> Ayarlar → Depolama → Veri yönet</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Dış depolama seçin</strong>. En az dahili disk kapasitesinde, desteklenen bir sürücü kullanın. Sürümleri okuyabilmek için bağlı tutun.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/tr/drives.png" title="Görseli aç"><img alt="4 · Dış depolama seçin" decoding="async" height="1220" loading="lazy" src="../media/tr/drives.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> Dış depolama seçin</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Time Machine Yedeklemesini Başlat</strong>. Sistem Ayarları'nda önce bir Time Machine diski ayarlayın. Guard restore noktaları bağımsız çalışır.</p>
 </div>
@@ -195,77 +292,138 @@
         <h1 tabindex="-1">Guard tarihçesi</h1>
         <div class="text"><p>Mac değiştirmeden önce kayıtları bitirip kaydedilen sürümleri içeren diskleri bağlayın.</p>
 <ol>
-<li><strong>Ayarlar → Depolama → Veri yönet</strong> · Guard tarihçesi</li>
-<li><strong>Dışa aktar → Anahtar kaydedildi → Klasör seçin ve dışa aktarın</strong>. Arşivi projenin dışında kaydedin.</li>
-<li><strong>İçe aktar → Arşiv seçin → Arşiv anahtarı → Arşiv doğrulama</strong>. Anahtarı arşivden ayrı tutun. Geçmişi temizlemeden önce arşivi doğrulayın.</li>
-<li><strong>Dışa Aktar</strong>. Sadece kendi arşivinizi içe aktarın. Projeler değişmez.</li>
+<li>
+<p><strong>Ayarlar → Depolama → Veri yönet</strong> · Guard tarihçesi</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/tr/storage.png" title="Görseli aç"><img alt="1 · Ayarlar → Depolama → Veri yönet" decoding="async" height="1220" loading="lazy" src="../media/tr/storage.png" width="1544"/></a><figcaption><bdi dir="ltr">1</bdi> Ayarlar → Depolama → Veri yönet</figcaption></figure> <figure data-steps="1"><a class="shot" href="../media/tr/archive.png" title="Görseli aç"><img alt="1 · Guard tarihçesi" decoding="async" height="1096" loading="lazy" src="../media/tr/archive.png" width="1132"/></a><figcaption><bdi dir="ltr">1</bdi> Guard tarihçesi</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Dışa aktar → Anahtar kaydedildi → Klasör seçin ve dışa aktarın</strong>. Arşivi projenin dışında kaydedin.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/tr/export.png" title="Görseli aç"><img alt="2 · Dışa aktar → Anahtar kaydedildi → Klasör seçin ve dışa aktarın" decoding="async" height="1096" loading="lazy" src="../media/tr/export.png" width="1132"/></a><figcaption><bdi dir="ltr">2</bdi> Dışa aktar → Anahtar kaydedildi → Klasör seçin ve dışa aktarın</figcaption></figure></div>
+</li>
+<li>
+<p><strong>İçe aktar → Arşiv seçin → Arşiv anahtarı → Arşiv doğrulama</strong>. Anahtarı arşivden ayrı tutun. Geçmişi temizlemeden önce arşivi doğrulayın.</p>
+</li>
+<li>
+<p><strong>Dışa Aktar</strong>. Sadece kendi arşivinizi içe aktarın. Projeler değişmez.</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/tr/import.png" title="Görseli aç"><img alt="3–4 · İçe aktar → Arşiv seçin → Arşiv anahtarı → Arşiv doğrulama" decoding="async" height="1096" loading="lazy" src="../media/tr/import.png" width="1132"/></a><figcaption><bdi dir="ltr">3–4</bdi> İçe aktar → Arşiv seçin → Arşiv anahtarı → Arşiv doğrulama</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Tümünü temizle</strong>. Temizlik, sabitlenmiş noktaları ve bağlı disklerdeki ilişkili sürümleri de siler.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/clear.png" title="Görseli aç"><img alt="Tümünü temizle" decoding="async" height="1096" loading="lazy" src="../media/tr/clear.png" width="1132"/></a><figcaption>Tümünü temizle</figcaption></figure></div>
 </div>
         <footer><a href="#g-points"><small>Önceki</small><span>Geri yükleme noktaları</span></a><a href="#g-rules"><small>Sonraki</small><span>Aracı güvenlik duvarı</span></a></footer></article><article id="g-rules" data-nav="Aracı güvenlik duvarı" data-category="guides">
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Aracı güvenlik duvarı</h1>
         <div class="text"><p>Gerçek bir hizmete ne kadar süreyle izin vereceğinize karar vermeden önce örnek bir alan adıyla deneyin.</p>
 <ol>
-<li><strong>Güvenlik → Aracı güvenlik duvarı → Akıllı koruma</strong>. Yalnızca desteklenen araç çağrıları ve yönetilen tünel korunur.</li>
-<li><strong>Risk listesi → Sor</strong>. <code>orbit.example</code> adresini ekleyin. Kural <code>data.orbit.example</code> için de geçerlidir.</li>
-<li><strong>Bir kez izin ver / Geçerli oturum</strong>. Tek çağrı veya bağlantı için ya da tur veya korumalı çalıştırma bitene kadar geçerlidir.</li>
-<li><strong>İstisnalar → İptal</strong>. Açık engelleme kuralları önceliklidir.</li>
+<li>
+<p><strong>Güvenlik → Aracı güvenlik duvarı → Akıllı koruma</strong>. Yalnızca desteklenen araç çağrıları ve yönetilen tünel korunur.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/tr/firewall.png" title="Görseli aç"><img alt="1 · Aracı güvenlik duvarı" decoding="async" height="1220" loading="lazy" src="../media/tr/firewall.png" width="1860"/></a><figcaption><bdi dir="ltr">1</bdi> Aracı güvenlik duvarı</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Risk listesi → Sor</strong>. <code>orbit.example</code> adresini ekleyin. Kural <code>data.orbit.example</code> için de geçerlidir.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/tr/threats.png" title="Görseli aç"><img alt="2 · Risk listesi → Sor" decoding="async" height="1220" loading="lazy" src="../media/tr/threats.png" width="1860"/></a><figcaption><bdi dir="ltr">2</bdi> Risk listesi → Sor</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Bir kez izin ver / Geçerli oturum</strong>. Tek çağrı veya bağlantı için ya da tur veya korumalı çalıştırma bitene kadar geçerlidir.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/tr/prompt.png" title="Görseli aç"><img alt="3 · Bir kez izin ver / Geçerli oturum" decoding="async" height="780" loading="lazy" src="../media/tr/prompt.png" width="1248"/></a><figcaption><bdi dir="ltr">3</bdi> Bir kez izin ver / Geçerli oturum</figcaption></figure></div>
+</li>
+<li>
+<p><strong>İstisnalar → İptal</strong>. Açık engelleme kuralları önceliklidir.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/tr/access.png" title="Görseli aç"><img alt="4 · İstisnalar → İptal" decoding="async" height="1030" loading="lazy" src="../media/tr/access.png" width="1170"/></a><figcaption><bdi dir="ltr">4</bdi> İstisnalar → İptal</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Kural ekle → Hedef → Port → Süre</strong> · 1 saat / 24 saat</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/firewall.png" title="Görseli aç"><img alt="Kural ekle → Hedef → Port → Süre" decoding="async" height="1220" loading="lazy" src="../media/tr/firewall.png" width="1860"/></a><figcaption>Kural ekle → Hedef → Port → Süre</figcaption></figure></div>
 <p><strong>Risk listesi → Dosya</strong> · İçe aktar / Kişisel liste dışa aktar / Tam listeyi dışa aktar</p>
 <p><strong>HaGeZi TIF Mini</strong> · İndirme → Uygula → Her 8 saatte bir güncelle</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/threats.png" title="Görseli aç"><img alt="HaGeZi TIF Mini" decoding="async" height="1220" loading="lazy" src="../media/tr/threats.png" width="1860"/></a><figcaption>HaGeZi TIF Mini</figcaption></figure></div>
 <p><strong>HTTPS yönet → Bağlantıyı kapat</strong>. Korumalı komut için kimlik doğrulamalı CONNECT vekil sunucusunu destekleyen bir istemci kullanın. Bu, bir aktarımı kesebilir. Agent tekrar bağlanabilir</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/connection.png" title="Görseli aç"><img alt="HTTPS yönet → Bağlantıyı kapat" decoding="async" height="1030" loading="lazy" src="../media/tr/connection.png" width="800"/></a><figcaption>HTTPS yönet → Bağlantıyı kapat</figcaption></figure></div>
 <p><strong>Aracı engelleme listesi → Klasörü engelle</strong>. Klasör ve içeriği bir sonraki korumalı çalıştırmadan itibaren engellenir. Korunmuş başlatmalar için tüm agentlere uygulanır. Diğer uygulamaların izinleri değişmez.</p>
-<p><a class="shot" href="../media/tr/access.png" title="Görseli aç"><img alt="Aracı güvenlik duvarı" decoding="async" loading="lazy" src="../media/tr/access.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/tr/blocks.png" title="Görseli aç"><img alt="Aracı engelleme listesi → Klasörü engelle" decoding="async" height="1030" loading="lazy" src="../media/tr/blocks.png" width="1170"/></a><figcaption>Aracı engelleme listesi → Klasörü engelle</figcaption></figure></div>
 </div>
         <footer><a href="#g-storage"><small>Önceki</small><span>Guard tarihçesi</span></a><a href="#firewall"><small>Sonraki</small><span>Hangi isteklerin devam edebileceğini belirle</span></a></footer></article><article id="firewall" data-nav="Hangi isteklerin devam edebileceğini belirle" data-category="guides">
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Hangi isteklerin devam edebileceğini belirle</h1>
-        <div class="text"><p><a class="shot" href="../media/tr/prompt.png" title="Görseli aç"><img alt="Bir sanal alt alan isteği ana alanla eşleşir" decoding="async" loading="lazy" src="../media/tr/prompt.png"/></a></p>
+        <div class="text"><div class="screens"><figure><a class="shot" href="../media/tr/prompt.png" title="Görseli aç"><img alt="Bir sanal alt alan isteği ana alanla eşleşir" decoding="async" height="780" loading="lazy" src="../media/tr/prompt.png" width="1248"/></a><figcaption>Bir sanal alt alan isteği ana alanla eşleşir</figcaption></figure></div>
 <p><strong>Güvenlik → Agent Firewall</strong> bölümünde <strong>Zeka Koruma</strong> seçin. <strong>Güvenlik → Risk List</strong> bölümünde <strong>Sor</strong> seçin. <a class="picture" href="../media/tr/threats.png">hedef listesi</a>’yi açın, <code>orbit.example</code>’i ekleyin ve desteklenen araç çağrıları için komut politikasını seçin. Bu örnekte <code>data.orbit.example</code> kurallarına uyan bir girişdir. Bu oturum için çağırma bloklanacak ya da izin verilecek, ya da bir kaydedilmiş kurallar üzerinden yapılacaktır. Gerekirse, artık gereksiz olduğunda geçici izin kaldırılacaktır.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/firewall.png" title="Görseli aç"><img alt="Aracı güvenlik duvarı" decoding="async" height="1220" loading="lazy" src="../media/tr/firewall.png" width="1860"/></a><figcaption>Aracı güvenlik duvarı</figcaption></figure> <figure><a class="shot" href="../media/tr/threats.png" title="Görseli aç"><img alt="Risk listesi → Sor" decoding="async" height="1220" loading="lazy" src="../media/tr/threats.png" width="1860"/></a><figcaption>Risk listesi → Sor</figcaption></figure></div>
 <ul>
 <li><strong>İzleme</strong> kullanarak maçları gözlemleyin, <strong>İlk olarak Sorun</strong> ile bilinmeyen hedeflere bakın ve <strong>Kilitleme</strong> ile kapsamlı istekleri açık izinlere sınırlayın. Kuralı, istenen ana bilgisayar, port, agent ve süre için kapsamaya uygulayın. <strong>Dosya</strong> kullanarak listeyi içeri aktarın veya dışarı aktarın. Bir URL, sadece ana bilgisayarını katkıda bulunur. Otomatik yenileme etkinleştirilmeden önce, seçili HaGeZi listesini inceleyin.</li>
 <li>Bir uyumlu korumalı komut için <strong>HTTPS Yönet</strong>'i etkinleştirin. Müşteri, bir CONNECT proxy'siyle kimlik doğrulaması gerektirir. <a class="picture" href="../media/tr/connection.png">Bağlantıyı kapat</a>, yönetilen akışın sonunu belirler. Bir bloklama kuralları ekleyerek yeni bir korunmuş bağlantı engellenmeli. Resim, bir simülasyon akışını göstermektedir.</li>
 <li><a class="picture" href="../media/tr/access.png">Dosya ve klasör kurallarını</a> ayrıca inceleyin. Aracıyı çalıştırmadan önce <a class="picture" href="../media/tr/firewall.png">etkin koruma modunu</a> kontrol edin.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/tr/connection.png" title="Görseli aç"><img alt="HTTPS yönet → Bağlantıyı kapat" decoding="async" height="1030" loading="lazy" src="../media/tr/connection.png" width="800"/></a><figcaption>HTTPS yönet → Bağlantıyı kapat</figcaption></figure> <figure><a class="shot" href="../media/tr/access.png" title="Görseli aç"><img alt="İstisnalar → İptal" decoding="async" height="1030" loading="lazy" src="../media/tr/access.png" width="1170"/></a><figcaption>İstisnalar → İptal</figcaption></figure></div>
 <p><strong>Bu sürümde sistem genelinde çalışan bir ağ filtresi yoktur.</strong> Kurallar, desteklenen istemci kancalarını ve yönetilen tüneli kapsar. Diğer trafik geçebilir. Kurumsal güvenlik araçlarını, VPN bağlantılarını ve aygıt yönetimini etkin bırakın.</p>
 </div>
         <footer><a href="#g-rules"><small>Önceki</small><span>Aracı güvenlik duvarı</span></a><a href="#g-skills"><small>Sonraki</small><span>Beceriler</span></a></footer></article><article id="g-skills" data-nav="Beceriler" data-category="guides">
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Beceriler</h1>
         <div class="text"><p>Tanımadığınız bir betik çalışırsa olaydaki beceri yolunu yüklü kopyalarla karşılaştırın.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/groups.png" title="Görseli aç"><img alt="Beceriler" decoding="async" height="1184" loading="lazy" src="../media/tr/groups.png" width="1340"/></a><figcaption>Beceriler</figcaption></figure></div>
 <ol>
-<li><strong>⇧⌘K → Beceriler → Kütüphane</strong> · Beğenileri arama</li>
-<li><strong>Güvenlik → Beceriler → Şimdi denetle</strong>. Guard, talimatları ve betikleri yerel olarak kontrol ederek çalıştırılmadan inceler. İlgili bağlamda uyarıları inceleyin. Eşleşen bir sonuç olmaması, güvenliği garantileyemez.</li>
-<li><strong>Başlangıçta tarama</strong>. Bir uyarıyı genişletin. Satırı bağlamı içinde okuyup atlanan dosyaları kontrol edin.</li>
-<li><strong>Kütüphane → Geri dönüşüm kutusuna taşı</strong>. Becerinin kullanımının bitmesini bekleyin. Kaldırma tüm klasörü ve onu paylaşan ajanları etkiler. Gerekirse klasörü Çöp Sepeti’nden geri yükleyin.</li>
+<li>
+<p><strong>⇧⌘K → Beceriler → Kütüphane</strong> · Beğenileri arama</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/tr/library.png" title="Görseli aç"><img alt="1 · ⇧⌘K → Beceriler → Kütüphane" decoding="async" height="1530" loading="lazy" src="../media/tr/library.png" width="1724"/></a><figcaption><bdi dir="ltr">1</bdi> ⇧⌘K → Beceriler → Kütüphane</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Güvenlik → Beceriler → Şimdi denetle</strong>. Guard, talimatları ve betikleri yerel olarak kontrol ederek çalıştırılmadan inceler. İlgili bağlamda uyarıları inceleyin. Eşleşen bir sonuç olmaması, güvenliği garantileyemez.</p>
+</li>
+<li>
+<p><strong>Başlangıçta tarama</strong>. Bir uyarıyı genişletin. Satırı bağlamı içinde okuyup atlanan dosyaları kontrol edin.</p>
+<div class="screens"><figure data-steps="2–3"><a class="shot" href="../media/tr/skills.png" title="Görseli aç"><img alt="2–3 · Beceriler" decoding="async" height="1220" loading="lazy" src="../media/tr/skills.png" width="1860"/></a><figcaption><bdi dir="ltr">2–3</bdi> Beceriler</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Kütüphane → Geri dönüşüm kutusuna taşı</strong>. Becerinin kullanımının bitmesini bekleyin. Kaldırma tüm klasörü ve onu paylaşan ajanları etkiler. Gerekirse klasörü Çöp Sepeti’nden geri yükleyin.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/tr/library.png" title="Görseli aç"><img alt="4 · ⇧⌘K → Beceriler → Kütüphane" decoding="async" height="1530" loading="lazy" src="../media/tr/library.png" width="1724"/></a><figcaption><bdi dir="ltr">4</bdi> ⇧⌘K → Beceriler → Kütüphane</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Güvenlik → Etkinlik</strong> · İndirme, bir yorumlayıcıya yönlendirildi / Başlangıç veya hook değişiklikleri / Risk listesindeki adres</p>
-<p><a class="shot" href="../media/tr/skills.png" title="Görseli aç"><img alt="Beceriler" decoding="async" loading="lazy" src="../media/tr/skills.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/tr/suspicious.png" title="Görseli aç"><img alt="Güvenlik → Etkinlik" decoding="async" height="1220" loading="lazy" src="../media/tr/suspicious.png" width="1860"/></a><figcaption>Güvenlik → Etkinlik</figcaption></figure></div>
 </div>
         <footer><a href="#firewall"><small>Önceki</small><span>Hangi isteklerin devam edebileceğini belirle</span></a><a href="#g-reports"><small>Sonraki</small><span>İstatistikler</span></a></footer></article><article id="g-reports" data-nav="İstatistikler" data-category="guides">
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">İstatistikler</h1>
         <div class="text"><p>Kullanım aniden artarsa aynı günü önbellekteki girdiler dahil ve hariç olacak şekilde karşılaştırın.</p>
 <ol>
-<li><strong>⇧⌘U → Agent ve modeller → Cache dışlanıyor</strong>. Belirli token sayıları olmayan kaynaklar için tarih çubuğunda oturumları seçin.</li>
-<li><strong>Faaliyet takvimi → Gündelik / Haftalık / Toplam</strong> · Sıralama göster</li>
-<li><strong>Veri kaynakları ve kesinlikler</strong>. Kotalar seçili dönemden bağımsızdır.</li>
-<li><strong>Rapor → İçerik hakkında rapor → Grafikleri göster → PDF / TXT</strong></li>
+<li>
+<p><strong>⇧⌘U → Agent ve modeller → Cache dışlanıyor</strong>. Belirli token sayıları olmayan kaynaklar için tarih çubuğunda oturumları seçin.</p>
+</li>
+<li>
+<p><strong>Faaliyet takvimi → Gündelik / Haftalık / Toplam</strong> · Sıralama göster</p>
+</li>
+<li>
+<p><strong>Veri kaynakları ve kesinlikler</strong>. Kotalar seçili dönemden bağımsızdır.</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/tr/statistics.png" title="Görseli aç"><img alt="1–3 · İstatistikler" decoding="async" height="1872" loading="lazy" src="../media/tr/statistics.png" width="2420"/></a><figcaption><bdi dir="ltr">1–3</bdi> İstatistikler</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Rapor → İçerik hakkında rapor → Grafikleri göster → PDF / TXT</strong></p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/tr/summary.png" title="Görseli aç"><img alt="4 · İstatistikler · PDF" decoding="async" height="1252" loading="lazy" src="../media/tr/summary.png" width="1840"/></a><figcaption><bdi dir="ltr">4</bdi> İstatistikler · PDF</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Genel bakış → Rapor → Tam Rapor</strong>. Gerekli bölümleri veya tam raporu seçin. Paylaşmadan önce önizlemeyi inceleyin.</p>
-<p><a class="shot" href="../media/tr/statistics.png" title="Görseli aç"><img alt="İstatistikler" decoding="async" loading="lazy" src="../media/tr/statistics.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/tr/text.png" title="Görseli aç"><img alt="İstatistikler · TXT" decoding="async" height="1140" loading="lazy" src="../media/tr/text.png" width="1320"/></a><figcaption>İstatistikler · TXT</figcaption></figure></div>
 </div>
         <footer><a href="#g-skills"><small>Önceki</small><span>Beceriler</span></a><a href="#g-isolation"><small>Sonraki</small><span>İzole</span></a></footer></article><article id="g-isolation" data-nav="İzole" data-category="guides">
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">İzole</h1>
         <div class="text"><p>64 GiB sanal disk ve çalışma kopyası için yer ayırın. Gizli veri içermeyen bir test projesi kullanın.</p>
 <ol>
-<li><strong>İzole → IPSW'den oluştur → Boş Klasör → Temel Sistem Ayarla</strong>. Araçlarınızı kurup konuk sistemi kapatın.</li>
-<li><strong>Proje seçin → Ayrı bir kopya çalıştır</strong>. <code>Input</code> içindeki gizli dosyaları kontrol edin. Ajanı konuk sistemde çalıştırın. Sonuçları <code>Export/Project</code> veya <code>Export/Other</code> altına kaydedip konuk sistemi kapatın.</li>
-<li><strong>Seçimi incele → Yalnızca proje dosyaları</strong>. Onaylamadan önce göreli yolları ve içe aktarma planını kontrol edin.</li>
-<li><strong>Tüm değişiklikler → Diğer sonuçlar için hedef seçin</strong>. Ek sonuçlar için ayrı bir klasör seçin.</li>
+<li>
+<p><strong>İzole → IPSW'den oluştur → Boş Klasör → Temel Sistem Ayarla</strong>. Araçlarınızı kurup konuk sistemi kapatın.</p>
+</li>
+<li>
+<p><strong>Proje seçin → Ayrı bir kopya çalıştır</strong>. <code>Input</code> içindeki gizli dosyaları kontrol edin. Ajanı konuk sistemde çalıştırın. Sonuçları <code>Export/Project</code> veya <code>Export/Other</code> altına kaydedip konuk sistemi kapatın.</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/tr/isolation.png" title="Görseli aç"><img alt="1–2 · İzole → IPSW'den oluştur → Boş Klasör → Temel Sistem Ayarla" decoding="async" height="1260" loading="lazy" src="../media/tr/isolation.png" width="1240"/></a><figcaption><bdi dir="ltr">1–2</bdi> İzole → IPSW'den oluştur → Boş Klasör → Temel Sistem Ayarla</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Seçimi incele → Yalnızca proje dosyaları</strong>. Onaylamadan önce göreli yolları ve içe aktarma planını kontrol edin.</p>
+</li>
+<li>
+<p><strong>Tüm değişiklikler → Diğer sonuçlar için hedef seçin</strong>. Ek sonuçlar için ayrı bir klasör seçin.</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/tr/guest-import.png" title="Görseli aç"><img alt="3–4 · Seçimi incele → Yalnızca proje dosyaları" decoding="async" height="1260" loading="lazy" src="../media/tr/guest-import.png" width="1240"/></a><figcaption><bdi dir="ltr">3–4</bdi> Seçimi incele → Yalnızca proje dosyaları</figcaption></figure></div>
+</li>
 </ol>
 </div>
         <footer><a href="#g-reports"><small>Önceki</small><span>İstatistikler</span></a><a href="#g-recovery"><small>Sonraki</small><span>Durum denetimi</span></a></footer></article><article id="g-recovery" data-nav="Durum denetimi" data-category="guides">
@@ -273,10 +431,20 @@
         <h1 tabindex="-1">Durum denetimi</h1>
         <div class="text"><p>Ajan görünmesine rağmen kullanılabilir bir anlık görüntü yoksa sonraki istekten önce korumayı kontrol edin.</p>
 <ol>
-<li><strong>Ayarlar → Durum denetimi → Güven Puanı · 24 saat</strong>. Tam anlık görüntüsü olan kayıtların tamamlanmış otomatik kayıtlara oranıdır.</li>
-<li><strong>Kurtarma testi</strong>. Test geçici bir proje kullanır. Başarılı bir test önceki anlık görüntüleri doğrulamaz.</li>
-<li><strong>Tarih ve Anahtar Dizisi</strong>. Anahtar ve günlük erişimine bakılıyor</li>
-<li><strong>Diagnozları dışa aktarılıyor</strong>. Sadece sonuçlar ve sayılar. Yol, dosya içeriği veya anahtarlar içermez.</li>
+<li>
+<p><strong>Ayarlar → Durum denetimi → Güven Puanı · 24 saat</strong>. Tam anlık görüntüsü olan kayıtların tamamlanmış otomatik kayıtlara oranıdır.</p>
+</li>
+<li>
+<p><strong>Kurtarma testi</strong>. Test geçici bir proje kullanır. Başarılı bir test önceki anlık görüntüleri doğrulamaz.</p>
+</li>
+<li>
+<p><strong>Tarih ve Anahtar Dizisi</strong>. Anahtar ve günlük erişimine bakılıyor</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/tr/health.png" title="Görseli aç"><img alt="1–3 · Durum denetimi" decoding="async" height="1220" loading="lazy" src="../media/tr/health.png" width="1544"/></a><figcaption><bdi dir="ltr">1–3</bdi> Durum denetimi</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Diagnozları dışa aktarılıyor</strong>. Sadece sonuçlar ve sayılar. Yol, dosya içeriği veya anahtarlar içermez.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/tr/diagnostics.png" title="Görseli aç"><img alt="4 · JSON · Durum denetimi" decoding="async" height="1220" loading="lazy" src="../media/tr/diagnostics.png" width="1544"/></a><figcaption><bdi dir="ltr">4</bdi> JSON · Durum denetimi</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Ayarlar → Durum denetimi → Görüntü dışa aktar / Görüntüyü içe aktar</strong></p>
 </div>
@@ -284,12 +452,15 @@
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Veil ile eşleştirin</h1>
         <div class="text"><p>Veil'de bir maskelenmiş kopya oluştur, Guard koruma özelliğini etkinleştir ve Agent Pulse'da oturumunu doğrula. <a class="picture" href="../media/tr/handoff.png">İşlemi incele</a> ile bildirilen komutları, orijinala erişme girişimlerini ve reddeleri kontrol et. Ayrı bir Codex örneği üç komut, bir orijinala erişme girişimi ve bir redden kaydetti. Erişim sayısı, istemci tarafından bildirilen yollarla değişir. Veil'de geri yüklenen isimleri incele ve öneriyi ayrı bir yerde kaydet. Kendi repo'nunda neyi kabul edeceğinizi kararlaştır.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/handoff.png" title="Görseli aç"><img alt="AI Integrity Guard · Agent Pulse" decoding="async" height="1360" loading="lazy" src="../media/tr/handoff.png" width="2280"/></a><figcaption>AI Integrity Guard · Agent Pulse</figcaption></figure></div>
 </div>
         <footer><a href="#g-recovery"><small>Önceki</small><span>Durum denetimi</span></a><a href="#recovery"><small>Sonraki</small><span>Bir geri alma yolu tutun</span></a></footer></article><article id="recovery" data-nav="Bir geri alma yolu tutun" data-category="guides">
         <div class="crumb"><span>Nasıl yapılır</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Bir geri alma yolu tutun</h1>
         <div class="text"><p>Uzun bir görevden önce <strong>Geri yükleme noktaları</strong> bölümünde klasörün durumunu kaydedin. <strong>Ayarlar → Depolama</strong> bölümünde saklama süresini ve boş alanı kontrol edin veya harici disk seçin. Zamanlanmış anlık görüntüler için Guard çalışıyor olmalıdır. Time Machine yedeği ayrı bir kurtarma seçeneğidir.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/point.png" title="Görseli aç"><img alt="Geri yükleme noktaları" decoding="async" height="680" loading="lazy" src="../media/tr/point.png" width="1120"/></a><figcaption>Geri yükleme noktaları</figcaption></figure> <figure><a class="shot" href="../media/tr/storage.png" title="Görseli aç"><img alt="Ayarlar → Depolama → Veri yönet" decoding="async" height="1220" loading="lazy" src="../media/tr/storage.png" width="1544"/></a><figcaption>Ayarlar → Depolama → Veri yönet</figcaption></figure></div>
 <p><strong>Veri Yönet...</strong> seçeneği ile şifreli tarihleri dışa aktarabilirsiniz. Anahtarları ayrı bir yere saklayıp arşivin doğrulamasını yapın, sonra hiçbir şeyi silmeden önce bu işlemi yapın. Güvenilir arşivlerin sadece onları içeren bölümleri seçerek rapor oluşturun, tarihleri dışa aktarmadan önce.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/archive.png" title="Görseli aç"><img alt="Guard tarihçesi" decoding="async" height="1096" loading="lazy" src="../media/tr/archive.png" width="1132"/></a><figcaption>Guard tarihçesi</figcaption></figure> <figure><a class="shot" href="../media/tr/export.png" title="Görseli aç"><img alt="Veri Yönet..." decoding="async" height="1096" loading="lazy" src="../media/tr/export.png" width="1132"/></a><figcaption>Veri Yönet...</figcaption></figure></div>
 </div>
         <footer><a href="#connected"><small>Önceki</small><span>Veil ile eşleştirin</span></a><a href="#shortcuts"><small>Sonraki</small><span>Kestirmeler ve tercihler</span></a></footer></article><article id="shortcuts" data-nav="Kestirmeler ve tercihler" data-category="reference">
         <div class="crumb"><span>Başvuru</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -308,17 +479,22 @@
 <li><code>⇧⌘U</code> · İstatistikler</li>
 <li><code>⇧⌘K</code> · Beceriler</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/tr/views.png" title="Görseli aç"><img alt="Kestirmeler ve tercihler" decoding="async" height="1220" loading="lazy" src="../media/tr/views.png" width="1544"/></a><figcaption>Kestirmeler ve tercihler</figcaption></figure></div>
 <h3 id="shortcuts--1">Ayarlar → Görünüm</h3>
 <p>Sistem · Açık · Koyu · MIL</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/appearance.png" title="Görseli aç"><img alt="Ayarlar → Görünüm" decoding="async" height="1220" loading="lazy" src="../media/tr/appearance.png" width="1544"/></a><figcaption>Ayarlar → Görünüm</figcaption></figure></div>
 <h3 id="shortcuts--2">AI Integrity Guard → Güncelleme aranıyor…</h3>
 <p>Güncellemeden önce görevleri bitirin ve çalışmanızı kaydedin. Uygulamayı Uygulamalar klasöründen tekrar açıp sürümü kontrol edin.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/updates.png" title="Görseli aç"><img alt="AI Integrity Guard → Güncelleme aranıyor…" decoding="async" height="872" loading="lazy" src="../media/tr/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → Güncelleme aranıyor…</figcaption></figure></div>
 <h3 id="shortcuts--3">AI Integrity Guard → Geri bildirim gönder…</h3>
 <p>Sürümü, adımları ve beklenen sonucu yazın. Göndermeden önce özel yolları, anahtarları ve proje metnini kaldırın.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/feedback.png" title="Görseli aç"><img alt="AI Integrity Guard → Geri bildirim gönder…" decoding="async" height="1208" loading="lazy" src="../media/tr/feedback.png" width="1084"/></a><figcaption>AI Integrity Guard → Geri bildirim gönder…</figcaption></figure></div>
 </div>
         <footer><a href="#recovery"><small>Önceki</small><span>Bir geri alma yolu tutun</span></a><a href="#accessibility"><small>Sonraki</small><span>Erişilebilirlik</span></a></footer></article><article id="accessibility" data-nav="Erişilebilirlik" data-category="reference">
         <div class="crumb"><span>Başvuru</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Erişilebilirlik</h1>
         <div class="text"><p><strong>Ayarlar → Görünüm → Erişilebilirlik</strong> · Renk görme profili veya tek renkli mod seçin. Şekilleri açın ve kontrastı artırın. Her uygulamanın ayarları ayrıdır.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/appearance.png" title="Görseli aç"><img alt="Erişilebilirlik" decoding="async" height="1220" loading="lazy" src="../media/tr/appearance.png" width="1544"/></a><figcaption>Erişilebilirlik</figcaption></figure></div>
 <p><strong>Renk paleti</strong></p>
 <ul>
 <li>
@@ -351,7 +527,9 @@
 "$guard" --recovery-test
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="Görseli aç"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <p><strong>Ayarlar → Durum denetimi → MCP'yi kur</strong> bölümünü aç, istemciyi seç ve ayarları kontrol et. İstemciyi yeniden başlatıp <code>guard_status</code> çağrısını yap. <code>guard_preflight</code> için <strong>Onayla birlikte korunmuş görevler</strong> seçeneğini etkinleştirip istemciyi yeniden başlat. Korumalı başlatma için tam anlık görüntü ve 90 saniye içinde onayın gerekir. Rapor önizlemesinden PDF veya TXT olarak dışa aktarabilirsin.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/health.png" title="Görseli aç"><img alt="Durum denetimi" decoding="async" height="1220" loading="lazy" src="../media/tr/health.png" width="1544"/></a><figcaption>Durum denetimi</figcaption></figure> <figure><a class="shot" href="../media/tr/mcp.png" title="Görseli aç"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/tr/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 </div>
         <footer><a href="#accessibility"><small>Önceki</small><span>Erişilebilirlik</span></a><a href="#cli-reference"><small>Sonraki</small><span>CLI başvuru kılavuzu</span></a></footer></article><article id="cli-reference" data-nav="CLI başvuru kılavuzu" data-category="reference">
         <div class="crumb"><span>Başvuru</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -363,6 +541,7 @@
 "$guard" --activity "Claude Code"
 "$guard" --usage
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="Görseli aç"><img alt="CLI · --help" decoding="async" height="598" loading="lazy" src="../media/cli.png" width="2618"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -428,6 +607,7 @@
 <div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
 "$guard" --mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/tr/mcp.png" title="Görseli aç"><img alt="AI Integrity Guard · MCP" decoding="async" height="868" loading="lazy" src="../media/tr/mcp.png" width="1120"/></a><figcaption>AI Integrity Guard · MCP</figcaption></figure></div>
 <h3 id="mcp-tools--1">Codex · TOML</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
 command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
@@ -476,6 +656,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/tr/text.png" title="Görseli aç"><img alt="İstatistikler · TXT" decoding="async" height="1140" loading="lazy" src="../media/tr/text.png" width="1320"/></a><figcaption>İstatistikler · TXT</figcaption></figure></div>
 <h3 id="mcp-tools--3">--workflow</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
 </code></pre></div>
@@ -501,6 +682,7 @@ args = ["--mcp"]
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/tr/session.png" title="Görseli aç"><img alt="Oturum geçmişi" decoding="async" height="1584" loading="lazy" src="../media/tr/session.png" width="2688"/></a><figcaption>Oturum geçmişi</figcaption></figure></div>
 <p><code>"ready": false</code> görünürse yeniden denemeden önce imzalı Guard uygulamasını, depolama alanını ve etkin kayıtları kontrol edin. Bağlantı koptuktan sonra Guard’da ilk anlık görüntüyü denetleyin. Veil görevleri için yalnızca <code>veil_start</code> yeterlidir.</p>
 <p>İstemciler sonuçları iletebilir. Bağımsız değişkenlere gizli bilgi eklemeyin.</p>
 <p>Bu ayarlar yalnızca bu sunucu için geçerlidir. İstemcinin diğer dosya ve kabuk izinlerini ayrıca kontrol edin.</p>
@@ -511,6 +693,7 @@ args = ["--mcp"]
         <div class="crumb"><span>Başvuru</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Çevrimdışı modu</h1>
         <div class="text"><p><strong>Ayarlar → Gizlilik</strong> bölümüne tıklayarak, uygulamanın bağlanma sırasında ne tür verilerin kalıcı olarak saklandığını, nasıl ve nerede bağlantı kurulduğunu ve kurulu sürümü nasıl kontrol edileceğini görebilirsiniz. <strong>Çevrimdışı modu</strong> etkinleştirerek, güncelleme kontrolü, indirme, uzak bütünlük kontrolü ve geri bildirim işlemleri durdurulur. Yine de yerel imza doğrulaması yapılabilir. Guard, tehdit listelerinin yeniden yüklenmesi, IP adreslerinin kontrol edilmesi ve yönetilen tunnel aracılığıyla yeni bağlantılar durdurulur.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/privacy.png" title="Görseli aç"><img alt="Çevrimdışı modu" decoding="async" height="1220" loading="lazy" src="../media/tr/privacy.png" width="1544"/></a><figcaption>Çevrimdışı modu</figcaption></figure></div>
 <p>Her uygulamada ayrı ayrı etkinleştirin. Diğer agent'ler, tarayıcılar veya sistem hizmetleri arasında izole edilmez. Güncelleme almayı durdurmak için devre dışı bırakın.</p>
 </div>
         <footer><a href="#mcp-tools"><small>Önceki</small><span>MCP araçları</span></a><a href="#cancel"><small>Sonraki</small><span>Çalışan bir görevi kontrol edin</span></a></footer></article><article id="cancel" data-nav="Çalışan bir görevi kontrol edin" data-category="reference">
@@ -521,6 +704,7 @@ args = ["--mcp"]
 <li>Bir korunmuş CLI veya MCP başlatması, tam bir temel ve 90 saniye içinde yerel bir karar gerektirir. Bağlı olmayan bir çağrı, beklenen isteği kaybeder.</li>
 <li>Bir Time Machine bekleme işlemi iptal edildiğinde kontrol, Guard'a döner. Yedekleme macOS'ta devam edebilir. Diğer agent'lerin kayıtları korunur.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/tr/cancel.png" title="Görseli aç"><img alt="Çalışan bir görevi kontrol edin" decoding="async" height="1096" loading="lazy" src="../media/tr/cancel.png" width="1132"/></a><figcaption>Çalışan bir görevi kontrol edin</figcaption></figure></div>
 <p>Çıkmadan önce etkin görevleri inceleyin. Korumayı sürdürmek için Guard’ı elle açın. Günlük özetlerini istemeden önce ana pencerede Anahtar Zinciri erişimine izin verin.</p>
 </div>
         <footer><a href="#offline"><small>Önceki</small><span>Çevrimdışı modu</span></a><a href="#release"><small>Sonraki</small><span>Sürüm notları</span></a></footer></article><article id="release" data-nav="Sürüm notları" data-category="reference">
@@ -528,13 +712,17 @@ args = ["--mcp"]
         <h1 tabindex="-1">Sürüm notları</h1>
         <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.24.2.1">Sürüm notları · v0.24.2.1</a></p>
 <p><a href="#g-connect">Otomatik aracı koruması</a> · Bağlı ajanlar için varsayılan olarak açıktır. İşareti kaldırmak otomatik kaydı ve adres kontrollerini duraklatır. Yeniden bağlanınca seçiminiz korunur.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/protection.png" title="Görseli aç"><img alt="Otomatik aracı koruması" decoding="async" height="1220" loading="lazy" src="../media/tr/protection.png" width="1544"/></a><figcaption>Otomatik aracı koruması</figcaption></figure></div>
 <p><a href="#replay">Yeniden oynat</a> · Tüm grupları karşılaştırın veya süreçleri uygulamaya göre gruplandırın. İki PID tek sohbete ait olabilir.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/replay.png" title="Görseli aç"><img alt="Yeniden oynat" decoding="async" height="1420" loading="lazy" src="../media/tr/replay.png" width="2360"/></a><figcaption>Yeniden oynat</figcaption></figure></div>
 <p><a href="#accessibility">Erişilebilirlik</a> · Renk görme profili veya tek renkli mod seçin. Şekilleri açın ve kontrastı artırın. Her uygulamanın ayarları ayrıdır.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/appearance.png" title="Görseli aç"><img alt="Erişilebilirlik" decoding="async" height="1220" loading="lazy" src="../media/tr/appearance.png" width="1544"/></a><figcaption>Erişilebilirlik</figcaption></figure></div>
 <h3 id="release--1">Yükle</h3>
 <p>Apple silikonu destekleyen Geliştirici Kimliği DMG'si ile macOS 14 veya sonraki sürümlerde çalıştırın. Kayıtları önce tamamlayın. Uygulama 0.24.2.1 sürümüne sahiptir. İndirme, otomatik güncellemeler için dört bileşenli sürüm 0.24.2.1'i kullanır. İndirme klasöründe görüntüyü, yanındaki kontrol dosyasıyla doğrulayın.</p>
 <div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.24.2.1-arm64-DeveloperID.dmg.sha256
 </code></pre></div>
 <p>Yükleme sonrası boş alan ve snapshot kapsamını kontrol edin. Bir aktivite log'u yalnızca bir dosyayı geri yükleyemez.</p>
+<div class="screens"><figure><a class="shot" href="../media/tr/updates.png" title="Görseli aç"><img alt="AI Integrity Guard → Güncelleme aranıyor…" decoding="async" height="872" loading="lazy" src="../media/tr/updates.png" width="1020"/></a><figcaption>AI Integrity Guard → Güncelleme aranıyor…</figcaption></figure></div>
 </div>
         <footer><a href="#cancel"><small>Önceki</small><span>Çalışan bir görevi kontrol edin</span></a><span></span></footer></article></main>
 <aside><section><h2 id="toc-title" data-here="Bu sayfada" data-tasks="Sık yapılan işlemler">Sık yapılan işlemler</h2><div id="toc"><a href="#install">Yükle ve kapsamı kontrol et</a><a href="#moonpost">Yolunu koru, yakıt değişikliğini geri al</a><a href="#connected">Veil ile eşleştirin</a><a href="#terminal">Terminal ve MCP</a><a href="#limits">Yüksek güvenliğe sahip bir sistemde geri alma işlemi yapmadan önce dikkatli olunması gerekir</a></div></section>
