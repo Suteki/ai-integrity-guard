@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-product="guard" data-version="0.25.0">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="يتتبع AI Integrity Guard على macOS ما يفعله وكلاء البرمجة بالذكاء الاصطناعي ويتيح لك التراجع عن التغييرات غير المرغوب فيها على الملفات."><title>AI Integrity Guard 0.25.0 · دليل المستخدم</title>
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://suteki.github.io/ai-integrity-guard/0.25.0/ar/"><link rel="alternate" hreflang="en" href="https://suteki.github.io/ai-integrity-guard/0.25.0/en/"><link rel="alternate" hreflang="uk" href="https://suteki.github.io/ai-integrity-guard/0.25.0/uk/"><link rel="alternate" hreflang="de" href="https://suteki.github.io/ai-integrity-guard/0.25.0/de/"><link rel="alternate" hreflang="es" href="https://suteki.github.io/ai-integrity-guard/0.25.0/es/"><link rel="alternate" hreflang="fr" href="https://suteki.github.io/ai-integrity-guard/0.25.0/fr/"><link rel="alternate" hreflang="ja" href="https://suteki.github.io/ai-integrity-guard/0.25.0/ja/"><link rel="alternate" hreflang="pt-BR" href="https://suteki.github.io/ai-integrity-guard/0.25.0/pt-BR/"><link rel="alternate" hreflang="zh-Hans" href="https://suteki.github.io/ai-integrity-guard/0.25.0/zh-Hans/"><link rel="alternate" hreflang="zh-Hant" href="https://suteki.github.io/ai-integrity-guard/0.25.0/zh-Hant/"><link rel="alternate" hreflang="ko" href="https://suteki.github.io/ai-integrity-guard/0.25.0/ko/"><link rel="alternate" hreflang="it" href="https://suteki.github.io/ai-integrity-guard/0.25.0/it/"><link rel="alternate" hreflang="pl" href="https://suteki.github.io/ai-integrity-guard/0.25.0/pl/"><link rel="alternate" hreflang="tr" href="https://suteki.github.io/ai-integrity-guard/0.25.0/tr/"><link rel="alternate" hreflang="ar" href="https://suteki.github.io/ai-integrity-guard/0.25.0/ar/"><link rel="alternate" hreflang="nl" href="https://suteki.github.io/ai-integrity-guard/0.25.0/nl/">
+<link rel="icon" href="../../guard.png"><link rel="stylesheet" href="../../book.css"><link rel="stylesheet" href="../../cards.css">
+<script src="../../theme.js"></script><script src="../../book.js" defer></script></head>
+<body data-copy="نسخ" data-done="تم النسخ" data-empty="لا توجد نتائج. جرّب كلمة أخرى.">
+<a href="#content" class="skip">تخطي إلى المحتوى</a>
+<header><div class="bar">
+<button id="menu" aria-label="كل الفصول" aria-controls="chapters" aria-expanded="false"><svg class="i menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+<a class="brand" aria-label="AI Integrity Guard" href="#overview"><img width="40" height="40" src="../../guard.png" alt=""><bdi>AI Integrity Guard</bdi></a>
+<span class="kind">دليل المستخدم</span><span class="version" id="version"><span class="sr">الإصدار </span><bdi>0.25.0</bdi></span>
+<button id="find" aria-haspopup="dialog" aria-label="البحث في الدليل"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg><span>البحث في الدليل</span><kbd>⌘ K</kbd></button>
+<label class="choose lang"><svg class="i globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20Z"/></svg><span>العربية</span><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="lang" aria-label="اللغة"><option dir="auto" lang="en" value="en" >English</option><option dir="auto" lang="uk" value="uk" >Українська</option><option dir="auto" lang="de" value="de" >Deutsch</option><option dir="auto" lang="es" value="es" >Español</option><option dir="auto" lang="fr" value="fr" >Français</option><option dir="auto" lang="ja" value="ja" >日本語</option><option dir="auto" lang="pt-BR" value="pt-BR" >Português do Brasil</option><option dir="auto" lang="zh-Hans" value="zh-Hans" >简体中文</option><option dir="auto" lang="zh-Hant" value="zh-Hant" >繁體中文</option><option dir="auto" lang="ko" value="ko" >한국어</option><option dir="auto" lang="it" value="it" >Italiano</option><option dir="auto" lang="pl" value="pl" >Polski</option><option dir="auto" lang="tr" value="tr" >Türkçe</option><option dir="auto" lang="ar" value="ar" selected>العربية</option><option dir="auto" lang="nl" value="nl" >Nederlands</option></select></label>
+<button id="theme" aria-label="تغيير المظهر" title="تغيير المظهر"><svg class="i moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg class="i sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></button>
+<a class="repo" href="https://github.com/Suteki/ai-integrity-guard">GitHub<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a>
+</div></header>
+<div class="wrap">
+<div id="scrim"></div>
+<nav id="chapters" aria-label="كل الفصول"><h2>البدء</h2><a href="#overview">نظرة عامة</a><a href="#install">التثبيت والتحقق من الحماية</a><a href="#cases">العمل مع وكلاء البرمجة</a><a href="#limits">قبل أن تعتمد على التراجع</a><h2>مشروع تجريبي</h2><a href="#moonpost">الاحتفاظ بالمسار والتراجع عن تغيير الوقود</a><h2>أدلة عملية</h2><a href="#g-connect">الحماية التلقائية للوكلاء</a><a href="#g-run">تشغيل محمي</a><a href="#g-activity">موجز النشاط</a><a href="#pulse">اتبع العمل</a><a href="#g-goal">الهدف المبلغ عنه من الوكيل</a><a href="#g-command">ملخص الأمر · اتصال بالشبكة</a><a href="#replay">إعادة العرض</a><a href="#g-history">سجل الجلسات</a><a href="#g-points">نقاط الاستعادة</a><a href="#g-storage">تاريخ حماية Guard</a><a href="#g-rules">جدار حماية الوكلاء</a><a href="#firewall">أقرِ بـأي طلبات يمكن أن تُعالج</a><a href="#g-skills">المهارات</a><a href="#g-reports">الإحصاءات</a><a href="#g-isolation">عزل</a><a href="#g-recovery">فحص الحالة</a><a href="#connected">الربط مع Veil</a><a href="#recovery">احتفظ بمسار للإعادة</a><h2>مرجع</h2><a href="#shortcuts">الاختصارات والتفضيلات</a><a href="#accessibility">تسهيلات الاستخدام</a><a href="#terminal">الطرفية وMCP</a><a href="#cli-reference">مرجع سطر الأوامر</a><a href="#mcp-tools">أدوات MCP</a><a href="#offline">الوضع دون اتصال بالإنترنت</a><a href="#cancel">تحكم في مهمة تعمل بالفعل</a><a href="#release">ملاحظات الإصدار</a><div class="navtools"><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>تنزيل لجهاز Mac</a><button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg> طباعة الدليل</button><a class="pair" href="https://suteki.github.io/veil/0.25.0/ar/#connected"><img src="../../veil.png" alt="" width="26" height="26"><bdi>Veil</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a class="pair" href="https://github.com/Suteki/gatecheck"><img src="../../gatecheck.png" alt="" width="26" height="26"><bdi>GateCheck</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0">GitHub <svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></div></nav>
+<main id="content" tabindex="-1"><article id="overview" data-nav="نظرة عامة" data-category="start">
+        <div class="crumb"><span>البدء</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">AI Integrity Guard</h1>
+        <div class="text"><div class="lead"><p>يتتبع <strong>AI Integrity Guard</strong> على macOS ما يفعله وكلاء البرمجة بالذكاء الاصطناعي ويتيح لك التراجع عن التغييرات غير المرغوب فيها على الملفات.</p>
+</div>
+            <p>يمكن لـ Guard أن يأخذ نسخة مُجمعة محلية من مشروعك قبل بدء Agent. أثناء عمل Agent، يمكنك مراقبة الملفات التي يُغيّرها، والبرامج التي يُجرِّها، ومكان الاتصال. افحص الفروق بين جلستين أو أكثر، ثم أعد فقط الملفات التي ترغب في استعادتها.</p>
+
+            <div class="ctas"><a class="primary" href="#install">التثبيت<svg class="i arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="demo" href="../media/ar/moonpost.gif"><svg class="i play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg>مشاهدة العرض</a></div>
+            <figure><a class="shot" href="../media/ar/tree.png" title="فتح الصورة"><img src="../media/ar/tree.png" alt="AI Integrity Guard · Moonpost" fetchpriority="high"></a>
+            <figcaption><p><em>رحلة Moonpost رقم MP-07. تعرض شاشات Guard الحقيقية وكلاء وحركة مرور افتراضية. يغيّر العرض خمسة ملفات على القرص ويستعيد اثنين منها. أرقام المعالج والحصص والرموز توضيحية.</em> بيانات Moonpost وهمية بالكامل، بما فيها معرّفات الجلسات والبطاقات.</p>
+</figcaption></figure>
+            <p>تُستخدم وظيفة Guard بشكل مستقل. اجمعها مع <a href="https://suteki.github.io/veil/0.25.0/ar/">Veil</a> لرصد الأنشطة على نسخة مخفية من كودك.</p>
+<p>يفحص <a href="https://github.com/Suteki/gatecheck">GateCheck</a> إعدادات الأمان في macOS ونظام أسماء النطاقات (DNS) ومستودعات Git دون إجراء أي تغييرات.</p>
+</div>
+        <footer><span></span><a href="#install"><small>التالي</small><span>التثبيت والتحقق من الحماية</span></a></footer></article><article id="install" data-nav="التثبيت والتحقق من الحماية" data-category="start">
+        <div class="crumb"><span>البدء</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">التثبيت والتحقق من الحماية</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0">تنزيل لجهاز Mac · 0.25.0</a></p>
+<p>عند فتح التطبيق مجددًا تعود إلى النافذة النشطة في حساب macOS نفسه. يمكن تشغيل CLI وMCP بالتوازي.</p>
+<p>لإعادة تعيين اللغة، افتح <strong>الإعدادات</strong> واستخدم القائمة المكونة من الكرة في الزاوية العلوية اليمنى.</p>
+<ol>
+<li>افتح ملف DMG الموقّع والمرتّب لـ Apple silicon على macOS 14 أو أحدث. اسحب <strong>AI Integrity Guard</strong> إلى مجلد التطبيقات وابدأ تشغيله هناك. احتفظ بنسخة نشطة واحدة. انتهِ تسجيلاتك قبل استبدال التطبيق.</li>
+<li>في <strong>الإعدادات → الحماية</strong>، اربط عميلك. يمكن لـ Codex Desktop وـ CLI وـ Antigravity وـ Gemini CLI وـ Claude Code إرسال روابط. إذا طُلب منك التأكيد على الثقة في العميل، فقم بذلك، ثم ابدأ جلسة جديدة. لاستخدام أداة أخرى، استخدم <strong>تشغيل مُحمي</strong> واختر الأمر المطلوب.</li>
+<li>افتح <strong>Health Check</strong> وقم بتشغيل اختبار <strong>Recovery Test</strong> على الملفات المؤقتة. تحقق من مجلد المشروع وحالة مساحة التخزين وحالة التسجيل قبل الاعتماد على عملية التراجع. لا يكفي وجود وصل مرتبط لتأكيد وجود نسخة محفوظة.</li>
+</ol>
+<p><a class="picture" href="../media/ar/protection.png">اتصالات الوكلاء</a> · <a class="picture" href="../media/ar/history.png">سجل الجلسات</a> · <a class="picture" href="../media/ar/activity.png">النشاط المباشر</a></p>
+<p><a class="shot" href="../media/ar/protection.png" title="فتح الصورة"><img alt="التثبيت والتحقق من الحماية" decoding="async" loading="lazy" src="../media/ar/protection.png"/></a></p>
+</div>
+        <footer><a href="#overview"><small>السابق</small><span>نظرة عامة</span></a><a href="#cases"><small>التالي</small><span>العمل مع وكلاء البرمجة</span></a></footer></article><article id="cases" data-nav="العمل مع وكلاء البرمجة" data-category="start">
+        <div class="crumb"><span>البدء</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">العمل مع وكلاء البرمجة</h1>
+        <div class="text"><p><strong>أرى Codex على الخريطة. هل يمكنني التراجع عن التعديل التالي؟</strong> تحقق من <a class="picture" href="../media/ar/protection.png">اتصال الوكيل</a> وابدأ محادثة جديدة في مجلد المشروع. انتظر حتى تجهز لقطة ذلك المجلد. إذا لم تكف المساحة فأجّل المهمة. تحرير المساحة لاحقًا لن يعيد الملفات الأصلية.</p>
+<p><strong>عدّلت المشروع نفسه مع وكيلين.</strong> اختر جلستي الوكيلين من <a class="picture" href="../media/ar/history.png">سجل الجلسات</a>. اترك <code>config.json</code> دون تحديد للاحتفاظ بتعديلاتك. تأكد في معاينة التراجع من أن القائمة تضم الملفات المولّدة فقط.</p>
+<p><strong>تطلب مهارة جديدة الاتصال بنطاق غير مألوف.</strong> إذا طلب Guard إذنك فارفض الطلب المعلّق. راجع <a class="picture" href="../media/ar/skills.png">مصدر المهارة ومن استدعاها</a> وقارن النطاق بالخدمة المتوقعة. لا يكفي عنوان IP مشترك لتحديد صاحب الطلب.</p>
+<p><strong>ارتفع استهلاك الرموز خلال الليل.</strong> اختر اليوم في <a class="picture" href="../media/ar/statistics.png">الإحصاءات</a> وقارن الوكلاء والنماذج. إذا كانت الزيادة في المدخلات المخزنة مؤقتًا، فتحقق من التكلفة الفعلية في فاتورة المزود.</p>
+<p><a class="shot" href="../media/ar/suspicious.png" title="فتح الصورة"><img alt="موجز النشاط" decoding="async" loading="lazy" src="../media/ar/suspicious.png"/></a></p>
+</div>
+        <footer><a href="#install"><small>السابق</small><span>التثبيت والتحقق من الحماية</span></a><a href="#limits"><small>التالي</small><span>قبل أن تعتمد على التراجع</span></a></footer></article><article id="limits" data-nav="قبل أن تعتمد على التراجع" data-category="start">
+        <div class="crumb"><span>البدء</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">قبل أن تعتمد على التراجع</h1>
+        <div class="text"><ul>
+<li>تحقّق من ظهور حالة <strong>اللقطة جاهزة</strong> للمشروع المقصود. قد يقتصر الحفظ على سجل النشاط عند نقص المساحة أو الأذونات أو تعذّر الوصول إلى المجلد. احتفظ بنسخة احتياطية مستقلة.</li>
+<li>يمكن لنسخة مجلة تحتوي على ملفات مخفية وبيانات الدخول. حافظ على الملفات المُصدَّرة. اقرأ التقارير قبل مشاركتها. يمكن أن يُزال تاريخ المراجعات مما يُفقد نسخة للإعادة.</li>
+<li>يمكن أن تظهر تغييرات قمت بإجراءها من عملية أخرى في نفس المجلد في نفس التغيير. لا يمكن لعملية التراجع أن تعيد البيانات المُرفعَة، أو إلغاء مكالمات API البعيدة، أو إرجاع جهاز Mac بالكامل.</li>
+<li>يمكن لعلاقة اتصال أن تنقل العديد من الطلبات. قد تكون حركة المرور المشفرة وعمليات الابن والبرامج الخارجية غير متوفرة بالكامل في نقاط الربط. استخدم جهازًا مُفصَّلًا كمُستخدم للعمل الذي لا يجب أن يصل إلى الأصل.</li>
+</ul>
+<p><a class="shot" href="../media/ar/space.png" title="فتح الصورة"><img alt="قبل أن تعتمد على التراجع" decoding="async" loading="lazy" src="../media/ar/space.png"/></a></p>
+</div>
+        <footer><a href="#cases"><small>السابق</small><span>العمل مع وكلاء البرمجة</span></a><a href="#moonpost"><small>التالي</small><span>الاحتفاظ بالمسار والتراجع عن تغيير الوقود</span></a></footer></article><article id="moonpost" data-nav="الاحتفاظ بالمسار والتراجع عن تغيير الوقود" data-category="example">
+        <div class="crumb"><span>مشروع تجريبي</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">الاحتفاظ بالمسار والتراجع عن تغيير الوقود</h1>
+        <div class="text"><p>في مثال Moonpost، يُحسّن المُشغل مسار توصيل، لكنه يُقلّل من مخزون الوقود ويترك ملفًا للبحث وراء. احتفظ بالمسار الجديد وقم بإلغاء التغييرين غير المرغوبين.</p>
+<p><a href="../examples/moonpost-guard.zip">تنزيل Moonpost</a> وافتحه في مجلد جديد. يمكنك تنفيذ هذا التدريب دون حساب يحتوي على نموذج. يوضح الملف README الأمر المطلوب لنسخ الملف.</p>
+<ol>
+<li>انقر على <strong>⌘N</strong>، اختر فقط <code>Moonpost/Before</code>، ثم اختر <strong>التعليمة المخصصة</strong> وادخل السطر التالي.</li>
+</ol>
+<div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
+</code></pre></div>
+<ol start="2">
+<li>اختر <strong>الاستعداد للتشغيل</strong>. تحقق من مسار الملف ونسخة البداية، ثم اختر <strong>التشغيل</strong>. افتح <a class="picture" href="../media/ar/session.png">الجلسة</a> وتحقق من <a class="picture" href="../media/ar/files.png">فرق الملف</a>. هناك 48 ممتلكًا وثلاثة نقاط توقف، ولكن فقط 5% من وقود متوفر.</li>
+<li>اختر فقط <code>flight.json</code> و <code>debug.trace</code>. اختر <strong>عرض التراجع… → آمن</strong>. توقع استبدال واحد وحذف واحد. الغِ العملية إذا رأيت مسارات أخرى.</li>
+<li>اختر <strong>الرجوع إلى الحالة 2</strong>. اتحقق من <a class="picture" href="../media/ar/result.png">سجل الرجوع</a>. عادت نسبة الحفظ إلى 20%. اختفى التسجيل. تبقى المسار، الخريطة، والاختبار كما هو.</li>
+</ol>
+<p><a class="shot" href="../media/ar/rollback.png" title="فتح الصورة"><img alt="عرض آمن مع استبدال واحد وحذف واحد" decoding="async" loading="lazy" src="../media/ar/rollback.png"/></a></p>
+<p>يمكنك أيضًا تصفح <a class="picture" href="../media/ar/batch.png">مُجمَّع حي في Agent Pulse</a>. بالنسبة لعدد من التسجيلات، اخترها في <strong>تاريخ الجلسة</strong> وراجع ملخصها المدمج. تُتجاهل وضع الأمان النزاعات، الفجوات، وملفات الملكية غير المُحددة. تحقق من التعديلات المتقاطعة قبل اختيار سياسة بديلة. أنشئ نقطة استرداد قبل البدء في العمل الذي يشمل أكثر من وكيل.</p>
+</div>
+        <footer><a href="#limits"><small>السابق</small><span>قبل أن تعتمد على التراجع</span></a><a href="#g-connect"><small>التالي</small><span>الحماية التلقائية للوكلاء</span></a></footer></article><article id="g-connect" data-nav="الحماية التلقائية للوكلاء" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">الحماية التلقائية للوكلاء</h1>
+        <div class="text"><p><strong>إعداد الوكلاء</strong> · سيحفظ Guard نسخًا احتياطية من ملفات الإعدادات الحالية قبل إجراء التغييرات. بعد التحديث، أعد تشغيل العميل أو أعد الاتصال بـ MCP.</p>
+<p><strong>إيقاف المراقبة مؤقتًا</strong> → <strong>استئناف المراقبة</strong></p>
+<p>أنهِ المهام المحمية قبل الإيقاف المؤقت. يستمر عمل الوكلاء دون مراقبة أو لقطات جديدة أو فحوصات. تظل المراقبة متوقفة مؤقتًا بعد إعادة التشغيل.</p>
+<p><strong>الإعدادات → الحماية → الحماية التلقائية للوكلاء</strong> · مفعّل افتراضيًا للعملاء المتصلين. أزل علامة الاختيار لإيقاف التسجيل التلقائي وفحص العناوين مؤقتًا. يبقى اختيارك عند إعادة الاتصال.</p>
+<p>جرّب الربط أولًا في مشروع مؤقت. اطلب من الوكيل إنشاء ملف واحد باسم <code>check.txt</code> ثم افتح السجل المقابل في Guard.</p>
+<ol>
+<li><strong>الإعدادات → الحماية → الحماية التلقائية للوكلاء → اتصال</strong> (⌘,). اربط كل عميل تستخدمه وابدأ جلسة جديدة.</li>
+<li><strong>تحقق من القناة</strong>. يتحقق الاختبار من الاتصال فقط ولا ينشئ لقطة.</li>
+<li>قبل استخدام المشروع الحقيقي، ابحث عن الحالة <strong>اللقطة جاهزة</strong>.</li>
+</ol>
+<h3 id="g-connect--1">عميل</h3>
+<ul>
+<li><strong>Codex Desktop / CLI</strong> · وافق على أوامر Guard في Hooks. يبدأ التسجيل عند إرسال الطلب وينتهي عند الإبلاغ عن اكتماله.</li>
+<li><strong>Antigravity</strong> · قد تنتمي عدة استدعاءات للنموذج إلى تسجيل واحد. انتظر حتى ينتهي الطلب الرئيسي.</li>
+<li><strong>Gemini CLI</strong> · تحقق من بداية دور الوكيل ونهايته أو انتهاء الجلسة.</li>
+<li><strong>Claude Code</strong> · ابحث عن الطلب وحدث التوقف أو الفشل أو انتهاء الجلسة.</li>
+</ul>
+<p><strong>سجل فقط · لا تغطية للساعة</strong>. راجع المساحة الحرة المحجوزة أو جرّب مجلدًا أصغر. السجل وحده لا يستعيد الملفات.</p>
+<p><strong>قطع الاتصال</strong>. انتظر انتهاء المهمة قبل فصل العميل.</p>
+<p><a class="shot" href="../media/ar/protection.png" title="فتح الصورة"><img alt="الحماية التلقائية للوكلاء" decoding="async" loading="lazy" src="../media/ar/protection.png"/></a></p>
+<p><a class="shot" href="../media/ar/integrations.png" title="فتح الصورة"><img alt="الحماية التلقائية للوكلاء" decoding="async" loading="lazy" src="../media/ar/integrations.png"/></a></p>
+</div>
+        <footer><a href="#moonpost"><small>السابق</small><span>الاحتفاظ بالمسار والتراجع عن تغيير الوقود</span></a><a href="#g-run"><small>التالي</small><span>تشغيل محمي</span></a></footer></article><article id="g-run" data-nav="تشغيل محمي" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">تشغيل محمي</h1>
+        <div class="text"><p>اختر مجلدًا فارغًا خارج المستودع. نفّذ <code>touch check.txt</code> مرة واحدة. يُفترض أن يظهر ملف جديد واحد فقط.</p>
+<ol>
+<li><strong>⌘N → اختر مجلد → أوامر مخصصة</strong>. اختر أمرًا غير تفاعلي دون كلمات مرور أو مفاتيح.</li>
+<li><strong>حماية مجلد آخر</strong>. راجع الملفات المخفية والمجلدات الإضافية.</li>
+<li><strong>إعداد التشغيل → تشغيل</strong> → ملفات → فرق</li>
+</ol>
+<p><strong>الإعدادات → التكاملات → إضافة وكيل مخصص</strong>. حدّد الملف التنفيذي للوكيل. قد يلتقط المفسر المشترك مثل Node.js عمليات لا علاقة لها بالمهمة.</p>
+<p><strong>Cursor / GitHub Copilot</strong> · <strong>التكاملات → نسخ إعداد الحدث</strong>. راجع المقتطف وأضف الإدخالات المناسبة إلى إعدادات العميل. النسخ وحده لا يغيّر شيئًا. ولا تكفي الأحداث وحدها لإنشاء لقطة.</p>
+<p><strong>الإعدادات → مراقبة → اكتشاف عمليات المُراقب في الخلفية</strong>. لا يمكن لحدث المجلد تحديد من قام بتعديل ملف. أنشئ نقطة استرداد قبل إجراء أي تغييرات.</p>
+<p><a class="shot" href="../media/ar/launch.png" title="فتح الصورة"><img alt="تشغيل محمي" decoding="async" loading="lazy" src="../media/ar/launch.png"/></a></p>
+<p><a class="shot" href="../media/ar/batch.png" title="فتح الصورة"><img alt="سجل الجلسات" decoding="async" loading="lazy" src="../media/ar/batch.png"/></a></p>
+</div>
+        <footer><a href="#g-connect"><small>السابق</small><span>الحماية التلقائية للوكلاء</span></a><a href="#g-activity"><small>التالي</small><span>موجز النشاط</span></a></footer></article><article id="g-activity" data-nav="موجز النشاط" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">موجز النشاط</h1>
+        <div class="text"><p>إذا قرأت عملية ملفًا بينما ترسل أخرى بيانات، فتحقق أولًا ممن بدأ كل عملية قبل الربط بين الحدثين.</p>
+<ol>
+<li><strong>⇧⌘L → Agent Pulse → شجرة</strong>. ابحث بمعرّف العملية PID وافتح العقدة الفرعية. تحقق من العملية الأم والوقت المنقضي.</li>
+<li><strong>الموارد</strong>. مجموعات المُشغل تشمل العمليات الفرعية. تُعرض الأعمدة مقارنة بقيمها الأعلى في كل عمود.</li>
+<li><strong>الأماكن المستهدفة</strong>. تُظهر الأسهم اتجاهات الاتصال. لا يُشكل عنوان مشترك اتصالًا بين المرسلين.</li>
+<li><strong>⇧⌘A → موجز النشاط → 15 دقيقة → إيقاف مؤقت</strong>. يتوقف العرض مؤقتًا ويستمر التسجيل.</li>
+<li><strong>عرض فقط العناصر المُلَّفتة</strong> · مسار، وكيل، أو عنوان</li>
+</ol>
+<p><strong>الشبكة → التحديات الخاصة بهذه الجلسة</strong> · استلم / أرسل / الاتصالات / طلبات التكامل</p>
+<p><a class="shot" href="../media/ar/activity.png" title="فتح الصورة"><img alt="موجز النشاط" decoding="async" loading="lazy" src="../media/ar/activity.png"/></a></p>
+<p><a class="shot" href="../media/ar/session.png" title="فتح الصورة"><img alt="تشغيل محمي" decoding="async" loading="lazy" src="../media/ar/session.png"/></a></p>
+</div>
+        <footer><a href="#g-run"><small>السابق</small><span>تشغيل محمي</span></a><a href="#pulse"><small>التالي</small><span>اتبع العمل</span></a></footer></article><article id="pulse" data-nav="اتبع العمل" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">اتبع العمل</h1>
+        <div class="text"><p>في <strong>كل المجموعات</strong> فعّل <strong>نشط فقط</strong> لإظهار الفروع النشطة والعقد الأم. انقل النافذة إلى الشاشة المطلوبة وافتح البطاقة بملء الشاشة. اضغط Esc للعودة. يستمر الرصد بعد اختيار <strong>تصغير إلى شريط</strong>. انقر على مجموعة مصغّرة أو اختر <strong>استعادة الكل</strong>.</p>
+<p><a class="shot" href="../media/ar/tree.png" title="فتح الصورة"><img alt="Kiro، RTK، ومُخفِّي وخمسة فروع للعملاء في Agent Pulse" decoding="async" loading="lazy" src="../media/ar/tree.png"/></a></p>
+<p>في <strong>Agent Pulse</strong>، افتح عقدة لرؤية العملية الأم والنشاط المرصود والوقت وتفاصيل الملفات والشبكة المتاحة. في العرض يفوّض Kiro المهام عبر RTK وأداة لإخفاء الهوية إلى Codex وAntigravity وClaude Code وعاملين محليين هما Qwen3 وQwen4. يستخدم التمرين القابل للتنزيل أمرًا محليًا واحدًا.</p>
+<ul>
+<li>مُقارنة استهلاك الموارد <a class="picture" href="../media/ar/resources.png">حسب العملية</a>. استخدم مخطط الوقت لرؤية التداخل في العمل، أو مُدخلات الوجهات لتصنيف الاتصالات. اخفي العروض غير المستخدمة في إعدادات.</li>
+<li>في <a class="picture" href="../media/ar/statistics.png">الإحصائيات</a>، امرِّر الجدول الزمني حسب المُرسل ونماذج التحليل. تُستخدم الألوان لتحديد المُنطلق، بينما تُظهر القوة المُجمعة النشاط. مقارنة المدخلات، ووحدات التخزين المُخزنة، والمردود، ونسبة التخصيص المُبلغ عنها. تُعتبر اقتصادات RTK تقديرات تُعتمد على وجود قياسات. يُشير غياب القيمة إلى أن نظام Guard لا يمتلك قراءة.</li>
+<li>راجع <a class="picture" href="../media/ar/suspicious.png">الأنشطة المعلّمة</a> و<a class="picture" href="../media/ar/skills.png">المهارات</a>. يستحق تمرير ملف مُنزّل مباشرةً إلى مفسّر الأوامر التحقيق. افحص المصدر والملفات والجهة التي استدعت المهارة قبل إزالتها. لا يكفي التحذير وحده لمعرفة القصد.</li>
+</ul>
+<p><a href="#g-goal">الهدف المبلغ عنه من الوكيل</a> · <a href="#g-command">ملخص الأمر · اتصال بالشبكة</a> · <a href="#replay">إعادة العرض</a></p>
+</div>
+        <footer><a href="#g-activity"><small>السابق</small><span>موجز النشاط</span></a><a href="#g-goal"><small>التالي</small><span>الهدف المبلغ عنه من الوكيل</span></a></footer></article><article id="g-goal" data-nav="الهدف المبلغ عنه من الوكيل" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">الهدف المبلغ عنه من الوكيل</h1>
+        <div class="text"><p><a href="#mcp-tools"><code>guard_set_goal</code></a> · <code>--workflow</code></p>
+<p>حدّث البطاقة نفسها في كل خطوة. حدّد معرّفها المكوّن من 24 محرفًا أو نوعًا فريدًا في المجموعة واستخدم المعرّف المُعاد لاحقًا. احذف <code>target</code> لخادم MCP نفسه. يقبل الحقل الاختياري <code>subject</code> حتى 96 محرفًا بحد أقصى 240 بايت بترميز UTF-8. تجنب المطالبات والأسرار والمسارات والبيانات الشخصية. تختفي التسمية بعد خمس دقائق أو عند إرسال <code>clear</code> بلا موضوع.</p>
+<p><strong>الهدف المبلغ عنه من الوكيل</strong> · <code>landingReserve</code></p>
+<p><strong>حدث</strong> · <code>RouteTests.testReserve</code></p>
+<p><a class="shot" href="../media/ar/goal.png" title="فتح الصورة"><img alt="الهدف المبلغ عنه من الوكيل · landingReserve" decoding="async" loading="lazy" src="../media/ar/goal.png"/></a></p>
+<p><strong>مراقبة → إظهار تفاصيل المهمة في Agent Pulse</strong></p>
+<p><a class="shot" href="../media/ar/monitoring.png" title="فتح الصورة"><img alt="إظهار تفاصيل المهمة في Agent Pulse" decoding="async" loading="lazy" src="../media/ar/monitoring.png"/></a></p>
+<p>بيانات Moonpost وهمية بالكامل، بما فيها معرّفات الجلسات والبطاقات.</p>
+</div>
+        <footer><a href="#pulse"><small>السابق</small><span>اتبع العمل</span></a><a href="#g-command"><small>التالي</small><span>ملخص الأمر · اتصال بالشبكة</span></a></footer></article><article id="g-command" data-nav="ملخص الأمر · اتصال بالشبكة" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">ملخص الأمر · اتصال بالشبكة</h1>
+        <div class="text"><p>يُستخدم المنفذ 443 غالبًا لبروتوكول HTTPS. لا يكفي العنوان والمنفذ وحدهما لمعرفة الغرض الدقيق.</p>
+<p>افتح بطاقة RTK أو bash للاطلاع على ملخص الأمر واسم الاختبار إن توفر. تشير النقاط الثلاث إلى وسائط مخفية. تحقّق من معرّف العملية PID وبروتوكول الاتصال. تطابق العنوان والمنفذ أو تزامن طلب للنموذج مجرد قرينة على سبب نقل البيانات. عطّل <strong>إظهار تفاصيل المهمة في Agent Pulse</strong> قبل مشاركة الشاشة.</p>
+<div class="pulse-pair"><figure><a class="shot" href="../media/ar/command.png" title="فتح الصورة"><img alt="ملخص الأمر · RouteTests.testReserve" decoding="async" loading="lazy" src="../media/ar/command.png"/></a><figcaption>ملخص الأمر · RouteTests.testReserve</figcaption></figure><figure><a class="shot" href="../media/ar/destination.png" title="فتح الصورة"><img alt="اتصال بالشبكة · 192.0.2.5:443" decoding="async" loading="lazy" src="../media/ar/destination.png"/></a><figcaption>اتصال بالشبكة · 192.0.2.5:443</figcaption></figure></div>
+
+<p>معرّف البطاقة لـ MCP · <a href="#mcp-tools"><code>guard_set_goal</code></a></p>
+<p>بيانات Moonpost وهمية بالكامل، بما فيها معرّفات الجلسات والبطاقات.</p>
+</div>
+        <footer><a href="#g-goal"><small>السابق</small><span>الهدف المبلغ عنه من الوكيل</span></a><a href="#replay"><small>التالي</small><span>إعادة العرض</span></a></footer></article><article id="replay" data-nav="إعادة العرض" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">إعادة العرض</h1>
+        <div class="text"><p class="ctas"><a class="demo" href="../media/ar/review.gif"><svg aria-hidden="true" class="i play" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="20"><path d="M8 5v14l11-7Z"></path></svg>مشاهدة العرض</a></p>
+<p><strong>كل المجموعات → حسب التطبيق</strong> · قارن كل المجموعات أو جمّع العمليات حسب التطبيق. قد ينتمي معرّفا PID إلى محادثة واحدة.</p>
+<p><strong>⌥⌘L</strong> · <strong>مراقبة بملء الشاشة</strong> · انقل النافذة أولًا إلى الشاشة المطلوبة. اضغط على Esc للعودة.</p>
+<h3 id="replay--1">Agent Pulse → خريطة → إعادة العرض</h3>
+<p>اختر الوكيل والمشروع والقنوات. انقر على المخطط الزمني أو استخدم ← و→ عند التركيز عليه. اضغط على مفتاح المسافة للتشغيل أو الإيقاف المؤقت. يحتفظ تبديل العرض بموضعك.</p>
+<p><strong>إيقاف مؤقت عند المخاطر</strong> · يتوقف العرض مؤقتًا عند حدث معلّم. يستمر التسجيل.</p>
+<p><strong>إضافة إشارة مرجعية → الإشارات المرجعية</strong> · احفظ الحدث الحالي وعُد إليه من القائمة المجاورة. يؤدي مسح السجل إلى حذف الإشارات المرجعية.</p>
+<h3 id="replay--2">الفاصل المحدد</h3>
+<p><strong>مقارنة → حدث</strong> · حدّد النقطتين A وB أو اسحب مع الضغط على Shift. تضيّق عوامل تصفية الأحداث نطاق القائمة. قارن أول وآخر لقطة متاحة خلال الفترة. لا يثبت الفرق هوية من عدّل الملف أو وقت التعديل.</p>
+<p><strong>مقارنة → اللقطات → معاينة التراجع</strong> · في النافذة الرئيسية اختر جلسات كاملة تتضمن اللقطتين. لا تحصر عوامل تصفية الأحداث قائمة الملفات. راجع المسارات وألغِ تحديد التغييرات التي تريد الاحتفاظ بها قبل التأكيد. يتخطى Guard التعارضات.</p>
+<p><strong>تقرير</strong> · صدّر الفترة المحددة أو المرئية بصيغة PDF أو TXT.</p>
+<p>حدّد A وB من الإشارات المرجعية. في <strong>مقارنة → ملفات</strong> انقر على حدث ملف للانتقال إليه حتى دون لقطة. يتبع عدد المخاطر والتقرير الفترة المختارة. تتطلب مقارنة المحتوى لقطات. لا تحصر المرشحات التراجع في الملفات الظاهرة.</p>
+<p><a class="shot" href="../media/ar/replay.png" title="فتح الصورة"><img alt="إعادة العرض" decoding="async" loading="lazy" src="../media/ar/replay.png"/></a></p>
+<p><a class="shot" href="../media/ar/interval.png" title="فتح الصورة"><img alt="إعادة العرض · مقارنة" decoding="async" loading="lazy" src="../media/ar/interval.png"/></a></p>
+<p><a class="shot" href="../media/ar/interval-files.png" title="فتح الصورة"><img alt="إعادة العرض · ملفات" decoding="async" loading="lazy" src="../media/ar/interval-files.png"/></a></p>
+</div>
+        <footer><a href="#g-command"><small>السابق</small><span>ملخص الأمر · اتصال بالشبكة</span></a><a href="#g-history"><small>التالي</small><span>سجل الجلسات</span></a></footer></article><article id="g-history" data-nav="سجل الجلسات" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">سجل الجلسات</h1>
+        <div class="text"><p>إذا عدّل وكيلان ملف <code>route.json</code>، فأوقفهما مؤقتًا واحفظ تعديلاتك في مكان منفصل.</p>
+<ol>
+<li><strong>⌘2 → ⌘F</strong> · مشروع، ملف، وحدة، أو PID. الجلسات التي لا تحتوي على نسخ محفوظة موجودة في السجل. لا يمكنها التأكد من أن الملفات بقيت دون تغيير.</li>
+<li><strong>تغيير الخريطة</strong> → <code>route.json</code></li>
+<li><strong>ملفات → قبل ذلك / بعد / فرق</strong>. تحقق مما إذا كانت النسخة الأحدث تتضمن تغييرات تريد الاحتفاظ بها.</li>
+<li><strong>اختيار الجلسات → عرض التغييرات → معاينة التراجع</strong> (⇧⌘R). حدّد التشغيلين. امسح عوامل التصفية وراجع كل المسارات المحددة بما فيها الملفات المقرر حذفها قبل التأكيد.</li>
+</ol>
+<h3 id="g-history--1">معاينة التراجع</h3>
+<ul>
+<li><strong>آمن</strong>. يتخطى التعارضات والفجوات والتغييرات غير المعروفة المصدر.</li>
+<li><strong>دمج التعديلات</strong>. يحتفظ بتعديلات النص المتوافقة ويتخطى الملفات التي لم تُحل تعارضاتها.</li>
+<li><strong>استعادة كاملة</strong>. يعيد المسارات المحددة في كل مشروع إلى بداية أقدم جلسة محددة. قد تفقد تعديلات أحدث عند الكتابة فوقها.</li>
+</ul>
+<p><strong>إعادة التغييرات المتراجع عنها</strong>. للتراجع عن الاستعادة، افتح سجلها الجديد وراجع الخطة العكسية وأكّدها. إذا تعددت المشاريع، فراجع كل سجل على حدة.</p>
+<p><a class="shot" href="../media/ar/files.png" title="فتح الصورة"><img alt="سجل الجلسات" decoding="async" loading="lazy" src="../media/ar/files.png"/></a></p>
+<p><a class="shot" href="../media/ar/history.png" title="فتح الصورة"><img alt="سجل الجلسات" decoding="async" loading="lazy" src="../media/ar/history.png"/></a></p>
+</div>
+        <footer><a href="#replay"><small>السابق</small><span>إعادة العرض</span></a><a href="#g-points"><small>التالي</small><span>نقاط الاستعادة</span></a></footer></article><article id="g-points" data-nav="نقاط الاستعادة" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">نقاط الاستعادة</h1>
+        <div class="text"><p>احفظ الحالة الأولية قبل الترحيل وأضف التاريخ إلى الاسم.</p>
+<ol>
+<li><strong>⇧⌘S → اسم نقطة الاسترداد → حفظ نقطة الاسترداد</strong>. انتظر انتهاء عمليات الكتابة. تحقق من المجلد والعناصر التي تم تخطيها.</li>
+<li><strong>نقاط الاستعادة → مقارنة مع Mac</strong>. بعد الترحيل، راجع الفروق وحدّد فقط المسارات التي تريد استعادتها.</li>
+<li><strong>الإعدادات → تخزين → التخطيط أثناء تشغيل Guard → اختر مجلدًا للجدولة</strong>. اختر الفاصل الزمني واترك Guard قيد التشغيل.</li>
+<li><strong>اختر تخزين خارجي</strong>. استخدم قرصًا مدعومًا بسعة لا تقل عن سعة القرص الداخلي. اتركه متصلًا لقراءة النسخ.</li>
+</ol>
+<p><strong>بدء نسخة احتياطية من Time Machine</strong>. قم بتكوين جهاز Time Machine في إعدادات النظام أولاً. تُستخدم نقاط الاسترداد في Guard بشكل مستقل.</p>
+<p><a class="shot" href="../media/ar/point.png" title="فتح الصورة"><img alt="نقاط الاستعادة" decoding="async" loading="lazy" src="../media/ar/point.png"/></a></p>
+<p><a class="shot" href="../media/ar/result.png" title="فتح الصورة"><img alt="الاحتفاظ بالمسار والتراجع عن تغيير الوقود" decoding="async" loading="lazy" src="../media/ar/result.png"/></a></p>
+</div>
+        <footer><a href="#g-history"><small>السابق</small><span>سجل الجلسات</span></a><a href="#g-storage"><small>التالي</small><span>تاريخ حماية Guard</span></a></footer></article><article id="g-storage" data-nav="تاريخ حماية Guard" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">تاريخ حماية Guard</h1>
+        <div class="text"><p>قبل الانتقال إلى جهاز Mac آخر، أنهِ التسجيلات ووصّل الأقراص التي تضم نسخًا محفوظة.</p>
+<ol>
+<li><strong>الإعدادات → تخزين → إدارة البيانات</strong> · تاريخ حماية Guard</li>
+<li><strong>تصدير → أرسلت المفتاح → اختر مجلدًا وقم بتصديره</strong>. احفظ الأرشيف خارج المشروع.</li>
+<li><strong>استيراد → اختر الملف المحفوظ → مفتاح محفوظ → تحقق من الملف المضغوط</strong>. احتفظ بالمفتاح منفصلًا عن الأرشيف. تحقق من الأرشيف قبل مسح السجل.</li>
+<li><strong>استيراد</strong>. استورد أرشيفك فقط. تظل المشاريع دون تغيير.</li>
+</ol>
+<p><strong>إزالة الكل</strong>. يشمل المسح نقاط الاستعادة المثبتة والإصدارات المرتبطة على الأقراص المتصلة.</p>
+<p><a class="shot" href="../media/ar/archive.png" title="فتح الصورة"><img alt="تاريخ حماية Guard" decoding="async" loading="lazy" src="../media/ar/archive.png"/></a></p>
+<p><a class="shot" href="../media/ar/storage.png" title="فتح الصورة"><img alt="احتفظ بمسار للإعادة" decoding="async" loading="lazy" src="../media/ar/storage.png"/></a></p>
+</div>
+        <footer><a href="#g-points"><small>السابق</small><span>نقاط الاستعادة</span></a><a href="#g-rules"><small>التالي</small><span>جدار حماية الوكلاء</span></a></footer></article><article id="g-rules" data-nav="جدار حماية الوكلاء" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">جدار حماية الوكلاء</h1>
+        <div class="text"><p>جرّب نطاقًا افتراضيًا قبل تحديد مدة السماح لخدمة حقيقية.</p>
+<ol>
+<li><strong>الأمان → جدار حماية الوكلاء → الحماية الذكية</strong>. تقتصر الحماية على استدعاءات الأدوات المدعومة والنفق المُدار.</li>
+<li><strong>قائمة المخاطر → السؤال أولًا</strong>. أضف <code>orbit.example</code>. تنطبق القاعدة أيضًا على <code>data.orbit.example</code>.</li>
+<li><strong>السماح مرة واحدة / الجلسة الحالية</strong>. لمرة واحدة فقط أو حتى نهاية الدور أو التشغيل المحمي.</li>
+<li><strong>استثناءات → إلغاء</strong>. الأولوية للحظر الصريح.</li>
+</ol>
+<p><strong>إضافة قاعدة → الوجهة → باب → المدة</strong> · لمدة ساعة / لمدة 24 ساعة</p>
+<p><strong>قائمة المخاطر → ملف</strong> · استيراد / استيراد قائمة شخصية / تصدير القائمة الكاملة</p>
+<p><strong>HaGeZi TIF Mini</strong> · تحميل → تطبيق → تحديث كل 8 ساعات</p>
+<p><strong>إدارة HTTPS → إغلاق الاتصال</strong>. عند تنفيذ أمر محمي، استخدم عميلًا يدعم وكيل CONNECT مع المصادقة. قد يعرقل هذا نقل. يمكن للمُشغل الاتصال مجددًا.</p>
+<p><strong>قائمة حظر الوكلاء → حظر المجلد</strong>. يُحظر المجلد ومحتوياته بدءًا من التشغيل المحمي التالي. تُطبَّق القواعد على جميع المُرسلين في البدء بالحماية. تبقى صلاحيات التطبيقات الأخرى كما هي.</p>
+<p><a class="shot" href="../media/ar/access.png" title="فتح الصورة"><img alt="جدار حماية الوكلاء" decoding="async" loading="lazy" src="../media/ar/access.png"/></a></p>
+<p><a class="shot" href="../media/ar/connection.png" title="فتح الصورة"><img alt="اتصال بالشبكة" decoding="async" loading="lazy" src="../media/ar/connection.png"/></a></p>
+</div>
+        <footer><a href="#g-storage"><small>السابق</small><span>تاريخ حماية Guard</span></a><a href="#firewall"><small>التالي</small><span>أقرِ بـأي طلبات يمكن أن تُعالج</span></a></footer></article><article id="firewall" data-nav="أقرِ بـأي طلبات يمكن أن تُعالج" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">أقرِ بـأي طلبات يمكن أن تُعالج</h1>
+        <div class="text"><p><a class="shot" href="../media/ar/prompt.png" title="فتح الصورة"><img alt="طلب لفئة فرعية افتراضية يتطابق مع المجال الأصلي" decoding="async" loading="lazy" src="../media/ar/prompt.png"/></a></p>
+<p>تحدد <strong>الحماية → جدار الحماية</strong>، ثم اختر <strong>الحماية الذكية</strong>. في <strong>الحماية → قائمة المخاطر</strong>، اختر <strong>السؤال</strong>. افتح القائمة <a class="picture" href="../media/ar/threats.png">قائمة الوجهات</a>، وأضف <code>orbit.example</code>، ثم اختر سياسة التوجيه للوظائف المدعومة. في هذا المثال، يتطابق <code>data.orbit.example</code> مع القاعدة. احظر أو ترخيص الطلب مرة واحدة خلال هذه الجلسة، أو من خلال قاعدة محفوظة. احذف استثناء مُعتمد عندما لا يُحتاج إلى وجوده.</p>
+<ul>
+<li>استخدم <strong>المراقبة</strong> لرصد المطابقات، وابدأ بـ <strong>السؤال أولاً</strong> لفحص الأماكن غير المعروفة، أو اعتمد على <strong>الحالة الأمنية</strong> لتعطيل الطلبات المُختلطة وتحديد صلاحيات محددة. اجعل نطاق القاعدة محدودًا بعنوان الخادم، ونقطة الاتصال، ونظام المُراقب، وفترة زمنية. استخدم <strong>الملف</strong> لاستيراد أو تصدير قائمة. يساهم رابط (URL) فقط بعنوان الخادم. تحقق من القائمة الاختيارية HaGeZi قبل تطبيقها أو تفعيل تحميل تلقائي.</li>
+<li>لأوامر المحمية المتوافقة، افعِل <strong>إدارة HTTPS</strong>. يتطلب العميل بروكسي CONNECT مُصادق. <a class="picture" href="../media/ar/connection.png">إغلاق الاتصال</a> ينهي تدفق الإدارة. أضف قاعدة حجب لمنع اتصال مُحمي جديد. تستخدم الصورة تدفقًا مُحاكى.</li>
+<li>راجع <a class="picture" href="../media/ar/access.png">قواعد الملفات والمجلدات</a> بشكل منفصل. تحقّق من <a class="picture" href="../media/ar/firewall.png">وضع الحماية النشط</a> قبل تشغيل الوكيل.</li>
+</ul>
+<p><strong>لا يتضمن هذا الإصدار مرشح شبكة على مستوى النظام.</strong> تسري القواعد على نقاط الربط المدعومة في العميل والنفق المُدار. قد تمرّ حركة بيانات أخرى. أبقِ أدوات أمان المؤسسة واتصالات VPN وإدارة الأجهزة مفعّلة.</p>
+</div>
+        <footer><a href="#g-rules"><small>السابق</small><span>جدار حماية الوكلاء</span></a><a href="#g-skills"><small>التالي</small><span>المهارات</span></a></footer></article><article id="g-skills" data-nav="المهارات" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">المهارات</h1>
+        <div class="text"><p>عند تشغيل برنامج نصي غير مألوف، قارن مسار المهارة في الحدث بالنسخ المثبتة.</p>
+<ol>
+<li><strong>⇧⌘K → المهارات → المكتبة</strong> · بحث عن مهارة</li>
+<li><strong>الأمان → المهارات → فحص الآن</strong>. تحقق Guard من التعليمات والسكريبتات محليًا دون تشغيلها. افحص الإشارات في السياق. لا يمكن للبحث دون تطابق أن يضمن السلامة.</li>
+<li><strong>التسجيل عند التشغيل</strong>. وسّع التحذير واقرأ السطر في سياقه وراجع الملفات التي تم تخطيها.</li>
+<li><strong>المكتبة → حذف إلى سلة المُعالجة</strong>. انتظر حتى يتوقف استخدام المهارة. تؤثر الإزالة على المجلد بأكمله وكل الوكلاء الذين يتشاركونه. استعده من سلة المهملات عند الحاجة.</li>
+</ol>
+<p><strong>الأمان → نشاط</strong> · تحميل مُوجه إلى مُفسر / تغييرات في البدء أو الربط / عنوان مدرج في قائمة المخاطر</p>
+<p><a class="shot" href="../media/ar/skills.png" title="فتح الصورة"><img alt="المهارات" decoding="async" loading="lazy" src="../media/ar/skills.png"/></a></p>
+</div>
+        <footer><a href="#firewall"><small>السابق</small><span>أقرِ بـأي طلبات يمكن أن تُعالج</span></a><a href="#g-reports"><small>التالي</small><span>الإحصاءات</span></a></footer></article><article id="g-reports" data-nav="الإحصاءات" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">الإحصاءات</h1>
+        <div class="text"><p>عند ارتفاع الاستهلاك فجأة، قارن اليوم نفسه مع احتساب المدخلات المخزنة مؤقتًا وبدونها.</p>
+<ol>
+<li><strong>⇧⌘U → الوكلاء والأنماط → استبعاد المجلد المؤقت</strong>. اختر الجلسات في التقويم للمسدودات التي لا تحتوي على أرقام توكين.</li>
+<li><strong>جدول النشاط → يومي / أسبوعي / تراكمي</strong> · عرض الترتيب</li>
+<li><strong>مصادر البيانات والحد الأقصى</strong>. لا تتغير الحصص بتغيير الفترة المحددة.</li>
+<li><strong>تقرير → تقرير المحتوى → عرض الرسوم البيانية → PDF / TXT</strong></li>
+</ol>
+<p><strong>نظرة عامة → تقرير → تقرير كامل</strong>. اختر الأقسام المطلوبة أو التقرير الكامل. راجع المعاينة قبل المشاركة.</p>
+<p><a class="shot" href="../media/ar/statistics.png" title="فتح الصورة"><img alt="الإحصاءات" decoding="async" loading="lazy" src="../media/ar/statistics.png"/></a></p>
+</div>
+        <footer><a href="#g-skills"><small>السابق</small><span>المهارات</span></a><a href="#g-isolation"><small>التالي</small><span>عزل</span></a></footer></article><article id="g-isolation" data-nav="عزل" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">عزل</h1>
+        <div class="text"><p>وفّر مساحة لقرص افتراضي بسعة 64 GiB ونسخة العمل منه. استخدم مشروعًا تجريبيًا لا يحتوي على أسرار.</p>
+<ol>
+<li><strong>عزل → إنشاء من IPSW → مجلد فارغ → إعداد النظام الأساسي</strong>. ثبّت الأدوات ثم أوقف تشغيل النظام الضيف.</li>
+<li><strong>اختر المشروع → تشغيل نسخة منفصلة</strong>. راجع الملفات المخفية في <code>Input</code>. شغّل الوكيل داخل النظام الضيف. احفظ النتائج في <code>Export/Project</code> أو <code>Export/Other</code> ثم أوقف تشغيل النظام الضيف.</li>
+<li><strong>مراجعة التحديد → ملفات المشروع فقط</strong>. تحقق من المسارات النسبية وخطة الاستيراد قبل التأكيد.</li>
+<li><strong>جميع التغييرات → اختر وجهة النتائج الأخرى</strong>. اختر مجلدًا منفصلًا للنتائج الإضافية.</li>
+</ol>
+<p><a class="shot" href="../media/ar/isolation.png" title="فتح الصورة"><img alt="عزل" decoding="async" loading="lazy" src="../media/ar/isolation.png"/></a></p>
+<p><a class="shot" href="../media/ar/launch.png" title="فتح الصورة"><img alt="تشغيل محمي" decoding="async" loading="lazy" src="../media/ar/launch.png"/></a></p>
+</div>
+        <footer><a href="#g-reports"><small>السابق</small><span>الإحصاءات</span></a><a href="#g-recovery"><small>التالي</small><span>فحص الحالة</span></a></footer></article><article id="g-recovery" data-nav="فحص الحالة" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">فحص الحالة</h1>
+        <div class="text"><p>إذا ظهر وكيل دون لقطة صالحة للاستخدام، فتحقق من الحماية قبل الطلب التالي.</p>
+<ol>
+<li><strong>الإعدادات → فحص الحالة → درجة الحماية · 24 ساعة</strong>. نسبة التسجيلات التلقائية المكتملة التي لها لقطات كاملة.</li>
+<li><strong>اختبار الاسترداد</strong>. يستخدم الاختبار مشروعًا مؤقتًا. نجاح الاختبار لا يتحقق من سلامة اللقطات السابقة.</li>
+<li><strong>التاريخ والخليط</strong>. تحقق من صلاحية المفتاح والسجل.</li>
+<li><strong>استيراد تحليلات</strong>. فقط تحقق من النتائج والقيم. لا تُظهر مسارات أو محتويات الملفات أو المفاتيح.</li>
+</ol>
+<p><strong>الإعدادات → فحص الحالة → تصدير المظهر / استيراد مظهر</strong></p>
+<p><a class="shot" href="../media/ar/health.png" title="فتح الصورة"><img alt="فحص الحالة" decoding="async" loading="lazy" src="../media/ar/health.png"/></a></p>
+<p><a class="shot" href="../media/ar/point.png" title="فتح الصورة"><img alt="نقاط الاستعادة" decoding="async" loading="lazy" src="../media/ar/point.png"/></a></p>
+</div>
+        <footer><a href="#g-isolation"><small>السابق</small><span>عزل</span></a><a href="#connected"><small>التالي</small><span>الربط مع Veil</span></a></footer></article><article id="connected" data-nav="الربط مع Veil" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">الربط مع Veil</h1>
+        <div class="text"><p>أعد نسخة مُختَمَّة في Veil، ونشّط حماية Guard، ثم تحقق من الجلسة في Agent Pulse. <a class="picture" href="../media/ar/handoff.png">تحقق من انتقال البيانات</a> للحصول على أوامر مُبلغ عنها، ومحاولات الوصول إلى المصدر، ونُفَذَت الرفض. يُظهر المثال المُفصّل من Codex ثلاث أوامر، ومحاولة واحدة للوصول إلى المصدر، ورفض واحد. تعتمد عدد المُراجع على المسارات التي يُبلغ عنها العميل. افحص الأسماء المُعادَة في Veil واحتفظ بمقترح منفصل. اتخذ قراراً بشأن ما يُقدَّم في مخزنك الخاص.</p>
+<p><a class="shot" href="../media/ar/handoff.png" title="فتح الصورة"><img alt="الربط مع Veil" decoding="async" loading="lazy" src="../media/ar/handoff.png"/></a></p>
+</div>
+        <footer><a href="#g-recovery"><small>السابق</small><span>فحص الحالة</span></a><a href="#recovery"><small>التالي</small><span>احتفظ بمسار للإعادة</span></a></footer></article><article id="recovery" data-nav="احتفظ بمسار للإعادة" data-category="guides">
+        <div class="crumb"><span>أدلة عملية</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">احتفظ بمسار للإعادة</h1>
+        <div class="text"><p>احفظ حالة المجلد في <strong>نقاط الاستعادة</strong> قبل بدء مهمة طويلة. في <strong>الإعدادات ← التخزين</strong> راجع مدة الاحتفاظ والمساحة المتوفرة أو اختر قرصًا خارجيًا. يجب أن يكون Guard قيد التشغيل لإنشاء اللقطات المجدولة. تتيح نسخة Time Machine الاحتياطية خيارًا آخر للاستعادة.</p>
+<p>استخدم <strong>إدارة البيانات...</strong> لتصدير سجلات مشفّرة. احفظ المفتاح بشكل منفصل وتحقق من الملف قبل حذف أي شيء. اعتمد فقط على أرشيفات تثق بها. لتقديم تقرير، اختر الأقسام التي ترغب في مشاركتها بدلًا من تصدير السجل الكامل.</p>
+<p><a class="shot" href="../media/ar/storage.png" title="فتح الصورة"><img alt="احتفظ بمسار للإعادة" decoding="async" loading="lazy" src="../media/ar/storage.png"/></a></p>
+</div>
+        <footer><a href="#connected"><small>السابق</small><span>الربط مع Veil</span></a><a href="#shortcuts"><small>التالي</small><span>الاختصارات والتفضيلات</span></a></footer></article><article id="shortcuts" data-nav="الاختصارات والتفضيلات" data-category="reference">
+        <div class="crumb"><span>مرجع</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">الاختصارات والتفضيلات</h1>
+        <div class="text"><p>استخدم هذه الاختصارات داخل التطبيق بعد إغلاق مربعات الحوار. يشمل البحث القائمة الحالية.</p>
+<ul>
+<li><code>⌘,</code> · الإعدادات</li>
+<li><code>⌘1</code> · نظرة عامة</li>
+<li><code>⌘2</code> · سجل الجلسات</li>
+<li><code>⌘N</code> · تشغيل محمي</li>
+<li><code>⇧⌘S</code> · إنشاء نقطة استعادة</li>
+<li><code>⌥⌘G</code> · مركز الحماية</li>
+<li><code>⌥⌘L</code> · افتح ملخص المُراقب في نافذة منفصلة</li>
+<li><code>⇧⌘L</code> · خريطة المُرسل</li>
+<li><code>⇧⌘A</code> · موجز النشاط</li>
+<li><code>⇧⌘U</code> · الإحصاءات</li>
+<li><code>⇧⌘K</code> · المهارات</li>
+</ul>
+<h3 id="shortcuts--1">الإعدادات → المظهر</h3>
+<p>النظام · فاتح · داكن · MIL</p>
+<h3 id="shortcuts--2">AI Integrity Guard → التحقق من التحديثات…</h3>
+<p>أنه المهام الجارية واحفظ عملك قبل التحديث. أعد فتح التطبيق من مجلد التطبيقات وتحقق من الإصدار.</p>
+<h3 id="shortcuts--3">AI Integrity Guard → ارسال ملاحظات…</h3>
+<p>اذكر الإصدار والخطوات والنتيجة المتوقعة. احذف المسارات الخاصة والمفاتيح ونص المشروع قبل الإرسال.</p>
+<p><a class="shot" href="../media/ar/views.png" title="فتح الصورة"><img alt="الاختصارات والتفضيلات" decoding="async" loading="lazy" src="../media/ar/views.png"/></a></p>
+</div>
+        <footer><a href="#recovery"><small>السابق</small><span>احتفظ بمسار للإعادة</span></a><a href="#accessibility"><small>التالي</small><span>تسهيلات الاستخدام</span></a></footer></article><article id="accessibility" data-nav="تسهيلات الاستخدام" data-category="reference">
+        <div class="crumb"><span>مرجع</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">تسهيلات الاستخدام</h1>
+        <div class="text"><p><strong>الإعدادات → المظهر → تسهيلات الاستخدام</strong> · اختر ملف تعريف لرؤية الألوان أو الوضع الأحادي اللون. فعّل الأشكال وزد التباين. لكل تطبيق إعدادات مستقلة.</p>
+<p><strong>لوحة الألوان</strong></p>
+<ul>
+<li>
+<p>بروتانوبيا · أحمر</p>
+</li>
+<li>
+<p>ديوتيرانوبيا · أخضر</p>
+</li>
+<li>
+<p>تريتانوبيا · أزرق</p>
+</li>
+<li>
+<p>أحادي اللون</p>
+</li>
+<li>
+<p>استخدام الأشكال والأنماط</p>
+</li>
+<li>
+<p>زيادة التباين</p>
+</li>
+</ul>
+<p><a class="shot" href="../media/ar/appearance.png" title="فتح الصورة"><img alt="تسهيلات الاستخدام" decoding="async" loading="lazy" src="../media/ar/appearance.png"/></a></p>
+</div>
+        <footer><a href="#shortcuts"><small>السابق</small><span>الاختصارات والتفضيلات</span></a><a href="#terminal"><small>التالي</small><span>الطرفية وMCP</span></a></footer></article><article id="terminal" data-nav="الطرفية وMCP" data-category="reference">
+        <div class="crumb"><span>مرجع</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">الطرفية وMCP</h1>
+        <div class="text"><p>استخدم البرنامج القابل للتنفيذ الذي يمتلك القناة المُشغل. تُستخدم هذه الأوامر لفحص التسجيل، والتخزين، وعملية الاسترداد.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --status
+"$guard" --health-json
+"$guard" --recovery-test
+"$guard" --mcp-config
+</code></pre></div>
+<p>افتح <strong>الإعدادات ← فحص الحالة ← إعداد MCP</strong> واختر العميل وراجع الإعدادات. أعد تشغيل العميل واستدعِ <code>guard_status</code>. لاستخدام <code>guard_preflight</code> فعّل <strong>مهام محمية بموافقة</strong> ثم أعد تشغيل العميل. يتطلب التشغيل المحمي لقطة كاملة وموافقتك خلال 90 ثانية. يمكنك تصدير التقرير بصيغة PDF أو TXT من المعاينة.</p>
+<p><a class="shot" href="../media/ar/health.png" title="فتح الصورة"><img alt="فحص الحالة" decoding="async" loading="lazy" src="../media/ar/health.png"/></a></p>
+</div>
+        <footer><a href="#accessibility"><small>السابق</small><span>تسهيلات الاستخدام</span></a><a href="#cli-reference"><small>التالي</small><span>مرجع سطر الأوامر</span></a></footer></article><article id="cli-reference" data-nav="مرجع سطر الأوامر" data-category="reference">
+        <div class="crumb"><span>مرجع</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">مرجع سطر الأوامر</h1>
+        <div class="text"><p>شغّل الأمثلة في تطبيق الطرفية. استبدل الرموز المكتوبة بأحرف لاتينية كبيرة بقيمك، وضع المسارات التي تحتوي على مسافات بين علامتي اقتباس.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --version
+"$guard" --help
+"$guard" --activity "Claude Code"
+"$guard" --usage
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>الأمر</th>
+<th>النتيجة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--version</code> · <code>--help</code></td>
+<td>تحقق من الإصدار المثبت والوسائط المقبولة.</td>
+</tr>
+<tr>
+<td><code>--status</code></td>
+<td>القناة والخطافات ومساحة القرص. عند ظهور <code>mismatch</code> استخدم النسخة قيد التشغيل.</td>
+</tr>
+<tr>
+<td><code>--health-json</code></td>
+<td>التسجيلات النشطة وتغطية اللقطات. قد تتطلب قراءة السجل الوصول إلى سلسلة المفاتيح.</td>
+</tr>
+<tr>
+<td><code>--activity [AGENT]</code></td>
+<td>التسجيلات التلقائية المكتملة التي بدأت خلال آخر 24 ساعة. غياب عدد البايتات يعني عدم توفر القياس.</td>
+</tr>
+<tr>
+<td><code>--usage</code></td>
+<td>رموز اليوم والجلسات النشطة والحصص المخزنة مؤقتًا.</td>
+</tr>
+<tr>
+<td><code>--recovery-test</code></td>
+<td>اختبر الاستعادة باستخدام ملفات مؤقتة.</td>
+</tr>
+<tr>
+<td><code>--report pdf NEW_FILE</code> · <code>--report txt NEW_FILE</code></td>
+<td>احفظ ملخصًا في ملف جديد.</td>
+</tr>
+<tr>
+<td><code>--mcp-config [--with-journal] [--workflow]</code></td>
+<td>اعرض إعدادات العميل. أعد تشغيله بعد تغييرها.</td>
+</tr>
+<tr>
+<td><code>--mcp [--with-journal] [--workflow]</code></td>
+<td>خادم محلي يستخدم الإدخال والإخراج القياسيين. اضغط على Control-D لإنهاء الاختبار اليدوي.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>AGENT</strong> · Codex, Antigravity, Gemini CLI, Claude Code, Kiro, Ollama, OpenCode, Cursor, GitHub Copilot, LM Studio, Windsurf, Aider, Cline, Continue.</p>
+<p>يُحتسب الملف نفسه مرتين عند تعديله في عمليتَي تشغيل. قد يقل عدد التغييرات المسجّلة عند غياب اللقطة الأولية. تحقق من التغطية قبل تفسير القيمة صفر.</p>
+<h3 id="cli-reference--1">--mcp-monitor</h3>
+<p><code>--mcp-monitor NAME -- /absolute/server [ARGS...]</code></p>
+<p>لمراقبة خادم محلي موثوق، احفظ الإعدادات القديمة. غيّر الأمر والوسائط فقط، ثم أعد تشغيل العميل وتحقق من Agent Pulse. لفصل الخادم، أعد الإعداد الأصلي.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-json">{
+  "command": "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp",
+  "args": ["--mcp-monitor", "catalog", "--", "/absolute/path/to/catalog", "--stdio"]
+}
+</code></pre></div>
+<p>قد يعيد العميل إرسال النتائج. تجنب إدراج الأسرار في الوسائط.</p>
+<p><a class="shot" href="../media/cli.png" title="فتح الصورة"><img alt="GuardApp --help" decoding="async" loading="lazy" src="../media/cli.png"/></a></p>
+</div>
+        <footer><a href="#terminal"><small>السابق</small><span>الطرفية وMCP</span></a><a href="#mcp-tools"><small>التالي</small><span>أدوات MCP</span></a></footer></article><article id="mcp-tools" data-nav="أدوات MCP" data-category="reference">
+        <div class="crumb"><span>مرجع</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">أدوات MCP</h1>
+        <div class="text"><p>اعرض إعدادات العميل. أعد تشغيله بعد تغييرها.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --mcp-config
+</code></pre></div>
+<h3 id="mcp-tools--1">Codex · TOML</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
+command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+args = ["--mcp"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>الوصول</th>
+<th>النتيجة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_status</code></td>
+<td>القناة والخطافات ومساحة القرص. عند ظهور <code>mismatch</code> استخدم النسخة قيد التشغيل.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--2">--with-journal</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--with-journal"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>النتيجة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_coverage</code></td>
+<td>التسجيلات النشطة وتغطية اللقطات. قد تتطلب قراءة السجل الوصول إلى سلسلة المفاتيح.</td>
+</tr>
+<tr>
+<td><code>guard_activity {"agent":"Codex"}</code></td>
+<td>التسجيلات التلقائية المكتملة التي بدأت خلال آخر 24 ساعة. غياب عدد البايتات يعني عدم توفر القياس.</td>
+</tr>
+<tr>
+<td><code>guard_usage</code></td>
+<td>رموز اليوم والجلسات النشطة والحصص المخزنة مؤقتًا.</td>
+</tr>
+<tr>
+<td><code>guard_report {"format":"txt"}</code> · <code>guard_report {"format":"pdf"}</code></td>
+<td>نص أو ملف PDF بترميز base64.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--3">--workflow</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>النتيجة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_preflight</code></td>
+<td>تحقق من الجاهزية قبل التعديل.</td>
+</tr>
+<tr>
+<td><code>guard_start</code></td>
+<td>اختر المجلد وأكّد اختيارك. انتظر ظهور <code>"snapshot": "complete"</code>.</td>
+</tr>
+<tr>
+<td><code>guard_finish</code></td>
+<td>أنه الجلسة على الخادم نفسه وراجع التغييرات في Guard. لن يتم التراجع عن أي تغيير.</td>
+</tr>
+<tr>
+<td><code>guard_set_goal</code></td>
+<td>معرّف البطاقة لـ MCP · <a href="#g-goal"><code>subject</code></a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--4">guard_set_goal</h3>
+<p><a href="#g-goal">الهدف المبلغ عنه من الوكيل</a> · <code>target</code> · <code>subject</code></p>
+<p>معرّف البطاقة لـ MCP · <code>0123456789abcdef01234567</code> · Moonpost</p>
+<div class="snippet"><pre dir="ltr"><code class="language-jsonl">{"goal":"search","subject":"landingReserve","target":"session"}
+{"goal":"test","subject":"landingReserve","target":"0123456789abcdef01234567"}
+{"goal":"clear","target":"0123456789abcdef01234567"}
+</code></pre></div>
+<p>إذا ظهر <code>"ready": false</code>، فتحقق من تطبيق Guard الموقّع والتخزين والتسجيلات النشطة قبل إعادة المحاولة. بعد انقطاع الاتصال، افحص اللقطة الأولية في Guard. لمهمة Veil يكفي استخدام <code>veil_start</code>.</p>
+<p>قد يعيد العميل إرسال النتائج. تجنب إدراج الأسرار في الوسائط.</p>
+<p>تسري هذه الإعدادات على هذا الخادم فقط. راجع أذونات العميل الأخرى للملفات وصدفة الأوامر بشكل منفصل.</p>
+<h3 id="mcp-tools--5">عند غياب أداة</h3>
+<p>استبدل الوسائط في الإدخال الحالي دون إضافة خادم ثانٍ. أعد تشغيل العميل وتحقق من قائمة الأدوات. افحص مسار الملف التنفيذي بعد التحديث. لقطع الاتصال، احذف الإدخال وأعد تشغيل العميل.</p>
+<p><a class="shot" href="../media/ar/command.png" title="فتح الصورة"><img alt="ملخص الأمر" decoding="async" loading="lazy" src="../media/ar/command.png"/></a></p>
+</div>
+        <footer><a href="#cli-reference"><small>السابق</small><span>مرجع سطر الأوامر</span></a><a href="#offline"><small>التالي</small><span>الوضع دون اتصال بالإنترنت</span></a></footer></article><article id="offline" data-nav="الوضع دون اتصال بالإنترنت" data-category="reference">
+        <div class="crumb"><span>مرجع</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">الوضع دون اتصال بالإنترنت</h1>
+        <div class="text"><p>أعد <strong>الإعدادات → الخصوصية</strong> لرؤية ما يبقى على جهاز Mac، عند اتصال التطبيق، وكيفية التحقق من نسخة التطبيق المثبتة. يمكنك تفعيل <strong>الوضع دون اتصال</strong> لتعطيل تحقق التحديثات، تحميل الملفات، تحقق التكامل عن بُعد، وجمع الملاحظات. يمكنك أن تتحقق من التوقيع المحلي بالرغم من ذلك. كما يُوقف Guard تحديث قائمة التهديدات، تحقق العناوين IP، واتصالات جديدة من خلال تجويفه المُدارة.</p>
+<p>أعد تفعيله بشكل منفصل في كل تطبيق. لا يُفصل بقية المُشغلين أو المتصفحات أو الخدمات النظامية. افصله لاستقبال التحديثات مرة أخرى.</p>
+<p><a class="shot" href="../media/ar/privacy.png" title="فتح الصورة"><img alt="الوضع دون اتصال بالإنترنت" decoding="async" loading="lazy" src="../media/ar/privacy.png"/></a></p>
+</div>
+        <footer><a href="#mcp-tools"><small>السابق</small><span>أدوات MCP</span></a><a href="#cancel"><small>التالي</small><span>تحكم في مهمة تعمل بالفعل</span></a></footer></article><article id="cancel" data-nav="تحكم في مهمة تعمل بالفعل" data-category="reference">
+        <div class="crumb"><span>مرجع</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">تحكم في مهمة تعمل بالفعل</h1>
+        <div class="text"><ul>
+<li>عند تحضير اللقطة أو التراجع، تظهر الخطوة الحالية والوقت المنقضي. اختر الإلغاء أو اضغط على Esc قبل بدء الاستعادة. إذا بدأ Guard بتثبيت قيد في السجل أو استعادة ملف، فإنه يكمل العملية.</li>
+<li>تطلب بدء CLI أو MCP محمي وجود مُدخلات أساسية كاملة وقرارات محلية خلال 90 ثانية. يفقد المُتصل المُستبعد طلبًا مُعلقًا.</li>
+<li>إلغاء انتظار Time Machine يعيد التحكم إلى Guard. يمكن أن يُكتمل التسجيل في macOS. تبقى تسجيلات المُراقبين الأخرى دون تغيير.</li>
+</ul>
+<p>راجع المهام النشطة قبل الخروج. افتح Guard يدويًا لاستئناف الحماية. اسمح بالوصول إلى سلسلة المفاتيح من النافذة الرئيسية قبل طلب ملخصات السجل.</p>
+<p><a class="shot" href="../media/ar/archive.png" title="فتح الصورة"><img alt="تاريخ حماية Guard" decoding="async" loading="lazy" src="../media/ar/archive.png"/></a></p>
+</div>
+        <footer><a href="#offline"><small>السابق</small><span>الوضع دون اتصال بالإنترنت</span></a><a href="#release"><small>التالي</small><span>ملاحظات الإصدار</span></a></footer></article><article id="release" data-nav="ملاحظات الإصدار" data-category="reference">
+        <div class="crumb"><span>مرجع</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">ملاحظات الإصدار</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0">ملاحظات الإصدار · v0.25.0.0</a></p>
+<p><a href="#pulse">اتبع العمل</a> · في <strong>كل المجموعات</strong> فعّل <strong>نشط فقط</strong> لإظهار الفروع النشطة والعقد الأم. انقل النافذة إلى الشاشة المطلوبة وافتح البطاقة بملء الشاشة. اضغط Esc للعودة. يستمر الرصد بعد اختيار <strong>تصغير إلى شريط</strong>. انقر على مجموعة مصغّرة أو اختر <strong>استعادة الكل</strong>.</p>
+<p><a href="#g-command">ملخص الأمر · اتصال بالشبكة</a> · افتح بطاقة RTK أو bash للاطلاع على ملخص الأمر واسم الاختبار إن توفر. تشير النقاط الثلاث إلى وسائط مخفية. تحقّق من معرّف العملية PID وبروتوكول الاتصال. تطابق العنوان والمنفذ أو تزامن طلب للنموذج مجرد قرينة على سبب نقل البيانات. عطّل <strong>إظهار تفاصيل المهمة في Agent Pulse</strong> قبل مشاركة الشاشة.</p>
+<p><a href="#replay">إعادة العرض</a> · حدّد A وB من الإشارات المرجعية. في <strong>مقارنة → ملفات</strong> انقر على حدث ملف للانتقال إليه حتى دون لقطة. يتبع عدد المخاطر والتقرير الفترة المختارة. تتطلب مقارنة المحتوى لقطات. لا تحصر المرشحات التراجع في الملفات الظاهرة.</p>
+<p><a href="#mcp-tools">أدوات MCP</a> · <code>guard_set_goal</code> · <code>subject</code> · <code>target</code></p>
+<h3 id="release--1">التركيب</h3>
+<p>استخدم ملف ID المطور DMG على أجهزة بلوكتو (Apple silicon) مع macOS 14 أو أحدث. انتهِ من تسجيل الملفات أولاً. تُظهر النسخة 0.25.0. يستخدم تحميل التطبيق نسخة متكونة من أربع أجزاء 0.25.0.0 لتحديثات تلقائية. تحقق من الصورة في مجلد التحميل باستخدام الملف المرفق للتحقق من الحدث.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.25.0.0-arm64-DeveloperID.dmg.sha256
+</code></pre></div>
+<p>تحقق من مساحة الفراغ والغطاء المُكوّن من النسخ الاحتياطية بعد التثبيت. لا يمكن استرداد ملف باستخدام سجل النشاط وحده.</p>
+<p><a class="shot" href="../media/ar/interval.png" title="فتح الصورة"><img alt="إعادة العرض · مقارنة" decoding="async" loading="lazy" src="../media/ar/interval.png"/></a></p>
+</div>
+        <footer><a href="#cancel"><small>السابق</small><span>تحكم في مهمة تعمل بالفعل</span></a><span></span></footer></article></main>
+<aside><section><h2 id="toc-title" data-here="في هذه الصفحة" data-tasks="المهام الشائعة">المهام الشائعة</h2><div id="toc"><a href="#install">التثبيت والتحقق من الحماية</a><a href="#moonpost">الاحتفاظ بالمسار والتراجع عن تغيير الوقود</a><a href="#connected">الربط مع Veil</a><a href="#terminal">الطرفية وMCP</a><a href="#limits">قبل أن تعتمد على التراجع</a></div></section>
+<section class="quick">
+<a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>تنزيل لجهاز Mac</a>
+<a href="#release"><svg class="i file" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3H5v18h14V9l-6-6v6h6M9 13h6m-6 4h4"/></svg>ملاحظات الإصدار</a>
+<button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg>طباعة الدليل</button>
+</section>
+<section class="quick"><h2>أدلة ذات صلة</h2><a class="pair" href="https://suteki.github.io/veil/0.25.0/ar/#connected"><img src="../../veil.png" alt="" width="26" height="26"><bdi>Veil</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a class="pair" href="https://github.com/Suteki/gatecheck"><img src="../../gatecheck.png" alt="" width="26" height="26"><bdi>GateCheck</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></section></aside>
+</div>
+<dialog id="searchbox" aria-label="البحث في الدليل"><div class="query"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg>
+<input type="search" id="query" placeholder="البحث في الدليل" aria-label="البحث في الدليل" autocomplete="off" spellcheck="false" maxlength="120" aria-controls="hits">
+<button data-close aria-label="إغلاق"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button></div>
+<div id="hits"></div><span id="count" role="status" class="sr"></span></dialog>
+<dialog id="viewer" aria-label="فتح الصورة"><button data-close aria-label="إغلاق"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button><img alt=""></dialog>
+<template id="copy"><svg class="i copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16V3h12"/></svg><svg class="i check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></template>
+</body></html>

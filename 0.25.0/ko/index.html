@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="ko" dir="ltr" data-product="guard" data-version="0.25.0">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AI Integrity Guard 는 AI 코딩 에이전트의 작업을 추적하고 원하지 않는 파일 변경을 되돌릴 수 있는 macOS 앱입니다."><title>AI Integrity Guard 0.25.0 · 사용 설명서</title>
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://suteki.github.io/ai-integrity-guard/0.25.0/ko/"><link rel="alternate" hreflang="en" href="https://suteki.github.io/ai-integrity-guard/0.25.0/en/"><link rel="alternate" hreflang="uk" href="https://suteki.github.io/ai-integrity-guard/0.25.0/uk/"><link rel="alternate" hreflang="de" href="https://suteki.github.io/ai-integrity-guard/0.25.0/de/"><link rel="alternate" hreflang="es" href="https://suteki.github.io/ai-integrity-guard/0.25.0/es/"><link rel="alternate" hreflang="fr" href="https://suteki.github.io/ai-integrity-guard/0.25.0/fr/"><link rel="alternate" hreflang="ja" href="https://suteki.github.io/ai-integrity-guard/0.25.0/ja/"><link rel="alternate" hreflang="pt-BR" href="https://suteki.github.io/ai-integrity-guard/0.25.0/pt-BR/"><link rel="alternate" hreflang="zh-Hans" href="https://suteki.github.io/ai-integrity-guard/0.25.0/zh-Hans/"><link rel="alternate" hreflang="zh-Hant" href="https://suteki.github.io/ai-integrity-guard/0.25.0/zh-Hant/"><link rel="alternate" hreflang="ko" href="https://suteki.github.io/ai-integrity-guard/0.25.0/ko/"><link rel="alternate" hreflang="it" href="https://suteki.github.io/ai-integrity-guard/0.25.0/it/"><link rel="alternate" hreflang="pl" href="https://suteki.github.io/ai-integrity-guard/0.25.0/pl/"><link rel="alternate" hreflang="tr" href="https://suteki.github.io/ai-integrity-guard/0.25.0/tr/"><link rel="alternate" hreflang="ar" href="https://suteki.github.io/ai-integrity-guard/0.25.0/ar/"><link rel="alternate" hreflang="nl" href="https://suteki.github.io/ai-integrity-guard/0.25.0/nl/">
+<link rel="icon" href="../../guard.png"><link rel="stylesheet" href="../../book.css"><link rel="stylesheet" href="../../cards.css">
+<script src="../../theme.js"></script><script src="../../book.js" defer></script></head>
+<body data-copy="복사" data-done="복사됨" data-empty="검색 결과가 없습니다. 다른 단어를 입력하세요.">
+<a href="#content" class="skip">본문으로 이동</a>
+<header><div class="bar">
+<button id="menu" aria-label="모든 장" aria-controls="chapters" aria-expanded="false"><svg class="i menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+<a class="brand" aria-label="AI Integrity Guard" href="#overview"><img width="40" height="40" src="../../guard.png" alt=""><bdi>AI Integrity Guard</bdi></a>
+<span class="kind">사용 설명서</span><span class="version" id="version"><span class="sr">버전 </span><bdi>0.25.0</bdi></span>
+<button id="find" aria-haspopup="dialog" aria-label="설명서 검색"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg><span>설명서 검색</span><kbd>⌘ K</kbd></button>
+<label class="choose lang"><svg class="i globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20Z"/></svg><span>한국어</span><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="lang" aria-label="언어"><option dir="auto" lang="en" value="en" >English</option><option dir="auto" lang="uk" value="uk" >Українська</option><option dir="auto" lang="de" value="de" >Deutsch</option><option dir="auto" lang="es" value="es" >Español</option><option dir="auto" lang="fr" value="fr" >Français</option><option dir="auto" lang="ja" value="ja" >日本語</option><option dir="auto" lang="pt-BR" value="pt-BR" >Português do Brasil</option><option dir="auto" lang="zh-Hans" value="zh-Hans" >简体中文</option><option dir="auto" lang="zh-Hant" value="zh-Hant" >繁體中文</option><option dir="auto" lang="ko" value="ko" selected>한국어</option><option dir="auto" lang="it" value="it" >Italiano</option><option dir="auto" lang="pl" value="pl" >Polski</option><option dir="auto" lang="tr" value="tr" >Türkçe</option><option dir="auto" lang="ar" value="ar" >العربية</option><option dir="auto" lang="nl" value="nl" >Nederlands</option></select></label>
+<button id="theme" aria-label="테마 변경" title="테마 변경"><svg class="i moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg class="i sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></button>
+<a class="repo" href="https://github.com/Suteki/ai-integrity-guard">GitHub<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a>
+</div></header>
+<div class="wrap">
+<div id="scrim"></div>
+<nav id="chapters" aria-label="모든 장"><h2>시작하기</h2><a href="#overview">개요</a><a href="#install">설치 및 보호 범위 확인</a><a href="#cases">코딩 에이전트 사용 사례</a><a href="#limits">롤백에 의존하기 전에</a><h2>예제 프로젝트</h2><a href="#moonpost">경로를 유지하고 연료 변경 되돌리기</a><h2>사용 방법</h2><a href="#g-connect">에이전트 자동 보호</a><a href="#g-run">보호된 실행</a><a href="#g-activity">활동 피드</a><a href="#pulse">작업을 계속하세요.</a><a href="#g-goal">에이전트 보고 목표</a><a href="#g-command">명령 요약 · 네트워크 연결</a><a href="#replay">리플레이</a><a href="#g-history">세션 기록</a><a href="#g-points">복원 지점</a><a href="#g-storage">Guard 기록</a><a href="#g-rules">에이전트 방화벽</a><a href="#firewall">진행할 수 있는 요청을 선택합니다.</a><a href="#g-skills">스킬</a><a href="#g-reports">통계</a><a href="#g-isolation">고립</a><a href="#g-recovery">상태 점검</a><a href="#connected">Veil과 연결하기</a><a href="#recovery">복구 경로를 유지하세요</a><h2>참고 자료</h2><a href="#shortcuts">단축키 및 환경설정</a><a href="#accessibility">손쉬운 사용</a><a href="#terminal">터미널 및 MCP</a><a href="#cli-reference">CLI 참조</a><a href="#mcp-tools">MCP 도구</a><a href="#offline">오프라인 모드</a><a href="#cancel">실행 중인 작업 제어</a><a href="#release">릴리스 노트</a><div class="navtools"><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Mac용 다운로드</a><button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg> 설명서 인쇄</button><a class="pair" href="https://suteki.github.io/veil/0.25.0/ko/#connected"><img src="../../veil.png" alt="" width="26" height="26"><bdi>Veil</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a class="pair" href="https://github.com/Suteki/gatecheck"><img src="../../gatecheck.png" alt="" width="26" height="26"><bdi>GateCheck</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0">GitHub <svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></div></nav>
+<main id="content" tabindex="-1"><article id="overview" data-nav="개요" data-category="start">
+        <div class="crumb"><span>시작하기</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">AI Integrity Guard</h1>
+        <div class="text"><div class="lead"><p><strong>AI Integrity Guard</strong> 는 AI 코딩 에이전트의 작업을 추적하고 원하지 않는 파일 변경을 되돌릴 수 있는 macOS 앱입니다.</p>
+</div>
+            <p>Guard는 에이전트이 시작되기 전에 프로젝트의 로컬 스토리지를 캡처할 수 있습니다. 에이전트이 작업을 수행하면서 변경된 파일, 실행된 도구, 그리고 연결된 위치를 실시간으로 확인할 수 있습니다. 여러 세션의 차이를 비교하고 원하는 파일만 복원할 수 있습니다.</p>
+
+            <div class="ctas"><a class="primary" href="#install">설치<svg class="i arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="demo" href="../media/ko/moonpost.gif"><svg class="i play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg>데모 보기</a></div>
+            <figure><a class="shot" href="../media/ko/tree.png" title="이미지 열기"><img src="../media/ko/tree.png" alt="AI Integrity Guard · Moonpost" fetchpriority="high"></a>
+            <figcaption><p><em>Moonpost, 비행 MP-07. 실제 Guard 화면에 가상의 액션과 교통 상황을 반영. 디모는 디스크에 5개의 파일을 변경하고 2개를 롤백합니다. CPU, 할당량 및 토큰 값은 예시입니다.</em> 세션 및 카드 ID를 포함한 모든 Moonpost 데이터는 가상입니다.</p>
+</figcaption></figure>
+            <p>Guard는 자체적으로 작동합니다. <a href="https://suteki.github.io/veil/0.25.0/ko/">Veil</a>과 함께 사용하면 코드의 가리킨 복사본에서 작업을 모니터링할 수 있습니다.</p>
+<p><a href="https://github.com/Suteki/gatecheck">GateCheck</a>는 macOS 보안 설정, DNS 및 Git 저장소를 변경하지 않고 점검합니다.</p>
+</div>
+        <footer><span></span><a href="#install"><small>다음</small><span>설치 및 보호 범위 확인</span></a></footer></article><article id="install" data-nav="설치 및 보호 범위 확인" data-category="start">
+        <div class="crumb"><span>시작하기</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">설치 및 보호 범위 확인</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0">Mac용 다운로드 · 0.25.0</a></p>
+<p>앱을 다시 열면 같은 macOS 계정의 활성 창으로 돌아갑니다. CLI와 MCP는 동시에 사용할 수 있습니다.</p>
+<p>언어를 변경하려면 <strong>설정</strong>을 열고 상단 우측의 지구 아이콘 메뉴를 사용하세요.</p>
+<ol>
+<li>macOS 14 이상에서 Apple 시리얼 기반의 약속된, 공증된 DMG를 열고, <strong>AI Integrity Guard</strong>를 앱스에 드래그하여 설치한 후 그곳에서 실행하세요. 한 번만 실행 중인 인스턴스를 유지하세요. 앱을 교체하기 전에 녹화를 완료하세요.</li>
+<li><strong>설정 → 보호</strong>에서 클라이언트를 연결하세요. Codex Desktop 및 CLI, Antigravity, Gemini CLI 및 Claude Code는 허브를 전송할 수 있습니다. 요청이 있을 경우 클라이언트에 신뢰를 확인한 후 새 세션을 시작하세요. 다른 도구를 사용하려면 <strong>보호된 실행</strong>을 선택하고 명령을 지정하세요.</li>
+<li><strong>헬스 체크</strong>를 열고 일시적인 파일에 대해 <strong>복구 테스트</strong>를 실행합니다. 롤백을 의존하기 전에 프로젝트 폴더, 저장소 예비 공간, 캡처 상태를 확인하세요. 단순히 연결된 훅만 존재한다고 해서 스크린샷이 존재한다고 할 수는 없습니다.</li>
+</ol>
+<p><a class="picture" href="../media/ko/protection.png">에이전트 연결</a> · <a class="picture" href="../media/ko/history.png">세션 기록</a> · <a class="picture" href="../media/ko/activity.png">실시간 활동</a></p>
+<p><a class="shot" href="../media/ko/protection.png" title="이미지 열기"><img alt="설치 및 보호 범위 확인" decoding="async" loading="lazy" src="../media/ko/protection.png"/></a></p>
+</div>
+        <footer><a href="#overview"><small>이전</small><span>개요</span></a><a href="#cases"><small>다음</small><span>코딩 에이전트 사용 사례</span></a></footer></article><article id="cases" data-nav="코딩 에이전트 사용 사례" data-category="start">
+        <div class="crumb"><span>시작하기</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">코딩 에이전트 사용 사례</h1>
+        <div class="text"><p><strong>지도에 Codex가 보입니다. 다음 편집을 되돌릴 수 있나요?</strong> <a class="picture" href="../media/ko/protection.png">에이전트 연결</a>을 확인하고 프로젝트 폴더에서 새 채팅을 시작하세요. 해당 폴더의 스냅샷이 준비될 때까지 기다리세요. 공간이 부족하면 작업을 미루세요. 편집 후에 공간을 확보해도 원래 파일은 복구되지 않습니다.</p>
+<p><strong>두 에이전트와 제가 같은 프로젝트를 편집했습니다.</strong> <a class="picture" href="../media/ko/history.png">세션 기록</a>에서 두 실행을 선택하세요. 직접 수정한 <code>config.json</code>은 선택하지 마세요. 롤백 미리보기에서 생성된 파일만 대상인지 확인하세요.</p>
+<p><strong>새 스킬이 낯선 도메인에 연결하려고 합니다.</strong> Guard가 권한을 요청하면 대기 중인 요청을 거부하세요. <a class="picture" href="../media/ko/skills.png">스킬의 출처와 호출 주체</a>를 확인하고 도메인이 예상한 서비스와 일치하는지 살펴보세요. 공유 IP만으로는 호출 주체를 알 수 없습니다.</p>
+<p><strong>밤사이 토큰 사용량이 급증했습니다.</strong> <a class="picture" href="../media/ko/statistics.png">통계</a>에서 날짜를 선택하고 에이전트와 모델을 비교하세요. 캐시된 입력이 증가분의 대부분이라면 공급자의 실제 청구액을 확인하세요.</p>
+<p><a class="shot" href="../media/ko/suspicious.png" title="이미지 열기"><img alt="활동 피드" decoding="async" loading="lazy" src="../media/ko/suspicious.png"/></a></p>
+</div>
+        <footer><a href="#install"><small>이전</small><span>설치 및 보호 범위 확인</span></a><a href="#limits"><small>다음</small><span>롤백에 의존하기 전에</span></a></footer></article><article id="limits" data-nav="롤백에 의존하기 전에" data-category="start">
+        <div class="crumb"><span>시작하기</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">롤백에 의존하기 전에</h1>
+        <div class="text"><ul>
+<li>정확한 프로젝트에 대해 <strong>스냅샷 준비됨</strong>을 확인하세요. 저장 공간이 부족하거나 권한이 부족하거나 폴더가 사용할 수 없는 경우, 단지 활동 기록만 남습니다. 독립적인 백업을 유지하세요.</li>
+<li>폴더 스토리지 캡처는 숨겨진 파일과 자격 증명을 포함할 수 있습니다. 내보낸 아카이브를 보호하세요. 공유 전 보고서를 확인하세요. 기록 삭제는 복구를 위한 버전을 제거할 수 있습니다.</li>
+<li>같은 폴더에서 다른 프로세스가 수행한 변경 사항은 같은 차이를 보여줄 수 있습니다. 롤백은 업로드된 데이터를 되돌릴 수 없으며, 원격 API 호출을 취소하거나 전체 Mac을 복구할 수 없습니다.</li>
+<li>연결은 여러 요청을 수용할 수 있습니다. 암호화된 트래픽, 자식 프로세스 및 외부 도구는 지원되는 훅을 통해 부분적으로만 관찰될 수 있습니다. 원본과의 연결이 절대적으로 필요하지 않은 작업은 별도의 게스트를 사용하여 수행해야 합니다.</li>
+</ul>
+<p><a class="shot" href="../media/ko/space.png" title="이미지 열기"><img alt="롤백에 의존하기 전에" decoding="async" loading="lazy" src="../media/ko/space.png"/></a></p>
+</div>
+        <footer><a href="#cases"><small>이전</small><span>코딩 에이전트 사용 사례</span></a><a href="#moonpost"><small>다음</small><span>경로를 유지하고 연료 변경 되돌리기</span></a></footer></article><article id="moonpost" data-nav="경로를 유지하고 연료 변경 되돌리기" data-category="example">
+        <div class="crumb"><span>예제 프로젝트</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">경로를 유지하고 연료 변경 되돌리기</h1>
+        <div class="text"><p>Moonpost 디모에서 에이전트이 배달 경로를 개선하면서 연료 보유량을 줄리고 디버그 파일을 남깁니다. 새 경로를 유지하고 두 가지 원하지 않은 변경 사항을 되돌립니다.</p>
+<p><a href="../examples/moonpost-guard.zip">Moonpost 다운로드</a>를 실행하여 새 폴더에 압축을 풉니다. 모델 계정이 필요하지 않습니다. 포함된 README 파일에는 복사 명령어를 설명하고 있습니다.</p>
+<ol>
+<li><strong>⌘N</strong>을 누르고, <code>Moonpost/Before</code>만 선택한 후, <strong>Custom command</strong>을 선택하고 다음 줄을 입력합니다.</li>
+</ol>
+<div class="snippet"><pre dir="ltr"><code class="language-zsh">[[ $PWD == */Moonpost/Before ]] &amp;&amp; /bin/cp ../After/{flight.json,debug.trace,route.json,map.svg,landing.test.ts} .
+</code></pre></div>
+<ol start="2">
+<li><strong>실행 준비</strong>를 선택합니다. 경로와 초기 스냅샷을 확인하고 <strong>실행</strong>을 선택합니다. <a class="picture" href="../media/ko/session.png">세션</a>을 열고 <a class="picture" href="../media/ko/files.png">파일 차이</a>를 확인하세요. 소포 48개와 경유지 3곳이 있지만 예비 연료는 5%뿐입니다.</li>
+<li><code>flight.json</code> 및 <code>debug.trace</code>만 선택하고 <strong>예시 롤백… → 안전</strong>을 클릭합니다. 하나의 대체와 하나의 삭제가 예상됩니다. 다른 경로가 나타나면 취소하세요.</li>
+<li><strong>롤백 · 2</strong>을 선택합니다. <a class="picture" href="../media/ko/result.png">롤백 기록</a>을 확인합니다. 보존 비율이 20%로 돌아왔습니다. 추적 기록은 사라졌습니다. 경로, 지도, 테스트는 그대로 유지됩니다.</li>
+</ol>
+<p><a class="shot" href="../media/ko/rollback.png" title="이미지 열기"><img alt="파일 하나 교체 및 하나 삭제를 보여 주는 안전 모드 미리보기" decoding="async" loading="lazy" src="../media/ko/rollback.png"/></a></p>
+<p>또는 <a class="picture" href="../media/ko/batch.png">Agent Pulse에서 실시간 배치를 검토</a>할 수 있습니다. 여러 개의 실행을 선택하려면 <strong>세션 기록</strong>에서 그들을 선택하고 복합 미리보기를 확인하세요. 안전 모드는 충돌, 간격, 그리고 확신 없는 소유를 건너뜁니다. 다른 정책을 선택하기 전에 중복된 편집이 있는지 확인하세요. 여러 에이전트를 포함한 작업을 시작하기 전에 복구 점을 생성하세요.</p>
+</div>
+        <footer><a href="#limits"><small>이전</small><span>롤백에 의존하기 전에</span></a><a href="#g-connect"><small>다음</small><span>에이전트 자동 보호</span></a></footer></article><article id="g-connect" data-nav="에이전트 자동 보호" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">에이전트 자동 보호</h1>
+        <div class="text"><p><strong>에이전트 설정</strong> · Guard는 변경하기 전에 기존 설정 파일을 백업합니다. 업데이트 후 클라이언트를 다시 시작하거나 MCP에 다시 연결하세요.</p>
+<p><strong>모니터링 일시 정지</strong> → <strong>모니터링 재개</strong></p>
+<p>일시 정지하기 전에 보호된 작업을 완료하세요. 에이전트는 모니터링, 새 스냅샷 또는 검사 없이 계속 실행됩니다. 재시작 후에도 모니터링은 일시 정지 상태로 유지됩니다.</p>
+<p><strong>설정 → 보호 → 에이전트 자동 보호</strong> · 연결된 에이전트에 기본으로 활성화됩니다. 체크를 해제하면 자동 기록과 주소 검사가 일시 중지됩니다. 다시 연결해도 설정이 유지됩니다.</p>
+<p>먼저 임시 프로젝트에서 연결을 시험하세요. 에이전트에게 <code>check.txt</code> 파일 하나만 만들도록 요청한 뒤 Guard에서 해당 기록을 여세요.</p>
+<ol>
+<li><strong>설정 → 보호 → 에이전트 자동 보호 → 연결</strong> (⌘,). 사용할 클라이언트를 연결하고 새 세션을 시작하세요.</li>
+<li><strong>채널 확인</strong>. 연결만 확인하며 스냅샷은 만들지 않습니다.</li>
+<li>실제 프로젝트를 맡기기 전 다음 상태를 확인하세요. <strong>스냅샷 준비 완료</strong>.</li>
+</ol>
+<h3 id="g-connect--1">클라이언트</h3>
+<ul>
+<li><strong>Codex Desktop / CLI</strong> · Hooks에서 Guard 명령을 승인하세요. 요청을 보낸 시점부터 완료 알림을 받을 때까지 기록합니다.</li>
+<li><strong>Antigravity</strong> · 여러 모델 호출이 하나의 기록에 포함될 수 있습니다. 원래 요청이 끝날 때까지 기다리세요.</li>
+<li><strong>Gemini CLI</strong> · 에이전트 턴의 시작과 끝 또는 세션 종료를 확인하세요.</li>
+<li><strong>Claude Code</strong> · 요청과 중지, 실패 또는 세션 종료 이벤트를 확인하세요.</li>
+</ul>
+<p><strong>로그만 · 스크랩샷 없음</strong>. 예약된 여유 공간을 확인하거나 작은 폴더에서 시도하세요. 로그만으로는 복원할 수 없습니다.</p>
+<p><strong>연결 해제</strong>. 진행 중인 작업이 끝나면 클라이언트 연결을 해제하세요.</p>
+<p><a class="shot" href="../media/ko/protection.png" title="이미지 열기"><img alt="에이전트 자동 보호" decoding="async" loading="lazy" src="../media/ko/protection.png"/></a></p>
+<p><a class="shot" href="../media/ko/integrations.png" title="이미지 열기"><img alt="에이전트 자동 보호" decoding="async" loading="lazy" src="../media/ko/integrations.png"/></a></p>
+</div>
+        <footer><a href="#moonpost"><small>이전</small><span>경로를 유지하고 연료 변경 되돌리기</span></a><a href="#g-run"><small>다음</small><span>보호된 실행</span></a></footer></article><article id="g-run" data-nav="보호된 실행" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">보호된 실행</h1>
+        <div class="text"><p>저장소 밖에 빈 폴더를 만들고 <code>touch check.txt</code> 명령을 한 번 실행하세요. 새 파일이 정확히 하나 생겨야 합니다.</p>
+<ol>
+<li><strong>⌘N → 폴더 선택 → 맞춤 명령</strong>. 암호나 키를 포함하지 않고 대화형 입력이 필요 없는 명령을 사용하세요.</li>
+<li><strong>다른 폴더 보호 중</strong>. 숨김 파일과 추가 폴더를 확인하세요.</li>
+<li><strong>실행 준비 → 실행</strong> → 파일 → 차이</li>
+</ol>
+<p><strong>설정 → 통합 → 사용자 정의 에이전트 추가</strong>. 에이전트 실행 파일을 선택하세요. Node.js 같은 공용 인터프리터를 지정하면 관련 없는 프로세스도 포함될 수 있습니다.</p>
+<p><strong>Cursor / GitHub Copilot</strong> · <strong>통합 → 이벤트 설정 복사</strong>. 내용을 검토한 뒤 필요한 항목을 클라이언트 설정에 추가하세요. 복사만으로는 변경되지 않습니다. 이벤트만으로는 스냅샷이 생성되지 않습니다.</p>
+<p><strong>설정 → 모니터링 → 배경에서 탐지 에이전트가 처리 중입니다</strong>. 폴더 이벤트는 파일을 변경한 사람을 식별할 수 없습니다. 변경 전에 복구 점을 생성하세요.</p>
+<p><a class="shot" href="../media/ko/launch.png" title="이미지 열기"><img alt="보호된 실행" decoding="async" loading="lazy" src="../media/ko/launch.png"/></a></p>
+<p><a class="shot" href="../media/ko/batch.png" title="이미지 열기"><img alt="세션 기록" decoding="async" loading="lazy" src="../media/ko/batch.png"/></a></p>
+</div>
+        <footer><a href="#g-connect"><small>이전</small><span>에이전트 자동 보호</span></a><a href="#g-activity"><small>다음</small><span>활동 피드</span></a></footer></article><article id="g-activity" data-nav="활동 피드" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">활동 피드</h1>
+        <div class="text"><p>한 프로세스가 파일을 읽는 동안 다른 프로세스가 데이터를 전송한다면 두 이벤트를 연결하기 전에 각 프로세스의 실행 주체부터 확인하세요.</p>
+<ol>
+<li><strong>⇧⌘L → Agent Pulse → 트리</strong>. PID로 검색하고 하위 노드를 여세요. 상위 프로세스와 경과 시간을 확인하세요.</li>
+<li><strong>자원</strong>. 애그넷 총합은 자식 프로세스를 포함합니다. 막대는 각 열의 최대값에 비례하여 표시됩니다.</li>
+<li><strong>목적지</strong>. 화살표는 트래픽 방향을 나타냅니다. 공유 주소는 애그넷 간 통신을 설정하지 않습니다.</li>
+<li><strong>⇧⌘A → 활동 피드 → 15분 → 일시 정지</strong>. 표시만 일시 정지되고 기록은 계속됩니다.</li>
+<li><strong>표시된 항목만 경고된 항목</strong> · 경로, 에이전트 또는 주소</li>
+</ol>
+<p><strong>네트워크 → 이 실행의 진단 정보</strong> · 수신됨 / 전송 / 연결 상태 / 통합 요청</p>
+<p><a class="shot" href="../media/ko/activity.png" title="이미지 열기"><img alt="활동 피드" decoding="async" loading="lazy" src="../media/ko/activity.png"/></a></p>
+<p><a class="shot" href="../media/ko/session.png" title="이미지 열기"><img alt="보호된 실행" decoding="async" loading="lazy" src="../media/ko/session.png"/></a></p>
+</div>
+        <footer><a href="#g-run"><small>이전</small><span>보호된 실행</span></a><a href="#pulse"><small>다음</small><span>작업을 계속하세요.</span></a></footer></article><article id="pulse" data-nav="작업을 계속하세요." data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">작업을 계속하세요.</h1>
+        <div class="text"><p><strong>모든 그룹</strong> 에서 <strong>활성화만</strong> 옵션을 켜면 활성 분기와 상위 노드가 표시됩니다. 원하는 디스플레이로 창을 옮기고 카드를 전체 화면으로 여세요. Esc로 돌아갑니다. <strong>스트립으로 최소화</strong> 을 선택해도 모니터링은 계속됩니다. 축소한 그룹을 클릭하거나 <strong>모두 복원</strong> 을 선택하세요.</p>
+<p><a class="shot" href="../media/ko/tree.png" title="이미지 열기"><img alt="Kiro, RTK, 익명화 도구 및 Agent Pulse의 다섯 작업 브랜치" decoding="async" loading="lazy" src="../media/ko/tree.png"/></a></p>
+<p><strong>Agent Pulse</strong>에서 노드의 부모, 관찰된 활동, 시간 및 제공된 파일 또는 네트워크 세부 정보를 열 수 있습니다. 재현 기록에서는 Kiro가 RTK와 암호화 장치를 통해 Codex, Antigravity, Claude Code 및 두 개의 로컬 작업자인 Qwen3과 Qwen4로 위임됩니다. 다운로드 가능한 연습은 단일 로컬 명령어를 사용합니다.</p>
+<ul>
+<li>프로세스별 <a class="picture" href="../media/ko/resources.png">리소스 사용량</a>을 비교하세요. 타임라인에서 작업이 겹친 시간을 확인하거나 대상별로 연결을 그룹화할 수 있습니다. 사용하지 않는 보기는 설정에서 숨기세요.</li>
+<li><a class="picture" href="../media/ko/statistics.png">통계</a>에서 달력은 에이전트와 모델별로 필터링할 수 있습니다. 색상은 리더를 나타내며, 강도는 총 활동을 나타냅니다. 입력, 캐시된 토큰, 출력 및 보고된 퀀타임을 비교할 수 있습니다. RTK 절감 값은 측정이 존재할 경우 추정된 값이며, 값이 누락되면 Guard가 해당 값을 기록하지 못했음을 의미합니다.</li>
+<li><a class="picture" href="../media/ko/suspicious.png">flagged activity</a> 및 <a class="picture" href="../media/ko/skills.png">skills</a>을 검토하세요. 다운로드가 바로 해석기에 전달된 경우 조사가 필요합니다. 기술을 제거하기 전에 소스, 파일 및 호출자들을 점검하세요. 경고만으로는 의도를 입증할 수 없습니다.</li>
+</ul>
+<p><a href="#g-goal">에이전트 보고 목표</a> · <a href="#g-command">명령 요약 · 네트워크 연결</a> · <a href="#replay">리플레이</a></p>
+</div>
+        <footer><a href="#g-activity"><small>이전</small><span>활동 피드</span></a><a href="#g-goal"><small>다음</small><span>에이전트 보고 목표</span></a></footer></article><article id="g-goal" data-nav="에이전트 보고 목표" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">에이전트 보고 목표</h1>
+        <div class="text"><p><a href="#mcp-tools"><code>guard_set_goal</code></a> · <code>--workflow</code></p>
+<p>각 단계에서 같은 카드를 업데이트하세요. 24자 ID 또는 그룹 내에서 유일한 유형을 지정한 다음 반환된 ID를 다시 사용하세요. MCP 서버 자체에는 <code>target</code> 을 생략합니다. 선택 항목인 <code>subject</code> 는 최대 96자이면서 UTF-8 기준 240바이트 이내여야 합니다. 프롬프트, 기밀, 경로, 개인 정보를 제외하세요. 표시는 5분 후 사라집니다. 더 빨리 지우려면 제목 없이 <code>clear</code> 를 보내세요.</p>
+<p><strong>에이전트 보고 목표</strong> · <code>landingReserve</code></p>
+<p><strong>이벤트</strong> · <code>RouteTests.testReserve</code></p>
+<p><a class="shot" href="../media/ko/goal.png" title="이미지 열기"><img alt="에이전트 보고 목표 · landingReserve" decoding="async" loading="lazy" src="../media/ko/goal.png"/></a></p>
+<p><strong>모니터링 → Agent Pulse에서 작업 세부 정보 표시</strong></p>
+<p><a class="shot" href="../media/ko/monitoring.png" title="이미지 열기"><img alt="Agent Pulse에서 작업 세부 정보 표시" decoding="async" loading="lazy" src="../media/ko/monitoring.png"/></a></p>
+<p>세션 및 카드 ID를 포함한 모든 Moonpost 데이터는 가상입니다.</p>
+</div>
+        <footer><a href="#pulse"><small>이전</small><span>작업을 계속하세요.</span></a><a href="#g-command"><small>다음</small><span>명령 요약 · 네트워크 연결</span></a></footer></article><article id="g-command" data-nav="명령 요약 · 네트워크 연결" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">명령 요약 · 네트워크 연결</h1>
+        <div class="text"><p>포트 443은 주로 HTTPS에 사용됩니다. 주소와 포트만으로는 정확한 목적을 알 수 없습니다.</p>
+<p>RTK 또는 bash 카드에서 명령 요약과 확인 가능한 테스트 이름을 보세요. 말줄임표는 숨긴 인수를 나타냅니다. 연결의 PID와 프로토콜을 확인하세요. 주소와 포트가 일치하거나 동시에 모델 요청이 있어도 전송 이유를 확정할 수 없습니다. 화면 공유 전 <strong>Agent Pulse에서 작업 세부 정보 표시</strong> 옵션을 끄세요.</p>
+<div class="pulse-pair"><figure><a class="shot" href="../media/ko/command.png" title="이미지 열기"><img alt="명령 요약 · RouteTests.testReserve" decoding="async" loading="lazy" src="../media/ko/command.png"/></a><figcaption>명령 요약 · RouteTests.testReserve</figcaption></figure><figure><a class="shot" href="../media/ko/destination.png" title="이미지 열기"><img alt="네트워크 연결 · 192.0.2.5:443" decoding="async" loading="lazy" src="../media/ko/destination.png"/></a><figcaption>네트워크 연결 · 192.0.2.5:443</figcaption></figure></div>
+
+<p>MCP 카드 ID · <a href="#mcp-tools"><code>guard_set_goal</code></a></p>
+<p>세션 및 카드 ID를 포함한 모든 Moonpost 데이터는 가상입니다.</p>
+</div>
+        <footer><a href="#g-goal"><small>이전</small><span>에이전트 보고 목표</span></a><a href="#replay"><small>다음</small><span>리플레이</span></a></footer></article><article id="replay" data-nav="리플레이" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">리플레이</h1>
+        <div class="text"><p class="ctas"><a class="demo" href="../media/ko/review.gif"><svg aria-hidden="true" class="i play" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="20"><path d="M8 5v14l11-7Z"></path></svg>데모 보기</a></p>
+<p><strong>모든 그룹 → 앱별 그룹화</strong> · 모든 그룹을 비교하거나 앱별로 프로세스를 묶습니다. 두 PID가 같은 대화에 속할 수 있습니다.</p>
+<p><strong>⌥⌘L</strong> · <strong>전체 화면으로 모니터링</strong> · 먼저 원하는 화면으로 창을 이동하세요. Esc로 돌아갑니다.</p>
+<h3 id="replay--1">Agent Pulse → 맵 → 리플레이</h3>
+<p>에이전트, 프로젝트, 채널을 선택합니다. 타임라인을 클릭하거나 타임라인에 초점을 둔 채 ← 및 →를 사용합니다. 스페이스바로 재생하거나 일시 중지합니다. 보기를 바꿔도 위치가 유지됩니다.</p>
+<p><strong>위험에서 일시 정지</strong> · 표시된 이벤트에서 재생이 멈춥니다. 기록은 계속됩니다.</p>
+<p><strong>북마크 추가 → 북마크</strong> · 현재 이벤트를 저장한 뒤 옆 메뉴에서 다시 열 수 있습니다. 기록을 지우면 책갈피도 사라집니다.</p>
+<h3 id="replay--2">선택된 구간</h3>
+<p><strong>비교 → 이벤트</strong> · A와 B를 지정하거나 Shift를 누른 채 드래그합니다. 이벤트 필터로 목록을 좁힙니다. 구간에서 사용 가능한 첫 스냅샷과 마지막 스냅샷을 비교합니다. 차이만으로는 수정자나 시각을 특정할 수 없습니다.</p>
+<p><strong>비교 → 스냅샷 → 롤백 미리보기</strong> · 기본 창에서 양쪽 스냅샷이 있는 완전한 세션을 선택하세요. 이벤트 필터는 파일을 제한하지 않습니다. 경로를 살펴보고 유지할 변경 사항을 선택 해제한 후 승인합니다. Guard는 충돌을 건너뜁니다.</p>
+<p><strong>보고서</strong> · 선택 구간이나 화면에 보이는 구간을 PDF 또는 TXT로 내보냅니다.</p>
+<p>책갈피에서 A와 B를 설정하세요. <strong>비교 → 파일</strong> 에서 파일 이벤트를 클릭하면 스냅샷 없이도 해당 시점으로 이동합니다. 위험 건수와 보고서에 선택한 구간이 반영됩니다. 내용 비교에는 스냅샷이 필요합니다. 필터를 적용해도 롤백 범위가 보이는 파일로 제한되지는 않습니다.</p>
+<p><a class="shot" href="../media/ko/replay.png" title="이미지 열기"><img alt="리플레이" decoding="async" loading="lazy" src="../media/ko/replay.png"/></a></p>
+<p><a class="shot" href="../media/ko/interval.png" title="이미지 열기"><img alt="리플레이 · 비교" decoding="async" loading="lazy" src="../media/ko/interval.png"/></a></p>
+<p><a class="shot" href="../media/ko/interval-files.png" title="이미지 열기"><img alt="리플레이 · 파일" decoding="async" loading="lazy" src="../media/ko/interval-files.png"/></a></p>
+</div>
+        <footer><a href="#g-command"><small>이전</small><span>명령 요약 · 네트워크 연결</span></a><a href="#g-history"><small>다음</small><span>세션 기록</span></a></footer></article><article id="g-history" data-nav="세션 기록" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">세션 기록</h1>
+        <div class="text"><p>두 에이전트가 <code>route.json</code> 파일을 변경했다면 둘 다 일시 정지하고 직접 수정한 내용은 따로 저장하세요.</p>
+<ol>
+<li><strong>⌘2 → ⌘F</strong> · 프로젝트, 파일, 애그넷 또는 PID. 스토캐프가 없는 세션은 로그에 기록되어 있습니다. 파일이 변하지 않았음을 확인할 수 없습니다.</li>
+<li><strong>맵 변경</strong> → <code>route.json</code></li>
+<li><strong>파일 → 전에 / 이후 / 차이</strong>. 나중에 수정한 내용 중 남겨 둘 부분이 있는지 확인하세요.</li>
+<li><strong>세션 선택 → 변경 사항 보기 → 롤백 미리보기</strong> (⇧⌘R). 두 실행을 모두 선택하세요. 필터를 해제하고 삭제할 항목을 포함한 모든 선택 경로를 확인한 뒤 승인하세요.</li>
+</ol>
+<h3 id="g-history--1">롤백 미리보기</h3>
+<ul>
+<li><strong>안전</strong>. 충돌하거나 기록이 누락되거나 작성자가 불분명한 항목은 건너뜁니다.</li>
+<li><strong>편집 병합</strong>. 양립할 수 있는 텍스트 수정은 유지하며 충돌이 남은 파일은 건너뜁니다.</li>
+<li><strong>전체 복원</strong>. 각 프로젝트에서 선택한 경로를 선택한 세션 중 가장 이른 세션의 시작 상태로 복원합니다. 더 최근의 작업을 덮어쓸 수 있습니다.</li>
+</ul>
+<p><strong>롤백 취소</strong>. 롤백을 취소하려면 새 기록을 열고 역방향 계획을 검토한 뒤 승인하세요. 여러 프로젝트에 걸친 작업은 각 기록을 따로 검토하세요.</p>
+<p><a class="shot" href="../media/ko/files.png" title="이미지 열기"><img alt="세션 기록" decoding="async" loading="lazy" src="../media/ko/files.png"/></a></p>
+<p><a class="shot" href="../media/ko/history.png" title="이미지 열기"><img alt="세션 기록" decoding="async" loading="lazy" src="../media/ko/history.png"/></a></p>
+</div>
+        <footer><a href="#replay"><small>이전</small><span>리플레이</span></a><a href="#g-points"><small>다음</small><span>복원 지점</span></a></footer></article><article id="g-points" data-nav="복원 지점" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">복원 지점</h1>
+        <div class="text"><p>이전 작업에 앞서 현재 상태를 저장하세요. 이름에 날짜를 넣으세요.</p>
+<ol>
+<li><strong>⇧⌘S → 복구 지점 이름 → 복구 지점 저장</strong>. 모든 쓰기 작업이 끝날 때까지 기다리세요. 폴더와 건너뛴 항목을 확인하세요.</li>
+<li><strong>복원 지점 → 맥과 비교</strong>. 이전 후 차이를 확인하고 복원할 경로만 선택하세요.</li>
+<li><strong>설정 → 저장소 → Guard가 실행 중일 때 스케줄 → 예약에 사용할 폴더 선택</strong>. 간격을 선택하고 Guard를 실행 상태로 두세요.</li>
+<li><strong>외부 저장소 선택</strong>. 내장 디스크 이상의 용량을 가진 지원 드라이브를 사용하세요. 저장된 버전을 읽으려면 연결을 유지하세요.</li>
+</ol>
+<p><strong>Time Machine 백업 시작</strong>. 시스템 설정에서 Time Machine 드라이브를 먼저 설정하세요. Guard 복구 포인트는 독립적으로 작동합니다.</p>
+<p><a class="shot" href="../media/ko/point.png" title="이미지 열기"><img alt="복원 지점" decoding="async" loading="lazy" src="../media/ko/point.png"/></a></p>
+<p><a class="shot" href="../media/ko/result.png" title="이미지 열기"><img alt="경로를 유지하고 연료 변경 되돌리기" decoding="async" loading="lazy" src="../media/ko/result.png"/></a></p>
+</div>
+        <footer><a href="#g-history"><small>이전</small><span>세션 기록</span></a><a href="#g-storage"><small>다음</small><span>Guard 기록</span></a></footer></article><article id="g-storage" data-nav="Guard 기록" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Guard 기록</h1>
+        <div class="text"><p>Mac을 교체하기 전에 진행 중인 기록을 마치고 저장된 버전이 있는 드라이브를 연결하세요.</p>
+<ol>
+<li><strong>설정 → 저장소 → 데이터 관리</strong> · Guard 기록</li>
+<li><strong>내보내기 → 키를 저장했습니다 → 폴더 선택 및 내보내기</strong>. 프로젝트 밖에 아카이브를 저장하세요.</li>
+<li><strong>가져오기 → 아카이브 선택 → 아카이브 키 → 아카이브 검증</strong>. 키를 아카이브와 따로 보관하세요. 기록을 지우기 전에 아카이브를 검증하세요.</li>
+<li><strong>임포트</strong>. 본인 아카이브만 가져오세요. 프로젝트는 바뀌지 않습니다.</li>
+</ol>
+<p><strong>모두 삭제</strong>. 고정된 복원 지점과 연결된 디스크의 관련 버전도 삭제됩니다.</p>
+<p><a class="shot" href="../media/ko/archive.png" title="이미지 열기"><img alt="Guard 기록" decoding="async" loading="lazy" src="../media/ko/archive.png"/></a></p>
+<p><a class="shot" href="../media/ko/storage.png" title="이미지 열기"><img alt="복구 경로를 유지하세요" decoding="async" loading="lazy" src="../media/ko/storage.png"/></a></p>
+</div>
+        <footer><a href="#g-points"><small>이전</small><span>복원 지점</span></a><a href="#g-rules"><small>다음</small><span>에이전트 방화벽</span></a></footer></article><article id="g-rules" data-nav="에이전트 방화벽" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">에이전트 방화벽</h1>
+        <div class="text"><p>실제 서비스의 허용 기간을 정하기 전에 가상 도메인으로 시험하세요.</p>
+<ol>
+<li><strong>보안 → 에이전트 방화벽 → 스마트 보호</strong>. 지원되는 도구 호출과 관리되는 터널만 보호합니다.</li>
+<li><strong>위험 목록 → 묻기</strong>. <code>orbit.example</code> 도메인을 추가하세요. 규칙은 <code>data.orbit.example</code> 도메인에도 적용됩니다.</li>
+<li><strong>한 번 허용 / 현재 세션</strong>. 호출이나 연결 한 번 또는 턴이나 보호된 실행이 끝날 때까지만 허용합니다.</li>
+<li><strong>예외 → 취소</strong>. 명시적 차단이 우선합니다.</li>
+</ol>
+<p><strong>규칙 추가 → 목적지 → 포트 → 지속 시간</strong> · 1시간 동안 / 24시간 동안</p>
+<p><strong>위험 목록 → 파일</strong> · 가져오기 / 개인 목록을 내보내기 / 전체 목록 내보내기</p>
+<p><strong>HaGeZi TIF Mini</strong> · 다운로드 → 적용 → 8시간마다 업데이트</p>
+<p><strong>HTTPS 관리 → 연결 종료</strong>. 보호된 명령에는 인증이 필요한 CONNECT 프록시를 지원하는 클라이언트를 사용하세요. 이 전송을 방해할 수 있습니다. 에이전트는 재연결할 수 있습니다.</p>
+<p><strong>에이전트 차단 목록 → 폴더 차단</strong>. 다음 보호된 실행부터 폴더와 그 안의 모든 항목이 차단됩니다. 보호된 시작에서 모든 에이전트에 적용됩니다. 다른 앱의 권한은 그대로 유지됩니다.</p>
+<p><a class="shot" href="../media/ko/access.png" title="이미지 열기"><img alt="에이전트 방화벽" decoding="async" loading="lazy" src="../media/ko/access.png"/></a></p>
+<p><a class="shot" href="../media/ko/connection.png" title="이미지 열기"><img alt="네트워크 연결" decoding="async" loading="lazy" src="../media/ko/connection.png"/></a></p>
+</div>
+        <footer><a href="#g-storage"><small>이전</small><span>Guard 기록</span></a><a href="#firewall"><small>다음</small><span>진행할 수 있는 요청을 선택합니다.</span></a></footer></article><article id="firewall" data-nav="진행할 수 있는 요청을 선택합니다." data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">진행할 수 있는 요청을 선택합니다.</h1>
+        <div class="text"><p><a class="shot" href="../media/ko/prompt.png" title="이미지 열기"><img alt="부정확한 하위 도메인 요청은 부모 도메인과 일치" decoding="async" loading="lazy" src="../media/ko/prompt.png"/></a></p>
+<p><strong>보안 → 애그넷 방화벽</strong>에서 <strong>스마트 보호</strong>를 선택합니다. <strong>보안 → 리스크 목록</strong>에서 <strong>질문</strong>을 선택합니다. <a class="picture" href="../media/ko/threats.png">목표 목록</a>을 열고 <code>orbit.example</code>을 추가한 후, 지원되는 도구 호출에 대한 프롬프트 정책을 설정합니다. 이 예제에서는 <code>data.orbit.example</code>이 규칙과 일치합니다. 이 세션 동안 호출을 차단하거나 허용하거나, 저장된 규칙을 통해 허용할 수 있습니다. 더 이상 필요하지 않으면 예외를 제거합니다.</p>
+<ul>
+<li><strong>모니터링</strong>으로 일치 항목을 관찰하고 <strong>먼저 묻기</strong>로 알 수 없는 대상을 검토하세요. <strong>잠금</strong>을 사용하면 보호 범위 내 요청 중 명시적으로 허용된 요청만 통과합니다. 규칙의 호스트, 포트, 에이전트 및 기간을 지정하세요. <strong>파일</strong> 메뉴에서 목록을 가져오거나 내보낼 수 있습니다. URL에서는 호스트만 사용합니다. 선택 사항인 HaGeZi 목록은 적용하거나 자동 갱신을 켜기 전에 검토하세요.</li>
+<li>호환 가능한 보호된 명령을 사용하려면 <strong>HTTPS 관리</strong>를 활성화합니다. 클라이언트는 인증된 CONNECT 프록시가 필요합니다. <a class="picture" href="../media/ko/connection.png">연결 종료</a>는 관리된 흐름을 종료합니다. 차단 규칙을 추가하여 새로운 보호된 연결을 방지합니다. 그림은 시뮬레이트된 흐름을 사용합니다.</li>
+<li><a class="picture" href="../media/ko/access.png">파일 및 폴더 규칙</a>을 별도로 확인하세요. 에이전트를 실행하기 전에 <a class="picture" href="../media/ko/firewall.png">현재 보호 모드</a>를 확인하세요.</li>
+</ul>
+<p><strong>이 빌드에는 시스템 수준의 네트워크 필터가 없습니다.</strong> 규칙은 지원되는 클라이언트 훅과 관리형 터널에 적용됩니다. 다른 트래픽은 통과할 수 있습니다. 회사의 보안 도구, VPN 및 기기 관리 설정을 유지하세요.</p>
+</div>
+        <footer><a href="#g-rules"><small>이전</small><span>에이전트 방화벽</span></a><a href="#g-skills"><small>다음</small><span>스킬</span></a></footer></article><article id="g-skills" data-nav="스킬" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">스킬</h1>
+        <div class="text"><p>낯선 스크립트가 실행되면 이벤트에 나온 스킬 경로를 설치된 복사본과 비교하세요.</p>
+<ol>
+<li><strong>⇧⌘K → 스킬 → 라이브러리</strong> · 스킬 검색</li>
+<li><strong>보안 → 스킬 → 지금 확인</strong>. Guard는 명령과 스크립트를 로컬에서 검사하고 실행하지 않습니다. 맥락에서 표시된 경고를 확인하세요. 일치하는 항목이 없는 스캔은 안전성을 보장할 수 없습니다.</li>
+<li><strong>시작 시 스캔</strong>. 경고를 펼쳐 해당 줄의 앞뒤 문맥을 읽고 건너뛴 파일을 검토하세요.</li>
+<li><strong>라이브러리 → 쓰레기통으로 이동</strong>. 스킬 사용이 끝날 때까지 기다리세요. 복사본을 삭제하면 전체 폴더와 이를 공유하는 모든 에이전트에 영향을 미칩니다. 필요하면 휴지통에서 복원하세요.</li>
+</ol>
+<p><strong>보안 → 활동</strong> · 다운로드를 해석기로 전달합니다 / 시작 또는 핵크 변경 / 위험 목록에 있는 주소</p>
+<p><a class="shot" href="../media/ko/skills.png" title="이미지 열기"><img alt="스킬" decoding="async" loading="lazy" src="../media/ko/skills.png"/></a></p>
+</div>
+        <footer><a href="#firewall"><small>이전</small><span>진행할 수 있는 요청을 선택합니다.</span></a><a href="#g-reports"><small>다음</small><span>통계</span></a></footer></article><article id="g-reports" data-nav="통계" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">통계</h1>
+        <div class="text"><p>사용량이 급증하면 같은 날의 캐시된 입력 포함 수치와 제외 수치를 비교하세요.</p>
+<ol>
+<li><strong>⇧⌘U → 에이전트와 모델 → 캐시 제외</strong>. 토큰 수가 없는 출처에 대해 달력에서 세션을 선택합니다.</li>
+<li><strong>활동 달력 → 일일 / 주별 / 누적</strong> · 순위 표시</li>
+<li><strong>데이터 소스 및 제한</strong>. 할당량은 선택한 기간과 무관합니다.</li>
+<li><strong>보고서 → 내용 보고 → 차트 표시 → PDF / TXT</strong></li>
+</ol>
+<p><strong>개요 → 보고서 → 전체 보고서</strong>. 필요한 섹션 또는 전체 보고서를 선택하세요. 공유 전에 미리 보기를 확인하세요.</p>
+<p><a class="shot" href="../media/ko/statistics.png" title="이미지 열기"><img alt="통계" decoding="async" loading="lazy" src="../media/ko/statistics.png"/></a></p>
+</div>
+        <footer><a href="#g-skills"><small>이전</small><span>스킬</span></a><a href="#g-isolation"><small>다음</small><span>고립</span></a></footer></article><article id="g-isolation" data-nav="고립" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">고립</h1>
+        <div class="text"><p>64 GiB 게스트 디스크와 작업용 복사본을 저장할 공간을 마련하세요. 민감한 정보가 없는 테스트 프로젝트를 사용하세요.</p>
+<ol>
+<li><strong>고립 → IPSW에서 생성 → 빈 폴더 → 기본 시스템 설정</strong>. 도구를 설치하고 게스트 시스템을 종료하세요.</li>
+<li><strong>프로젝트 선택 → 별도 복사 실행</strong>. <code>Input</code>의 숨김 파일을 확인하세요. 게스트에서 에이전트를 실행하세요. 결과를 <code>Export/Project</code> 또는 <code>Export/Other</code>에 저장한 뒤 게스트를 종료하세요.</li>
+<li><strong>선택 항목 검토 → 프로젝트 파일만</strong>. 승인 전 상대 경로와 가져오기 계획을 확인하세요.</li>
+<li><strong>모든 변경 사항 → 다른 결과를 저장할 위치를 선택하십시오</strong>. 추가 결과를 저장할 별도 폴더를 선택하세요.</li>
+</ol>
+<p><a class="shot" href="../media/ko/isolation.png" title="이미지 열기"><img alt="고립" decoding="async" loading="lazy" src="../media/ko/isolation.png"/></a></p>
+<p><a class="shot" href="../media/ko/launch.png" title="이미지 열기"><img alt="보호된 실행" decoding="async" loading="lazy" src="../media/ko/launch.png"/></a></p>
+</div>
+        <footer><a href="#g-reports"><small>이전</small><span>통계</span></a><a href="#g-recovery"><small>다음</small><span>상태 점검</span></a></footer></article><article id="g-recovery" data-nav="상태 점검" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">상태 점검</h1>
+        <div class="text"><p>에이전트가 표시되지만 사용할 수 있는 스냅샷이 없다면 다음 요청 전에 보호 상태를 확인하세요.</p>
+<ol>
+<li><strong>설정 → 상태 점검 → 보호 점수 · 24시간</strong>. 완료된 자동 기록 중 전체 스냅샷이 있는 비율입니다.</li>
+<li><strong>복구 테스트</strong>. 테스트는 임시 프로젝트를 사용합니다. 테스트가 통과해도 이전 스냅샷이 검증되는 것은 아닙니다.</li>
+<li><strong>이력 및 키체인</strong>. 키 및 자이럴에 접근 가능 여부 확인</li>
+<li><strong>진단 정보 내보내기</strong>. 검사 결과 및 개수만 표시합니다. 경로, 파일 내용 또는 키는 포함하지 않습니다.</li>
+</ol>
+<p><strong>설정 → 상태 점검 → 외관 내보내기 / 외관 임포트</strong></p>
+<p><a class="shot" href="../media/ko/health.png" title="이미지 열기"><img alt="상태 점검" decoding="async" loading="lazy" src="../media/ko/health.png"/></a></p>
+<p><a class="shot" href="../media/ko/point.png" title="이미지 열기"><img alt="복원 지점" decoding="async" loading="lazy" src="../media/ko/point.png"/></a></p>
+</div>
+        <footer><a href="#g-isolation"><small>이전</small><span>고립</span></a><a href="#connected"><small>다음</small><span>Veil과 연결하기</span></a></footer></article><article id="connected" data-nav="Veil과 연결하기" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Veil과 연결하기</h1>
+        <div class="text"><p>Veil에서 마스크된 복사본을 준비하고, Guard 보호를 활성화한 후 Agent Pulse에서 세션을 확인합니다. <a class="picture" href="../media/ko/handoff.png">Handoff 검토</a>를 통해 보고된 명령, 원본에 접근하려는 시도, 그리고 거부 사항을 확인합니다. 별도의 Codex 예제에서는 세 명령, 원본에 접근하려는 한 시도, 그리고 한 번의 거부가 기록되어 있습니다. 접근 횟수는 클라이언트가 보고한 경로에 따라 달라질 수 있습니다. Veil에서 복원된 이름을 검토하고 제안을 별도로 저장합니다. 자신의 저장소에 어떤 내용을 커밋할지 결정합니다.</p>
+<p><a class="shot" href="../media/ko/handoff.png" title="이미지 열기"><img alt="Veil과 연결하기" decoding="async" loading="lazy" src="../media/ko/handoff.png"/></a></p>
+</div>
+        <footer><a href="#g-recovery"><small>이전</small><span>상태 점검</span></a><a href="#recovery"><small>다음</small><span>복구 경로를 유지하세요</span></a></footer></article><article id="recovery" data-nav="복구 경로를 유지하세요" data-category="guides">
+        <div class="crumb"><span>사용 방법</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">복구 경로를 유지하세요</h1>
+        <div class="text"><p>긴 작업을 시작하기 전에 <strong>복원 지점</strong>에서 폴더의 현재 상태를 저장하세요. <strong>설정 → 저장 공간</strong>에서 보관 기간과 여유 공간을 확인하거나 외부 저장 장치를 선택하세요. 예약된 스냅샷을 만들려면 Guard가 실행 중이어야 합니다. Time Machine 백업도 별도의 복구 수단입니다.</p>
+<p><strong>데이터 관리…</strong> 를 사용하여 암호화된 이력을 내보내고, 키를 별도로 보관하세요. 아카이브를 확인한 후에 삭제하기 전에 반드시 검증하세요. 신뢰할 수 있는 아카이브만을 임포트하세요. 보고서를 작성할 경우, 공유하고자 하는 섹션만 선택하세요. 전체 이력을 내보내지 말고, 원하는 부분만 공유하세요.</p>
+<p><a class="shot" href="../media/ko/storage.png" title="이미지 열기"><img alt="복구 경로를 유지하세요" decoding="async" loading="lazy" src="../media/ko/storage.png"/></a></p>
+</div>
+        <footer><a href="#connected"><small>이전</small><span>Veil과 연결하기</span></a><a href="#shortcuts"><small>다음</small><span>단축키 및 환경설정</span></a></footer></article><article id="shortcuts" data-nav="단축키 및 환경설정" data-category="reference">
+        <div class="crumb"><span>참고 자료</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">단축키 및 환경설정</h1>
+        <div class="text"><p>앱에서 단축키를 사용하기 전에 열린 대화상자를 닫으세요. 현재 목록 안에서 검색합니다.</p>
+<ul>
+<li><code>⌘,</code> · 설정</li>
+<li><code>⌘1</code> · 개요</li>
+<li><code>⌘2</code> · 세션 기록</li>
+<li><code>⌘N</code> · 보호된 실행</li>
+<li><code>⇧⌘S</code> · 복원 지점 생성</li>
+<li><code>⌥⌘G</code> · 보호 센터</li>
+<li><code>⌥⌘L</code> · 애그넷 개요를 새 창에서 열기</li>
+<li><code>⇧⌘L</code> · 에이전트 맵</li>
+<li><code>⇧⌘A</code> · 활동 피드</li>
+<li><code>⇧⌘U</code> · 통계</li>
+<li><code>⇧⌘K</code> · 스킬</li>
+</ul>
+<h3 id="shortcuts--1">설정 → 화면 모드</h3>
+<p>시스템 · 라이트 · 다크 · MIL</p>
+<h3 id="shortcuts--2">AI Integrity Guard → 업데이트 확인…</h3>
+<p>업데이트 전에 실행 중인 작업을 마치고 저장하세요. 응용 프로그램 폴더에서 앱을 다시 열고 버전을 확인하세요.</p>
+<h3 id="shortcuts--3">AI Integrity Guard → 피드백 보내기…</h3>
+<p>버전, 진행한 단계, 예상 결과를 적으세요. 보내기 전에 비공개 경로, 키, 프로젝트 내용을 삭제하세요.</p>
+<p><a class="shot" href="../media/ko/views.png" title="이미지 열기"><img alt="단축키 및 환경설정" decoding="async" loading="lazy" src="../media/ko/views.png"/></a></p>
+</div>
+        <footer><a href="#recovery"><small>이전</small><span>복구 경로를 유지하세요</span></a><a href="#accessibility"><small>다음</small><span>손쉬운 사용</span></a></footer></article><article id="accessibility" data-nav="손쉬운 사용" data-category="reference">
+        <div class="crumb"><span>참고 자료</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">손쉬운 사용</h1>
+        <div class="text"><p><strong>설정 → 화면 모드 → 손쉬운 사용</strong> · 색각 프로필이나 흑백 모드를 선택하세요. 도형을 켜고 대비를 높입니다. 설정은 앱마다 따로 관리됩니다.</p>
+<p><strong>색상 팔레트</strong></p>
+<ul>
+<li>
+<p>적색맹</p>
+</li>
+<li>
+<p>녹색맹</p>
+</li>
+<li>
+<p>청색맹</p>
+</li>
+<li>
+<p>단색</p>
+</li>
+<li>
+<p>도형 및 패턴 사용</p>
+</li>
+<li>
+<p>대비 증가</p>
+</li>
+</ul>
+<p><a class="shot" href="../media/ko/appearance.png" title="이미지 열기"><img alt="손쉬운 사용" decoding="async" loading="lazy" src="../media/ko/appearance.png"/></a></p>
+</div>
+        <footer><a href="#shortcuts"><small>이전</small><span>단축키 및 환경설정</span></a><a href="#terminal"><small>다음</small><span>터미널 및 MCP</span></a></footer></article><article id="terminal" data-nav="터미널 및 MCP" data-category="reference">
+        <div class="crumb"><span>참고 자료</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">터미널 및 MCP</h1>
+        <div class="text"><p>실행되는 채널을 소유하고 있는 실행 파일을 사용합니다. 이 명령들은 등록, 저장 및 복구를 확인합니다.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --status
+"$guard" --health-json
+"$guard" --recovery-test
+"$guard" --mcp-config
+</code></pre></div>
+<p><strong>설정 → 상태 점검 → MCP 설정</strong>에서 클라이언트를 선택하고 설정을 검토하세요. 클라이언트를 다시 시작하고 <code>guard_status</code>를 호출하세요. <code>guard_preflight</code>를 사용하려면 <strong>승인 기반 보호 작업</strong> 옵션을 켜고 클라이언트를 다시 시작하세요. 보호된 실행에는 완전한 스냅샷과 90초 이내의 승인이 필요합니다. 보고서 미리보기에서 PDF 또는 TXT로 내보낼 수 있습니다.</p>
+<p><a class="shot" href="../media/ko/health.png" title="이미지 열기"><img alt="상태 점검" decoding="async" loading="lazy" src="../media/ko/health.png"/></a></p>
+</div>
+        <footer><a href="#accessibility"><small>이전</small><span>손쉬운 사용</span></a><a href="#cli-reference"><small>다음</small><span>CLI 참조</span></a></footer></article><article id="cli-reference" data-nav="CLI 참조" data-category="reference">
+        <div class="crumb"><span>참고 자료</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">CLI 참조</h1>
+        <div class="text"><p>터미널에서 예시를 실행하세요. 대문자로 된 자리표시자는 실제 값으로 바꾸고 공백이 있는 경로는 따옴표로 묶으세요.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --version
+"$guard" --help
+"$guard" --activity "Claude Code"
+"$guard" --usage
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>명령</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--version</code> · <code>--help</code></td>
+<td>설치된 버전과 지원하는 인수를 확인합니다.</td>
+</tr>
+<tr>
+<td><code>--status</code></td>
+<td>채널, 후크, 디스크 여유 공간을 확인합니다. <code>mismatch</code>가 표시되면 실행 중인 앱과 같은 실행 파일을 사용하세요.</td>
+</tr>
+<tr>
+<td><code>--health-json</code></td>
+<td>진행 중인 기록과 스냅샷 적용 범위를 확인합니다. 기록을 읽으려면 키체인 접근 권한이 필요할 수 있습니다.</td>
+</tr>
+<tr>
+<td><code>--activity [AGENT]</code></td>
+<td>최근 24시간 내에 시작해 완료된 자동 기록입니다. 바이트 값이 없으면 측정되지 않은 것입니다.</td>
+</tr>
+<tr>
+<td><code>--usage</code></td>
+<td>오늘의 토큰 수, 활성 세션, 캐시된 할당량을 표시합니다.</td>
+</tr>
+<tr>
+<td><code>--recovery-test</code></td>
+<td>임시 파일로 복구를 테스트합니다.</td>
+</tr>
+<tr>
+<td><code>--report pdf NEW_FILE</code> · <code>--report txt NEW_FILE</code></td>
+<td>새 파일에 요약을 저장합니다.</td>
+</tr>
+<tr>
+<td><code>--mcp-config [--with-journal] [--workflow]</code></td>
+<td>클라이언트 구성을 출력합니다. 변경 후 클라이언트를 다시 시작하세요.</td>
+</tr>
+<tr>
+<td><code>--mcp [--with-journal] [--workflow]</code></td>
+<td>표준 입출력을 사용하는 로컬 서버입니다. 수동 테스트는 Control-D로 마칩니다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>AGENT</strong> · Codex, Antigravity, Gemini CLI, Claude Code, Kiro, Ollama, OpenCode, Cursor, GitHub Copilot, LM Studio, Windsurf, Aider, Cline, Continue.</p>
+<p>같은 파일을 두 번의 실행에서 수정하면 두 건으로 집계됩니다. 초기 스냅샷이 없다면 일부 변경이 누락될 수 있습니다. 0이라는 수치를 해석하기 전에 적용 범위를 확인하세요.</p>
+<h3 id="cli-reference--1">--mcp-monitor</h3>
+<p><code>--mcp-monitor NAME -- /absolute/server [ARGS...]</code></p>
+<p>신뢰하는 로컬 서버를 중계하려면 기존 구성을 저장하세요. 명령과 인수만 교체하고 클라이언트를 다시 시작한 후 Agent Pulse를 확인하세요. 연결을 끊으려면 원래 설정을 복원하세요.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-json">{
+  "command": "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp",
+  "args": ["--mcp-monitor", "catalog", "--", "/absolute/path/to/catalog", "--stdio"]
+}
+</code></pre></div>
+<p>클라이언트가 결과를 전달할 수 있습니다. 인수에 기밀 정보를 넣지 마세요.</p>
+<p><a class="shot" href="../media/cli.png" title="이미지 열기"><img alt="GuardApp --help" decoding="async" loading="lazy" src="../media/cli.png"/></a></p>
+</div>
+        <footer><a href="#terminal"><small>이전</small><span>터미널 및 MCP</span></a><a href="#mcp-tools"><small>다음</small><span>MCP 도구</span></a></footer></article><article id="mcp-tools" data-nav="MCP 도구" data-category="reference">
+        <div class="crumb"><span>참고 자료</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">MCP 도구</h1>
+        <div class="text"><p>클라이언트 구성을 출력합니다. 변경 후 클라이언트를 다시 시작하세요.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">guard="/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+"$guard" --mcp-config
+</code></pre></div>
+<h3 id="mcp-tools--1">Codex · TOML</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.guard]
+command = "/Applications/AI Integrity Guard.app/Contents/MacOS/GuardApp"
+args = ["--mcp"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>접근 권한</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_status</code></td>
+<td>채널, 후크, 디스크 여유 공간을 확인합니다. <code>mismatch</code>가 표시되면 실행 중인 앱과 같은 실행 파일을 사용하세요.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--2">--with-journal</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--with-journal"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_coverage</code></td>
+<td>진행 중인 기록과 스냅샷 적용 범위를 확인합니다. 기록을 읽으려면 키체인 접근 권한이 필요할 수 있습니다.</td>
+</tr>
+<tr>
+<td><code>guard_activity {"agent":"Codex"}</code></td>
+<td>최근 24시간 내에 시작해 완료된 자동 기록입니다. 바이트 값이 없으면 측정되지 않은 것입니다.</td>
+</tr>
+<tr>
+<td><code>guard_usage</code></td>
+<td>오늘의 토큰 수, 활성 세션, 캐시된 할당량을 표시합니다.</td>
+</tr>
+<tr>
+<td><code>guard_report {"format":"txt"}</code> · <code>guard_report {"format":"pdf"}</code></td>
+<td>텍스트 또는 Base64 PDF입니다.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--3">--workflow</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--mcp", "--workflow"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guard_preflight</code></td>
+<td>수정 전 준비 상태를 확인합니다.</td>
+</tr>
+<tr>
+<td><code>guard_start</code></td>
+<td>폴더를 선택하고 승인하세요. <code>"snapshot": "complete"</code>가 반환될 때까지 기다리세요.</td>
+</tr>
+<tr>
+<td><code>guard_finish</code></td>
+<td>같은 서버에서 종료하고 Guard에서 변경 내용을 검토합니다. 자동으로 되돌리지 않습니다.</td>
+</tr>
+<tr>
+<td><code>guard_set_goal</code></td>
+<td>MCP 카드 ID · <a href="#g-goal"><code>subject</code></a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--4">guard_set_goal</h3>
+<p><a href="#g-goal">에이전트 보고 목표</a> · <code>target</code> · <code>subject</code></p>
+<p>MCP 카드 ID · <code>0123456789abcdef01234567</code> · Moonpost</p>
+<div class="snippet"><pre dir="ltr"><code class="language-jsonl">{"goal":"search","subject":"landingReserve","target":"session"}
+{"goal":"test","subject":"landingReserve","target":"0123456789abcdef01234567"}
+{"goal":"clear","target":"0123456789abcdef01234567"}
+</code></pre></div>
+<p><code>"ready": false</code>인 경우 서명된 Guard 앱, 저장 공간, 진행 중인 기록을 확인하고 다시 시도하세요. 연결이 끊어지면 Guard에서 초기 스냅샷을 확인하세요. Veil 작업에는 <code>veil_start</code>만 있으면 됩니다.</p>
+<p>클라이언트가 결과를 전달할 수 있습니다. 인수에 기밀 정보를 넣지 마세요.</p>
+<p>이 설정은 이 서버에만 적용됩니다. 클라이언트의 다른 파일 및 셸 권한은 별도로 확인하세요.</p>
+<h3 id="mcp-tools--5">도구가 보이지 않을 때</h3>
+<p>서버를 추가하지 말고 기존 항목의 인수만 바꾸세요. 클라이언트를 다시 시작한 후 도구 목록을 확인하세요. 업데이트 후에는 실행 파일 경로를 확인하세요. 연결을 끊으려면 항목을 제거하고 다시 시작하세요.</p>
+<p><a class="shot" href="../media/ko/command.png" title="이미지 열기"><img alt="명령 요약" decoding="async" loading="lazy" src="../media/ko/command.png"/></a></p>
+</div>
+        <footer><a href="#cli-reference"><small>이전</small><span>CLI 참조</span></a><a href="#offline"><small>다음</small><span>오프라인 모드</span></a></footer></article><article id="offline" data-nav="오프라인 모드" data-category="reference">
+        <div class="crumb"><span>참고 자료</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">오프라인 모드</h1>
+        <div class="text"><p><strong>설정 → 개인정보</strong>를 열어 Mac에서 어떤 정보가 저장되고, 앱이 연결될 때 어떤 동작이 발생하는지, 그리고 설치된 버전을 확인하는 방법을 확인할 수 있습니다. <strong>오프라인 모드</strong>를 켜면 업데이트 확인, 다운로드, 원격 무결성 검사 및 피드백 작업이 일시 중단됩니다. 로컬 서명 검증은 여전히 가능합니다. Guard는 또한 위협 목록 갱신, IP 조회 및 관리된 터널을 통한 새 연결을 일시 중단합니다.</p>
+<p>각 앱에서 별도로 활성화하세요. 다른 애그넷, 브라우저 또는 시스템 서비스를 격리하지 않습니다. 업데이트를 받기 위해 다시 비활성화하세요.</p>
+<p><a class="shot" href="../media/ko/privacy.png" title="이미지 열기"><img alt="오프라인 모드" decoding="async" loading="lazy" src="../media/ko/privacy.png"/></a></p>
+</div>
+        <footer><a href="#mcp-tools"><small>이전</small><span>MCP 도구</span></a><a href="#cancel"><small>다음</small><span>실행 중인 작업 제어</span></a></footer></article><article id="cancel" data-nav="실행 중인 작업 제어" data-category="reference">
+        <div class="crumb"><span>참고 자료</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">실행 중인 작업 제어</h1>
+        <div class="text"><ul>
+<li>스크린샷 및 롤백 준비 과정에서 현재 진행 단계와 지나간 시간을 표시합니다. 복원이 시작되기 전에 취소 또는 Esc를 누르십시오. Guard는 복원이 시작되면 일지 커밋 또는 파일 복원을 완료합니다.</li>
+<li>보호된 CLI 또는 MCP 시작은 완전한 기준과 로컬 결정이 90초 이내에 필요합니다. 연결이 끊긴 경우 요청이 취소됩니다.</li>
+<li>Time Machine 대기를 취소하면 Guard를 다시 사용할 수 있습니다. macOS에서는 백업이 계속될 수 있습니다. 다른 에이전트의 기록은 유지됩니다.</li>
+</ul>
+<p>종료 전 진행 중인 작업을 확인하세요. 보호를 다시 시작하려면 Guard를 직접 여세요. 기록 요약을 요청하기 전에 기본 창에서 키체인 접근을 허용하세요.</p>
+<p><a class="shot" href="../media/ko/archive.png" title="이미지 열기"><img alt="Guard 기록" decoding="async" loading="lazy" src="../media/ko/archive.png"/></a></p>
+</div>
+        <footer><a href="#offline"><small>이전</small><span>오프라인 모드</span></a><a href="#release"><small>다음</small><span>릴리스 노트</span></a></footer></article><article id="release" data-nav="릴리스 노트" data-category="reference">
+        <div class="crumb"><span>참고 자료</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">릴리스 노트</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0">릴리스 노트 · v0.25.0.0</a></p>
+<p><a href="#pulse">작업을 계속하세요.</a> · <strong>모든 그룹</strong> 에서 <strong>활성화만</strong> 옵션을 켜면 활성 분기와 상위 노드가 표시됩니다. 원하는 디스플레이로 창을 옮기고 카드를 전체 화면으로 여세요. Esc로 돌아갑니다. <strong>스트립으로 최소화</strong> 을 선택해도 모니터링은 계속됩니다. 축소한 그룹을 클릭하거나 <strong>모두 복원</strong> 을 선택하세요.</p>
+<p><a href="#g-command">명령 요약 · 네트워크 연결</a> · RTK 또는 bash 카드에서 명령 요약과 확인 가능한 테스트 이름을 보세요. 말줄임표는 숨긴 인수를 나타냅니다. 연결의 PID와 프로토콜을 확인하세요. 주소와 포트가 일치하거나 동시에 모델 요청이 있어도 전송 이유를 확정할 수 없습니다. 화면 공유 전 <strong>Agent Pulse에서 작업 세부 정보 표시</strong> 옵션을 끄세요.</p>
+<p><a href="#replay">리플레이</a> · 책갈피에서 A와 B를 설정하세요. <strong>비교 → 파일</strong> 에서 파일 이벤트를 클릭하면 스냅샷 없이도 해당 시점으로 이동합니다. 위험 건수와 보고서에 선택한 구간이 반영됩니다. 내용 비교에는 스냅샷이 필요합니다. 필터를 적용해도 롤백 범위가 보이는 파일로 제한되지는 않습니다.</p>
+<p><a href="#mcp-tools">MCP 도구</a> · <code>guard_set_goal</code> · <code>subject</code> · <code>target</code></p>
+<h3 id="release--1">설치</h3>
+<p>Apple 시리얼 기반에서 macOS 14 이상에서 개발자 ID DMG를 사용합니다. 녹화를 먼저 완료하세요. 앱은 0.25.0를 표시합니다. 다운로드는 자동 업데이트를 위해 네 부분으로 구성된 버전 0.25.0.0를 사용합니다. 다운로드 폴더에 있는 이미지를 인접한 채크섬 파일과 함께 확인하세요.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">shasum -a 256 -c AI-Integrity-Guard-0.25.0.0-arm64-DeveloperID.dmg.sha256
+</code></pre></div>
+<p>설치 후 무료 스페이스와 스토리지 캡처 범위를 확인하세요. 활동 로그만으로 파일을 복원할 수 없습니다.</p>
+<p><a class="shot" href="../media/ko/interval.png" title="이미지 열기"><img alt="리플레이 · 비교" decoding="async" loading="lazy" src="../media/ko/interval.png"/></a></p>
+</div>
+        <footer><a href="#cancel"><small>이전</small><span>실행 중인 작업 제어</span></a><span></span></footer></article></main>
+<aside><section><h2 id="toc-title" data-here="이 페이지에서" data-tasks="자주 하는 작업">자주 하는 작업</h2><div id="toc"><a href="#install">설치 및 보호 범위 확인</a><a href="#moonpost">경로를 유지하고 연료 변경 되돌리기</a><a href="#connected">Veil과 연결하기</a><a href="#terminal">터미널 및 MCP</a><a href="#limits">롤백에 의존하기 전에</a></div></section>
+<section class="quick">
+<a href="https://github.com/Suteki/ai-integrity-guard/releases/tag/v0.25.0.0"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Mac용 다운로드</a>
+<a href="#release"><svg class="i file" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3H5v18h14V9l-6-6v6h6M9 13h6m-6 4h4"/></svg>릴리스 노트</a>
+<button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg>설명서 인쇄</button>
+</section>
+<section class="quick"><h2>관련 설명서</h2><a class="pair" href="https://suteki.github.io/veil/0.25.0/ko/#connected"><img src="../../veil.png" alt="" width="26" height="26"><bdi>Veil</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a class="pair" href="https://github.com/Suteki/gatecheck"><img src="../../gatecheck.png" alt="" width="26" height="26"><bdi>GateCheck</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></section></aside>
+</div>
+<dialog id="searchbox" aria-label="설명서 검색"><div class="query"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg>
+<input type="search" id="query" placeholder="설명서 검색" aria-label="설명서 검색" autocomplete="off" spellcheck="false" maxlength="120" aria-controls="hits">
+<button data-close aria-label="닫기"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button></div>
+<div id="hits"></div><span id="count" role="status" class="sr"></span></dialog>
+<dialog id="viewer" aria-label="이미지 열기"><button data-close aria-label="닫기"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button><img alt=""></dialog>
+<template id="copy"><svg class="i copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16V3h12"/></svg><svg class="i check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></template>
+</body></html>
